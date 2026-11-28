@@ -1,16 +1,16 @@
 {
  "date": "2026-11-29",
- "words_total": 1170,
+ "words_total": 1181,
  "langs": {
   "en": {
-   "count": 57,
-   "latest": "2026-11-28",
-   "topic": "보호소 봉사",
+   "count": 58,
+   "latest": "2026-11-29",
+   "topic": "첫 면담",
    "sentences": [
-    "On Saturday morning, Minseo arrived at an animal **shelter** near her apartment for her first day as a **volunteer**.",
-    "A staff member handed her a **leash** and asked her to walk Bori, a small brown dog who had been found on the street.",
-    "At first, Bori was so **shy** that she hid behind the door and **refused** to come out, so Minseo sat down and waited patiently.",
-    "After about ten minutes, the dog slowly came closer, **sniffed** her hand, and began to **wag** her tail, which the staff said was a sign of **trust**."
+    "Three months after joining a small design company, Jiho had his first **one-on-one** meeting with his team leader, and he felt **anxious** all morning.",
+    "He **expected** a long list of complaints, but Ms. Han simply asked which part of his job still felt **confusing**.",
+    "After a moment of silence, Jiho **admitted** that he did not understand the weekly sales report and had been **pretending** to follow it in meetings.",
+    "She smiled and told him that she had **struggled** with the same report as a new employee, and she offered to **go through** it with him on Friday."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,51 @@
     "B2 1문장",
     "약 3분"
    ],
-   "answer": "토요일 아침, 민서는 봉사자로 일하는 첫날을 맞아 아파트 근처의 동물 보호소에 도착했다.",
+   "answer": "작은 디자인 회사에 들어간 지 석 달 만에 지호는 팀장님과 첫 일대일 면담을 했고, 아침 내내 불안했다.",
    "words": [
     [
-     "shelter",
-     "보호소, 쉼터"
+     "one-on-one",
+     "일대일의"
     ],
     [
-     "volunteer",
-     "자원봉사자"
+     "anxious",
+     "불안한, 초조한"
     ],
     [
-     "leash",
-     "(개의) 목줄"
+     "expect",
+     "예상하다, 기대하다"
     ],
     [
-     "shy",
-     "수줍은, 겁이 많은"
+     "confusing",
+     "헷갈리는, 혼란스러운"
     ],
     [
-     "refuse",
-     "거부하다, 거절하다"
+     "admit",
+     "인정하다, 털어놓다"
     ],
     [
-     "sniff",
-     "냄새를 맡다"
+     "pretend",
+     "~인 척하다"
     ],
     [
-     "wag",
-     "(꼬리를) 흔들다"
+     "struggle",
+     "애쓰다, 고생하다"
     ],
     [
-     "trust",
-     "신뢰, 믿음"
+     "go through",
+     "살펴보다, 검토하다"
     ],
     [
-     "stay close",
-     "가까이 붙어 있다"
+     "relieved",
+     "안도한, 안심한"
     ],
     [
-     "whenever",
-     "~할 때마다"
+     "hesitate",
+     "망설이다, 주저하다"
     ],
     [
-     "secretly",
-     "남몰래, 몰래"
-    ],
-    [
-     "scent",
-     "냄새, 체취"
+     "habit",
+     "습관"
     ]
    ],
    "review": {
@@ -220,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-11-29",
+   "topic": "첫 면담"
+  },
+  {
    "lang": "ja",
    "day": "2026-11-29",
    "topic": "내년 수첩"
@@ -318,11 +319,6 @@
    "lang": "de",
    "day": "2026-11-23",
    "topic": "본 크리스마스 시장"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-22",
-   "topic": "전체 답장"
   }
  ]
 }
