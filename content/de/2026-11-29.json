@@ -1,0 +1,486 @@
+{
+  "date": "2026-11-29",
+  "category": "culture",
+  "topic": "비밀 선물 교환",
+  "title_ko": "모자 속 쪽지로 정한 비밀 선물",
+  "headline": "Wichteln mit Freunden",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-konjunktiv-vergangenheit",
+      "b-temporal"
+    ],
+    "a": [
+      "a-reflexiv"
+    ]
+  },
+  "keywords": [
+    "비밀 선물",
+    "제비뽑기",
+    "선물 교환",
+    "친구 모임"
+  ],
+  "summary_ko": "대림절 첫째 일요일에 친구들과 쪽지를 뽑아 비밀 선물 상대를 정한 이야기를 담은 B1~B2 독일어 생활 글이에요. 학습용으로 지어낸 이야기로, 잘 모르는 사람을 뽑은 내가 직접 만든 저녁 식사 상품권을 준비하는 과정을 다뤄요.",
+  "photo_scene": "Close-up of two hands pulling small folded paper slips out of an old red knitted wool hat on a wooden kitchen table, cups of tea and a lit candle beside it, warm cozy evening lamplight.",
+  "sentences": [
+    {
+      "en": "Am ersten Adventssonntag saßen wir zu sechst bei einer Tasse Tee in meiner Küche, um das **Wichteln** zu planen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am ersten Adventssonntag",
+          "대림절 첫째 일요일에"
+        ],
+        [
+          "saßen wir zu sechst",
+          "우리는 여섯 명이 앉아 있었습니다"
+        ],
+        [
+          "bei einer Tasse Tee",
+          "차 한 잔을 두고"
+        ],
+        [
+          "in meiner Küche,",
+          "우리 집 부엌에"
+        ],
+        [
+          "um das **Wichteln**",
+          "비밀 선물 교환을"
+        ],
+        [
+          "zu planen.",
+          "계획하려고"
+        ]
+      ]
+    },
+    {
+      "en": "Nachdem jeder seinen Namen auf einen **Zettel** geschrieben hatte, warfen wir alle Zettel in eine alte **Mütze** und mischten sie gut.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nachdem jeder",
+          "각자가 ~한 뒤에"
+        ],
+        [
+          "seinen Namen",
+          "자기 이름을"
+        ],
+        [
+          "auf einen **Zettel**",
+          "쪽지에"
+        ],
+        [
+          "geschrieben hatte,",
+          "적고 나서"
+        ],
+        [
+          "warfen wir",
+          "우리는 던져 넣었습니다"
+        ],
+        [
+          "alle Zettel",
+          "쪽지를 모두"
+        ],
+        [
+          "in eine alte **Mütze**",
+          "낡은 털모자 속에"
+        ],
+        [
+          "und mischten sie gut.",
+          "그리고 잘 섞었습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Die Regeln waren einfach: Jedes **Geschenk** darf höchstens zehn Euro kosten, und niemand verrät vor dem Abend, wen er **gezogen** hat.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Regeln waren einfach:",
+          "규칙은 간단했습니다"
+        ],
+        [
+          "Jedes **Geschenk**",
+          "모든 선물은"
+        ],
+        [
+          "darf höchstens zehn Euro kosten,",
+          "최대 10유로까지만 들 수 있고"
+        ],
+        [
+          "und niemand verrät",
+          "아무도 말하지 않습니다"
+        ],
+        [
+          "vor dem Abend,",
+          "선물 교환 날 저녁 전에는"
+        ],
+        [
+          "wen er **gezogen** hat.",
+          "자기가 누구를 뽑았는지"
+        ]
+      ]
+    },
+    {
+      "en": "Leider zog ich **ausgerechnet** Jonas, den neuen Freund meiner Schwester, den ich kaum kenne und der angeblich schon alles **besitzt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Leider zog ich",
+          "안타깝게도 나는 뽑았습니다"
+        ],
+        [
+          "**ausgerechnet** Jonas,",
+          "하필 요나스를"
+        ],
+        [
+          "den neuen Freund meiner Schwester,",
+          "내 여동생의 새 남자 친구를"
+        ],
+        [
+          "den ich kaum kenne",
+          "내가 거의 모르는"
+        ],
+        [
+          "und der angeblich",
+          "그리고 듣기로는"
+        ],
+        [
+          "schon alles **besitzt**.",
+          "이미 모든 걸 가지고 있는"
+        ]
+      ]
+    },
+    {
+      "en": "Hätte ich vorher gewusst, wie schwierig die **Suche** ist, hätte ich den Zettel sofort mit meiner Schwester **getauscht**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Hätte ich vorher gewusst,",
+          "미리 알았더라면"
+        ],
+        [
+          "wie schwierig",
+          "얼마나 어려운지"
+        ],
+        [
+          "die **Suche** ist,",
+          "선물 찾기가"
+        ],
+        [
+          "hätte ich den Zettel",
+          "나는 그 쪽지를"
+        ],
+        [
+          "sofort",
+          "곧바로"
+        ],
+        [
+          "mit meiner Schwester **getauscht**.",
+          "여동생과 바꿨을 텐데요"
+        ]
+      ]
+    },
+    {
+      "en": "Am Ende bastelte ich ihm einen **Gutschein** für ein selbst gekochtes Abendessen, und ich freue mich schon auf sein **Gesicht** beim Auspacken.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Ende bastelte ich ihm",
+          "결국 나는 그에게 만들어 주었습니다"
+        ],
+        [
+          "einen **Gutschein**",
+          "상품권을"
+        ],
+        [
+          "für ein selbst gekochtes Abendessen,",
+          "직접 요리한 저녁 식사의"
+        ],
+        [
+          "und ich freue mich schon",
+          "그리고 벌써 기대됩니다"
+        ],
+        [
+          "auf sein **Gesicht**",
+          "그의 표정이"
+        ],
+        [
+          "beim Auspacken.",
+          "포장을 풀 때의"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Wichteln",
+      "비밀 선물 교환, 비밀 산타 (중성 das)"
+    ],
+    [
+      "Zettel",
+      "쪽지, 메모지 (남성 der, 복수 Zettel)"
+    ],
+    [
+      "Mütze",
+      "털모자, 모자 (여성 die, 복수 Mützen)"
+    ],
+    [
+      "Geschenk",
+      "선물 (중성 das, 복수 Geschenke)"
+    ],
+    [
+      "ziehen",
+      "(제비를) 뽑다, 당기다"
+    ],
+    [
+      "ausgerechnet",
+      "하필, 공교롭게도"
+    ],
+    [
+      "besitzen",
+      "소유하다, 가지다"
+    ],
+    [
+      "Suche",
+      "찾기, 탐색 (여성 die)"
+    ],
+    [
+      "tauschen",
+      "바꾸다, 교환하다"
+    ],
+    [
+      "Gutschein",
+      "상품권, 쿠폰 (남성 der, 복수 Gutscheine)"
+    ],
+    [
+      "Gesicht",
+      "얼굴, 표정 (중성 das, 복수 Gesichter)"
+    ]
+  ],
+  "syn": {
+    "Geschenk": [
+      "Präsent"
+    ],
+    "besitzen": [
+      "haben"
+    ]
+  },
+  "points": [
+    {
+      "title": "Konjunktiv II 과거 — Hätte ich gewusst, hätte ich ...",
+      "body": "5번 문장 `Hätte ich vorher gewusst, ..., hätte ich den Zettel sofort ... getauscht`는 이미 지나간 일을 반대로 가정해요. '미리 알았더라면 바꿨을 텐데(실제로는 몰랐고 안 바꿨다)'라는 뜻입니다. `hätte/wäre` + 과거분사로 만들어요. `wenn`을 빼고 `Hätte`를 맨 앞에 두면 그 자체로 조건절이 되고, 쉼표 뒤 주문장도 정동사 `hätte`로 시작합니다."
+    },
+    {
+      "title": "간접의문문 — wen er gezogen hat",
+      "body": "3번 문장 `niemand verrät ..., wen er gezogen hat`에서 `wen`은 '누구를'(4격)이에요. 의문사가 이끄는 부문장이라 정동사 `hat`이 맨 끝으로 갑니다. 직접 물으면 `Wen hast du gezogen?`이지만 문장 속에 들어가면 `..., wen er gezogen hat`이 돼요. 5번 문장의 `wie schwierig die Suche ist`도 같은 구조입니다."
+    }
+  ],
+  "answers": [
+    "대림절 첫째 일요일, 우리 여섯 명은 비밀 선물 교환을 계획하려고 우리 집 부엌에서 차 한 잔씩을 두고 둘러앉았습니다.",
+    "각자 쪽지에 자기 이름을 적은 뒤, 우리는 쪽지를 모두 낡은 털모자에 넣고 잘 섞었습니다.",
+    "규칙은 간단했습니다. 선물은 하나에 최대 10유로까지만 쓰고, 교환하는 날 저녁 전까지는 누구도 자기가 누구를 뽑았는지 말하지 않는 것입니다.",
+    "안타깝게도 저는 하필 요나스를 뽑았는데, 그는 여동생의 새 남자 친구로 제가 거의 모르는 사람이고 듣기로는 이미 없는 게 없다고 합니다.",
+    "선물 찾기가 얼마나 어려운지 미리 알았더라면, 저는 그 쪽지를 곧바로 여동생과 바꿨을 거예요.",
+    "결국 저는 그에게 직접 요리한 저녁 식사 상품권을 만들어 주었고, 포장을 풀 때 그가 어떤 표정을 지을지 벌써 기대됩니다."
+  ],
+  "advanced": [
+    {
+      "word": "verraten",
+      "meaning": "누설하다, 털어놓다",
+      "confuse": "verraten vs. raten: `raten`은 '알아맞히다, 조언하다', `verraten`은 비밀을 '말해 버리다'예요.",
+      "example": "Bitte **verrate** niemandem, wen du gezogen hast!",
+      "example_ko": "누구를 뽑았는지 아무에게도 말하지 마!"
+    },
+    {
+      "word": "Kleinigkeit",
+      "meaning": "작은 선물, 사소한 것 (여성 die)",
+      "confuse": null,
+      "example": "Zum Wichteln reicht eine **Kleinigkeit** völlig aus.",
+      "example_ko": "비밀 선물 교환에는 작은 선물 하나면 충분합니다."
+    },
+    {
+      "word": "einpacken",
+      "meaning": "포장하다, 싸다",
+      "confuse": "einpacken vs. auspacken: `einpacken`은 '포장하다', `auspacken`은 '포장을 풀다'예요.",
+      "example": "Ich habe das Geschenk in rotes Papier **eingepackt**.",
+      "example_ko": "나는 선물을 빨간 종이로 포장했습니다."
+    },
+    {
+      "word": "überraschen",
+      "meaning": "놀라게 하다",
+      "confuse": "überraschen vs. erschrecken: `überraschen`은 뜻밖의 일로 기쁘게 놀라게 하는 것, `erschrecken`은 겁을 주어 놀라게 하는 것이에요.",
+      "example": "Mit dem Gutschein möchte ich ihn wirklich **überraschen**.",
+      "example_ko": "나는 그 상품권으로 그를 정말 놀라게 해 주고 싶습니다."
+    },
+    {
+      "word": "Wunschzettel",
+      "meaning": "선물 희망 목록 (남성 der)",
+      "confuse": null,
+      "example": "Jonas hat leider keinen **Wunschzettel** geschrieben.",
+      "example_ko": "요나스는 안타깝게도 희망 선물 목록을 쓰지 않았습니다."
+    },
+    {
+      "word": "sich bedanken",
+      "meaning": "감사 인사를 하다",
+      "confuse": "sich bedanken vs. danken: `danken`은 `Ich danke dir`처럼 3격을 바로 쓰고, `sich bedanken`은 `Ich bedanke mich bei dir für ...`처럼 bei와 für를 써요.",
+      "example": "Er hat sich am nächsten Tag herzlich **bedankt**.",
+      "example_ko": "그는 다음 날 진심으로 고맙다고 인사했습니다."
+    },
+    {
+      "word": "geheim",
+      "meaning": "비밀의, 은밀한",
+      "confuse": "geheim vs. heimlich: `geheim`은 정보가 '비밀인' 상태, `heimlich`는 남몰래 하는 행동을 말해요.",
+      "example": "Der Name bleibt bis zum Abend **geheim**.",
+      "example_ko": "이름은 그날 저녁까지 비밀로 남습니다."
+    }
+  ],
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Am ersten Advent planen wir zu sechst in meiner Küche das **Wichteln**.",
+          "chunks": [
+            [
+              "Am ersten Advent",
+              "대림절 첫째 일요일에"
+            ],
+            [
+              "planen wir zu sechst",
+              "우리 여섯 명은 계획합니다"
+            ],
+            [
+              "in meiner Küche",
+              "우리 집 부엌에서"
+            ],
+            [
+              "das **Wichteln**.",
+              "비밀 선물 교환을"
+            ]
+          ]
+        },
+        {
+          "en": "Jeder schreibt seinen Namen auf einen **Zettel** und legt ihn in eine **Mütze**.",
+          "chunks": [
+            [
+              "Jeder schreibt",
+              "각자 씁니다"
+            ],
+            [
+              "seinen Namen",
+              "자기 이름을"
+            ],
+            [
+              "auf einen **Zettel**",
+              "쪽지에"
+            ],
+            [
+              "und legt ihn",
+              "그리고 그것을 넣습니다"
+            ],
+            [
+              "in eine **Mütze**.",
+              "털모자 안에"
+            ]
+          ]
+        },
+        {
+          "en": "Jedes **Geschenk** darf höchstens zehn Euro kosten, und der Name bleibt geheim.",
+          "chunks": [
+            [
+              "Jedes **Geschenk**",
+              "모든 선물은"
+            ],
+            [
+              "darf höchstens zehn Euro kosten,",
+              "최대 10유로까지 들 수 있고"
+            ],
+            [
+              "und der Name",
+              "그리고 이름은"
+            ],
+            [
+              "bleibt geheim.",
+              "비밀로 남습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Ich ziehe **ausgerechnet** Jonas, und er **besitzt** schon fast alles.",
+          "chunks": [
+            [
+              "Ich ziehe",
+              "나는 뽑습니다"
+            ],
+            [
+              "**ausgerechnet** Jonas,",
+              "하필 요나스를"
+            ],
+            [
+              "und er **besitzt**",
+              "그리고 그는 가지고 있습니다"
+            ],
+            [
+              "schon fast alles.",
+              "이미 거의 모든 것을"
+            ]
+          ]
+        },
+        {
+          "en": "Die **Suche** ist schwer, und ich möchte gern mit meiner Schwester **tauschen**.",
+          "chunks": [
+            [
+              "Die **Suche** ist schwer,",
+              "선물 찾기는 어렵고"
+            ],
+            [
+              "und ich möchte gern",
+              "나는 정말 ~하고 싶습니다"
+            ],
+            [
+              "mit meiner Schwester **tauschen**.",
+              "여동생과 바꾸기를"
+            ]
+          ]
+        },
+        {
+          "en": "Am Ende schenke ich ihm einen **Gutschein** für ein Abendessen und freue mich schon.",
+          "chunks": [
+            [
+              "Am Ende schenke ich ihm",
+              "결국 나는 그에게 선물합니다"
+            ],
+            [
+              "einen **Gutschein**",
+              "상품권을"
+            ],
+            [
+              "für ein Abendessen",
+              "저녁 식사의"
+            ],
+            [
+              "und freue mich schon.",
+              "그리고 벌써 기대됩니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "대림절 첫째 일요일에 우리 여섯 명은 우리 집 부엌에서 비밀 선물 교환을 계획합니다.",
+        "각자 쪽지에 자기 이름을 써서 털모자 안에 넣습니다.",
+        "선물은 하나에 최대 10유로까지 쓸 수 있고, 뽑은 이름은 비밀로 합니다.",
+        "저는 하필 요나스를 뽑았는데, 그는 이미 거의 모든 것을 가지고 있습니다.",
+        "선물 찾기가 어려워서 여동생과 쪽지를 정말 바꾸고 싶습니다.",
+        "결국 저는 그에게 저녁 식사 상품권을 선물하는데, 벌써 기대가 됩니다."
+      ]
+    }
+  }
+}
