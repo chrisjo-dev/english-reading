@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "words_total": 1147,
+ "date": "2026-11-29",
+ "words_total": 1158,
  "langs": {
   "en": {
    "count": 57,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 32,
-   "latest": "2026-11-28",
-   "topic": "프라이부르크 물길",
+   "count": 33,
+   "latest": "2026-11-29",
+   "topic": "비밀 선물 교환",
    "sentences": [
-    "An einem grauen Samstag im November kam ich mit dem Zug nach Freiburg und lief in die **Altstadt** mit ihren engen **Gassen**.",
-    "Überall am Rand der Straßen fließen schmale **Rinnen** mit klarem Wasser, die man in Freiburg liebevoll **Bächle** nennt.",
-    "Ein Mann an einem Stand erzählte mir lachend, dass man einen Freiburger **heiraten** muss, wenn man aus Versehen in ein Bächle **tritt**.",
-    "Wenn es jetzt Sommer wäre, würde ich wie viele Kinder meine nackten **Füße** in das kühle Wasser **halten**."
+    "Am ersten Adventssonntag saßen wir zu sechst bei einer Tasse Tee in meiner Küche, um das **Wichteln** zu planen.",
+    "Nachdem jeder seinen Namen auf einen **Zettel** geschrieben hatte, warfen wir alle Zettel in eine alte **Mütze** und mischten sie gut.",
+    "Die Regeln waren einfach: Jedes **Geschenk** darf höchstens zehn Euro kosten, und niemand verrät vor dem Abend, wen er **gezogen** hat.",
+    "Leider zog ich **ausgerechnet** Jonas, den neuen Freund meiner Schwester, den ich kaum kenne und der angeblich schon alles **besitzt**."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,51 @@
     "B2 1문장",
     "약 4분"
    ],
-   "answer": "11월의 어느 흐린 토요일, 저는 기차를 타고 프라이부르크에 와서 좁은 골목이 이어진 구시가지로 걸어 들어갔습니다.",
+   "answer": "대림절 첫째 일요일, 우리 여섯 명은 비밀 선물 교환을 계획하려고 우리 집 부엌에서 차 한 잔씩을 두고 둘러앉았습니다.",
    "words": [
     [
-     "Altstadt",
-     "구시가지 (여성 die)"
+     "Wichteln",
+     "비밀 선물 교환, 비밀 산타 (중성 das)"
     ],
     [
-     "Gasse",
-     "골목 (여성 die, 복수 Gassen)"
+     "Zettel",
+     "쪽지, 메모지 (남성 der, 복수 Zettel)"
     ],
     [
-     "Rinne",
-     "도랑, 물길 (여성 die, 복수 Rinnen)"
+     "Mütze",
+     "털모자, 모자 (여성 die, 복수 Mützen)"
     ],
     [
-     "Bächle",
-     "실개천, 시내 (중성 das, 복수 Bächle)"
+     "Geschenk",
+     "선물 (중성 das, 복수 Geschenke)"
     ],
     [
-     "heiraten",
-     "결혼하다"
+     "ziehen",
+     "(제비를) 뽑다, 당기다"
     ],
     [
-     "treten",
-     "밟다, 디디다"
+     "ausgerechnet",
+     "하필, 공교롭게도"
     ],
     [
-     "Fuß",
-     "발 (남성 der, 복수 Füße)"
+     "besitzen",
+     "소유하다, 가지다"
     ],
     [
-     "halten",
-     "담그다, 대다"
+     "Suche",
+     "찾기, 탐색 (여성 die)"
     ],
     [
-     "Turm",
-     "탑 (남성 der, 복수 Türme)"
+     "tauschen",
+     "바꾸다, 교환하다"
     ],
     [
-     "Dach",
-     "지붕 (중성 das, 복수 Dächer)"
+     "Gutschein",
+     "상품권, 쿠폰 (남성 der, 복수 Gutscheine)"
     ],
     [
-     "Pension",
-     "민박, 펜션 (여성 die, 복수 Pensionen)"
-    ],
-    [
-     "trocken",
-     "마른, 건조한"
+     "Gesicht",
+     "얼굴, 표정 (중성 das, 복수 Gesichter)"
     ]
    ],
    "review": {
@@ -223,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-11-29",
+   "topic": "비밀 선물 교환"
+  },
   {
    "lang": "en",
    "day": "2026-11-28",
@@ -322,11 +323,6 @@
    "lang": "ja",
    "day": "2026-11-22",
    "topic": "보온 물주머니"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-22",
-   "topic": "겨울철 환기"
   }
  ]
 }
