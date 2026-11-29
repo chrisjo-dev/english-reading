@@ -1,0 +1,450 @@
+{
+ "title_ko": "Barbara branches that bloom at Christmas",
+ "summary_ko": "A B1~B2 German reading about the custom of cutting cherry branches on St. Barbara's Day, December 4, so they bloom at Christmas. The buds only open after a few days of frost, so in mild weather people sometimes put the branches in the freezer for a day or two.",
+ "topic": "Barbara branches",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "Barbara branches",
+  "cherry tree",
+  "Saint Barbara",
+  "seasonal customs"
+ ],
+ "words": [
+  [
+   "Zweig",
+   "branch, twig (masculine der, plural Zweige)"
+  ],
+  [
+   "blühen",
+   "to bloom, to flower"
+  ],
+  [
+   "Legende",
+   "legend (feminine die, plural Legenden)"
+  ],
+  [
+   "Gefängnis",
+   "prison (neuter das, plural Gefängnisse)"
+  ],
+  [
+   "Becher",
+   "cup, mug (masculine der, plural Becher)"
+  ],
+  [
+   "Blüte",
+   "blossom, flower (feminine die, plural Blüten)"
+  ],
+  [
+   "Knospe",
+   "bud (feminine die, plural Knospen)"
+  ],
+  [
+   "Gefrierfach",
+   "freezer compartment (neuter das, plural Gefrierfächer)"
+  ],
+  [
+   "lauwarm",
+   "lukewarm"
+  ],
+  [
+   "Vase",
+   "vase (feminine die, plural Vasen)"
+  ],
+  [
+   "Glaube",
+   "belief (masculine der)"
+  ],
+  [
+   "Glück",
+   "luck (neuter das)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Präteritum: the past tense for telling a legend",
+   "body": "Sentences 2 and 3 tell a legend, so they use the written past tense, Präteritum. Examples are `blieb ... hängen` (bleiben), `gab` (geben), and `öffneten sich` (öffnen). Strong verbs like `blieb` and `gab` change their vowel and take no ending, while the weak verb `öffnen` adds `-te-`. The `wurde` in the subordinate clause `als sie ... gebracht wurde` is also a Präteritum passive."
+  },
+  {
+   "title": "Passive with a modal verb: können ... gelegt werden",
+   "body": "Sentence 4, `können die Zweige ... ins Gefrierfach gelegt werden`, means 'the branches can be put in the freezer'. The finite verb `können` is in second position, and the past participle `gelegt` plus `werden` go to the very end. Because the `Weil` clause takes the first position, `können` follows right after it (V2)."
+  }
+ ],
+ "answers": [
+  "On December 4, St. Barbara's Day, many people cut branches from cherry trees so that they bloom at Christmas.",
+  "According to legend, a cherry branch caught on Barbara's dress when she was taken to prison around the year 300.",
+  "She gave it water from her cup, and on the day of her death its blossoms opened.",
+  "Because the buds only open after a few days of frost, in mild weather the branches can be put in the freezer for one or two days.",
+  "Also, you lay them in lukewarm water overnight and then put them in a vase with fresh water.",
+  "According to an old belief, if the blossoms open exactly on Christmas morning, they bring luck in the new year."
+ ],
+ "advanced": [
+  {
+   "word": "Brauch",
+   "meaning": "custom, tradition (masculine der, plural Bräuche)",
+   "confuse": "Looks like `brauchen` (to need) but means something different",
+   "example": "Das Schneiden der Zweige ist ein alter **Brauch**.",
+   "example_ko": "Cutting branches is an old custom."
+  },
+  {
+   "word": "Heilige",
+   "meaning": "saint (feminine die)",
+   "confuse": "Also used as an adjective, as in `der Heilige Abend` (Christmas Eve)",
+   "example": "Barbara ist eine **Heilige** der Kirche.",
+   "example_ko": "Barbara is a saint of the church."
+  },
+  {
+   "word": "austreiben",
+   "meaning": "to sprout, to bud",
+   "confuse": "It can also mean 'to drive out', so tell them apart by context",
+   "example": "Im Frühling **treiben** die Bäume wieder **aus**.",
+   "example_ko": "In spring the trees sprout again."
+  },
+  {
+   "word": "schräg",
+   "meaning": "slanted, at an angle",
+   "confuse": null,
+   "example": "Man schneidet die Zweige **schräg** an.",
+   "example_ko": "Cut the branches at an angle."
+  },
+  {
+   "word": "Heizkörper",
+   "meaning": "radiator (masculine der, plural Heizkörper)",
+   "confuse": "`Heizung` is the heating as a whole, `Heizkörper` is the unit on the wall",
+   "example": "Stell die Vase nicht direkt neben den **Heizkörper**.",
+   "example_ko": "Don't put the vase right next to the radiator."
+  },
+  {
+   "word": "austrocknen",
+   "meaning": "to dry out",
+   "confuse": "`trocknen` is 'to dry' (on purpose), `austrocknen` is 'to dry out completely'",
+   "example": "In warmer Luft **trocknen** die Knospen schnell **aus**.",
+   "example_ko": "In warm air the buds dry out quickly."
+  },
+  {
+   "word": "Orakel",
+   "meaning": "oracle, omen (neuter das, plural Orakel)",
+   "confuse": null,
+   "example": "Früher galten die Zweige als **Orakel** für das neue Jahr.",
+   "example_ko": "In the past, the branch was seen as an omen for the new year."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Am 4. Dezember, dem Tag der heiligen Barbara, schneiden viele Menschen **Zweige** von Kirschbäumen ab, damit sie an Weihnachten **blühen**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am 4. Dezember,",
+     "On December 4,"
+    ],
+    [
+     "dem Tag der heiligen Barbara,",
+     "St. Barbara's Day,"
+    ],
+    [
+     "schneiden viele Menschen",
+     "many people cut off"
+    ],
+    [
+     "**Zweige** von Kirschbäumen ab,",
+     "branches from cherry trees,"
+    ],
+    [
+     "damit sie an Weihnachten **blühen**.",
+     "so that they bloom at Christmas."
+    ]
+   ]
+  },
+  {
+   "en": "Der **Legende** nach blieb ein Kirschzweig an Barbaras Kleid hängen, als sie um das Jahr 300 ins **Gefängnis** gebracht wurde.",
+   "b2": false,
+   "chunks": [
+    [
+     "Der **Legende** nach",
+     "According to legend"
+    ],
+    [
+     "blieb ein Kirschzweig",
+     "stayed a cherry branch"
+    ],
+    [
+     "an Barbaras Kleid hängen,",
+     "caught on Barbara's dress,"
+    ],
+    [
+     "als sie um das Jahr 300",
+     "when she around the year 300"
+    ],
+    [
+     "ins **Gefängnis** gebracht wurde.",
+     "was taken to prison."
+    ]
+   ]
+  },
+  {
+   "en": "Sie gab ihm Wasser aus ihrem **Becher**, und am Tag ihres Todes öffneten sich seine **Blüten**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Sie gab ihm Wasser",
+     "She gave it water"
+    ],
+    [
+     "aus ihrem **Becher**,",
+     "from her cup,"
+    ],
+    [
+     "und am Tag ihres Todes",
+     "and on the day of her death"
+    ],
+    [
+     "öffneten sich",
+     "opened"
+    ],
+    [
+     "seine **Blüten**.",
+     "its blossoms."
+    ]
+   ]
+  },
+  {
+   "en": "Weil die **Knospen** nur nach einigen Frosttagen aufgehen, können die Zweige bei mildem Wetter ein bis zwei Tage ins **Gefrierfach** gelegt werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Weil die **Knospen**",
+     "Because the buds"
+    ],
+    [
+     "nur nach einigen Frosttagen aufgehen,",
+     "only open after a few frosty days,"
+    ],
+    [
+     "können die Zweige",
+     "the branches can"
+    ],
+    [
+     "bei mildem Wetter",
+     "in mild weather"
+    ],
+    [
+     "ein bis zwei Tage",
+     "for one or two days"
+    ],
+    [
+     "ins **Gefrierfach** gelegt werden.",
+     "be put in the freezer."
+    ]
+   ]
+  },
+  {
+   "en": "Außerdem legt man sie über Nacht in **lauwarmes** Wasser und stellt sie dann in eine **Vase** mit frischem Wasser.",
+   "b2": false,
+   "chunks": [
+    [
+     "Außerdem legt man sie",
+     "Also, you lay them"
+    ],
+    [
+     "über Nacht",
+     "overnight"
+    ],
+    [
+     "in **lauwarmes** Wasser",
+     "in lukewarm water"
+    ],
+    [
+     "und stellt sie dann",
+     "and then put them"
+    ],
+    [
+     "in eine **Vase**",
+     "in a vase"
+    ],
+    [
+     "mit frischem Wasser.",
+     "with fresh water."
+    ]
+   ]
+  },
+  {
+   "en": "Wenn die Blüten genau am Weihnachtsmorgen aufgehen, sollen sie nach altem **Glauben** im neuen Jahr **Glück** bringen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wenn die Blüten",
+     "If the blossoms"
+    ],
+    [
+     "genau am Weihnachtsmorgen aufgehen,",
+     "open exactly on Christmas morning,"
+    ],
+    [
+     "sollen sie",
+     "they are said"
+    ],
+    [
+     "nach altem **Glauben**",
+     "according to old belief"
+    ],
+    [
+     "im neuen Jahr",
+     "in the new year"
+    ],
+    [
+     "**Glück** bringen.",
+     "to bring luck."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Many people cut branches on December 4, because they should bloom at Christmas.",
+    "According to a legend, a cherry branch was hanging on Barbara's dress on the way to prison.",
+    "She gave the branch water from her cup, and later there were blossoms.",
+    "The buds need frost, so if there is none, you put the branches in the freezer for a short time.",
+    "The branches lie in lukewarm water for one night, then they stand in the vase.",
+    "Many people believe that blossoms on Christmas morning bring luck for the new year."
+   ],
+   "sentences": [
+    {
+     "en": "Viele Menschen schneiden am 4. Dezember **Zweige** ab, denn sie sollen an Weihnachten **blühen**.",
+     "chunks": [
+      [
+       "Viele Menschen",
+       "Many people"
+      ],
+      [
+       "schneiden am 4. Dezember",
+       "cut on December 4"
+      ],
+      [
+       "**Zweige** ab,",
+       "branches off,"
+      ],
+      [
+       "denn sie sollen",
+       "because they should"
+      ],
+      [
+       "an Weihnachten **blühen**.",
+       "bloom at Christmas."
+      ]
+     ]
+    },
+    {
+     "en": "Nach einer **Legende** hing auf dem Weg ins **Gefängnis** ein Kirschzweig an Barbaras Kleid.",
+     "chunks": [
+      [
+       "Nach einer **Legende**",
+       "According to a legend"
+      ],
+      [
+       "hing",
+       "hung"
+      ],
+      [
+       "auf dem Weg ins **Gefängnis**",
+       "on the way to prison"
+      ],
+      [
+       "ein Kirschzweig",
+       "a cherry branch"
+      ],
+      [
+       "an Barbaras Kleid.",
+       "on Barbara's dress."
+      ]
+     ]
+    },
+    {
+     "en": "Sie gab dem Zweig Wasser aus ihrem **Becher**, und später kamen **Blüten**.",
+     "chunks": [
+      [
+       "Sie gab dem Zweig Wasser",
+       "She gave the branch water"
+      ],
+      [
+       "aus ihrem **Becher**,",
+       "from her cup,"
+      ],
+      [
+       "und später kamen **Blüten**.",
+       "and later came blossoms."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Knospen** brauchen Frost, sonst legt man die Zweige kurz ins **Gefrierfach**.",
+     "chunks": [
+      [
+       "Die **Knospen** brauchen Frost,",
+       "The buds need frost,"
+      ],
+      [
+       "sonst legt man die Zweige",
+       "otherwise you put the branches"
+      ],
+      [
+       "kurz ins **Gefrierfach**.",
+       "briefly in the freezer."
+      ]
+     ]
+    },
+    {
+     "en": "Die Zweige liegen eine Nacht in **lauwarmem** Wasser, dann stehen sie in der **Vase**.",
+     "chunks": [
+      [
+       "Die Zweige liegen",
+       "The branches lie"
+      ],
+      [
+       "eine Nacht",
+       "one night"
+      ],
+      [
+       "in **lauwarmem** Wasser,",
+       "in lukewarm water,"
+      ],
+      [
+       "dann stehen sie",
+       "then they stand"
+      ],
+      [
+       "in der **Vase**.",
+       "in the vase."
+      ]
+     ]
+    },
+    {
+     "en": "Viele **glauben**: Blüten am Weihnachtsmorgen bringen **Glück** für das neue Jahr.",
+     "chunks": [
+      [
+       "Viele **glauben**:",
+       "Many believe:"
+      ],
+      [
+       "Blüten am Weihnachtsmorgen",
+       "blossoms on Christmas morning"
+      ],
+      [
+       "bringen **Glück**",
+       "bring luck"
+      ],
+      [
+       "für das neue Jahr.",
+       "for the new year."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

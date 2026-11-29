@@ -1,0 +1,446 @@
+{
+ "title_ko": "A tobacco plant that makes a cancer drug instead of the yew",
+ "summary_ko": "A B1~B2 German reading about a research team in Copenhagen that made the cancer drug paclitaxel with a relative of the tobacco plant. Until now the substance came from the bark and needles of the yew, and the amount made with the new method is now comparable to yew bark.",
+ "topic": "Tobacco plant cancer drug",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "tobacco plant",
+  "cancer drug",
+  "yew",
+  "science news"
+ ],
+ "words": [
+  [
+   "Tabakpflanze",
+   "tobacco plant (feminine die, plural Tabakpflanzen)"
+  ],
+  [
+   "Medikament",
+   "medicine, drug (neuter das, plural Medikamente)"
+  ],
+  [
+   "Rinde",
+   "bark (feminine die)"
+  ],
+  [
+   "Nadel",
+   "needle (of a conifer) (feminine die, plural Nadeln)"
+  ],
+  [
+   "nachhaltig",
+   "sustainable"
+  ],
+  [
+   "Ernte",
+   "harvest (feminine die)"
+  ],
+  [
+   "Gen",
+   "gene (neuter das, plural Gene)"
+  ],
+  [
+   "Bakterie",
+   "bacterium (feminine die, plural Bakterien)"
+  ],
+  [
+   "Menge",
+   "amount, quantity (feminine die)"
+  ],
+  [
+   "vergleichbar",
+   "comparable"
+  ],
+  [
+   "Fortschritt",
+   "progress, advance (masculine der, plural Fortschritte)"
+  ],
+  [
+   "Fachmann",
+   "expert (masculine der, plural Fachleute)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "sowohl ... als auch: when both apply",
+   "body": "`sowohl aus ihrer Rinde als auch aus ihren Nadeln` means 'both from its bark and from its needles'. `sowohl` goes before the first item and `als auch` before the second, stressing that both apply. Here both parts are `aus` + dative (`ihrer Rinde`, `ihren Nadeln`), so their forms line up neatly."
+  },
+  {
+   "title": "dazu bringen, ... zu + infinitive",
+   "body": "In `haben eine Tabakpflanze dazu gebracht, Paclitaxel herzustellen`, `jemanden dazu bringen, etwas zu tun` means 'to get someone to do something'. `dazu` points ahead to the zu-infinitive. With the separable verb `herstellen`, the `zu` goes between the prefix and the stem, giving `herzustellen`."
+  }
+ ],
+ "answers": [
+  "Researchers from Copenhagen have gotten a tobacco plant to produce paclitaxel, an important drug against various types of cancer.",
+  "Until now, the active substance has been obtained from the yew, namely both from its bark and from its needles.",
+  "With the Pacific yew this method is not sustainable, because the tree dies after its bark is harvested.",
+  "The team rebuilt the complete production pathway and, with the help of bacteria, transferred the necessary genes into a relative of tobacco.",
+  "Through further improvements, the amount of the substance rose more than five-hundredfold and is now comparable to yew bark.",
+  "Although this is a big step forward, according to an expert from Darmstadt the new method is still too expensive."
+ ],
+ "advanced": [
+  {
+   "word": "der Wirkstoff",
+   "meaning": "active ingredient",
+   "confuse": "The whole medicine is `das Medikament`; the substance inside it that has the effect is `der Wirkstoff`.",
+   "example": "Der **Wirkstoff** wird aus einer Pflanze gewonnen.",
+   "example_ko": "The active ingredient is obtained from a plant."
+  },
+  {
+   "word": "gewinnen",
+   "meaning": "to obtain, to extract",
+   "confuse": "It also means 'to win'; with `aus` + dative, read it as 'to obtain from'.",
+   "example": "Man **gewinnt** Öl aus Oliven.",
+   "example_ko": "People obtain oil from olives."
+  },
+  {
+   "word": "die Ausbeute",
+   "meaning": "yield",
+   "confuse": null,
+   "example": "Die **Ausbeute** war viel höher als erwartet.",
+   "example_ko": "The yield was much higher than expected."
+  },
+  {
+   "word": "gentechnisch",
+   "meaning": "genetic engineering, genetically engineered",
+   "confuse": "Often used as `gentechnisch verändert` (genetically modified).",
+   "example": "Die Pflanze wurde **gentechnisch** verändert.",
+   "example_ko": "The plant was genetically modified."
+  },
+  {
+   "word": "die Heilpflanze",
+   "meaning": "medicinal plant",
+   "confuse": null,
+   "example": "Kamille ist eine bekannte **Heilpflanze**.",
+   "example_ko": "Chamomile is a well-known medicinal plant."
+  },
+  {
+   "word": "kostengünstig",
+   "meaning": "low-cost, inexpensive",
+   "confuse": "`billig` can sound 'cheap and nasty', while `kostengünstig` is neutral.",
+   "example": "Die Firma sucht eine **kostengünstige** Lösung.",
+   "example_ko": "The company is looking for a low-cost solution."
+  },
+  {
+   "word": "die Nebenwirkung",
+   "meaning": "side effect",
+   "confuse": null,
+   "example": "Jedes Medikament kann **Nebenwirkungen** haben.",
+   "example_ko": "Every medicine can have side effects."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Forschende aus Kopenhagen haben eine **Tabakpflanze** dazu gebracht, Paclitaxel herzustellen, ein wichtiges **Medikament** gegen verschiedene Krebsarten.",
+   "b2": false,
+   "chunks": [
+    [
+     "Forschende aus Kopenhagen",
+     "Researchers from Copenhagen"
+    ],
+    [
+     "haben eine **Tabakpflanze**",
+     "have a tobacco plant"
+    ],
+    [
+     "dazu gebracht,",
+     "gotten"
+    ],
+    [
+     "Paclitaxel herzustellen,",
+     "to produce paclitaxel,"
+    ],
+    [
+     "ein wichtiges **Medikament**",
+     "an important drug"
+    ],
+    [
+     "gegen verschiedene Krebsarten.",
+     "against various types of cancer."
+    ]
+   ]
+  },
+  {
+   "en": "Bisher gewinnt man den Wirkstoff aus der Eibe, und zwar sowohl aus ihrer **Rinde** als auch aus ihren **Nadeln**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Bisher gewinnt man",
+     "Until now, people obtain"
+    ],
+    [
+     "den Wirkstoff",
+     "the active substance"
+    ],
+    [
+     "aus der Eibe,",
+     "from the yew,"
+    ],
+    [
+     "und zwar",
+     "namely"
+    ],
+    [
+     "sowohl aus ihrer **Rinde**",
+     "both from its bark"
+    ],
+    [
+     "als auch aus ihren **Nadeln**.",
+     "and from its needles."
+    ]
+   ]
+  },
+  {
+   "en": "Bei der Pazifischen Eibe ist diese Methode nicht **nachhaltig**, weil der Baum nach der **Ernte** der Rinde stirbt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Bei der Pazifischen Eibe",
+     "With the Pacific yew"
+    ],
+    [
+     "ist diese Methode",
+     "this method is"
+    ],
+    [
+     "nicht **nachhaltig**,",
+     "not sustainable,"
+    ],
+    [
+     "weil der Baum",
+     "because the tree"
+    ],
+    [
+     "nach der **Ernte** der Rinde",
+     "after the harvest of the bark"
+    ],
+    [
+     "stirbt.",
+     "dies."
+    ]
+   ]
+  },
+  {
+   "en": "Das Team hat den vollständigen Herstellungsweg nachgebaut und die nötigen **Gene** mithilfe von **Bakterien** in eine Verwandte des Tabaks übertragen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Das Team hat",
+     "The team has"
+    ],
+    [
+     "den vollständigen Herstellungsweg",
+     "the complete production pathway"
+    ],
+    [
+     "nachgebaut",
+     "rebuilt"
+    ],
+    [
+     "und die nötigen **Gene**",
+     "and the necessary genes"
+    ],
+    [
+     "mithilfe von **Bakterien**",
+     "with the help of bacteria"
+    ],
+    [
+     "in eine Verwandte des Tabaks",
+     "into a relative of tobacco"
+    ],
+    [
+     "übertragen.",
+     "transferred."
+    ]
+   ]
+  },
+  {
+   "en": "Durch weitere Verbesserungen stieg die **Menge** des Wirkstoffs um mehr als das Fünfhundertfache und ist jetzt mit der Eibenrinde **vergleichbar**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Durch weitere Verbesserungen",
+     "Through further improvements"
+    ],
+    [
+     "stieg die **Menge** des Wirkstoffs",
+     "the amount of the substance rose"
+    ],
+    [
+     "um mehr als das Fünfhundertfache",
+     "more than five-hundredfold"
+    ],
+    [
+     "und ist jetzt",
+     "and is now"
+    ],
+    [
+     "mit der Eibenrinde **vergleichbar**.",
+     "comparable to yew bark."
+    ]
+   ]
+  },
+  {
+   "en": "Obwohl das ein großer **Fortschritt** ist, ist die neue Methode laut einem **Fachmann** aus Darmstadt noch zu teuer.",
+   "b2": false,
+   "chunks": [
+    [
+     "Obwohl das",
+     "Although this"
+    ],
+    [
+     "ein großer **Fortschritt** ist,",
+     "is a big step forward,"
+    ],
+    [
+     "ist die neue Methode",
+     "the new method is"
+    ],
+    [
+     "laut einem **Fachmann** aus Darmstadt",
+     "according to an expert from Darmstadt"
+    ],
+    [
+     "noch zu teuer.",
+     "still too expensive."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "A tobacco plant now makes an important drug against cancer.",
+    "Until now, people got the substance from the bark and needles of the yew.",
+    "That is not sustainable, because some yews die after the harvest.",
+    "The team put the necessary genes into the plant using bacteria.",
+    "The amount is now 500 times larger and comparable to the yew.",
+    "An expert says the method is still too expensive."
+   ],
+   "sentences": [
+    {
+     "en": "Eine **Tabakpflanze** stellt jetzt ein wichtiges **Medikament** gegen Krebs her.",
+     "chunks": [
+      [
+       "Eine **Tabakpflanze**",
+       "A tobacco plant"
+      ],
+      [
+       "stellt jetzt",
+       "now makes"
+      ],
+      [
+       "ein wichtiges **Medikament**",
+       "an important drug"
+      ],
+      [
+       "gegen Krebs her.",
+       "against cancer."
+      ]
+     ]
+    },
+    {
+     "en": "Bisher holt man den Stoff aus der **Rinde** und den **Nadeln** der Eibe.",
+     "chunks": [
+      [
+       "Bisher holt man",
+       "Until now, people get"
+      ],
+      [
+       "den Stoff",
+       "the substance"
+      ],
+      [
+       "aus der **Rinde** und den **Nadeln**",
+       "from the bark and the needles"
+      ],
+      [
+       "der Eibe.",
+       "of the yew."
+      ]
+     ]
+    },
+    {
+     "en": "Das ist nicht **nachhaltig**, denn manche Eiben sterben nach der **Ernte**.",
+     "chunks": [
+      [
+       "Das ist",
+       "That is"
+      ],
+      [
+       "nicht **nachhaltig**,",
+       "not sustainable,"
+      ],
+      [
+       "denn manche Eiben sterben",
+       "because some yews die"
+      ],
+      [
+       "nach der **Ernte**.",
+       "after the harvest."
+      ]
+     ]
+    },
+    {
+     "en": "Das Team hat die nötigen **Gene** mit **Bakterien** in die Pflanze gebracht.",
+     "chunks": [
+      [
+       "Das Team hat",
+       "The team has"
+      ],
+      [
+       "die nötigen **Gene**",
+       "the necessary genes"
+      ],
+      [
+       "mit **Bakterien**",
+       "with bacteria"
+      ],
+      [
+       "in die Pflanze gebracht.",
+       "put into the plant."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Menge** ist jetzt 500-mal größer und mit der Eibe **vergleichbar**.",
+     "chunks": [
+      [
+       "Die **Menge**",
+       "The amount"
+      ],
+      [
+       "ist jetzt 500-mal größer",
+       "is now 500 times larger"
+      ],
+      [
+       "und mit der Eibe **vergleichbar**.",
+       "and comparable to the yew."
+      ]
+     ]
+    },
+    {
+     "en": "Ein **Fachmann** sagt, dass die Methode noch zu teuer ist.",
+     "chunks": [
+      [
+       "Ein **Fachmann** sagt,",
+       "An expert says"
+      ],
+      [
+       "dass die Methode",
+       "that the method"
+      ],
+      [
+       "noch zu teuer ist.",
+       "is still too expensive."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

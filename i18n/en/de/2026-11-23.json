@@ -1,0 +1,438 @@
+{
+ "title_ko": "Bonn's Christmas market opens on a Wednesday",
+ "summary_ko": "A B1~B2 German reading about the new opening hours of the Bonn Christmas market. This year the market opened on a Wednesday for the first time, and it starts at noon every day to balance safety with delivery traffic.",
+ "topic": "Bonn Christmas market",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "Christmas market",
+  "opening hours",
+  "delivery traffic",
+  "local news"
+ ],
+ "words": [
+  [
+   "Weihnachtsmarkt",
+   "Christmas market (masculine der, plural Weihnachtsmärkte)"
+  ],
+  [
+   "starten",
+   "to start, to set off"
+  ],
+  [
+   "Stand",
+   "stall, stand (masculine der, plural Stände)"
+  ],
+  [
+   "Anforderung",
+   "requirement (feminine die, plural Anforderungen)"
+  ],
+  [
+   "Lieferverkehr",
+   "delivery traffic (masculine der)"
+  ],
+  [
+   "geschlossen",
+   "closed"
+  ],
+  [
+   "Eröffnung",
+   "opening (feminine die, plural Eröffnungen)"
+  ],
+  [
+   "Gastronomie",
+   "food and drink stalls, catering (feminine die)"
+  ],
+  [
+   "Kunsthandwerk",
+   "handicrafts (neuter das)"
+  ],
+  [
+   "Beleuchtung",
+   "lighting (feminine die, plural Beleuchtungen)"
+  ],
+  [
+   "anstrahlen",
+   "to light up, to illuminate"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Present perfect with sein + Partizip II: ist ... gestartet",
+   "body": "`ist in diesem Jahr zum ersten Mal an einem Mittwoch gestartet` means 'started on a Wednesday for the first time this year', in the present perfect (Perfekt). When `starten` is used without an object to mean 'to start, to set off', it shows a change of state, so it takes `sein`, not `haben`. The auxiliary `ist` goes in second position (V2) and the past participle `gestartet` goes to the end, framing the sentence (Satzklammer). The basic text's `ist dieses Jahr an einem Mittwoch gestartet` has the same structure."
+  },
+  {
+   "title": "Present passive: wird gefeiert, werden verkauft",
+   "body": "`die offizielle Eröffnung wird erst am 27. November vor dem Münster gefeiert` means 'the official opening will only be celebrated on November 27 in front of the minster'. `werden` + past participle expresses 'is done', used when what happens matters more than who does it. In the subordinate clause `während Kunsthandwerk und Weihnachtsschmuck täglich bis 21 Uhr verkauft werden`, the finite verb `werden` moves to the very end, giving the order `verkauft werden`."
+  }
+ ],
+ "answers": [
+  "This year, for the first time, the Bonn Christmas market started on a Wednesday, namely November 18, instead of a Friday.",
+  "Also, the roughly 160 stalls now open only at 12 noon every day, not at 11 as before.",
+  "With the new hours, the city wants to better balance both the safety requirements and the delivery traffic in the city center.",
+  "On Totensonntag (the Sunday of the Dead), November 22, the market was closed, and the official opening will only be celebrated on November 27 in front of the minster.",
+  "The food stalls are open until 10:30 p.m. on Fridays and Saturdays, while handicrafts and Christmas decorations are sold daily until 9 p.m.",
+  "The lighting is also new, because this year the trees and the Sterntor are lit from below."
+ ],
+ "advanced": [
+  {
+   "word": "Sicherheitskonzept",
+   "meaning": "safety plan (neuter das, plural Sicherheitskonzepte)",
+   "confuse": "`Konzept` is often used to mean 'plan, approach' rather than 'draft'",
+   "example": "Für den Markt gibt es ein neues **Sicherheitskonzept**.",
+   "example_ko": "The market has a new safety plan."
+  },
+  {
+   "word": "Anlieferung",
+   "meaning": "delivery (of goods) (feminine die)",
+   "confuse": "Unlike `Lieferung` (a delivery), it means bringing goods into a shop or event site",
+   "example": "Die **Anlieferung** ist nur am Vormittag erlaubt.",
+   "example_ko": "Deliveries are only allowed in the morning."
+  },
+  {
+   "word": "Fußgängerzone",
+   "meaning": "pedestrian zone (feminine die, plural Fußgängerzonen)",
+   "confuse": null,
+   "example": "In der **Fußgängerzone** dürfen keine Autos fahren.",
+   "example_ko": "Cars cannot drive in the pedestrian zone."
+  },
+  {
+   "word": "Andrang",
+   "meaning": "crowd, rush (masculine der)",
+   "confuse": "Different from `Drang` (urge)",
+   "example": "Am Samstag war der **Andrang** besonders groß.",
+   "example_ko": "It was especially crowded on Saturday."
+  },
+  {
+   "word": "verlegen",
+   "meaning": "to move, to postpone",
+   "confuse": "The adjective `verlegen` means 'embarrassed, shy'",
+   "example": "Die Stadt hat den Beginn auf 12 Uhr **verlegt**.",
+   "example_ko": "The city moved the start time to 12 noon."
+  },
+  {
+   "word": "Schausteller",
+   "meaning": "showman, fairground ride operator (masculine der, plural Schausteller)",
+   "confuse": "Easy to confuse with `Schauspieler` (actor)",
+   "example": "Die **Schausteller** bauen das Karussell auf.",
+   "example_ko": "The showmen set up the carousel."
+  },
+  {
+   "word": "Besucherstrom",
+   "meaning": "stream of visitors (masculine der, plural Besucherströme)",
+   "confuse": null,
+   "example": "Der **Besucherstrom** verteilt sich über mehrere Plätze.",
+   "example_ko": "The stream of visitors spreads across several squares."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Der Bonner **Weihnachtsmarkt** ist in diesem Jahr zum ersten Mal an einem Mittwoch **gestartet**, nämlich am 18. November statt an einem Freitag.",
+   "b2": false,
+   "chunks": [
+    [
+     "Der Bonner **Weihnachtsmarkt**",
+     "Bonn's Christmas market"
+    ],
+    [
+     "ist in diesem Jahr",
+     "this year"
+    ],
+    [
+     "zum ersten Mal",
+     "for the first time"
+    ],
+    [
+     "an einem Mittwoch **gestartet**,",
+     "started on a Wednesday,"
+    ],
+    [
+     "nämlich am 18. November",
+     "namely on November 18,"
+    ],
+    [
+     "statt an einem Freitag.",
+     "instead of on a Friday."
+    ]
+   ]
+  },
+  {
+   "en": "Außerdem öffnen die rund 160 **Stände** jeden Tag erst um 12 Uhr und nicht mehr wie früher um 11 Uhr.",
+   "b2": false,
+   "chunks": [
+    [
+     "Außerdem öffnen",
+     "Also open"
+    ],
+    [
+     "die rund 160 **Stände**",
+     "the roughly 160 stalls"
+    ],
+    [
+     "jeden Tag",
+     "every day"
+    ],
+    [
+     "erst um 12 Uhr",
+     "only at 12 noon"
+    ],
+    [
+     "und nicht mehr wie früher",
+     "and no longer, as before,"
+    ],
+    [
+     "um 11 Uhr.",
+     "at 11."
+    ]
+   ]
+  },
+  {
+   "en": "Mit den neuen Zeiten will die Stadt sowohl die **Anforderungen** an die Sicherheit als auch den **Lieferverkehr** in der Innenstadt besser vereinbaren.",
+   "b2": true,
+   "chunks": [
+    [
+     "Mit den neuen Zeiten",
+     "With the new hours"
+    ],
+    [
+     "will die Stadt",
+     "the city wants"
+    ],
+    [
+     "sowohl die **Anforderungen** an die Sicherheit",
+     "both the safety requirements"
+    ],
+    [
+     "als auch den **Lieferverkehr**",
+     "and the delivery traffic"
+    ],
+    [
+     "in der Innenstadt",
+     "in the city center"
+    ],
+    [
+     "besser vereinbaren.",
+     "to balance better."
+    ]
+   ]
+  },
+  {
+   "en": "Am Totensonntag, dem 22. November, war der Markt **geschlossen**, und die offizielle **Eröffnung** wird erst am 27. November vor dem Münster gefeiert.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Totensonntag,",
+     "On Totensonntag,"
+    ],
+    [
+     "dem 22. November,",
+     "November 22,"
+    ],
+    [
+     "war der Markt **geschlossen**,",
+     "the market was closed,"
+    ],
+    [
+     "und die offizielle **Eröffnung**",
+     "and the official opening"
+    ],
+    [
+     "wird erst am 27. November",
+     "only on November 27"
+    ],
+    [
+     "vor dem Münster gefeiert.",
+     "will be celebrated in front of the minster."
+    ]
+   ]
+  },
+  {
+   "en": "Die **Gastronomie** hat freitags und samstags bis 22:30 Uhr geöffnet, während **Kunsthandwerk** und Weihnachtsschmuck täglich bis 21 Uhr verkauft werden.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die **Gastronomie** hat",
+     "The food stalls are"
+    ],
+    [
+     "freitags und samstags",
+     "on Fridays and Saturdays"
+    ],
+    [
+     "bis 22:30 Uhr geöffnet,",
+     "open until 10:30 p.m.,"
+    ],
+    [
+     "während **Kunsthandwerk** und Weihnachtsschmuck",
+     "while handicrafts and Christmas decorations"
+    ],
+    [
+     "täglich bis 21 Uhr",
+     "daily until 9 p.m."
+    ],
+    [
+     "verkauft werden.",
+     "are sold."
+    ]
+   ]
+  },
+  {
+   "en": "Neu ist auch die **Beleuchtung**, denn die Bäume und das Sterntor werden in diesem Jahr von unten **angestrahlt**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Neu ist auch",
+     "Also new is"
+    ],
+    [
+     "die **Beleuchtung**,",
+     "the lighting,"
+    ],
+    [
+     "denn die Bäume und das Sterntor",
+     "because the trees and the Sterntor"
+    ],
+    [
+     "werden in diesem Jahr",
+     "this year are"
+    ],
+    [
+     "von unten **angestrahlt**.",
+     "lit from below."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "The Bonn Christmas market started on a Wednesday this year.",
+    "The stalls now open only at 12, not at 11.",
+    "The city does this because it wants to plan safety and delivery traffic better.",
+    "On November 22 the market was closed, and the opening is on November 27.",
+    "The food stalls are open until 10:30 p.m. on Friday and Saturday.",
+    "The lighting from below on the trees and the Sterntor is new too."
+   ],
+   "sentences": [
+    {
+     "en": "Der Bonner **Weihnachtsmarkt** ist dieses Jahr an einem Mittwoch **gestartet**.",
+     "chunks": [
+      [
+       "Der Bonner **Weihnachtsmarkt**",
+       "Bonn's Christmas market"
+      ],
+      [
+       "ist dieses Jahr",
+       "this year"
+      ],
+      [
+       "an einem Mittwoch",
+       "on a Wednesday"
+      ],
+      [
+       "**gestartet**.",
+       "started."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Stände** öffnen jetzt erst um 12 Uhr, nicht um 11 Uhr.",
+     "chunks": [
+      [
+       "Die **Stände**",
+       "The stalls"
+      ],
+      [
+       "öffnen jetzt",
+       "now open"
+      ],
+      [
+       "erst um 12 Uhr,",
+       "only at 12,"
+      ],
+      [
+       "nicht um 11 Uhr.",
+       "not at 11."
+      ]
+     ]
+    },
+    {
+     "en": "Die Stadt macht das, weil sie **Sicherheit** und **Lieferverkehr** besser planen will.",
+     "chunks": [
+      [
+       "Die Stadt macht das,",
+       "The city does that"
+      ],
+      [
+       "weil sie **Sicherheit** und **Lieferverkehr**",
+       "because it safety and delivery traffic"
+      ],
+      [
+       "besser planen will.",
+       "wants to plan better."
+      ]
+     ]
+    },
+    {
+     "en": "Am 22. November war der Markt **geschlossen**, die **Eröffnung** ist am 27. November.",
+     "chunks": [
+      [
+       "Am 22. November",
+       "On November 22"
+      ],
+      [
+       "war der Markt **geschlossen**,",
+       "the market was closed,"
+      ],
+      [
+       "die **Eröffnung**",
+       "the opening"
+      ],
+      [
+       "ist am 27. November.",
+       "is on November 27."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Gastronomie** ist am Freitag und Samstag bis 22:30 Uhr offen.",
+     "chunks": [
+      [
+       "Die **Gastronomie**",
+       "The food stalls"
+      ],
+      [
+       "ist am Freitag und Samstag",
+       "on Friday and Saturday"
+      ],
+      [
+       "bis 22:30 Uhr offen.",
+       "are open until 10:30 p.m."
+      ]
+     ]
+    },
+    {
+     "en": "Neu ist auch die **Beleuchtung** von unten an Bäumen und am Sterntor.",
+     "chunks": [
+      [
+       "Neu ist auch",
+       "Also new is"
+      ],
+      [
+       "die **Beleuchtung** von unten",
+       "the lighting from below"
+      ],
+      [
+       "an Bäumen und am Sterntor.",
+       "on trees and on the Sterntor."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

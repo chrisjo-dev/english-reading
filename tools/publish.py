@@ -730,44 +730,69 @@ def hl_link(page, lang, day):
     return page.replace(LEVEL_SEG, a + LEVEL_SEG, 1)
 
 
+LANG_EN = {"en": "English", "ja": "Japanese", "de": "German"}  # 해설 언어 페이지에서 쓰는 학습 언어 이름(그 해설 언어로)
+
+
 def hl_header(lang, day, hl="en"):
-    """해설 언어 페이지의 위 메뉴(시안 design/gnb-mobile G17, G18): 로고와 ☰. 메뉴 안에 언어 고르기와 영어 해설이 있는 날짜 목록.
-    언어 칩과 메일로 받기는 한국어 전용이라 두지 않는다. 화면 문구는 처음부터 그 언어로 쓴다(hls.translate 를 거치지 않아도 된다)."""
+    """해설 언어 페이지의 위 메뉴(시안 design/gnb-mobile G19, G20, G18): 한국어 페이지와 같은 틀(로고, 언어 칩, ☰).
+    언어 칩 시트에는 그 해설이 있는 학습 언어만, ☰ 메뉴에는 언어 고르기와 그 언어의 영어 해설 날짜 목록.
+    메일로 받기는 그 언어 뉴스레터가 없어 뺀다. 화면 문구는 처음부터 그 언어로 쓴다."""
+    def title(code, d):
+        return json.loads(hls.overlay(hl, code, d).read_text(encoding="utf-8"))["title_ko"]
     pick = (gnb.LANG_PICK.replace(" hidden>", ">", 1).replace('언어, Language', 'Language')
             .replace('<a data-hl="ko" lang="ko" aria-current="true">', f'<a data-hl="ko" lang="ko" href="/{lang}/{day}/">')
             .replace(f'<a data-hl="{hl}" lang="{hl}">', f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">'))
     rows = ""
     for d in hls.days(hl, lang)[:7]:
-        o = json.loads(hls.overlay(hl, lang, d).read_text(encoding="utf-8"))
         cur = ' aria-current="page"' if d == day else ""
-        rows += (f'  <a class="gm-row" href="/{lang}/{d}/{hl}/"{cur}><span>{html.escape(o["title_ko"])}'
+        rows += (f'  <a class="gm-row" href="/{lang}/{d}/{hl}/"{cur}><span>{html.escape(title(lang, d))}'
                  f'<small class="gm-d">{dt.date.fromisoformat(d).strftime("%b %-d")}</small></span>{gnb.ICON_RIGHT}</a>\n')
+    sheet = ""
+    for code in langs.LANGS:
+        ds = hls.days(hl, code)
+        if not ds:
+            continue
+        on = code == lang
+        sheet += (f'  <div class="gs-row{" on" if on else ""}"><a class="gs-tx" href="/{code}/{ds[0]}/{hl}/"' + (' aria-current="true"' if on else "") + '>'
+                  f'<span class="gs-badge" aria-hidden="true">{code.upper()}</span><span class="gs-tt">'
+                  f'<span class="gs-nm">{LANG_EN[code]}{gnb.ICON_CHECK if on else ""}</span>'
+                  f'<span class="gs-ds">{html.escape(langs.LANGS[code]["level"])}, today: {html.escape(title(code, ds[0]))}</span></span></a></div>\n')
     return ("<!-- gnb -->\n"
             '<header class="gnb"><div class="gnb-in">'
             '<a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
+            '<button class="gnb-tap gnb-chip" id="gnb-chip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-sheet"'
+            f' aria-label="Choose a language, now {LANG_EN[lang]}"><span class="gnb-pill">{LANG_EN[lang]}{gnb.ICON_DOWN}</span></button>'
             '<button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu"'
             f' aria-label="Menu"><span class="gnb-pill">{gnb.ICON_MENU}</span></button>'
             "</div></header>\n"
             '<div class="gnb-scrim" id="gnb-scrim" hidden></div>\n'
+            f'<div class="gnb-sheet" id="gnb-sheet" role="dialog" aria-modal="true" aria-labelledby="gnb-sheet-h" tabindex="-1" hidden lang="{hls.HLS[hl]["html_lang"]}">\n'
+            '  <div class="gs-handle"></div>\n'
+            '  <p class="gs-title" id="gnb-sheet-h">Which language are you learning?</p>\n'
+            '  <p class="gs-hint">Tap a language to open today’s reading with English notes</p>\n'
+            + sheet +
+            "</div>\n"
             f'<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="{hls.HLS[hl]["html_lang"]}">\n'
             f'  <div class="gm-head"><p id="gnb-menu-h">Menu</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="Close menu">{gnb.ICON_X}</button></div>\n'
             + pick +
-            f'  <p class="gm-sec">{ {"en": "English", "ja": "Japanese", "de": "German"}[lang]} with English notes</p>\n' + rows +
+            f'  <p class="gm-sec">{LANG_EN[lang]} with English notes</p>\n' + rows +
             "</div>\n<!-- /gnb -->\n")
 
 
-# 해설 언어 페이지 메뉴 열고 닫기(언어 시트가 없는 짧은 판, 동작은 gnb.SCRIPT 의 메뉴와 같다)
-HL_MENU_JS = r"""<script id="hl-menu">(function(){var b=document.getElementById('gnb-burger'),m=document.getElementById('gnb-menu'),s=document.getElementById('gnb-scrim'),r=document.documentElement;
-if(!b||!m||!s)return;
-function f(){return [].slice.call(m.querySelectorAll('a[href],button'));}
-function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];
-if(document.activeElement===m){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
-else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!m.contains(document.activeElement)){e.preventDefault();a.focus();}}
-function shut(){m.hidden=true;s.hidden=true;b.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
-function o(){m.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');m.focus();document.addEventListener('keydown',key);}
-function c(){if(m.hidden)return;shut();b.focus();}
-b.addEventListener('click',function(){m.hidden?o():c();});document.getElementById('gnb-menu-x').addEventListener('click',c);s.addEventListener('click',c);
-addEventListener('pageshow',function(){if(!m.hidden)shut();});})();</script>
+# 해설 언어 페이지 위 메뉴 열고 닫기: 언어 시트(칩)와 메뉴(☰). 동작은 gnb.SCRIPT 와 같고 한국어 문구가 없는 짧은 판이다
+HL_MENU_JS = r"""<script id="hl-menu">(function(){var r=document.documentElement,s=document.getElementById('gnb-scrim'),cur=null,btn=null;
+if(!s)return;
+function f(){return [].slice.call(cur.querySelectorAll('a[href],button'));}
+function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];if(!a)return;
+if(document.activeElement===cur){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!cur.contains(document.activeElement)){e.preventDefault();a.focus();}}
+function shut(){cur.hidden=true;s.hidden=true;btn.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
+function o(b,p){if(cur)shut();cur=p;btn=b;p.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');p.focus();document.addEventListener('keydown',key);}
+function c(){if(!cur)return;var b=btn;shut();cur=null;btn=null;b.focus();}
+[['gnb-chip','gnb-sheet'],['gnb-burger','gnb-menu']].forEach(function(x){var b=document.getElementById(x[0]),p=document.getElementById(x[1]);
+if(b&&p)b.addEventListener('click',function(){cur===p?c():o(b,p);});});
+var x=document.getElementById('gnb-menu-x');if(x)x.addEventListener('click',c);s.addEventListener('click',c);
+addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});})();</script>
 """
 
 

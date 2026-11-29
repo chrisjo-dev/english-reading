@@ -1,0 +1,426 @@
+{
+ "title_ko": "German letter postage goes over 1 euro",
+ "summary_ko": "A B1~B2 German reading about Deutsche Post's plan to raise letter postage in 2027. If the Federal Network Agency approves, a standard letter will go from 95 cents to 1.15 euros, and the letter formats will change too.",
+ "topic": "Letter postage",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "postage",
+  "letters",
+  "price increase",
+  "everyday news"
+ ],
+ "words": [
+  [
+   "Standardbrief",
+   "standard letter (masculine der, plural Standardbriefe)"
+  ],
+  [
+   "zustimmen",
+   "to agree, to approve"
+  ],
+  [
+   "Postkarte",
+   "postcard (feminine die, plural Postkarten)"
+  ],
+  [
+   "Großbrief",
+   "large letter (masculine der, plural Großbriefe)"
+  ],
+  [
+   "sinken",
+   "to fall, to decrease"
+  ],
+  [
+   "Personal",
+   "staff, personnel (neuter das)"
+  ],
+  [
+   "Format",
+   "format, size (neuter das, plural Formate)"
+  ],
+  [
+   "dick",
+   "thick"
+  ],
+  [
+   "wiegen",
+   "to weigh"
+  ],
+  [
+   "Ware",
+   "goods, merchandise (feminine die, plural Waren)"
+  ],
+  [
+   "durchschnittlich",
+   "average"
+  ],
+  [
+   "Haushalt",
+   "household (masculine der, plural Haushalte)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Future tense Futur I: wird ... kosten",
+   "body": "`wird ein Standardbrief ... 1,15 Euro statt 95 Cent kosten` means 'a standard letter will cost 1.15 euros', in the future tense Futur I. The conjugated form of `werden` (`wird`) takes second position and the infinitive `kosten` goes to the very end, framing the sentence. When the subordinate clause `Wenn die Bundesnetzagentur zustimmt,` comes first, the whole clause fills the first position, so `wird` follows right after it. The basic text's `wird ein Standardbrief wohl 1,15 Euro ... kosten` has the same structure."
+  },
+  {
+   "title": "Participle modifiers: die seit Jahren sinkende Zahl",
+   "body": "`die seit Jahren sinkende Zahl der Briefe` means 'the number of letters that has been falling for years'. The present participle `sinkend` (falling) sits between the article `die` and the noun `Zahl` and takes the adjective ending `-e`, and `seit Jahren` is attached in front of it, making the modifier longer. As a relative clause it would be `die Zahl der Briefe, die seit Jahren sinkt`. It gets easier if you jump from the article to the noun first and then read the words in between back into it."
+  }
+ ],
+ "answers": [
+  "If the Federal Network Agency approves, a standard letter within Germany will cost 1.15 euros instead of 95 cents from January 2027.",
+  "A postcard is also set to cost 1.15 euros, and for a large letter you will pay 2.35 euros instead of 1.80 euros.",
+  "As the reason, Deutsche Post cites the number of letters, which has been falling for years, while costs for staff and energy keep rising.",
+  "At the same time the formats change, because in future letters may be up to three centimeters thick.",
+  "A large letter may then weigh up to 1000 grams, but goods are to be sent as parcels in future.",
+  "According to Deutsche Post, an average household spends a little over four euros a month on letters and parcels."
+ ],
+ "advanced": [
+  {
+   "word": "Porto",
+   "meaning": "postage (neuter das, plural Portos)",
+   "confuse": "Spelled the same as the city Porto",
+   "example": "Das **Porto** für eine Karte nach Korea ist höher.",
+   "example_ko": "Postage for a postcard to Korea is more expensive."
+  },
+  {
+   "word": "Briefmarke",
+   "meaning": "postage stamp (feminine die, plural Briefmarken)",
+   "confuse": null,
+   "example": "Ich klebe eine **Briefmarke** auf den Umschlag.",
+   "example_ko": "I put a stamp on the envelope."
+  },
+  {
+   "word": "Preiserhöhung",
+   "meaning": "price increase (feminine die, plural Preiserhöhungen)",
+   "confuse": "The opposite is `Preissenkung` (price cut)",
+   "example": "Die **Preiserhöhung** gilt ab Januar.",
+   "example_ko": "The price increase applies from January."
+  },
+  {
+   "word": "Genehmigung",
+   "meaning": "approval, permit (feminine die, plural Genehmigungen)",
+   "confuse": "`Genehmigung` is an official permit from an authority, `Erlaubnis` is everyday permission",
+   "example": "Für den neuen Preis braucht die Post eine **Genehmigung**.",
+   "example_ko": "Deutsche Post needs approval for the new prices."
+  },
+  {
+   "word": "Sendung",
+   "meaning": "item of mail, shipment (feminine die, plural Sendungen)",
+   "confuse": "Also often means 'TV or radio program'",
+   "example": "Die **Sendung** kommt morgen an.",
+   "example_ko": "The shipment arrives tomorrow."
+  },
+  {
+   "word": "Absender",
+   "meaning": "sender (masculine der, plural Absender)",
+   "confuse": "The opposite is `Empfänger` (recipient)",
+   "example": "Auf dem Umschlag fehlt der **Absender**.",
+   "example_ko": "The sender is missing from the envelope."
+  },
+  {
+   "word": "Zustellung",
+   "meaning": "delivery (feminine die)",
+   "confuse": null,
+   "example": "Die **Zustellung** dauert meistens zwei Tage.",
+   "example_ko": "Delivery usually takes two days."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Wenn die Bundesnetzagentur **zustimmt**, wird ein **Standardbrief** innerhalb Deutschlands ab Januar 2027 1,15 Euro statt 95 Cent kosten.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wenn die Bundesnetzagentur **zustimmt**,",
+     "If the Federal Network Agency approves,"
+    ],
+    [
+     "wird ein **Standardbrief**",
+     "a standard letter will"
+    ],
+    [
+     "innerhalb Deutschlands",
+     "within Germany"
+    ],
+    [
+     "ab Januar 2027",
+     "from January 2027"
+    ],
+    [
+     "1,15 Euro statt 95 Cent kosten.",
+     "cost 1.15 euros instead of 95 cents."
+    ]
+   ]
+  },
+  {
+   "en": "Auch die **Postkarte** soll 1,15 Euro kosten, und für einen **Großbrief** zahlt man dann 2,35 Euro statt 1,80 Euro.",
+   "b2": false,
+   "chunks": [
+    [
+     "Auch die **Postkarte**",
+     "The postcard too"
+    ],
+    [
+     "soll 1,15 Euro kosten,",
+     "is set to cost 1.15 euros,"
+    ],
+    [
+     "und für einen **Großbrief**",
+     "and for a large letter"
+    ],
+    [
+     "zahlt man dann",
+     "you will then pay"
+    ],
+    [
+     "2,35 Euro statt 1,80 Euro.",
+     "2.35 euros instead of 1.80 euros."
+    ]
+   ]
+  },
+  {
+   "en": "Als Grund nennt die Post die seit Jahren **sinkende** Zahl der Briefe, während die Kosten für **Personal** und Energie weiter steigen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Als Grund nennt die Post",
+     "As the reason, Deutsche Post cites"
+    ],
+    [
+     "die seit Jahren **sinkende** Zahl der Briefe,",
+     "the number of letters, falling for years,"
+    ],
+    [
+     "während die Kosten",
+     "while the costs"
+    ],
+    [
+     "für **Personal** und Energie",
+     "for staff and energy"
+    ],
+    [
+     "weiter steigen.",
+     "keep rising."
+    ]
+   ]
+  },
+  {
+   "en": "Gleichzeitig ändern sich die **Formate**, denn Briefe dürfen künftig bis zu drei Zentimeter **dick** sein.",
+   "b2": false,
+   "chunks": [
+    [
+     "Gleichzeitig ändern sich",
+     "At the same time, change"
+    ],
+    [
+     "die **Formate**,",
+     "the formats,"
+    ],
+    [
+     "denn Briefe dürfen künftig",
+     "because letters may in future"
+    ],
+    [
+     "bis zu drei Zentimeter **dick** sein.",
+     "be up to three centimeters thick."
+    ]
+   ]
+  },
+  {
+   "en": "Ein Großbrief darf dann bis zu 1000 Gramm **wiegen**, doch **Waren** sollen künftig als Paket verschickt werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Ein Großbrief darf dann",
+     "A large letter may then"
+    ],
+    [
+     "bis zu 1000 Gramm **wiegen**,",
+     "weigh up to 1000 grams,"
+    ],
+    [
+     "doch **Waren** sollen künftig",
+     "but goods are in future"
+    ],
+    [
+     "als Paket",
+     "as a parcel"
+    ],
+    [
+     "verschickt werden.",
+     "to be sent."
+    ]
+   ]
+  },
+  {
+   "en": "Laut der Post gibt ein **durchschnittlicher** **Haushalt** pro Monat etwas über vier Euro für Briefe und Pakete aus.",
+   "b2": false,
+   "chunks": [
+    [
+     "Laut der Post",
+     "According to Deutsche Post"
+    ],
+    [
+     "gibt ein **durchschnittlicher** **Haushalt**",
+     "an average household spends"
+    ],
+    [
+     "pro Monat",
+     "per month"
+    ],
+    [
+     "etwas über vier Euro",
+     "a little over four euros"
+    ],
+    [
+     "für Briefe und Pakete aus.",
+     "on letters and parcels."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "From January 2027, a standard letter will probably cost 1.15 euros instead of 95 cents.",
+    "A postcard also costs 1.15 euros, a large letter 2.35 euros.",
+    "People write fewer letters, but staff and energy cost more.",
+    "The formats change: letters may soon be three centimeters thick.",
+    "A large letter may weigh 1000 grams, but goods go in a parcel.",
+    "A household spends about four euros a month on mail."
+   ],
+   "sentences": [
+    {
+     "en": "Ab Januar 2027 wird ein **Standardbrief** wohl 1,15 Euro statt 95 Cent kosten.",
+     "chunks": [
+      [
+       "Ab Januar 2027",
+       "From January 2027"
+      ],
+      [
+       "wird ein **Standardbrief**",
+       "a standard letter will"
+      ],
+      [
+       "wohl 1,15 Euro",
+       "probably 1.15 euros"
+      ],
+      [
+       "statt 95 Cent kosten.",
+       "cost instead of 95 cents."
+      ]
+     ]
+    },
+    {
+     "en": "Eine **Postkarte** kostet auch 1,15 Euro, ein **Großbrief** 2,35 Euro.",
+     "chunks": [
+      [
+       "Eine **Postkarte** kostet",
+       "A postcard costs"
+      ],
+      [
+       "auch 1,15 Euro,",
+       "also 1.15 euros,"
+      ],
+      [
+       "ein **Großbrief**",
+       "a large letter"
+      ],
+      [
+       "2,35 Euro.",
+       "2.35 euros."
+      ]
+     ]
+    },
+    {
+     "en": "Die Leute schreiben weniger Briefe, aber **Personal** und Energie kosten mehr.",
+     "chunks": [
+      [
+       "Die Leute schreiben",
+       "People write"
+      ],
+      [
+       "weniger Briefe,",
+       "fewer letters,"
+      ],
+      [
+       "aber **Personal** und Energie",
+       "but staff and energy"
+      ],
+      [
+       "kosten mehr.",
+       "cost more."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Formate** ändern sich: Briefe dürfen bald drei Zentimeter **dick** sein.",
+     "chunks": [
+      [
+       "Die **Formate** ändern sich:",
+       "The formats change:"
+      ],
+      [
+       "Briefe dürfen bald",
+       "letters may soon"
+      ],
+      [
+       "drei Zentimeter **dick** sein.",
+       "be three centimeters thick."
+      ]
+     ]
+    },
+    {
+     "en": "Ein Großbrief darf 1000 Gramm **wiegen**, aber **Waren** kommen ins Paket.",
+     "chunks": [
+      [
+       "Ein Großbrief darf",
+       "A large letter may"
+      ],
+      [
+       "1000 Gramm **wiegen**,",
+       "weigh 1000 grams,"
+      ],
+      [
+       "aber **Waren**",
+       "but goods"
+      ],
+      [
+       "kommen ins Paket.",
+       "go in a parcel."
+      ]
+     ]
+    },
+    {
+     "en": "Ein **Haushalt** gibt pro Monat etwa vier Euro für Post aus.",
+     "chunks": [
+      [
+       "Ein **Haushalt** gibt",
+       "A household spends"
+      ],
+      [
+       "pro Monat",
+       "per month"
+      ],
+      [
+       "etwa vier Euro",
+       "about four euros"
+      ],
+      [
+       "für Post aus.",
+       "on mail."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

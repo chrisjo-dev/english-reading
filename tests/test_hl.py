@@ -50,7 +50,13 @@ class TestOverlay(unittest.TestCase):
                 if c.get("levels", {}).get("a"):
                     self.assertEqual(len(o["levels"]["a"]["answers"]), len(c["levels"]["a"]["answers"]))
                 merged = hls.apply(c, hl, lang, day)  # 칸이 다 있으면 실패하지 않는다
-                self.assertEqual(merged["sentences"], c["sentences"])
+                # 원문은 그대로, 덩어리(chunks)는 원문 조각이 같고 뜻만 바뀐다(독일어처럼 끊어 읽기가 있는 지문)
+                pairs = [(c["sentences"], merged["sentences"])]
+                if c.get("levels", {}).get("a"):
+                    pairs.append((c["levels"]["a"]["sentences"], merged["levels"]["a"]["sentences"]))
+                for orig, new in pairs:
+                    self.assertEqual([x["en"] for x in new], [x["en"] for x in orig])
+                    self.assertEqual([[e for e, _ in x.get("chunks") or []] for x in new], [[e for e, _ in x.get("chunks") or []] for x in orig])
 
     def test_missing_field_fails(self):
         hl, lang, day = next(overlays())
@@ -88,7 +94,12 @@ class TestPages(unittest.TestCase):
                 self.assertIn('<script id="hl-menu">', page)
                 for d in hls.days(hl, lang)[:7]:
                     self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
-                for gone in ('id="subscribe"', 'id="gnb-sheet"', 'id="drill-data"', 'application/ld+json'):
+                # 위 메뉴는 한국어 페이지와 같은 틀(로고, 언어 칩, ☰, 시안 G19, G20). 메일로 받기만 없다
+                self.assertIn('id="gnb-chip"', page)
+                sheet = page[page.index('id="gnb-sheet"'):page.index('id="gnb-menu"')]
+                for code in ("en", "ja", "de"):
+                    self.assertEqual(f'<span class="gs-badge" aria-hidden="true">{code.upper()}</span>' in sheet, bool(hls.days(hl, code)), code)
+                for gone in ('id="subscribe"', 'class="gnb-tap gnb-mail"', 'id="drill-data"', 'application/ld+json'):
                     self.assertNotIn(gone, page)
                 rest = visible(page)
                 for k in KEEP:
