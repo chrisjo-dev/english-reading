@@ -1,0 +1,422 @@
+{
+ "title_ko": "Germany's faster winter train timetable",
+ "summary_ko": "A B1-B2 German text about the new Deutsche Bahn timetable starting on 13 December. A new fast train between Hamburg and Munich stops only in Hanover and Nuremberg, and long-distance fares stay the same for now.",
+ "topic": "Train timetable",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "train timetable",
+  "high-speed train",
+  "international routes",
+  "everyday news"
+ ],
+ "words": [
+  [
+   "Fahrplan",
+   "timetable, schedule (masculine der, plural Fahrpläne)"
+  ],
+  [
+   "Fahrgast",
+   "passenger (masculine der, plural Fahrgäste)"
+  ],
+  [
+   "Sprinter",
+   "express train (masculine der, plural Sprinter)"
+  ],
+  [
+   "Richtung",
+   "direction (feminine die, plural Richtungen)"
+  ],
+  [
+   "unterwegs",
+   "on the way, en route"
+  ],
+  [
+   "schnell",
+   "fast"
+  ],
+  [
+   "Ausland",
+   "abroad, foreign countries (neuter das)"
+  ],
+  [
+   "Verbindung",
+   "connection, route (feminine die, plural Verbindungen)"
+  ],
+  [
+   "außerdem",
+   "also, in addition"
+  ],
+  [
+   "Partner",
+   "partner (masculine der, plural Partner)"
+  ],
+  [
+   "Fernverkehr",
+   "long-distance transport (masculine der)"
+  ],
+  [
+   "stabil",
+   "stable, unchanged"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Participle as adjective — eine ... von der Bahn geplante Direktverbindung",
+   "body": "`eine zusammen mit Partnern aus Italien und Österreich von der Bahn geplante Direktverbindung` means 'a direct route planned by the railway together with partners from Italy and Austria'. The past participle `geplant` (planned) sits between the article `eine` and the noun `Direktverbindung` and takes the adjective ending `-e`. The phrases `zusammen mit ...` and `von der Bahn` come before it, so the modifier gets long. As a relative clause it would be `eine Direktverbindung, die von der Bahn zusammen mit Partnern ... geplant wurde`. Tip: when you see an article, jump ahead to the noun first, then read the words in between as a description of it."
+  },
+  {
+   "title": "in Kraft treten and sich freuen auf",
+   "body": "In `tritt ... der neue Fahrplan in Kraft`, the phrase `in Kraft treten` means 'to take effect, to come into force' (for laws and rules). `tritt` is in second position and `in Kraft` goes to the end of the clause. In `können sich auf schnellere Züge freuen`, `sich auf + accusative freuen` means 'to look forward to' something in the future. For something that has already happened, use `sich über + accusative freuen` ('to be happy about')."
+  }
+ ],
+ "answers": [
+  "On 13 December, Deutsche Bahn's new timetable comes into force, and many passengers can look forward to faster trains.",
+  "New, for example, is a Sprinter between Hamburg and Munich that runs three times a day in each direction.",
+  "Because it stops only in Hanover and Nuremberg on the way, it is about 20 minutes faster, according to the railway.",
+  "More trains are also going abroad: between Hamburg and Copenhagen there will be seven instead of five connections a day from March.",
+  "In summer, a direct route from Munich to Rome, planned by the railway together with partners from Italy and Austria, will also start.",
+  "Good news for all travellers is that long-distance fares are set to stay stable for now."
+ ],
+ "advanced": [
+  {
+   "word": "Fahrplanwechsel",
+   "meaning": "timetable change (masculine der, plural Fahrplanwechsel)",
+   "confuse": null,
+   "example": "Der **Fahrplanwechsel** ist jedes Jahr im Dezember.",
+   "example_ko": "The timetable change happens every December."
+  },
+  {
+   "word": "Anschluss",
+   "meaning": "connecting train, connection (masculine der, plural Anschlüsse)",
+   "confuse": "also means 'connection' for internet or phone lines",
+   "example": "Wegen der Verspätung habe ich meinen **Anschluss** verpasst.",
+   "example_ko": "Because of the delay, I missed my connecting train."
+  },
+  {
+   "word": "umsteigen",
+   "meaning": "to change (trains), to transfer",
+   "confuse": "`einsteigen` means 'to get on', `aussteigen` means 'to get off'",
+   "example": "In Hannover muss man nicht **umsteigen**.",
+   "example_ko": "You don't have to change trains in Hanover."
+  },
+  {
+   "word": "Verspätung",
+   "meaning": "delay (feminine die, plural Verspätungen)",
+   "confuse": null,
+   "example": "Der Zug hat heute zehn Minuten **Verspätung**.",
+   "example_ko": "The train is ten minutes late today."
+  },
+  {
+   "word": "Sitzplatzreservierung",
+   "meaning": "seat reservation (feminine die, plural Sitzplatzreservierungen)",
+   "confuse": null,
+   "example": "Für die lange Fahrt kaufe ich eine **Sitzplatzreservierung**.",
+   "example_ko": "For the long trip, I buy a seat reservation."
+  },
+  {
+   "word": "Bahnsteig",
+   "meaning": "platform (masculine der, plural Bahnsteige)",
+   "confuse": "`Gleis` means 'track'; station announcements usually use `Gleis`",
+   "example": "Wir warten auf dem **Bahnsteig** auf den Zug.",
+   "example_ko": "We wait for the train on the platform."
+  },
+  {
+   "word": "Nahverkehr",
+   "meaning": "local transport (masculine der)",
+   "confuse": "`Fernverkehr` is the opposite: 'long-distance transport'",
+   "example": "Im **Nahverkehr** fahren viele Regionalzüge.",
+   "example_ko": "Many regional trains run in local transport."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Am 13. Dezember tritt bei der Deutschen Bahn der neue **Fahrplan** in Kraft, und viele **Fahrgäste** können sich auf schnellere Züge freuen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am 13. Dezember",
+     "On 13 December"
+    ],
+    [
+     "tritt bei der Deutschen Bahn",
+     "comes into force at Deutsche Bahn"
+    ],
+    [
+     "der neue **Fahrplan** in Kraft,",
+     "the new timetable"
+    ],
+    [
+     "und viele **Fahrgäste**",
+     "and many passengers"
+    ],
+    [
+     "können sich auf schnellere Züge freuen.",
+     "can look forward to faster trains."
+    ]
+   ]
+  },
+  {
+   "en": "Neu ist zum Beispiel ein **Sprinter** zwischen Hamburg und München, der dreimal täglich in jede **Richtung** fährt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Neu ist",
+     "New is"
+    ],
+    [
+     "zum Beispiel",
+     "for example"
+    ],
+    [
+     "ein **Sprinter**",
+     "a Sprinter"
+    ],
+    [
+     "zwischen Hamburg und München,",
+     "between Hamburg and Munich,"
+    ],
+    [
+     "der dreimal täglich",
+     "which three times a day"
+    ],
+    [
+     "in jede **Richtung** fährt.",
+     "runs in each direction."
+    ]
+   ]
+  },
+  {
+   "en": "Weil er **unterwegs** nur in Hannover und Nürnberg hält, ist er nach Angaben der Bahn etwa 20 Minuten **schneller**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Weil er **unterwegs**",
+     "Because it on the way"
+    ],
+    [
+     "nur in Hannover und Nürnberg hält,",
+     "stops only in Hanover and Nuremberg,"
+    ],
+    [
+     "ist er",
+     "it is"
+    ],
+    [
+     "nach Angaben der Bahn",
+     "according to the railway"
+    ],
+    [
+     "etwa 20 Minuten **schneller**.",
+     "about 20 minutes faster."
+    ]
+   ]
+  },
+  {
+   "en": "Mehr Züge fahren auch ins **Ausland**: Zwischen Hamburg und Kopenhagen gibt es ab März sieben statt fünf **Verbindungen** täglich.",
+   "b2": false,
+   "chunks": [
+    [
+     "Mehr Züge fahren",
+     "More trains run"
+    ],
+    [
+     "auch ins **Ausland**:",
+     "abroad too:"
+    ],
+    [
+     "Zwischen Hamburg und Kopenhagen",
+     "between Hamburg and Copenhagen"
+    ],
+    [
+     "gibt es ab März",
+     "there are from March"
+    ],
+    [
+     "sieben statt fünf **Verbindungen** täglich.",
+     "seven instead of five connections a day."
+    ]
+   ]
+  },
+  {
+   "en": "Im Sommer startet **außerdem** eine zusammen mit **Partnern** aus Italien und Österreich von der Bahn geplante Direktverbindung von München nach Rom.",
+   "b2": true,
+   "chunks": [
+    [
+     "Im Sommer startet",
+     "In summer starts"
+    ],
+    [
+     "**außerdem**",
+     "also"
+    ],
+    [
+     "eine zusammen mit **Partnern** aus Italien und Österreich",
+     "a ... together with partners from Italy and Austria"
+    ],
+    [
+     "von der Bahn geplante Direktverbindung",
+     "direct route planned by the railway"
+    ],
+    [
+     "von München nach Rom.",
+     "from Munich to Rome."
+    ]
+   ]
+  },
+  {
+   "en": "Eine gute Nachricht für alle Reisenden ist, dass die Preise im **Fernverkehr** vorerst **stabil** bleiben sollen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Eine gute Nachricht",
+     "Good news"
+    ],
+    [
+     "für alle Reisenden ist,",
+     "for all travellers is"
+    ],
+    [
+     "dass die Preise",
+     "that the prices"
+    ],
+    [
+     "im **Fernverkehr**",
+     "in long-distance travel"
+    ],
+    [
+     "vorerst **stabil** bleiben sollen.",
+     "are set to stay stable for now."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On 13 December, the railway's new timetable is introduced.",
+    "A new Sprinter then runs between Hamburg and Munich.",
+    "It stops only in Hanover and Nuremberg on the way.",
+    "There are also more trains abroad, for example to Copenhagen.",
+    "In summer, a new route from Munich to Rome begins.",
+    "Prices for long-distance trips stay stable for now."
+   ],
+   "sentences": [
+    {
+     "en": "Am 13. Dezember wird der neue **Fahrplan** der Bahn eingeführt.",
+     "chunks": [
+      [
+       "Am 13. Dezember",
+       "On 13 December"
+      ],
+      [
+       "wird der neue **Fahrplan**",
+       "the new timetable"
+      ],
+      [
+       "der Bahn",
+       "of the railway"
+      ],
+      [
+       "eingeführt.",
+       "is introduced."
+      ]
+     ]
+    },
+    {
+     "en": "Ein neuer **Sprinter** fährt dann zwischen Hamburg und München.",
+     "chunks": [
+      [
+       "Ein neuer **Sprinter**",
+       "A new Sprinter"
+      ],
+      [
+       "fährt dann",
+       "then runs"
+      ],
+      [
+       "zwischen Hamburg und München.",
+       "between Hamburg and Munich."
+      ]
+     ]
+    },
+    {
+     "en": "Er hält **unterwegs** nur in Hannover und Nürnberg.",
+     "chunks": [
+      [
+       "Er hält",
+       "It stops"
+      ],
+      [
+       "**unterwegs**",
+       "on the way"
+      ],
+      [
+       "nur in Hannover und Nürnberg.",
+       "only in Hanover and Nuremberg."
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt auch mehr Züge ins **Ausland**, zum Beispiel nach Kopenhagen.",
+     "chunks": [
+      [
+       "Es gibt auch",
+       "There are also"
+      ],
+      [
+       "mehr Züge ins **Ausland**,",
+       "more trains abroad,"
+      ],
+      [
+       "zum Beispiel nach Kopenhagen.",
+       "for example to Copenhagen."
+      ]
+     ]
+    },
+    {
+     "en": "Im Sommer kommt eine neue Verbindung von München nach Rom.",
+     "chunks": [
+      [
+       "Im Sommer",
+       "In summer"
+      ],
+      [
+       "kommt",
+       "comes"
+      ],
+      [
+       "eine neue Verbindung",
+       "a new route"
+      ],
+      [
+       "von München nach Rom.",
+       "from Munich to Rome."
+      ]
+     ]
+    },
+    {
+     "en": "Die Preise für Fahrten im **Fernverkehr** bleiben erst einmal **stabil**.",
+     "chunks": [
+      [
+       "Die Preise",
+       "The prices"
+      ],
+      [
+       "für Fahrten im **Fernverkehr**",
+       "for long-distance trips"
+      ],
+      [
+       "bleiben erst einmal **stabil**.",
+       "stay stable for now."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
