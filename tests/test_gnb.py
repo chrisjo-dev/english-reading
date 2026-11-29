@@ -103,13 +103,13 @@ class TestMenuMarkup(unittest.TestCase):
         h = gnb.header_html("en")
         self.assertIn('aria-labelledby="gnb-sheet-h" tabindex="-1" hidden>', h)
         self.assertIn(".gnb-sheet:focus { outline: none; }", gnb.CSS)
-        self.assertIn("sheet.focus();", gnb.SCRIPT)
+        self.assertIn("panel.focus();", gnb.SCRIPT)  # 시트와 메뉴(☰) 모두 열린 칸 자체로
         self.assertNotIn(".gs-tx').focus", gnb.SCRIPT)
         self.assertNotIn("cur.focus()", gnb.SCRIPT)
         # 시트에 포커스가 있을 때 Tab 은 첫 항목, Shift+Tab 은 마지막 항목
-        self.assertIn("if(document.activeElement===sheet){e.preventDefault();(e.shiftKey?z:a).focus();}", gnb.SCRIPT)
-        # 닫으면 칩으로 돌아간다
-        self.assertIn("chip.focus();", gnb.SCRIPT)
+        self.assertIn("if(document.activeElement===cur){e.preventDefault();(e.shiftKey?z:a).focus();}", gnb.SCRIPT)
+        # 닫으면 연 단추(칩이나 ☰)로 돌아간다
+        self.assertIn("var b=btn;shut();cur=null;btn=null;b.focus();", gnb.SCRIPT)
 
     def test_sheet_theme_color_tint_and_restore(self):
         s = gnb.SCRIPT
@@ -117,10 +117,10 @@ class TestMenuMarkup(unittest.TestCase):
         self.assertEqual("#%02x%02x%02x" % tuple(round(255 * .6 + c * .4) for c in (16, 24, 40)), "#9fa3a9")
         self.assertIn("tm.setAttribute('content','#9fa3a9');", s)
         self.assertIn("if(tprev===null)tm.remove();else tm.setAttribute('content',tprev);", s)
-        self.assertIn("tint(true);sheet.focus();", s)
-        self.assertEqual(s.count("tint(false);"), 2)  # 닫기, pageshow
+        self.assertIn("tint(true);panel.focus();", s)
+        self.assertEqual(s.count("tint(false);"), 1)  # shut 한 곳(닫기와 pageshow 가 같이 쓴다)
         nav = (ROOT / "landing" / "src" / "components" / "Nav.tsx").read_text(encoding="utf-8")
-        for x in ('const SHEET_THEME = "#9fa3a9";', "untint();", "sheet.current?.focus();", "tabIndex={-1}",
+        for x in ('const SHEET_THEME = "#9fa3a9";', "untint();", "box.current?.focus();", "tabIndex={-1}",
                   "(e.shiftKey ? z : a).focus();"):
             self.assertIn(x, nav)
 
@@ -157,6 +157,21 @@ class TestMenuMarkup(unittest.TestCase):
         for code, x in d["langs"].items():
             if (ROOT / code / "review").exists():
                 self.assertTrue(x["review"]["desc"].endswith("개를 다시 봐요"))
+
+    def test_menu_c_layout(self):
+        """시안 C(design/gnb-mobile G13, G14): 위 메뉴는 언어 칩, 메일로 받기, ☰. 로그인과 단어 복습은 메뉴 안."""
+        h = gnb.header_html("ja")
+        head, rest = h.split("</header>", 1)
+        self.assertIn('id="gnb-burger"', head)
+        self.assertNotIn('id="gnb-me"', head)
+        menu = rest[rest.index('id="gnb-menu"'):]
+        for x in ('id="gnb-me"', 'id="gnb-review"', 'href="/ja/archive/"', 'id="gnb-hl" hidden', 'href="/privacy/"'):
+            self.assertIn(x, menu)
+        self.assertNotIn('id="gnb-review"', rest[:rest.index('id="gnb-menu"')])  # 시트에서는 빠졌다
+        nav = (ROOT / "landing" / "src" / "components" / "Nav.tsx").read_text(encoding="utf-8")
+        for x in ('id="gnb-burger"', 'id="gnb-menu"', 'aria-controls="gnb-menu"', "<MeButton />"):
+            self.assertIn(x, nav)
+        self.assertLess(nav.index('id="gnb-menu"'), nav.index("<MeButton />"))
 
     def test_landing_uses_same_css(self):
         css = (ROOT / "landing" / "src" / "app" / "gnb.css").read_text(encoding="utf-8")

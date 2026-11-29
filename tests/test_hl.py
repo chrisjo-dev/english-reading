@@ -110,7 +110,7 @@ class TestPages(unittest.TestCase):
                 has = hls.overlay("en", lang, d.name).exists()
                 self.assertEqual('class="hl-link" href="en/"' in page, has, d.name)
                 self.assertEqual("location.replace('en/'" in page, has, d.name)  # 영어 기기 자동 전환
-                self.assertEqual('hreflang="en"' in page, has, d.name)
+                self.assertEqual('<link rel="alternate" hreflang="en"' in page, has, d.name)
 
     def test_sitemap_and_latest(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")

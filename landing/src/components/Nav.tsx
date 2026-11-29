@@ -40,6 +40,16 @@ const Down = () => (
     <path d="M6 9l6 6 6-6" />
   </svg>
 );
+const MenuIcon = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4 7h16M4 12h16M4 17h16" />
+  </svg>
+);
+const X = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6l12 12M18 6L6 18" />
+  </svg>
+);
 const Right = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
     <path d="M9 6l6 6-6 6" />
@@ -48,37 +58,47 @@ const Right = () => (
 
 export default function Nav() {
   const data = useLatest().langs;
-  const [open, setOpen] = useState(false);
+  // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
+  const [panel, setPanel] = useState<"sheet" | "menu" | null>(null);
+  const open = panel === "sheet";
   // 메일로 받기는 아래 메일 칸으로 내리지 않고 바로 가입 화면으로(시안 K28b). 로그인했으면 마이페이지 메일 칸
   const mailHref = useJoinHref("en", "b");
   const chip = useRef<HTMLButtonElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
+  const burger = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
   const today = (c: string) => (data[c]?.latest ? `/${c}/${data[c].latest}/` : `/${c}/`);
 
+  const now = useRef<"sheet" | "menu" | null>(null);
+  useEffect(() => {
+    now.current = panel;
+  }, [panel]);
+  // 닫으면 연 단추로 포커스를 돌린다
   const close = useCallback(() => {
-    setOpen(false);
-    chip.current?.focus();
+    (now.current === "menu" ? burger : chip).current?.focus();
+    setPanel(null);
   }, []);
 
   useEffect(() => {
-    if (!open) return;
+    if (!panel) return;
+    const box = panel === "sheet" ? sheet : menu;
     const root = document.documentElement;
     root.classList.add("gnb-lock");
     const untint = tintThemeColor();
     // 포커스는 시트 자체로(링크로 옮기면 iOS Safari가 파란 테두리를 그린다)
-    sheet.current?.focus();
+    box.current?.focus();
     const key = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         e.preventDefault();
         close();
         return;
       }
-      if (e.key !== "Tab" || !sheet.current) return;
-      const f = Array.from(sheet.current.querySelectorAll<HTMLAnchorElement>("a[href]"));
+      if (e.key !== "Tab" || !box.current) return;
+      const f = Array.from(box.current.querySelectorAll<HTMLElement>("a[href],button"));
       if (!f.length) return;
       const a = f[0];
       const z = f[f.length - 1];
-      if (document.activeElement === sheet.current) {
+      if (document.activeElement === box.current) {
         e.preventDefault();
         (e.shiftKey ? z : a).focus();
       } else if (e.shiftKey && document.activeElement === a) {
@@ -87,7 +107,7 @@ export default function Nav() {
       } else if (!e.shiftKey && document.activeElement === z) {
         e.preventDefault();
         a.focus();
-      } else if (!sheet.current.contains(document.activeElement)) {
+      } else if (!box.current.contains(document.activeElement)) {
         e.preventDefault();
         a.focus();
       }
@@ -98,7 +118,7 @@ export default function Nav() {
       root.classList.remove("gnb-lock");
       untint();
     };
-  }, [open, close]);
+  }, [panel, close]);
 
   return (
     <>
@@ -131,7 +151,7 @@ export default function Nav() {
             onClick={() => {
               if (open) close();
               else {
-                setOpen(true);
+                setPanel("sheet");
                 fireGtag("gnb_sheet_open", { lang: "" });
               }
             }}
@@ -144,10 +164,30 @@ export default function Nav() {
           <a className="gnb-tap gnb-mail" href={mailHref}>
             <span className="gnb-pill">메일로 받기</span>
           </a>
-          <MeButton />
+          <button
+            ref={burger}
+            className="gnb-tap gnb-burger"
+            id="gnb-burger"
+            type="button"
+            aria-haspopup="dialog"
+            aria-expanded={panel === "menu"}
+            aria-controls="gnb-menu"
+            aria-label="메뉴"
+            onClick={() => {
+              if (panel === "menu") close();
+              else {
+                setPanel("menu");
+                fireGtag("gnb_menu_open", { lang: "" });
+              }
+            }}
+          >
+            <span className="gnb-pill">
+              <MenuIcon />
+            </span>
+          </button>
         </div>
       </header>
-      <div className="gnb-scrim" id="gnb-scrim" hidden={!open} onClick={close} />
+      <div className="gnb-scrim" id="gnb-scrim" hidden={!panel} onClick={close} />
       <div
         ref={sheet}
         className="gnb-sheet"
@@ -180,6 +220,30 @@ export default function Nav() {
             </a>
           </div>
         ))}
+      </div>
+      {/* 메뉴(tools/gnb.py header_html 과 같은 마크업). 첫 화면은 언어가 없어 '학습'과 '해설 언어'는 없다 */}
+      <div
+        ref={menu}
+        className="gnb-menu"
+        id="gnb-menu"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="gnb-menu-h"
+        tabIndex={-1}
+        hidden={panel !== "menu"}
+      >
+        <div className="gm-head">
+          <p id="gnb-menu-h">메뉴</p>
+          <button className="gm-x" id="gnb-menu-x" type="button" aria-label="메뉴 닫기" onClick={close}>
+            <X />
+          </button>
+        </div>
+        <MeButton />
+        <p className="gm-foot">
+          <a href="/about/">소개</a>
+          <a href="/privacy/">개인정보처리방침</a>
+          <a href="/contact/">연락처</a>
+        </p>
       </div>
     </>
   );

@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CSS = """.gnb { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid #e5e8eb; font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; letter-spacing: -0.01em; line-height: normal; }
 .gnb a, .gnb button { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
 .gnb button { font: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
-.gnb svg, .gnb-sheet svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.gnb svg, .gnb-sheet svg, .gnb-menu svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .gnb-in { display: flex; align-items: center; gap: 4px; height: 56px; padding: 0 12px 0 16px; }
 .gnb-brand { display: flex; align-items: center; gap: 6px; height: 44px; margin-right: auto; flex: none; font-size: 17px; font-weight: 800; letter-spacing: -0.035em; color: #191f28; white-space: nowrap; }
 .gnb-brand img { display: block; height: 26px; width: auto; }
@@ -103,6 +103,39 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gs-review > svg { width: 20px; height: 20px; color: #6b7684; }
 /* 키보드 포커스 테두리는 줄 모양(둥근 16px) 안쪽에 그린다 */
 .gnb-sheet .gs-tx:focus-visible, .gnb-sheet .gs-review:focus-visible { outline-offset: -2px; border-radius: 16px; }
+/* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 메일로 받기는 위 메뉴에 그대로 */
+.gnb-burger .gnb-pill { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; color: #191f28; }
+.gnb-burger .gnb-pill svg { width: 22px; height: 22px; }
+.gnb-burger:hover .gnb-pill, .gnb-burger[aria-expanded="true"] .gnb-pill { background: #f2f4f6; }
+.gnb-menu { position: fixed; top: 0; right: 0; bottom: 0; z-index: 61; width: min(320px, 86vw); box-sizing: border-box; display: flex; flex-direction: column; overflow-y: auto;
+            background: #fff; box-shadow: -8px 0 30px rgba(16,24,40,.12); color: #191f28; padding-bottom: env(safe-area-inset-bottom);
+            font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; letter-spacing: -0.01em; line-height: normal; text-align: left; }
+.gnb-menu[hidden] { display: none; }
+.gnb-menu:focus { outline: none; }
+.gnb-menu a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.gm-head { display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 8px 0 20px; border-bottom: 1px solid #e5e8eb; flex: none; }
+.gm-head p { margin: 0; font-size: 17px; font-weight: 800; }
+.gm-x { display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: #191f28; cursor: pointer; }
+.gm-x svg { width: 22px; height: 22px; }
+.gnb-menu .gnb-me { display: flex; margin: 16px 16px 4px; }
+.gnb-menu .gnb-me .gnb-pill { width: 100%; height: 56px; justify-content: flex-start; gap: 12px; padding: 0 14px; border-radius: 14px; background: #f7f8fa; font-size: 15px; }
+.gnb-menu .gnb-me .gm-ic { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #e8f3ff; }
+.gnb-menu .gnb-me .gm-ic svg { color: var(--gnb-blue, #1b64da); }
+.gnb-menu .gnb-me .gm-t { display: inline; }
+.gnb-menu .gnb-me.in .gnb-pill { background: #f7f8fa; }
+.gnb-menu .gnb-me.in .gm-ic { display: none; }
+.gnb-menu .gnb-me .gm-av { width: 36px; height: 36px; }
+.gnb-menu .gnb-me .gm-b { position: static; margin-left: auto; border: 0; box-shadow: none; background: #ffeeee; }
+.gm-sec { margin: 14px 20px 4px; font-size: 12.5px; font-weight: 700; color: #6b7684; }
+.gm-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px 0 20px; font-size: 15.5px; font-weight: 600; }
+.gm-row svg { width: 18px; height: 18px; color: #b0b8c1; }
+.gnb-menu .gs-review { margin: 0 8px; }
+.gm-seg { display: flex; margin: 6px 16px 0; padding: 4px; border-radius: 12px; background: #f2f4f6; }
+.gm-seg a { flex: 1; text-align: center; padding: 9px 0; border-radius: 9px; font-size: 14px; font-weight: 700; color: #6b7684; }
+.gm-seg a[aria-current="true"] { background: #fff; color: #191f28; box-shadow: 0 1px 3px rgba(16,24,40,.08); }
+.gm-hl[hidden] { display: none; }
+.gm-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 16px 20px 24px; border-top: 1px solid #e5e8eb; font-size: 13px; color: #6b7684; }
+.gnb-menu .gm-row:focus-visible, .gnb-menu .gs-review:focus-visible, .gnb-menu .gnb-me:focus-visible { outline-offset: -2px; }
 """
 
 # 지문 페이지에만 쓰는 것: 카드 안 "읽기 수준" 세그먼트, PC 첫 카드(글 왼쪽, 사진 오른쪽), PC 본문 폭.
@@ -128,6 +161,10 @@ html:not(.level-a) #to-level-b::before, html.level-a #to-level-a::before { conte
 ICON_DOWN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
 ICON_RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'
 ICON_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+ICON_MENU = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+ICON_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'
+# 메뉴 맨 아래 안내 페이지(publish.FOOTER_PAGES 와 같은 주소와 이름)
+FOOT_LINKS = '<a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/contact/">연락처</a>'
 ICON_CARDS = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="13" height="15" rx="2.5"/><path d="M8 3h9.5A3 3 0 0 1 20.5 6v11"/></svg>'
 
 # 언어가 정해지지 않은 페이지(랜딩)의 칩 문구
@@ -185,7 +222,6 @@ def header_html(lang=None, mail="#subscribe", on_archive=False):
         r = latest_review(lang)
         href, desc = (f"/{lang}/review/{r[0]}/", review_desc(lang, r[1])) if r else (f"/{lang}/archive/", "")
         review = (
-            '  <hr>\n'
             f'  <a class="gs-review" id="gnb-review" data-lang="{lang}" href="{href}"' + ("" if r else " hidden") + '>'
             f'<span class="gs-badge" aria-hidden="true">{ICON_CARDS}</span>'
             f'<span class="gs-tt"><span class="gs-nm">이번 주 단어 복습</span><span class="gs-ds" id="gnb-review-ds">{desc}</span></span>{ICON_RIGHT}</a>\n'
@@ -200,14 +236,24 @@ def header_html(lang=None, mail="#subscribe", on_archive=False):
         f' aria-label="{chip_label}">'
         f'<span class="gnb-pill">{chip}{ICON_DOWN}</span></button>'
         f'<a class="gnb-tap gnb-mail" href="{mail}"><span class="gnb-pill">메일로 받기</span></a>'
-        + ME_HTML +
+        '<button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu"'
+        f' aria-label="메뉴"><span class="gnb-pill">{ICON_MENU}</span></button>'
         "</div></header>\n"
         '<div class="gnb-scrim" id="gnb-scrim" hidden></div>\n'
         '<div class="gnb-sheet" id="gnb-sheet" role="dialog" aria-modal="true" aria-labelledby="gnb-sheet-h" tabindex="-1" hidden>\n'
         '  <div class="gs-handle"></div>\n'
         '  <p class="gs-title" id="gnb-sheet-h">어떤 언어를 읽을까요?</p>\n'
         '  <p class="gs-hint">언어를 누르면 그 언어의 오늘 지문으로 가요</p>\n'
-        + "".join(rows) + review +
+        + "".join(rows) +
+        "</div>\n"
+        '<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden>\n'
+        f'  <div class="gm-head"><p id="gnb-menu-h">메뉴</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="메뉴 닫기">{ICON_X}</button></div>\n'
+        "  " + ME_HTML + "\n"
+        + (f'  <p class="gm-sec">학습</p>\n  <a class="gm-row" href="/{lang}/archive/">지난 지문{ICON_RIGHT}</a>\n' + review if lang else "") +
+        # 해설 언어: 같은 날 다른 해설 페이지(hreflang)가 있을 때만 SCRIPT 가 보인다(tools/hls.py)
+        '  <div class="gm-hl" id="gnb-hl" hidden><p class="gm-sec">해설 언어</p><nav class="gm-seg" aria-label="해설 언어">'
+        '<a data-hl="ko" lang="ko">한국어</a><a data-hl="en" lang="en">English</a></nav></div>\n'
+        f'  <p class="gm-foot">{FOOT_LINKS}</p>\n'
         "</div>\n"
         "<!-- /gnb -->\n"
     )
@@ -239,6 +285,7 @@ SCRIPT = r"""<script id="gnb-js">(function(){
     }
   }catch(e){}}
   var chip=document.getElementById('gnb-chip'),sheet=document.getElementById('gnb-sheet'),scrim=document.getElementById('gnb-scrim');
+  var burger=document.getElementById('gnb-burger'),menu=document.getElementById('gnb-menu');
   if(!chip||!sheet||!scrim)return;
   // 메일로 받기(시안 K28b): 아래 메일 칸으로 내리지 않고 바로 가입 화면으로. 이 지문의 언어와 수준을 채운다. 로그인했으면 마이페이지 메일 칸
   [].forEach.call(document.querySelectorAll('.gnb-mail'),function(a){a.addEventListener('click',function(e){try{
@@ -258,31 +305,49 @@ SCRIPT = r"""<script id="gnb-js">(function(){
       tm.setAttribute('content','#9fa3a9');}
     else if(tm){if(tprev===null)tm.remove();else tm.setAttribute('content',tprev);tm=null;}
   }
-  function items(){return [].filter.call(sheet.querySelectorAll('a[href]'),function(a){return !a.hidden;});}
+  // 언어 시트(chip)와 메뉴(burger) 중 열린 하나: 바깥 누르기, ESC, 포커스 가두기와 되돌리기는 둘이 같다
+  var cur=null,btn=null;
+  function items(){return [].filter.call(cur.querySelectorAll('a[href],button'),function(a){return !a.hidden&&!a.closest('[hidden]');});}
   function key(e){
     if(e.key==='Escape'){e.preventDefault();close();return;}
     if(e.key!=='Tab')return;
     var f=items();if(!f.length)return;
     var a=f[0],z=f[f.length-1];
-    if(document.activeElement===sheet){e.preventDefault();(e.shiftKey?z:a).focus();}
+    if(document.activeElement===cur){e.preventDefault();(e.shiftKey?z:a).focus();}
     else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
     else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}
-    else if(!sheet.contains(document.activeElement)){e.preventDefault();a.focus();}
+    else if(!cur.contains(document.activeElement)){e.preventDefault();a.focus();}
   }
-  function open(){
-    sheet.hidden=false;scrim.hidden=false;chip.setAttribute('aria-expanded','true');root.classList.add('gnb-lock');
-    tint(true);sheet.focus();
+  function open(b,panel){
+    if(cur)shut();
+    cur=panel;btn=b;
+    panel.hidden=false;scrim.hidden=false;b.setAttribute('aria-expanded','true');root.classList.add('gnb-lock');
+    tint(true);panel.focus();
     document.addEventListener('keydown',key);
-    try{if(typeof gtag==='function')gtag('event','gnb_sheet_open',{lang:location.pathname.split('/')[1]||''});}catch(e){}
+    try{if(typeof gtag==='function')gtag('event',panel===sheet?'gnb_sheet_open':'gnb_menu_open',{lang:location.pathname.split('/')[1]||''});}catch(e){}
+  }
+  function shut(){
+    cur.hidden=true;scrim.hidden=true;btn.setAttribute('aria-expanded','false');root.classList.remove('gnb-lock');tint(false);
+    document.removeEventListener('keydown',key);
   }
   function close(){
-    if(sheet.hidden)return;
-    sheet.hidden=true;scrim.hidden=true;chip.setAttribute('aria-expanded','false');root.classList.remove('gnb-lock');tint(false);
-    document.removeEventListener('keydown',key);chip.focus();
+    if(!cur)return;
+    var b=btn;shut();cur=null;btn=null;b.focus();
   }
-  chip.addEventListener('click',function(){sheet.hidden?open():close();});
+  chip.addEventListener('click',function(){cur===sheet?close():open(chip,sheet);});
+  if(burger&&menu){
+    burger.addEventListener('click',function(){cur===menu?close():open(burger,menu);});
+    document.getElementById('gnb-menu-x').addEventListener('click',close);
+    // 해설 언어: 같은 날 다른 해설 페이지가 있을 때만(tools/hls.py 의 hreflang). 누르면 그 값을 기억한다(hl-auto)
+    var hk=document.querySelector('link[rel="alternate"][hreflang="ko"]'),he=document.querySelector('link[rel="alternate"][hreflang="en"]'),hl=document.getElementById('gnb-hl');
+    if(hk&&he&&hl){
+      [].forEach.call(hl.querySelectorAll('a[data-hl]'),function(a){var k=a.getAttribute('data-hl'),u=k==='ko'?hk:he;
+        a.href=new URL(u.href).pathname;if((root.lang||'ko').indexOf(k)===0)a.setAttribute('aria-current','true');});
+      hl.hidden=false;
+    }
+  }
   scrim.addEventListener('click',close);
-  addEventListener('pageshow',function(){if(!sheet.hidden){sheet.hidden=true;scrim.hidden=true;chip.setAttribute('aria-expanded','false');root.classList.remove('gnb-lock');tint(false);}});
+  addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});
   if(!window.fetch)return;
   fetch('/latest.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
     if(!d||!d.langs)return;

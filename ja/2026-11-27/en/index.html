@@ -180,7 +180,7 @@
   /* gnb-a */
   .gnb a, .gnb button { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
   .gnb button { font: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
-  .gnb svg, .gnb-sheet svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .gnb svg, .gnb-sheet svg, .gnb-menu svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .gnb-in { display: flex; align-items: center; gap: 4px; height: 56px; padding: 0 12px 0 16px; }
   .gnb-brand { display: flex; align-items: center; gap: 6px; height: 44px; margin-right: auto; flex: none; font-size: 17px; font-weight: 800; letter-spacing: -0.035em; color: #191f28; white-space: nowrap; }
   .gnb-brand img { display: block; height: 26px; width: auto; }
@@ -261,6 +261,39 @@
   .gs-review > svg { width: 20px; height: 20px; color: #6b7684; }
   /* 키보드 포커스 테두리는 줄 모양(둥근 16px) 안쪽에 그린다 */
   .gnb-sheet .gs-tx:focus-visible, .gnb-sheet .gs-review:focus-visible { outline-offset: -2px; border-radius: 16px; }
+  /* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 메일로 받기는 위 메뉴에 그대로 */
+  .gnb-burger .gnb-pill { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; color: #191f28; }
+  .gnb-burger .gnb-pill svg { width: 22px; height: 22px; }
+  .gnb-burger:hover .gnb-pill, .gnb-burger[aria-expanded="true"] .gnb-pill { background: #f2f4f6; }
+  .gnb-menu { position: fixed; top: 0; right: 0; bottom: 0; z-index: 61; width: min(320px, 86vw); box-sizing: border-box; display: flex; flex-direction: column; overflow-y: auto;
+              background: #fff; box-shadow: -8px 0 30px rgba(16,24,40,.12); color: #191f28; padding-bottom: env(safe-area-inset-bottom);
+              font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; letter-spacing: -0.01em; line-height: normal; text-align: left; }
+  .gnb-menu[hidden] { display: none; }
+  .gnb-menu:focus { outline: none; }
+  .gnb-menu a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .gm-head { display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 8px 0 20px; border-bottom: 1px solid #e5e8eb; flex: none; }
+  .gm-head p { margin: 0; font-size: 17px; font-weight: 800; }
+  .gm-x { display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: none; color: #191f28; cursor: pointer; }
+  .gm-x svg { width: 22px; height: 22px; }
+  .gnb-menu .gnb-me { display: flex; margin: 16px 16px 4px; }
+  .gnb-menu .gnb-me .gnb-pill { width: 100%; height: 56px; justify-content: flex-start; gap: 12px; padding: 0 14px; border-radius: 14px; background: #f7f8fa; font-size: 15px; }
+  .gnb-menu .gnb-me .gm-ic { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #e8f3ff; }
+  .gnb-menu .gnb-me .gm-ic svg { color: var(--gnb-blue, #1b64da); }
+  .gnb-menu .gnb-me .gm-t { display: inline; }
+  .gnb-menu .gnb-me.in .gnb-pill { background: #f7f8fa; }
+  .gnb-menu .gnb-me.in .gm-ic { display: none; }
+  .gnb-menu .gnb-me .gm-av { width: 36px; height: 36px; }
+  .gnb-menu .gnb-me .gm-b { position: static; margin-left: auto; border: 0; box-shadow: none; background: #ffeeee; }
+  .gm-sec { margin: 14px 20px 4px; font-size: 12.5px; font-weight: 700; color: #6b7684; }
+  .gm-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px 0 20px; font-size: 15.5px; font-weight: 600; }
+  .gm-row svg { width: 18px; height: 18px; color: #b0b8c1; }
+  .gnb-menu .gs-review { margin: 0 8px; }
+  .gm-seg { display: flex; margin: 6px 16px 0; padding: 4px; border-radius: 12px; background: #f2f4f6; }
+  .gm-seg a { flex: 1; text-align: center; padding: 9px 0; border-radius: 9px; font-size: 14px; font-weight: 700; color: #6b7684; }
+  .gm-seg a[aria-current="true"] { background: #fff; color: #191f28; box-shadow: 0 1px 3px rgba(16,24,40,.08); }
+  .gm-hl[hidden] { display: none; }
+  .gm-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 16px 20px 24px; border-top: 1px solid #e5e8eb; font-size: 13px; color: #6b7684; }
+  .gnb-menu .gm-row:focus-visible, .gnb-menu .gs-review:focus-visible, .gnb-menu .gnb-me:focus-visible { outline-offset: -2px; }
   /* /gnb-a */
   /* day-a */
   .lvl { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid #e5e8eb; }
