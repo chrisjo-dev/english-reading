@@ -91,21 +91,69 @@ def problems(hl, lang, day, c=None):
     except (OSError, ValueError) as e:
         return [f"읽을 수 없음: {e}"]
     out = [f"없는 칸: {f}" for f in fields(c) if f in c and f not in o]
-    if [w for w, _ in o.get("words", [])] != [w for w, _ in c.get("words", [])]:
+    try:
+        out += _shape(c, o)
+    except (ValueError, TypeError, AttributeError, KeyError, IndexError) as e:
+        # 모양이 크게 깨진 파일도 예외로 발행을 멈추지 않고 '맞지 않음'으로 돌려준다(영어판만 빠지고 한국어 발행은 이어진다)
+        out.append(f"모양이 원본과 다름: {type(e).__name__} {e}")
+    out += [f"한글이 남아 있음: {p}" for p in _hangul_paths(o)]
+    return out
+
+
+def _text(x):
+    return isinstance(x, str) and x.strip() != ""
+
+
+def _shape(c, o):
+    """덧씌우기 o 가 원본 c 와 같은 모양인지. 원문 칸은 같아야 하고, 옮긴 칸은 비어 있으면 안 된다."""
+    out = []
+    for f in ("chips", "keywords"):
+        if f in c and (len(o.get(f, [])) != len(c[f]) or not all(_text(x) for x in o.get(f, []))):
+            out.append(f"{f} 는 원본과 같은 수의 글자여야 함")
+    ow, cw = o.get("words", []), c.get("words", [])
+    if [w for w, _ in ow] != [w for w, _ in cw]:
         out.append("words 의 단어(첫 칸)가 원본과 다름")
+    elif not all(_text(m) for _, m in ow):
+        out.append("words 의 뜻(둘째 칸)이 비어 있음")
     for f in ("answers", "points", "advanced"):
         if len(o.get(f, [])) != len(c.get(f, [])):
             out.append(f"{f} 개수가 원본과 다름")
-    if any((a.get("word"), a.get("example")) != (b.get("word"), b.get("example")) for a, b in zip(o.get("advanced", []), c.get("advanced", []))):
+    if not all(_text(x) for x in o.get("answers", [])):
+        out.append("answers 에 빈 해석이 있음")
+    if not all(_text(p["title"]) and _text(p["body"]) for p in o.get("points", [])):
+        out.append("points 의 title, body 가 비어 있음")
+    if any((a["word"], a["example"]) != (b["word"], b["example"]) for a, b in zip(o.get("advanced", []), c.get("advanced", []))):
         out.append("advanced 의 word, example 이 원본과 다름")
-    if "sentences" in o and [[e for e, _ in x.get("chunks") or []] for x in o["sentences"]] != [[e for e, _ in x.get("chunks") or []] for x in c["sentences"]]:
-        out.append("sentences 의 끊어 읽기 원문 조각이 원본과 다름")
+    if not all(_text(a["meaning"]) for a in o.get("advanced", [])):
+        out.append("advanced 의 meaning 이 비어 있음")
+    pairs = []
+    if "sentences" in o:
+        pairs.append(("sentences", c["sentences"], o["sentences"]))
     a = (c.get("levels") or {}).get("a")
-    if a and len(((o.get("levels") or {}).get("a") or {}).get("answers", [])) != len(a.get("answers", [])):
-        out.append("levels.a.answers 개수가 원본과 다름")
-    if HANGUL.search(json.dumps(o, ensure_ascii=False)):
-        out.append("한글이 남아 있음")
+    oa = ((o.get("levels") or {}).get("a") or {})
+    if a:
+        if len(oa.get("answers", [])) != len(a.get("answers", [])) or not all(_text(x) for x in oa.get("answers", [])):
+            out.append("levels.a.answers 가 원본과 다르거나 비어 있음")
+        if "sentences" in oa:
+            pairs.append(("levels.a.sentences", a["sentences"], oa["sentences"]))
+    for name, cs, os_ in pairs:
+        if [x["en"] for x in os_] != [x["en"] for x in cs] or \
+           [[e for e, _ in x.get("chunks") or []] for x in os_] != [[e for e, _ in x.get("chunks") or []] for x in cs]:
+            out.append(f"{name} 의 원문이나 끊어 읽기 조각이 원본과 다름")
+        elif not all(_text(k) for x in os_ for _, k in x.get("chunks") or []):
+            out.append(f"{name} 의 끊어 읽기 뜻이 비어 있음")
     return out
+
+
+def _hangul_paths(o, path=""):
+    """한글이 남은 칸의 경로(예: words[3][1], points[0].body). 예약 작업이 어디를 고칠지 바로 보게."""
+    if isinstance(o, str):
+        return [path or "(맨 위)"] if HANGUL.search(o) else []
+    if isinstance(o, dict):
+        return [p for k, v in o.items() for p in _hangul_paths(v, f"{path}.{k}" if path else k)]
+    if isinstance(o, list):
+        return [p for i, v in enumerate(o) for p in _hangul_paths(v, f"{path}[{i}]")]
+    return []
 
 
 def has(hl, lang, day):

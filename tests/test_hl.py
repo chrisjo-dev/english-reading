@@ -174,7 +174,9 @@ class TestDaily(unittest.TestCase):
             (Path(t) / "content" / lang).mkdir(parents=True)
             shutil.copy(ROOT / "content" / lang / f"{day}.json", Path(t) / "content" / lang / f"{day}.json")
             out = hls.skeleton(hl, lang, day)
-            self.assertIn("한글이 남아 있음", hls.problems(hl, lang, day))  # 밑그림은 한국어 그대로
+            left = hls.problems(hl, lang, day)  # 밑그림은 한국어 그대로, 남은 칸의 경로를 알려 준다
+            self.assertIn("한글이 남아 있음: words[0][1]", left)
+            self.assertIn("한글이 남아 있음: sentences[0].chunks[0][1]", left)
             self.assertFalse(hls.has(hl, lang, day))
             shutil.copy(ROOT / "i18n" / hl / lang / f"{day}.json", out)  # 다 옮긴 판
             self.assertEqual(hls.problems(hl, lang, day), [])
@@ -194,6 +196,33 @@ class TestDaily(unittest.TestCase):
             self.assertIn("words 의 단어(첫 칸)가 원본과 다름", hls.problems(hl, lang, "2026-11-29"))
             self.assertFalse(hls.has(hl, lang, "2026-11-29"))
             self.assertEqual(hls.days(hl, lang), [])
+
+    def test_broken_overlay_does_not_stop_publishing(self):
+        """모양이 깨진 덧씌우기(칸 하나짜리 단어 등)는 예외 없이 '맞지 않음'이 되어 영어판만 빠진다(한국어 발행은 이어진다)."""
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang, day = "en", "de", "2026-11-28"
+        good = json.loads((ROOT / "i18n" / hl / lang / f"{day}.json").read_text(encoding="utf-8"))
+        broken = [
+            ("words", lambda o: o["words"].__setitem__(1, [o["words"][1][0]])),
+            ("chunks", lambda o: o["sentences"][0]["chunks"].__setitem__(0, ["x"])),
+            ("advanced", lambda o: o["advanced"].__setitem__(0, "x")),
+            ("chips", lambda o: o.__setitem__("chips", [])),
+            ("meaning", lambda o: o["words"][0].__setitem__(1, " ")),
+            ("points body", lambda o: o["points"][0].pop("body")),
+        ]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            (Path(t) / "i18n" / hl / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / f"{day}.json", Path(t) / "content" / lang / f"{day}.json")
+            for name, spoil in broken:
+                with self.subTest(name):
+                    o = json.loads(json.dumps(good))
+                    spoil(o)
+                    (Path(t) / "i18n" / hl / lang / f"{day}.json").write_text(json.dumps(o, ensure_ascii=False), encoding="utf-8")
+                    self.assertTrue(hls.problems(hl, lang, day))
+                    self.assertFalse(hls.has(hl, lang, day))
 
     def test_routines_write_en_notes(self):
         for lang in ("ja", "de"):
