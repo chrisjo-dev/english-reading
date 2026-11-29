@@ -636,8 +636,11 @@ def patch_page(lang, day, hl="ko"):
     page = page.replace("color: #8b95a1; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer",
                         "color: #6b7684; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer")
     page = page.replace("--muted: #8b95a1", "--muted: #6b7684", 1)
-    page = page.replace("--blue: #3182f6", "--blue: #1b64da", 1)
-    page = page.replace("--blue-press: #1b64da", "--blue-press: #1550b8", 1)
+    page = page.replace("--blue: #3182f6", "--blue: #2a52d4", 1)
+    # 강조색을 사이트 전체 브랜드색 #2a52d4 로 통일(2026-11-30 사용자 결정 "색은 전체 통일", 시안 design/gnb-mobile U05)
+    for old, new in (("#1b64da", "#2a52d4"), ("#1550b8", "#2143ad"), ("#e8f3ff", "#eff3fd"), ("rgb(27,100,218)", "rgb(42,82,212)")):
+        page = page.replace(old, new)
+    page = page.replace("--blue-press: #2a52d4", "--blue-press: #2143ad", 1)
     page = page.replace(
         ".no { flex: none; width: 24px; height: 24px; margin-top: 4px; border-radius: 8px;\n"
         "        background: var(--bg); color: var(--sub); font-size: 13px; font-weight: 700;\n"
@@ -739,7 +742,7 @@ def hl_header(lang, day, hl="en"):
     메일로 받기는 그 언어 뉴스레터가 없어 뺀다. 화면 문구는 처음부터 그 언어로 쓴다."""
     def title(code, d):
         return json.loads(hls.overlay(hl, code, d).read_text(encoding="utf-8"))["title_ko"]
-    pick = (gnb.LANG_PICK.replace(" hidden>", ">", 1).replace('언어, Language', 'Language')
+    pick = (gnb.LANG_PICK.replace(" hidden>", ">", 1).replace('화면 언어 (Language)', 'Language')
             .replace('<a data-hl="ko" lang="ko" aria-current="true">', f'<a data-hl="ko" lang="ko" href="/{lang}/{day}/">')
             .replace(f'<a data-hl="{hl}" lang="{hl}">', f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">'))
     rows = ""
@@ -792,7 +795,9 @@ function c(){if(!cur)return;var b=btn;shut();cur=null;btn=null;b.focus();}
 [['gnb-chip','gnb-sheet'],['gnb-burger','gnb-menu']].forEach(function(x){var b=document.getElementById(x[0]),p=document.getElementById(x[1]);
 if(b&&p)b.addEventListener('click',function(){cur===p?c():o(b,p);});});
 var x=document.getElementById('gnb-menu-x');if(x)x.addEventListener('click',c);s.addEventListener('click',c);
-addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});})();</script>
+addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});
+var gh=document.querySelector('header.gnb');if(gh&&document.getElementById('passage')){var ly=scrollY;addEventListener('scroll',function(){var y=scrollY,dy=y-ly;if(Math.abs(dy)<4)return;
+gh.classList.toggle('gnb-up',dy>0&&y>80&&!cur&&!gh.querySelector(':focus-visible'));ly=y;},{passive:true});}})();</script>
 """
 
 
@@ -1017,7 +1022,7 @@ def write_sitemap():
 # 시행일(개인정보처리방침)과 사이트맵 lastmod. 문구를 바꾸면 이 날짜도 바꾼다(매번 오늘 날짜로 쓰지 않아 다시 만들어도 같다)
 INFO_DATE = "2026-11-24"
 NUM = '<span class="num">{}</span>'
-INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #1b64da; --blue-soft: #e8f3ff; --edge: #e5e8eb;
+INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; --blue-soft: #eff3fd; --edge: #e5e8eb;
            --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html { -webkit-text-size-adjust: 100%; }
@@ -1545,22 +1550,22 @@ ARCHIVE = r"""<!doctype html>
 __RSS____LD__<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/static/pretendard.min.css">
 <style>
-  :root { --bg: #f2f4f6; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #1b64da; }
+  :root { --bg: #f2f4f6; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; }
   body { margin: 0; background: #f2f4f6; color: #191f28; font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif; letter-spacing: -0.01em; word-break: keep-all; }
   main { max-width: 560px; margin: 0 auto; padding: 20px 12px 40px; }
   h1 { font-size: 26px; font-weight: 800; margin: 0 8px 16px; letter-spacing: -0.03em; }
 __GNB_CSS__  .ltabs { display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; border-radius: 14px; background: #e8ebef; }
   .ltabs a { flex: 1; text-align: center; font-size: 15px; font-weight: 700; color: var(--sub); padding: 10px 0; border-radius: 10px; text-decoration: none; }
   .ltabs a.on { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(16,24,40,.08); }
-  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px; font-weight: 600; color: #1b64da; text-decoration: none; }
+  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px; font-weight: 600; color: #2a52d4; text-decoration: none; }
   .search { display: block; width: 100%; box-sizing: border-box; height: 48px; border: 1.5px solid transparent; border-radius: 12px; background: #fff; box-shadow: 0 2px 10px rgba(16,24,40,.06);
             padding: 0 16px; font: 400 16px Pretendard, -apple-system, sans-serif; color: #191f28; outline: 0; }
-  .search:focus { border-color: #1b64da; }
+  .search:focus { border-color: #2a52d4; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0 8px; }
   .chips::-webkit-scrollbar { display: none; }
   .chip { flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: #fff; color: #4e5968;
           font: 600 14px Pretendard, -apple-system, sans-serif; cursor: pointer; }
-  .chip[aria-pressed="true"] { background: #1b64da; color: #fff; }
+  .chip[aria-pressed="true"] { background: #2a52d4; color: #fff; }
   .month h2 { font-size: 15px; font-weight: 700; color: #4e5968; margin: 20px 8px 8px; }
   .card { background: #fff; border-radius: 20px; padding: 4px 20px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
   [id] { scroll-margin-top: 84px; }
@@ -1569,13 +1574,13 @@ __GNB_CSS__  .ltabs { display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; b
   .item img { flex: none; width: 56px; height: 56px; object-fit: cover; object-position: 100% 50%; }
   .item img.ph { object-position: 50% 50%; border-radius: 14px; }
   .d { display: block; font-size: 14px; color: #6b7684; font-weight: 600; }
-  .c { margin-left: 8px; font-size: 12px; color: #1b64da; }
+  .c { margin-left: 8px; font-size: 12px; color: #2a52d4; }
   .t { display: block; font-size: 17px; font-weight: 700; color: #191f28; margin-top: 2px; }
   .empty { text-align: center; color: #6b7684; font-size: 15px; padding: 40px 0; }
-  .more { display: block; width: 100%; height: 52px; margin-top: 16px; border: 0; border-radius: 12px; background: #e8f3ff; color: #1b64da;
+  .more { display: block; width: 100%; height: 52px; margin-top: 16px; border: 0; border-radius: 12px; background: #eff3fd; color: #2a52d4;
           font: 700 16px Pretendard, -apple-system, sans-serif; cursor: pointer; }
   [hidden] { display: none !important; }
-  .review { display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px; padding: 14px 18px; border-radius: 16px; background: #e8f3ff; color: #1b64da; font-size: 15px; font-weight: 700; text-decoration: none; }
+  .review { display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px; padding: 14px 18px; border-radius: 16px; background: #eff3fd; color: #2a52d4; font-size: 15px; font-weight: 700; text-decoration: none; }
   .sub-wrap { margin-top: 28px; }
   .sub-wrap .card { padding: 22px 20px; }
   .sub-wrap h2 { font-size: 20px; font-weight: 700; margin: 0 0 4px; }

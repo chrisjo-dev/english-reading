@@ -112,10 +112,18 @@ export default function Nav() {
   // 로그인 여부(아침 메일 설정 줄)와 오늘 복습할 단어(이 기기 drill:v1, tools/gnb.py SCRIPT 와 같은 규칙)
   const [signedIn, setSignedIn] = useState(false);
   const [mailDesc, setMailDesc] = useState("");
+  const [mailOn, setMailOn] = useState(false);
   const [due, setDue] = useState<{ n: number; href: string } | null>(null);
   useEffect(() => {
-    setSignedIn(readMe().on);
+    const on = readMe().on;
+    setSignedIn(on);
     setMailDesc(mailNote());
+    // 이미 메일을 받는 중이면 위 메뉴의 메일로 받기를 뺀다(tools/gnb.py SCRIPT 와 같다, 시안 U02)
+    try {
+      setMailOn(on && (JSON.parse(localStorage.getItem("dkh-me") || "null") || {}).mo === true);
+    } catch {
+      setMailOn(false);
+    }
     setDue(dueToday(data));
   }, [data]);
   // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
@@ -221,7 +229,7 @@ export default function Nav() {
               <Down />
             </span>
           </button>
-          <a className="gnb-tap gnb-mail" href={mailHref}>
+          <a className="gnb-tap gnb-mail" href={mailHref} hidden={mailOn}>
             <span className="gnb-pill">메일로 받기</span>
           </a>
           <button
@@ -298,6 +306,7 @@ export default function Nav() {
             <X />
           </button>
         </div>
+        <div className="gm-acct">
         <MeButton />
         {signedIn && (
           <a className="gm-row" id="gnb-mailset" href="/me/#mailcard">
@@ -310,6 +319,7 @@ export default function Nav() {
             <Right />
           </a>
         )}
+        </div>
         {/* 학습(시안 G21, G22). 첫 화면은 언어가 없어 오늘 복습할 단어와 내 해석 노트만 */}
         <p className="gm-sec">학습</p>
         {due && (
@@ -330,7 +340,7 @@ export default function Nav() {
           <div className="gm-hl" id="gnb-hl">
             <p className="gm-sec">
               <Globe />
-              언어, Language
+              화면 언어 (Language)
             </p>
             <nav className="gm-lang" aria-label="Language">
               <Link data-hl="ko" lang="ko" href="/" prefetch={false} aria-current="true" onClick={() => keepLang("ko")}>
@@ -375,7 +385,7 @@ function MeButton() {
         <span className="gm-av">{me.on ? me.nick.charAt(0) || "나" : ""}</span>
         <span className="gm-t">{me.on ? "마이페이지" : "로그인"}</span>
         <span className="gm-b" hidden={!me.streak}>
-          {me.streak ? `🔥${me.streak}` : ""}
+          {me.streak ? `${me.streak}일` : ""}
         </span>
       </span>
     </a>

@@ -118,12 +118,12 @@ class TestNewColors(unittest.TestCase):
 
     def test_blue_var_updated(self):
         page = self._page("en", LANG_DAYS["en"])
-        self.assertIn("--blue: #1b64da", page)
+        self.assertIn("--blue: #2a52d4", page)
         self.assertNotIn("--blue: #3182f6", page)
 
     def test_blue_press_var_updated(self):
         page = self._page("en", LANG_DAYS["en"])
-        self.assertIn("--blue-press: #1550b8", page)
+        self.assertIn("--blue-press: #2143ad", page)
 
     def test_no_button_32x32(self):
         page = self._page("en", LANG_DAYS["en"])
