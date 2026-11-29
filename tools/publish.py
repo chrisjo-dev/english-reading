@@ -698,11 +698,11 @@ def patch_page(lang, day, hl="ko"):
     else:
         page = hls.translate(page, hl)
     page = HL_HEAD_RE.sub("", page)
-    if ko and hls.overlay("en", lang, day).exists():
+    if ko and hls.has("en", lang, day):
         page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + hls.auto_script("en/"), 1)
     if not ko:
         page = page.replace('<base href="../">', '<base href="../">\n' + hls.auto_script(), 1)
-    if not ko or hls.overlay("en", lang, day).exists():
+    if not ko or hls.has("en", lang, day):
         page = page.replace('<link rel="stylesheet"', hls.alternates(SITE, lang, day) + '<link rel="stylesheet"', 1)
     path.write_text(page, encoding="utf-8")
 
@@ -721,7 +721,7 @@ HL_LINK_RE = re.compile(r'    <a class="hl-link"[^\n]*</a>\n')
 def hl_link(page, lang, day):
     """한국어 페이지 소개 아래 '영어 해설로 보기' 줄(시안 design/hl-en H01). 덧씌우기가 있는 날만, 여러 번 돌려도 같다."""
     page = HL_LINK_RE.sub("", page)
-    if not hls.overlay("en", lang, day).exists():
+    if not hls.has("en", lang, day):
         return page
     if ".hl-link {" not in page:
         page = page.replace("  .gnb {", HL_LINK_CSS + "  .gnb {", 1)
@@ -1646,8 +1646,10 @@ def publish_day(lang, day, cat=None):
         cat = json.loads(content.read_text(encoding="utf-8"))["category"]
     thumb.build(lang, day, cat)
     for hl in hls.HLS:
-        if hl != "ko" and hls.overlay(hl, lang, day).exists():
-            publish_hl(lang, day, hl)
+        if hl != "ko" and hls.has(hl, lang, day):
+            # 그날 영어판과, 메뉴 날짜 목록이 바뀌는 최근 영어판 페이지들(메뉴가 최근 7일을 보여 준다)
+            for d in [day] + [x for x in hls.days(hl, lang)[:8] if x != day]:
+                publish_hl(lang, d, hl)
     patch_page(lang, day)
     # 바로 앞, 뒤 날짜 페이지의 '다른 날 지문' 카드도 새 지문에 맞춘다(전날 페이지의 "내일 아침에 올라와요"를 오늘 링크로)
     for d in neighbors(lang, day):

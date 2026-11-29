@@ -162,6 +162,46 @@ class TestPages(unittest.TestCase):
         self.assertIn('id="hl-auto"', (ROOT / "index.html").read_text(encoding="utf-8"))
 
 
+class TestDaily(unittest.TestCase):
+    """매일 영어판(tools/ROUTINE.en-notes.md): 밑그림, 확인, 원본과 안 맞는 덧씌우기 막기."""
+
+    def test_skeleton_then_check(self):
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang, day = "en", "de", "2026-11-28"
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / f"{day}.json", Path(t) / "content" / lang / f"{day}.json")
+            out = hls.skeleton(hl, lang, day)
+            self.assertIn("한글이 남아 있음", hls.problems(hl, lang, day))  # 밑그림은 한국어 그대로
+            self.assertFalse(hls.has(hl, lang, day))
+            shutil.copy(ROOT / "i18n" / hl / lang / f"{day}.json", out)  # 다 옮긴 판
+            self.assertEqual(hls.problems(hl, lang, day), [])
+            self.assertEqual(hls.days(hl, lang), [day])
+
+    def test_swapped_passage_is_not_published(self):
+        """발행 직전 비축분으로 바뀐 날: 덧씌우기가 다른 지문을 설명하므로 영어판을 내지 않는다."""
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang = "en", "ja"
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            (Path(t) / "i18n" / hl / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / "2026-11-28.json", Path(t) / "content" / lang / "2026-11-29.json")  # 다른 지문
+            shutil.copy(ROOT / "i18n" / hl / lang / "2026-11-29.json", Path(t) / "i18n" / hl / lang / "2026-11-29.json")
+            self.assertIn("words 의 단어(첫 칸)가 원본과 다름", hls.problems(hl, lang, "2026-11-29"))
+            self.assertFalse(hls.has(hl, lang, "2026-11-29"))
+            self.assertEqual(hls.days(hl, lang), [])
+
+    def test_routines_write_en_notes(self):
+        for lang in ("ja", "de"):
+            r = (ROOT / "tools" / f"ROUTINE.{lang}.md").read_text(encoding="utf-8")
+            self.assertIn("tools/ROUTINE.en-notes.md", r)
+            self.assertIn(f"git add content/{lang}/YYYY-MM-DD.json i18n/en/{lang}/YYYY-MM-DD.json", r)
+
+
 class TestTranslate(unittest.TestCase):
     def test_rules_before_strings(self):
         out = hls.translate("<time>2026년 11월 29일 일요일</time> 약 4분 <b>3번 문장 듣기</b>", "en")

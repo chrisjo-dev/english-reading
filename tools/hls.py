@@ -73,7 +73,7 @@ def alternates(site, lang, day):
     """한국어 페이지와 해설 언어 페이지가 서로를 가리키는 hreflang 줄(둘 다 같은 묶음을 단다)."""
     out = f'<link rel="alternate" hreflang="ko" href="{site}/{lang}/{day}/">\n'
     for hl in HLS:
-        if hl != "ko" and overlay(hl, lang, day).exists():
+        if hl != "ko" and has(hl, lang, day):
             out += f'<link rel="alternate" hreflang="{HLS[hl]["html_lang"]}" href="{site}/{lang}/{day}/{hl}/">\n'
     return out + f'<link rel="alternate" hreflang="x-default" href="{site}/{lang}/{day}/">\n'
 
@@ -82,10 +82,41 @@ def overlay(hl, lang, day):
     return ROOT / "i18n" / hl / lang / f"{day}.json"
 
 
+def problems(hl, lang, day, c=None):
+    """덧씌우기가 그날 원본 지문과 맞지 않는 곳(빈 목록이면 맞다). 발행 직전 비축분으로 바뀐 날은 단어부터 달라 여기서 걸린다."""
+    if c is None:
+        c = json.loads((ROOT / "content" / lang / f"{day}.json").read_text(encoding="utf-8"))
+    try:
+        o = json.loads(overlay(hl, lang, day).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        return [f"읽을 수 없음: {e}"]
+    out = [f"없는 칸: {f}" for f in fields(c) if f in c and f not in o]
+    if [w for w, _ in o.get("words", [])] != [w for w, _ in c.get("words", [])]:
+        out.append("words 의 단어(첫 칸)가 원본과 다름")
+    for f in ("answers", "points", "advanced"):
+        if len(o.get(f, [])) != len(c.get(f, [])):
+            out.append(f"{f} 개수가 원본과 다름")
+    if any((a.get("word"), a.get("example")) != (b.get("word"), b.get("example")) for a, b in zip(o.get("advanced", []), c.get("advanced", []))):
+        out.append("advanced 의 word, example 이 원본과 다름")
+    if "sentences" in o and [[e for e, _ in x.get("chunks") or []] for x in o["sentences"]] != [[e for e, _ in x.get("chunks") or []] for x in c["sentences"]]:
+        out.append("sentences 의 끊어 읽기 원문 조각이 원본과 다름")
+    a = (c.get("levels") or {}).get("a")
+    if a and len(((o.get("levels") or {}).get("a") or {}).get("answers", [])) != len(a.get("answers", [])):
+        out.append("levels.a.answers 개수가 원본과 다름")
+    if HANGUL.search(json.dumps(o, ensure_ascii=False)):
+        out.append("한글이 남아 있음")
+    return out
+
+
+def has(hl, lang, day):
+    """그날 해설 언어 페이지를 낼 수 있는가: 덧씌우기가 있고 원본과 맞다."""
+    return overlay(hl, lang, day).exists() and (ROOT / "content" / lang / f"{day}.json").exists() and not problems(hl, lang, day)
+
+
 def days(hl, lang):
-    """덧씌우기가 있는 날짜(새 날짜부터)."""
+    """해설 언어 페이지를 낼 수 있는 날짜(새 날짜부터). 원본과 맞지 않는 덧씌우기는 뺀다."""
     d = ROOT / "i18n" / hl / lang
-    return sorted((p.stem for p in d.glob("*.json")), reverse=True) if d.exists() else []
+    return sorted((p.stem for p in d.glob("*.json") if has(hl, lang, p.stem)), reverse=True) if d.exists() else []
 
 
 def apply(c, hl, lang, day):
@@ -118,3 +149,29 @@ def translate(page, hl):
     for ko in sorted(s, key=len, reverse=True):
         page = page.replace(ko, s[ko])
     return page
+
+
+def skeleton(hl, lang, day):
+    """영어판 밑그림: 원본에서 덧씌울 칸만 그대로 복사한다. 예약 작업이 한국어 부분을 그 언어로 바꿔 채운다(tools/ROUTINE.en-notes.md)."""
+    c = json.loads((ROOT / "content" / lang / f"{day}.json").read_text(encoding="utf-8"))
+    o = {f: c[f] for f in fields(c) if f in c}
+    a = (c.get("levels") or {}).get("a")
+    if a:
+        o["levels"] = {"a": {"answers": a["answers"], **({"sentences": a["sentences"]} if any(x.get("chunks") for x in a.get("sentences", [])) else {})}}
+    out = overlay(hl, lang, day)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(o, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return out
+
+
+if __name__ == "__main__":
+    import sys
+    # python3 tools/hls.py skeleton <lang> <day>  : 밑그림 쓰기
+    # python3 tools/hls.py check <lang> <day>     : 원본과 맞는지, 한글이 남았는지
+    cmd, lang, day = sys.argv[1:4]
+    if cmd == "skeleton":
+        print(skeleton("en", lang, day))
+    else:
+        p = problems("en", lang, day)
+        print("\n".join(p) or "ok")
+        raise SystemExit(1 if p else 0)
