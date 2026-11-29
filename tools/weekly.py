@@ -134,11 +134,11 @@ def build_email(lang, end):
 <tr><td style="padding:16px 0 4px;text-align:center;"><img src="{SITE}/assets/brand/badge-192.png" width="88" height="88" alt="독해한입" style="display:block;margin:0 auto;border:0;"></td></tr>
 <tr><td style="background:#ffffff;border-radius:20px;padding:22px 20px;">
   <p style="margin:0;font-size:14px;font-weight:600;color:#6b7684;">{span(end)}</p>
-  <h1 style="margin:6px 0 8px;font-size:24px;line-height:1.35;font-weight:800;color:#191f28;">이번 주 <span style="color:#1b64da;">단어 {total}개</span> 복습해요</h1>
+  <h1 style="margin:6px 0 8px;font-size:24px;line-height:1.35;font-weight:800;color:#191f28;">이번 주 <span style="color:#2a52d4;">단어 {total}개</span> 복습해요</h1>
   <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#4e5968;">뜻이 바로 떠오르는지 먼저 확인해 보세요. 버튼을 누르면 단어 카드를 눌러 뜻을 하나씩 확인할 수 있어요.</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:18px;"><tr>
-    <td align="center" style="background:#1b64da;border-radius:14px;">
+    <td align="center" style="background:#2a52d4;border-radius:14px;">
       <a href="{url}" style="display:block;padding:16px 12px;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;">뜻 가리고 복습하기</a>
     </td></tr></table>
 </td></tr>
@@ -167,13 +167,13 @@ __HEAD_EXTRA__
 <style>
   body { margin: 0; background: #f2f4f6; color: #191f28; font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif; letter-spacing: -0.01em; word-break: keep-all; }
   main { max-width: 560px; margin: 0 auto; padding: 20px 12px 40px; }
-__GNB_CSS__  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px; font-weight: 600; color: #1b64da; text-decoration: none; }
+__GNB_CSS__  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px; font-weight: 600; color: #2a52d4; text-decoration: none; }
   .head { background: #fff; border-radius: 20px; padding: 22px 20px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
   .span { font-size: 14px; font-weight: 600; color: #6b7684; }
   h1 { font-size: 26px; font-weight: 800; line-height: 1.35; margin: 6px 0 8px; letter-spacing: -0.03em; }
-  h1 em { font-style: normal; color: #1b64da; }
+  h1 em { font-style: normal; color: #2a52d4; }
   .lead { margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #4e5968; }
-  .toggle { width: 100%; height: 48px; border: 0; border-radius: 12px; background: #e8f3ff; color: #1b64da; font: 700 15px Pretendard, -apple-system, sans-serif; cursor: pointer; }
+  .toggle { width: 100%; height: 48px; border: 0; border-radius: 12px; background: #eff3fd; color: #2a52d4; font: 700 15px Pretendard, -apple-system, sans-serif; cursor: pointer; }
   .day { margin-top: 20px; }
   .day h2 { font-size: 15px; font-weight: 700; color: #4e5968; margin: 0 8px 8px; }
   .day h2 a { color: #191f28; text-decoration: none; margin-left: 4px; }
@@ -182,7 +182,7 @@ __GNB_CSS__  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px;
        background: #fff; box-shadow: 0 2px 10px rgba(16,24,40,.06); text-align: left; cursor: pointer; font-family: inherit; color: inherit; }
   .w .en { font-size: 17px; font-weight: 700; letter-spacing: 0; overflow-wrap: anywhere; }
   .w .ko { font-size: 14px; line-height: 1.5; color: #4e5968; visibility: hidden; }
-  .w[aria-expanded="true"] { background: #e8f3ff; }
+  .w[aria-expanded="true"] { background: #eff3fd; }
   .w[aria-expanded="true"] .ko { visibility: visible; }
 __FOOTER_CSS__</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097"

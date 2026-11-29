@@ -73,7 +73,7 @@ test('연속 학습일: 지문 페이지 위 메뉴, 첫 화면, 마이페이지
     const at = `${ymd.join('-')} ${JSON.stringify(days)}`;
     assert.equal(l.streak, a, `첫 화면과 auth.js 가 다름: ${at}`);
     assert.equal(g.streak, a, `지문 페이지와 auth.js 가 다름: ${at}`);
-    assert.equal(g.badge, a ? `🔥${a}` : '', `지문 페이지 배지: ${at}`);
+    assert.equal(g.badge, a ? `${a}일` : '', `지문 페이지 배지: ${at}`);
   }
 });
 

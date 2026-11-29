@@ -194,6 +194,24 @@ class TestMenuMarkup(unittest.TestCase):
         self.assertIn("dg.href='/'+dl+'/'+d.langs[dl].latest+'/#drill'", gnb.SCRIPT)  # 가장 많은 언어의 최신 지문 단어 카드
         self.assertIn("textContent=dn[dl]", gnb.SCRIPT)  # 개수도 그 언어의 것(마이페이지 단추와 같다)
 
+    def test_ui_polish(self):
+        """시안 U01~U05(2026-11-30): 움직임과 움직임 줄이기, PC 펼침 창, 스크롤 숨김, 메일 받는 중이면 메일로 받기 숨김, 브랜드색."""
+        c, js = gnb.CSS, gnb.SCRIPT
+        for x in (".gnb-menu:not([hidden]) { animation: gm-in", ".gnb-sheet:not([hidden]) { animation: gs-in",
+                  "@media (prefers-reduced-motion: reduce)", "right: max(16px, calc(50vw - 380px))",
+                  "header.gnb.gnb-up { transform: translateY(-100%); }", ".gm-foot a { display: inline-flex; align-items: center; min-height: 44px;",
+                  "color: #4e5968; white-space: nowrap; }"):
+            self.assertIn(x, c)
+        self.assertNotIn("#1b64da", c)
+        self.assertNotIn("\\ud83d\\udd25", js)  # 연속 학습일은 이모지 대신 그림(CSS)
+        self.assertIn("if(info.mo===true)", js)
+        self.assertIn("gh.classList.toggle('gnb-up'", js)
+        self.assertIn("document.getElementById('passage')", js)  # 스크롤 숨김은 지문 페이지만
+        h = gnb.header_html("ja")
+        self.assertIn('<div class="gm-acct">', h)
+        self.assertIn("이번 주 단어 모아 보기", h)
+        self.assertIn("화면 언어 (Language)", h)
+
     def test_landing_uses_same_css(self):
         css = (ROOT / "landing" / "src" / "app" / "gnb.css").read_text(encoding="utf-8")
         self.assertTrue(css.endswith(gnb.CSS))

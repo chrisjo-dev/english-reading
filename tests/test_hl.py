@@ -141,7 +141,7 @@ class TestPages(unittest.TestCase):
         import gnb
         self.assertIn("localStorage.setItem('hl',a.getAttribute('data-hl'))", gnb.SCRIPT)
         self.assertIn("s.setItem('hl',a.getAttribute('data-hl'))", hls.auto_script())
-        self.assertIn('언어, Language', gnb.LANG_PICK)
+        self.assertIn('화면 언어 (Language)', gnb.LANG_PICK)
         self.assertIn('keepLang("en")', (ROOT / "landing/src/components/Nav.tsx").read_text(encoding="utf-8"))
         # 고른 값(p)이 있으면 기기 언어보다 먼저 따른다
         self.assertIn("(p==='en'||(!p&&", hls.auto_script("en/"))

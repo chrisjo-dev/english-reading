@@ -15,7 +15,7 @@ import vote  # noqa: E402
 import feedback  # noqa: E402
 
 SITE = langs.SITE
-BLUE, INK, SUB, MUTED, BG, HL = "#3182f6", "#191f28", "#4e5968", "#8b95a1", "#f2f4f6", "#fff3c4"
+BLUE, INK, SUB, MUTED, BG, HL = "#2a52d4", "#191f28", "#4e5968", "#8b95a1", "#f2f4f6", "#fff3c4"
 FONT = "-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Hiragino Sans','Noto Sans JP',sans-serif"
 
 
@@ -98,7 +98,7 @@ def build(lang, day, level="b"):
                 f'<img src="{SITE}/assets/vote-{v}.png" width="18" height="18" alt="" style="vertical-align:-4px;margin-right:4px;border:0;">{text}</a>')
     chips = "".join(
         f'<span style="display:inline-block;font-size:13px;font-weight:600;padding:4px 9px;border-radius:8px;'
-        f'margin:0 4px 4px 0;background:{"#e8f3ff" if i == 0 else BG};color:{BLUE if i == 0 else SUB};">{html.escape(c)}</span>'
+        f'margin:0 4px 4px 0;background:{"#eff3fd" if i == 0 else BG};color:{BLUE if i == 0 else SUB};">{html.escape(c)}</span>'
         for i, c in enumerate(d["chips"])
     )
     rows = "".join(

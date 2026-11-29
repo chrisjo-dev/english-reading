@@ -118,12 +118,12 @@ class TestNewColors(unittest.TestCase):
 
     def test_blue_var_updated(self):
         page = self._page("en", LANG_DAYS["en"])
-        self.assertIn("--blue: #1b64da", page)
+        self.assertIn("--blue: #2a52d4", page)
         self.assertNotIn("--blue: #3182f6", page)
 
     def test_blue_press_var_updated(self):
         page = self._page("en", LANG_DAYS["en"])
-        self.assertIn("--blue-press: #1550b8", page)
+        self.assertIn("--blue-press: #2143ad", page)
 
     def test_no_button_32x32(self):
         page = self._page("en", LANG_DAYS["en"])
@@ -160,6 +160,25 @@ class TestIdempotent(unittest.TestCase):
             publish.ROOT = orig
             shutil.rmtree(tmp, ignore_errors=True)
         self.assertEqual(first, second, "patch_page 두 번 실행 결과가 다름")
+
+
+class TestNoOldBlue(unittest.TestCase):
+    """색 통일(#2a52d4) 뒤 사이트 어디에도 옛 파랑이 남지 않는다."""
+
+    OLD = ("#3182f6", "#1b64da", "#1550b8", "#e8f3ff")
+
+    def test_site_html_and_assets(self):
+        import subprocess
+        files = subprocess.run(["git", "ls-files", "*.html", "*.css", "*.js"], cwd=ROOT,
+                               capture_output=True, text=True, check=True).stdout.split()
+        bad = [f for f in files
+               if not f.startswith(("design/", "tests/", "landing/node_modules/"))
+               and any(c in (ROOT / f).read_text(encoding="utf-8", errors="ignore").lower() for c in self.OLD)]
+        self.assertEqual(bad, [])
+
+    def test_gnb_badges_meet_aa(self):
+        import gnb
+        self.assertNotIn("#f04452", gnb.CSS)  # 배지 빨강은 흰 바탕과 #ffeeee 모두 4.5:1 이상인 #d12c38
 
 
 if __name__ == "__main__":
