@@ -488,7 +488,7 @@ def patch_page(lang, day, hl="ko"):
             f'<meta property="og:title" content="{title}">\n'
             f'<meta property="og:description" content="{desc_esc}">\n'
             f'<meta property="og:url" content="{url}">\n'
-            f'<meta property="og:image" content="{url}thumb.png">\n'
+            f'<meta property="og:image" content="{SITE}/{lang}/{day}/thumb.png">\n'  # 해설 언어 페이지도 한국어 폴더의 썸네일
             f'<meta property="og:image:width" content="1200">\n'
             f'<meta property="og:image:height" content="630">\n'
             f'<meta name="twitter:card" content="summary_large_image">\n'

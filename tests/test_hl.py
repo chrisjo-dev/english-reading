@@ -77,6 +77,7 @@ class TestPages(unittest.TestCase):
                 self.assertIn(f'<html lang="{hls.HLS[hl]["html_lang"]}">', page)
                 self.assertIn('<base href="../">', page)  # 음성, 사진은 한국어 페이지 폴더의 것을 쓴다
                 self.assertIn('<meta name="robots" content="noindex">', page)
+                self.assertIn(f'<meta property="og:image" content="https://dokhaehanip.com/{lang}/{day}/thumb.png">', page)
                 self.assertIn(f'href="/{lang}/{day}/" lang="ko"', page)  # 한국어 해설로 돌아가기
                 for gone in ('id="subscribe"', 'id="gnb-sheet"', 'id="drill-data"', 'application/ld+json'):
                     self.assertNotIn(gone, page)
