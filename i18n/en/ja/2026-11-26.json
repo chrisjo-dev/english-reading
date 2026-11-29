@@ -1,0 +1,148 @@
+{
+ "title_ko": "The university entrance Common Test in January",
+ "summary_ko": "A JLPT N3 Japanese reading about the Common Test for University Admissions, part of Japan's university entrance system. The next test will be held on January 16 and 17, 2027, and test-takers can print their admission tickets themselves from December 4.",
+ "topic": "Common Test",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "Common Test",
+  "university entrance exam",
+  "admission ticket",
+  "how the system works"
+ ],
+ "words": [
+  [
+   "{受験生|じゅけんせい}",
+   "exam candidate"
+  ],
+  [
+   "{試験|しけん}",
+   "exam, test"
+  ],
+  [
+   "{会場|かいじょう}",
+   "venue, test site"
+  ],
+  [
+   "{問題|もんだい}",
+   "question, problem"
+  ],
+  [
+   "{申|もう}し{込|こ}む",
+   "to apply"
+  ],
+  [
+   "{約|やく}",
+   "about, approximately"
+  ],
+  [
+   "{点数|てんすう}",
+   "score"
+  ],
+  [
+   "{条件|じょうけん}",
+   "condition, requirement"
+  ],
+  [
+   "{受験票|じゅけんひょう}",
+   "exam admission ticket"
+  ],
+  [
+   "{印刷|いんさつ}",
+   "printing"
+  ],
+  [
+   "{電源|でんげん}",
+   "power (switch)"
+  ],
+  [
+   "しまう",
+   "to put away"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～わけではありません (not all of them)",
+   "body": "`どの{大学|だいがく}もこの{点数|てんすう}を{使|つか}うわけではありません` means 'not every university uses this score', in other words, some universities do not use it. It is not a full negative like `{使|つか}いません` (do not use); it denies only part of the statement. It often appears with `どの～も`, `いつも`, and `みんな`."
+  },
+  {
+   "title": "Reading dates: 16日, 17日, 4日",
+   "body": "From the 11th on, most dates are read as number + にち, as in `16{日|にち}` (じゅうろくにち) and `17{日|にち}` (じゅうしちにち). But some days must be memorized separately, such as `4{日|か}` (よっか), `14{日|か}` (じゅうよっか), and `20{日|か}` (はつか). The 1st to the 10th are read ついたち, ふつか, みっか, and so on."
+  }
+ ],
+ "answers": [
+  "Most exam candidates who want to enter university take a test called the 'Common Test' every January.",
+  "Next year's test is on Saturday, January 16 and Sunday, January 17, and everyone solves the same questions at test sites across the country.",
+  "According to the National Center for University Entrance Examinations, about 496,000 people applied for this January's test.",
+  "However, not every university uses this score, so check the requirements of the university you want to attend in advance.",
+  "Admission tickets can be printed yourself from the web page starting at 10 a.m. on December 4.",
+  "During the test, there is a rule that you must turn off your smartphone and keep it in your bag."
+ ],
+ "advanced": [
+  {
+   "word": "{受験|じゅけん}",
+   "meaning": "taking an exam",
+   "confuse": null,
+   "example": "{多|おお}くの{高校生|こうこうせい}が1{月|がつ}に{共通|きょうつう}テストを**{受験|じゅけん}**します。",
+   "example_ko": "Many high school students take the Common Test in January."
+  },
+  {
+   "word": "{出願|しゅつがん}",
+   "meaning": "application (for an exam or school)",
+   "confuse": "{出願|しゅつがん} is submitting documents to apply for an exam or a school, while {応募|おうぼ} is responding to a call for entries or a contest.",
+   "example": "{共通|きょうつう}テストの**{出願|しゅつがん}**はウェブで{行|おこな}います。",
+   "example_ko": "Applications for the Common Test are made online."
+  },
+  {
+   "word": "{志願者|しがんしゃ}",
+   "meaning": "applicant",
+   "confuse": null,
+   "example": "{今年|ことし}の**{志願者|しがんしゃ}**は{約|やく}49.6{万人|まんにん}でした。",
+   "example_ko": "This year there were about 496,000 applicants."
+  },
+  {
+   "word": "{実施|じっし}",
+   "meaning": "carrying out, holding",
+   "confuse": null,
+   "example": "{試験|しけん}は1{月|がつ}16{日|にち}と17{日|にち}に**{実施|じっし}**されます。",
+   "example_ko": "The test will be held on January 16 and 17."
+  },
+  {
+   "word": "{追試験|ついしけん}",
+   "meaning": "make-up exam",
+   "confuse": null,
+   "example": "{病気|びょうき}で{受|う}けられなかった{人|ひと}のために**{追試験|ついしけん}**があります。",
+   "example_ko": "There is a make-up exam for people who could not take the test because they were sick."
+  },
+  {
+   "word": "{持|も}ち{込|こ}む",
+   "meaning": "to bring in",
+   "confuse": null,
+   "example": "{机|つくえ}の{上|うえ}に**{持|も}ち{込|こ}める**ものは{決|き}まっています。",
+   "example_ko": "The items you can bring onto your desk are fixed."
+  },
+  {
+   "word": "{採点|さいてん}",
+   "meaning": "grading, marking",
+   "confuse": null,
+   "example": "{答|こた}えの{用紙|ようし}は{機械|きかい}で**{採点|さいてん}**されます。",
+   "example_ko": "The answer sheets are graded by machine."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Exam candidates who want to enter university take a test in January.",
+    "Next year it is on January 16 and 17, and everyone gets the same questions.",
+    "This year, about 496,000 people applied.",
+    "Some universities do not use this score.",
+    "You can print the admission ticket from December 4.",
+    "During the test, you must not turn on your smartphone."
+   ]
+  }
+ }
+}

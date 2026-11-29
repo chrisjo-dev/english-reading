@@ -1,0 +1,141 @@
+{
+ "title_ko": "Choosing next year's planner at a stationery store",
+ "summary_ko": "A JLPT N3 everyday-life story in Japanese about choosing next year's planner at a stationery store on a Sunday just before December. It is a made-up story for learning: remembering that this year's planner was left almost blank, the main character decides to write a short note every night next year.",
+ "topic": "Next year's planner",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "planner",
+  "stationery store",
+  "year-end preparation",
+  "shopping alone"
+ ],
+ "words": [
+  [
+   "{手帳|てちょう}",
+   "planner, pocket diary"
+  ],
+  [
+   "{文房具屋|ぶんぼうぐや}",
+   "stationery store"
+  ],
+  [
+   "{大|おお}きさ",
+   "size"
+  ],
+  [
+   "{迷|まよ}う",
+   "to hesitate, to be unable to decide"
+  ],
+  [
+   "{予定|よてい}",
+   "plans, schedule"
+  ],
+  [
+   "ページ",
+   "page"
+  ],
+  [
+   "{毎晩|まいばん}",
+   "every night"
+  ],
+  [
+   "{短|みじか}い",
+   "short"
+  ],
+  [
+   "{選|えら}ぶ",
+   "to choose"
+  ],
+  [
+   "{表紙|ひょうし}",
+   "cover"
+  ],
+  [
+   "{最初|さいしょ}",
+   "first, beginning"
+  ],
+  [
+   "{楽|たの}しみ",
+   "something to look forward to"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ようにする (to make a point of ~)",
+   "body": "`{書|か}くようにしよう` means 'let's make a point of writing', and is used when you make an effort yourself to build a habit. `～ようにしています` means you are already making that effort."
+  },
+  {
+   "title": "～ために (in order to ~)",
+   "body": "`{買|か}うために` shows a purpose. A dictionary-form verb comes before it, and it is used when both parts of the sentence have the same subject. In the third sentence, `～てしまう` in `{白|しろ}いページのままになってしまいました` adds a sense of regret about an unwanted result."
+  }
+ ],
+ "answers": [
+  "On a Sunday afternoon with December approaching, I went to the stationery store in front of the station to buy next year's planner.",
+  "When I entered the store, there were lots of planners in different colors and sizes, so I had a very hard time deciding which one to get.",
+  "In this year's planner I wrote only my schedule, so the second half of each month ended up left as almost blank pages.",
+  "So I decided that next year I would make a point of writing briefly about my day for just five minutes every night before bed.",
+  "In the end I chose a thin, light planner with one page per day, and picked a cover in sky blue, like the sky of my favorite season.",
+  "When I got home and opened the first page of the new planner, I started to look forward to next year little by little."
+ ],
+ "advanced": [
+  {
+   "word": "{記入|きにゅう}する",
+   "meaning": "to fill in, to write in",
+   "confuse": null,
+   "example": "{手帳|てちょう}に{毎晩|まいばん}その{日|ひ}のことを**{記入|きにゅう}し**ます。",
+   "example_ko": "I write about my day in my planner every night."
+  },
+  {
+   "word": "{余白|よはく}",
+   "meaning": "blank space, margin",
+   "confuse": null,
+   "example": "{今年|ことし}の{手帳|てちょう}は**{余白|よはく}**ばかりでした。",
+   "example_ko": "This year's planner was full of blank space."
+  },
+  {
+   "word": "{日課|にっか}",
+   "meaning": "daily routine",
+   "confuse": "It is used more for 'a habit you do every day' than for 'the whole day's schedule'.",
+   "example": "{寝|ね}る{前|まえ}に{書|か}くことを**{日課|にっか}**にしたいです。",
+   "example_ko": "I want to make writing before bed part of my daily routine."
+  },
+  {
+   "word": "{継続|けいぞく}する",
+   "meaning": "to continue, to keep up",
+   "confuse": null,
+   "example": "5{分|ふん}だけなら、{一年|いちねん}{中|じゅう}**{継続|けいぞく}**できるはずです。",
+   "example_ko": "If it is just five minutes, I can probably keep it up all year."
+  },
+  {
+   "word": "{目移|めうつ}りする",
+   "meaning": "to be torn between (many choices)",
+   "confuse": null,
+   "example": "きれいな{手帳|てちょう}が{多|おお}くて、つい**{目移|めうつ}り**してしまいました。",
+   "example_ko": "There were so many pretty planners that I kept getting torn between them."
+  },
+  {
+   "word": "{新調|しんちょう}する",
+   "meaning": "to buy a new one, to replace",
+   "confuse": null,
+   "example": "{毎年|まいとし}12{月|がつ}に{手帳|てちょう}を**{新調|しんちょう}**します。",
+   "example_ko": "Every December I buy a new planner."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On Sunday, I went to the stationery store in front of the station to buy a planner.",
+    "There were many colors and sizes, so it was very hard to decide.",
+    "This year, I wrote only my schedule on the pages.",
+    "Next year, I will write briefly for just five minutes every night.",
+    "I chose a light planner with a sky-blue cover.",
+    "When I saw the first page, I started looking forward to next year."
+   ]
+  }
+ }
+}

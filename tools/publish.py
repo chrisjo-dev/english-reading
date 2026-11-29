@@ -23,6 +23,7 @@ import track  # noqa: E402
 import seek  # noqa: E402
 import linewrite  # noqa: E402
 import migrate  # noqa: E402
+import hls  # noqa: E402
 from render import LEVEL_SEG, MADE_HTML, date_label, page_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -454,13 +455,19 @@ PRECONNECT_JA = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
                  '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n')
 
 
-def patch_page(lang, day):
+def patch_page(lang, day, hl="ko"):
+    """hl 이 ko 가 아니면 render(lang, day, hl) 로 만든 /<lang>/<day>/<hl>/ 페이지를 다듬는다(tools/hls.py).
+    시범(시안 design/hl-en H02)이라 메일 구독, 투표, 단어 연습, 이전 다음 날, 내 해석 쓰기, 의견 보내기, 기록 받기,
+    구조화 데이터는 넣지 않고, 위 메뉴는 로고와 '한국어 해설' 버튼만 둔다. 마지막에 화면 문구를 그 언어로 바꾼다."""
+    ko = hl == "ko"
     L = langs.get(lang)
-    path = ROOT / lang / day / "index.html"
+    path = ROOT / lang / day / ("" if ko else hl) / "index.html"
     page = path.read_text(encoding="utf-8")
-    url = f"{SITE}/{lang}/{day}/"
+    url = f"{SITE}/{lang}/{day}/" + ("" if ko else f"{hl}/")
     cfile = ROOT / "content" / lang / f"{day}.json"
     c = json.loads(cfile.read_text(encoding="utf-8")) if cfile.exists() else {}
+    if not ko:
+        c = hls.apply(c, hl, lang, day)
     page = date_tag(page, day)
     if DATE_CSS_NEW not in page:
         page = page.replace(DATE_CSS_OLD, DATE_CSS_NEW, 1)
@@ -532,7 +539,7 @@ def patch_page(lang, day):
             1,
         )
     # 공개로 바뀐 언어(독일어, 2026-10-30)의 지난 페이지에서 검색엔진 숨김을 걷는다
-    if not L.get("noindex", False):
+    if ko and not L.get("noindex", False):
         page = page.replace('<meta name="robots" content="noindex">\n', "", 1)
     # 다른 언어 지난 지문 알약 줄(이슈 #19)과 예전 '다른 언어' 링크는 위 메뉴 언어 시트로 옮겼다(시안 A, 이슈 #20)
     page = page.replace('<a href="../../">다른 언어</a>', "", 1)
@@ -553,7 +560,11 @@ def patch_page(lang, day):
         page = page.replace("<link rel=\"stylesheet\"", f'<link rel="canonical" href="{url}">\n<link rel="stylesheet"', 1)
     page = page.replace(OLD_FOOTER_LINKS, footer_links(), 1)
     L_pub = langs.LANGS.get(lang, {})
-    if 'class="card sub"' not in page:
+    if not ko:
+        if 'class="intro"' not in page:  # 구독 카드는 빼고 소개 한 줄만(시안 design/hl-en H02)
+            page = page.replace("  .gnb {", INTRO_CSS + "  .gnb {", 1)
+            page = page.replace(TOP_END, "\n" + intro_html(lang) + TOP_END[1:], 1)
+    elif 'class="card sub"' not in page:
         # 카드가 없는 경우: email=False 언어는 구독 카드를 삽입하지 않는다(숨김 운영 중).
         # noindex 여부와 무관하게 email=True 면 카드를 삽입한다(de: noindex=True, email=True).
         if not L_pub.get("email", True):
@@ -612,13 +623,15 @@ def patch_page(lang, day):
     if "#passage .chunks-a {" not in page:
         for old, new in LEVEL_A_CSS:
             page = page.replace(old, new, 1)
-    page = vote.apply(page, lang, day)  # 오늘 분야 배지와 주제 반응 카드(#13)
-    page = apply_pn(page, lang, day)
+    if ko:
+        page = vote.apply(page, lang, day)  # 오늘 분야 배지와 주제 반응 카드(#13)
+        page = apply_pn(page, lang, day)
     # 수준 설정을 언어별로 저장한다(read_level:en 등). 템플릿만 바꾸면 지난 페이지에는 옛 공용 키가 남아 언어끼리 섞였다
     page = page.replace(LEVEL_HEAD_OLD, LEVEL_HEAD_NEW, 1)
     page = page.replace("localStorage.setItem('read_level', lp);", "localStorage.setItem('read_level:' + _gaLang, lp);")
     page = page.replace("localStorage.setItem('read_level', to);", "localStorage.setItem('read_level:' + _gaLang, to);")
-    page = drill.apply(page, lang, day)  # 단어 암기 반복과 복습 띠(#16)
+    if ko:
+        page = drill.apply(page, lang, day)  # 단어 암기 반복과 복습 띠(#16)
     # a11y-b1-contrast: 대비 상향, .no 버튼 B1 크기 (모든 기존 페이지 멱등 반영)
     page = page.replace("color: #8b95a1; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer",
                         "color: #6b7684; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer")
@@ -649,17 +662,24 @@ def patch_page(lang, day):
     for old, new in MODEL_NAMES:
         page = page.replace(old, new)
     page = gnb.apply(page, lang, mail, day=True)
+    if not ko:
+        # 언어 시트와 로그인 버튼이 없으니 위 메뉴 스크립트도 뺀다
+        page = gnb._HEADER_RE.sub(lambda m: hl_header(lang, day), page, count=1)
+        page = re.sub(r'<script id="gnb-js">.*?</script>\n', "", page, flags=re.S)
     page = credit_to_footer(page, lang)
     # 의견 보내기(이슈 #21): 하단 링크 위 기능 건의, 버그 제보 버튼
-    page = feedback.apply(page, lang, url)
+    if ko:
+        page = feedback.apply(page, lang, url)
     # 구역 도달 측정(이슈 #24, 문법 섹션 0단계)
     page = track.apply(page)
     # 재생바 이동(이슈 #26)
     page = seek.apply(page)
     # 문장마다 내 해석 쓰기(시안 design/mine-notes)
-    page = linewrite.apply(page)
+    if ko:
+        page = linewrite.apply(page)
+        page = hl_link(page, lang, day)
     # 구조화 데이터(JSON-LD): 있으면 통째로 바꾸고 없으면 첫 stylesheet 앞에 넣는다(지난 페이지 백필, 도메인 변경 반영)
-    ld = reading_ld(lang, day, c, topic_text, new_desc)
+    ld = reading_ld(lang, day, c, topic_text, new_desc) if ko else ""
     if LD_RE.search(page):
         page = LD_RE.sub(lambda m: ld, page, count=1)
     else:
@@ -673,8 +693,58 @@ def patch_page(lang, day):
         page = page.replace('<link rel="stylesheet" href="https://fonts.googleapis.com', PRECONNECT_JA + '<link rel="stylesheet" href="https://fonts.googleapis.com', 1)
     page = page.replace('<div class="hero"><img src="photo.jpg" width="1200" height="630" alt="">',
                         '<div class="hero"><img src="photo.jpg" width="1200" height="630" alt="" fetchpriority="high">', 1)
-    page = migrate.apply(page)  # 예전 주소의 학습 기록 받기
+    if ko:
+        page = migrate.apply(page)  # 예전 주소의 학습 기록 받기
+    else:
+        page = hls.translate(page, hl)
     path.write_text(page, encoding="utf-8")
+
+
+HL_LINK_CSS = ("  .hl-link { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px; margin: 0 0 14px;"
+               " padding: 11px 14px; border: 1.5px solid #e2e6ea; border-radius: 12px; color: var(--ink); text-decoration: none;"
+               " font-size: 14.5px; font-weight: 600; }\n"
+               "  .hl-link small { grid-column: 1; font-size: 12.5px; font-weight: 500; color: var(--muted); margin-top: 2px; }\n"
+               "  .hl-link b { grid-column: 2; grid-row: 1 / 3; color: var(--blue); font-size: 18px; }\n")
+HL_LINK_RE = re.compile(r'    <a class="hl-link"[^\n]*</a>\n')
+
+
+def hl_link(page, lang, day):
+    """한국어 페이지 소개 아래 '영어 해설로 보기' 줄(시안 design/hl-en H01). 덧씌우기가 있는 날만, 여러 번 돌려도 같다."""
+    page = HL_LINK_RE.sub("", page)
+    if not hls.overlay("en", lang, day).exists():
+        return page
+    if ".hl-link {" not in page:
+        page = page.replace("  .gnb {", HL_LINK_CSS + "  .gnb {", 1)
+    a = ('    <a class="hl-link" href="en/" lang="en"><span>Read with English notes</span>'
+         '<small>Translations and word meanings in English</small><b aria-hidden="true">›</b></a>\n')
+    return page.replace(LEVEL_SEG, a + LEVEL_SEG, 1)
+
+
+def hl_header(lang, day):
+    """해설 언어 페이지의 위 메뉴: 로고와 같은 날 한국어 페이지로 가는 버튼(시안 design/hl-en H02)."""
+    return ("<!-- gnb -->\n"
+            '<header class="gnb"><div class="gnb-in">'
+            '<a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
+            f'<a class="gnb-tap gnb-chip" href="/{lang}/{day}/" lang="ko"><span class="gnb-pill">한국어 해설</span></a>'
+            "</div></header>\n<!-- /gnb -->\n")
+
+
+def publish_hl(lang, day, hl="en"):
+    """덧씌우기가 있는 날의 해설 언어 페이지를 처음부터 다시 만든다(render 다음 patch_page)."""
+    import render
+    render.render(lang, day, hl)
+    patch_page(lang, day, hl)
+
+
+def publish_hl_all():
+    """모든 해설 언어 페이지를 다시 만든다. 템플릿이나 patch_page 를 바꾼 뒤 한국어 페이지와 같이 돌린다."""
+    for hl in hls.HLS:
+        if hl == "ko":
+            continue
+        for lang in langs.LANGS:
+            for day in hls.days(hl, lang):
+                publish_hl(lang, day, hl)
+                patch_page(lang, day)  # 한국어 페이지의 영어 해설 링크
 
 
 def redirect(to, title):
@@ -1503,6 +1573,9 @@ def publish_day(lang, day, cat=None):
     if cat is None and content.exists():
         cat = json.loads(content.read_text(encoding="utf-8"))["category"]
     thumb.build(lang, day, cat)
+    for hl in hls.HLS:
+        if hl != "ko" and hls.overlay(hl, lang, day).exists():
+            publish_hl(lang, day, hl)
     patch_page(lang, day)
     # 바로 앞, 뒤 날짜 페이지의 '다른 날 지문' 카드도 새 지문에 맞춘다(전날 페이지의 "내일 아침에 올라와요"를 오늘 링크로)
     for d in neighbors(lang, day):
@@ -1513,6 +1586,9 @@ def publish_day(lang, day, cat=None):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["hl"]:  # 해설 언어 페이지 전부 다시 만들기
+        publish_hl_all()
+        raise SystemExit
     lang, day = sys.argv[1], sys.argv[2]
     publish_day(lang, day, sys.argv[3] if len(sys.argv) > 3 else None)
     print(f"{SITE}/{lang}/{day}/")

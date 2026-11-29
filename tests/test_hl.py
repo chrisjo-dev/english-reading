@@ -1,0 +1,115 @@
+"""해설 언어 페이지(tools/hls.py, 시안 design/hl-en): 덧씌우기 모양, 남은 한글, 페이지 표시."""
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import hls  # noqa: E402
+
+# 영어 해설 페이지에 한글로 남겨 두는 것: 브랜드 이름과 같은 날 한국어 페이지로 가는 버튼
+KEEP = ["독해한입", "한국어 해설"]
+
+
+def visible(page):
+    """주석(/* */, //)을 뺀 페이지. 주석의 한국어는 화면에 나오지 않는다."""
+    page = re.sub(r"/\*[\s\S]*?\*/", "", page)
+    page = re.sub(r"<!--[\s\S]*?-->", "", page)
+    return re.sub(r"(?<![:'\"\\])//[^\n]*", "", page)
+
+
+def overlays():
+    for hl in hls.HLS:
+        if hl == "ko":
+            continue
+        for lang_dir in sorted((ROOT / "i18n" / hl).glob("*")):
+            for f in sorted(lang_dir.glob("*.json")):
+                yield hl, lang_dir.name, f.stem
+
+
+class TestOverlay(unittest.TestCase):
+    def test_some_overlays(self):
+        self.assertGreaterEqual(len(list(overlays())), 7)
+
+    def test_shape_matches_original(self):
+        for hl, lang, day in overlays():
+            with self.subTest(f"{hl}/{lang}/{day}"):
+                c = json.loads((ROOT / "content" / lang / f"{day}.json").read_text(encoding="utf-8"))
+                o = json.loads(hls.overlay(hl, lang, day).read_text(encoding="utf-8"))
+                self.assertFalse(hls.HANGUL.search(json.dumps(o, ensure_ascii=False)), "덧씌우기에 한글이 남았다")
+                self.assertEqual([w for w, _ in o["words"]], [w for w, _ in c["words"]])
+                self.assertEqual(len(o["answers"]), len(c["answers"]))
+                self.assertEqual(len(o["points"]), len(c["points"]))
+                for a, b in zip(o["advanced"], c["advanced"]):
+                    self.assertEqual((a["word"], a["example"]), (b["word"], b["example"]))
+                if c.get("levels", {}).get("a"):
+                    self.assertEqual(len(o["levels"]["a"]["answers"]), len(c["levels"]["a"]["answers"]))
+                merged = hls.apply(c, hl, lang, day)  # 칸이 다 있으면 실패하지 않는다
+                self.assertEqual(merged["sentences"], c["sentences"])
+
+    def test_missing_field_fails(self):
+        hl, lang, day = next(overlays())
+        c = json.loads((ROOT / "content" / lang / f"{day}.json").read_text(encoding="utf-8"))
+        o = json.loads(hls.overlay(hl, lang, day).read_text(encoding="utf-8"))
+        real = hls.overlay
+        tmp = ROOT / "tests" / "_hl_tmp.json"
+        o.pop("words")
+        tmp.write_text(json.dumps(o, ensure_ascii=False), encoding="utf-8")
+        hls.overlay = lambda *a: tmp
+        try:
+            with self.assertRaises(SystemExit):
+                hls.apply(c, hl, lang, day)
+        finally:
+            hls.overlay = real
+            tmp.unlink()
+
+
+class TestPages(unittest.TestCase):
+    def test_hl_page(self):
+        for hl, lang, day in overlays():
+            with self.subTest(f"{lang}/{day}/{hl}"):
+                page = (ROOT / lang / day / hl / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f'<html lang="{hls.HLS[hl]["html_lang"]}">', page)
+                self.assertIn('<base href="../">', page)  # 음성, 사진은 한국어 페이지 폴더의 것을 쓴다
+                self.assertIn('<meta name="robots" content="noindex">', page)
+                self.assertIn(f'href="/{lang}/{day}/" lang="ko"', page)  # 한국어 해설로 돌아가기
+                for gone in ('id="subscribe"', 'id="gnb-sheet"', 'id="drill-data"', 'application/ld+json'):
+                    self.assertNotIn(gone, page)
+                rest = visible(page)
+                for k in KEEP:
+                    rest = rest.replace(k, "")
+                left = sorted(set(m.group(0) for m in re.finditer(r"[^\n<>]{0,20}[가-힣]+[^\n<>]{0,20}", rest)))
+                self.assertEqual(left, [], "tools/strings/%s.json 에 없는 문구" % hl)
+
+    @unittest.skipUnless(shutil.which("node"), "node 없음")
+    def test_scripts_still_parse(self):
+        """문구를 바꾼 뒤에도 페이지 스크립트가 문법 오류 없이 읽혀야 한다(따옴표 든 번역이 JS 문자열을 끊은 일)."""
+        for hl, lang, day in overlays():
+            page = (ROOT / lang / day / hl / "index.html").read_text(encoding="utf-8")
+            for i, js in enumerate(re.findall(r"<script(?![^>]*(?:src=|application/))[^>]*>([\s\S]*?)</script>", page)):
+                with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
+                    f.write(js)
+                r = subprocess.run(["node", "--check", f.name], capture_output=True, text=True)
+                Path(f.name).unlink()
+                self.assertEqual(r.returncode, 0, f"{lang}/{day}/{hl} script {i}: {r.stderr[:300]}")
+
+    def test_ko_page_links_only_when_overlay(self):
+        for lang in ("ja",):
+            for d in sorted((ROOT / lang).glob("20*-*-*"))[-10:]:
+                page = (d / "index.html").read_text(encoding="utf-8")
+                self.assertEqual('class="hl-link" href="en/"' in page, hls.overlay("en", lang, d.name).exists(), d.name)
+
+
+class TestTranslate(unittest.TestCase):
+    def test_rules_before_strings(self):
+        out = hls.translate("<time>2026년 11월 29일 일요일</time> 약 4분 <b>3번 문장 듣기</b>", "en")
+        self.assertEqual(out, "<time>Sunday, November 29, 2026</time> About 4 min <b>Play sentence 3</b>")
+
+
+if __name__ == "__main__":
+    unittest.main()

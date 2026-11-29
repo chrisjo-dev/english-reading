@@ -1,0 +1,137 @@
+{
+ "title_ko": "New wine and barbecue at the station square",
+ "summary_ko": "A JLPT N3 Japanese reading about a new-wine and barbecue event held in the square in front of Akita Station. At the event on the 21st, visitors could enjoy this year's new wine made in Akita Prefecture together with freshly grilled barbecue, and the square was packed with people.",
+ "topic": "New wine barbecue",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "1 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "new wine",
+  "barbecue",
+  "station square",
+  "food news"
+ ],
+ "words": [
+  [
+   "{広場|ひろば}",
+   "square, plaza"
+  ],
+  [
+   "{新酒|しんしゅ}",
+   "new sake or wine of the year"
+  ],
+  [
+   "{同時|どうじ}に",
+   "at the same time"
+  ],
+  [
+   "{味|あじ}わう",
+   "to taste, to savor"
+  ],
+  [
+   "{大勢|おおぜい}",
+   "a large number of people"
+  ],
+  [
+   "にぎわう",
+   "to be crowded, to bustle"
+  ],
+  [
+   "{周|まわ}り",
+   "surroundings, around"
+  ],
+  [
+   "にぎやか",
+   "lively, bustling"
+  ],
+  [
+   "{収穫|しゅうかく}する",
+   "to harvest"
+  ],
+  [
+   "ぶどう",
+   "grapes"
+  ],
+  [
+   "{利用|りよう}する",
+   "to use"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～によると、～そうです (hearsay)",
+   "body": "`NHKのニュースによると、…にぎわったそうです` means 'According to NHK news, … it was crowded.' `～によると` names the source of the information, and `～そうです` at the end shows it is something you heard, not something you saw yourself. Attach it to the plain form of a verb, as in `にぎわったそうです`. If you attach it to the ます-stem instead, as in `にぎわいそうです`, it becomes a guess: 'it looks like it will be crowded.' Be careful."
+  },
+  {
+   "title": "にぎわう and にぎやか",
+   "body": "`にぎわう` is a verb meaning 'to be crowded (with many people)', so it is used with で, as in `{大勢|おおぜい}の{人|ひと}でにぎわった`. `にぎやか` is a な-adjective, so with に, as in `にぎやかにしたい`, it means 'lively, bustling'. `{大勢|おおぜい}` is read おおぜい, not たいせい."
+  }
+ ],
+ "answers": [
+  "On Saturday, November 21, an event to enjoy new wine was held in the square in front of JR Akita Station.",
+  "At this event, you can taste new wine made in Akita Prefecture and freshly grilled barbecue at the same time.",
+  "According to NHK news, the station square was very crowded with people that day.",
+  "The event was held out of a wish to make the streets around the station livelier.",
+  "New wine means wine that has just been made from grapes harvested that year.",
+  "When you use Akita Station, why not check what event is coming next in the station square?"
+ ],
+ "advanced": [
+  {
+   "word": "{開催|かいさい}",
+   "meaning": "holding (an event)",
+   "confuse": "{主催|しゅさい} is the organizer who holds the event, while {開催|かいさい} is the event taking place itself.",
+   "example": "{秋田駅|あきたえき}の{前|まえ}で、ワインのイベントが**{開催|かいさい}**されました。",
+   "example_ko": "A wine event was held in front of Akita Station."
+  },
+  {
+   "word": "{催|もよお}し",
+   "meaning": "event, gathering",
+   "confuse": null,
+   "example": "{駅前|えきまえ}の{広場|ひろば}で、{新酒|しんしゅ}を{楽|たの}しむ**{催|もよお}し**がありました。",
+   "example_ko": "There was an event to enjoy new wine in the square in front of the station."
+  },
+  {
+   "word": "{醸造|じょうぞう}",
+   "meaning": "brewing",
+   "confuse": null,
+   "example": "{秋田県|あきたけん}で**{醸造|じょうぞう}**されたワインの{新酒|しんしゅ}が{並|なら}びました。",
+   "example_ko": "New wines brewed in Akita Prefecture were lined up."
+  },
+  {
+   "word": "{来場者|らいじょうしゃ}",
+   "meaning": "visitor, attendee",
+   "confuse": null,
+   "example": "{会場|かいじょう}は{多|おお}くの**{来場者|らいじょうしゃ}**でにぎわいました。",
+   "example_ko": "The venue was crowded with many visitors."
+  },
+  {
+   "word": "{屋外|おくがい}",
+   "meaning": "outdoors",
+   "confuse": "The opposite of {屋外|おくがい} is {屋内|おくない} (indoors).",
+   "example": "**{屋外|おくがい}**の{広場|ひろば}で、バーベキューを{焼|や}きました。",
+   "example_ko": "We grilled barbecue in the outdoor square."
+  },
+  {
+   "word": "{活性化|かっせいか}",
+   "meaning": "revitalization",
+   "confuse": null,
+   "example": "{駅|えき}の{周|まわ}りの{街|まち}を**{活性化|かっせいか}**するためのイベントです。",
+   "example_ko": "It is an event to revitalize the streets around the station."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On Saturday the 21st, there was an event in the square in front of Akita Station.",
+    "You enjoy new wine and barbecue together.",
+    "Many people came, and it was very busy.",
+    "They held the event because they want to make the station area lively.",
+    "New wine is wine made from that year's grapes.",
+    "When you use Akita Station, please look at the square."
+   ]
+  }
+ }
+}

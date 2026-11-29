@@ -34,6 +34,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import langs  # noqa: E402
 import gnb  # noqa: E402
+import hls  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = Path(__file__).resolve().parent / "template.html"
@@ -195,9 +196,13 @@ def chunk_rows_a(lang, day, a_sentences):
     ]
 
 
-def render(lang, day):
+def render(lang, day, hl="ko"):
+    """hl 이 ko 가 아니면 같은 날 지문을 그 해설 언어로 /<lang>/<day>/<hl>/ 에 만든다(tools/hls.py)."""
     L = langs.get(lang)
     c = load(lang, day)
+    if hl != "ko":
+        c = hls.apply(c, hl, lang, day)
+        c["_levels_a"] = (c.get("levels") or {}).get("a")
     d = dt.date.fromisoformat(day)
     n = len(c["sentences"])
     chunks = chunk_rows(lang, day, c["sentences"])
@@ -335,6 +340,13 @@ def render(lang, day):
             '<meta name="robots" content="noindex">\n<link rel="stylesheet"',
             1,
         )
+    if hl != "ko":
+        # 음성, 사진, 썸네일은 한 칸 위(한국어 페이지 폴더)의 것을 그대로 쓴다. 본문에 #앵커 링크가 없어 base 로 충분하다
+        page = page.replace('<html lang="ko">', f'<html lang="{hls.HLS[hl]["html_lang"]}">', 1)
+        page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1)
+        if 'name="robots"' not in page:
+            page = page.replace('<link rel="stylesheet"', '<meta name="robots" content="noindex">\n<link rel="stylesheet"', 1)
+        out_dir = out_dir / hl
     out = out_dir / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
@@ -342,5 +354,5 @@ def render(lang, day):
 
 
 if __name__ == "__main__":
-    out, _, has_audio = render(sys.argv[1], sys.argv[2])
+    out, _, has_audio = render(sys.argv[1], sys.argv[2], *sys.argv[3:4])
     print(out, "audio" if has_audio else "no-audio")
