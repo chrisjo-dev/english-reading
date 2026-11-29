@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import hls  # noqa: E402
 
 # 영어 해설 페이지에 한글로 남겨 두는 것: 브랜드 이름과 같은 날 한국어 페이지로 가는 버튼
-KEEP = ["독해한입", "한국어 해설"]
+KEEP = ["독해한입", "한국어"]  # 브랜드 이름, 메뉴 언어 고르기의 '한국어'(언어 이름은 그 언어로 쓴다)
 
 
 def visible(page):
@@ -82,7 +82,12 @@ class TestPages(unittest.TestCase):
                 self.assertIn('<script id="hl-auto">', page)
                 self.assertNotIn("location.replace", page.split('<script id="hl-auto">')[1].split("</script>")[0])  # 해설 페이지는 넘기지 않는다
                 self.assertIn(f'<meta property="og:image" content="https://dokhaehanip.com/{lang}/{day}/thumb.png">', page)
-                self.assertIn(f'href="/{lang}/{day}/" lang="ko"', page)  # 한국어 해설로 돌아가기
+                self.assertIn(f'<a data-hl="ko" lang="ko" href="/{lang}/{day}/">', page)  # 메뉴 안 언어 고르기: 같은 날 한국어
+                self.assertIn(f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">', page)
+                self.assertIn('id="gnb-burger"', page)  # 한국어 페이지와 같은 ☰(시안 G17, G18)
+                self.assertIn('<script id="hl-menu">', page)
+                for d in hls.days(hl, lang)[:7]:
+                    self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
                 for gone in ('id="subscribe"', 'id="gnb-sheet"', 'id="drill-data"', 'application/ld+json'):
                     self.assertNotIn(gone, page)
                 rest = visible(page)
@@ -119,6 +124,16 @@ class TestPages(unittest.TestCase):
         for d in days:
             self.assertIn(f"https://dokhaehanip.com/ja/{d}/en/</loc>", sitemap)
         self.assertEqual(latest["hl"]["en"], f"/ja/{days[0]}/en/")
+
+    def test_choice_is_kept(self):
+        """고른 언어는 브라우저에 남긴다: 메뉴(gnb.SCRIPT)와 해설 페이지(auto_script) 모두 data-hl 을 누르면 저장한다."""
+        import gnb
+        self.assertIn("localStorage.setItem('hl',a.getAttribute('data-hl'))", gnb.SCRIPT)
+        self.assertIn("s.setItem('hl',a.getAttribute('data-hl'))", hls.auto_script())
+        self.assertIn('언어, Language', gnb.LANG_PICK)
+        self.assertIn('keepLang("en")', (ROOT / "landing/src/components/Nav.tsx").read_text(encoding="utf-8"))
+        # 고른 값(p)이 있으면 기기 언어보다 먼저 따른다
+        self.assertIn("(p==='en'||(!p&&", hls.auto_script("en/"))
 
     def test_bot_rule_catches_search_robots(self):
         bots = ["Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",

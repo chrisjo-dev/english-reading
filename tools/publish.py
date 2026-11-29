@@ -664,8 +664,8 @@ def patch_page(lang, day, hl="ko"):
     page = gnb.apply(page, lang, mail, day=True)
     if not ko:
         # 언어 시트와 로그인 버튼이 없으니 위 메뉴 스크립트도 뺀다
-        page = gnb._HEADER_RE.sub(lambda m: hl_header(lang, day), page, count=1)
-        page = re.sub(r'<script id="gnb-js">.*?</script>\n', "", page, flags=re.S)
+        page = gnb._HEADER_RE.sub(lambda m: hl_header(lang, day, hl), page, count=1)
+        page = re.sub(r'<script id="gnb-js">.*?</script>\n', HL_MENU_JS, page, count=1, flags=re.S)
     page = credit_to_footer(page, lang)
     # 의견 보내기(이슈 #21): 하단 링크 위 기능 건의, 버그 제보 버튼
     if ko:
@@ -730,13 +730,45 @@ def hl_link(page, lang, day):
     return page.replace(LEVEL_SEG, a + LEVEL_SEG, 1)
 
 
-def hl_header(lang, day):
-    """해설 언어 페이지의 위 메뉴: 로고와 같은 날 한국어 페이지로 가는 버튼(시안 design/hl-en H02)."""
+def hl_header(lang, day, hl="en"):
+    """해설 언어 페이지의 위 메뉴(시안 design/gnb-mobile G17, G18): 로고와 ☰. 메뉴 안에 언어 고르기와 영어 해설이 있는 날짜 목록.
+    언어 칩과 메일로 받기는 한국어 전용이라 두지 않는다. 화면 문구는 처음부터 그 언어로 쓴다(hls.translate 를 거치지 않아도 된다)."""
+    pick = (gnb.LANG_PICK.replace(" hidden>", ">", 1).replace('언어, Language', 'Language')
+            .replace('<a data-hl="ko" lang="ko" aria-current="true">', f'<a data-hl="ko" lang="ko" href="/{lang}/{day}/">')
+            .replace(f'<a data-hl="{hl}" lang="{hl}">', f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">'))
+    rows = ""
+    for d in hls.days(hl, lang)[:7]:
+        o = json.loads(hls.overlay(hl, lang, d).read_text(encoding="utf-8"))
+        cur = ' aria-current="page"' if d == day else ""
+        rows += (f'  <a class="gm-row" href="/{lang}/{d}/{hl}/"{cur}><span>{html.escape(o["title_ko"])}'
+                 f'<small class="gm-d">{dt.date.fromisoformat(d).strftime("%b %-d")}</small></span>{gnb.ICON_RIGHT}</a>\n')
     return ("<!-- gnb -->\n"
             '<header class="gnb"><div class="gnb-in">'
             '<a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
-            f'<a class="gnb-tap gnb-chip" href="/{lang}/{day}/" lang="ko" data-hl="ko"><span class="gnb-pill">한국어 해설</span></a>'
-            "</div></header>\n<!-- /gnb -->\n")
+            '<button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu"'
+            f' aria-label="Menu"><span class="gnb-pill">{gnb.ICON_MENU}</span></button>'
+            "</div></header>\n"
+            '<div class="gnb-scrim" id="gnb-scrim" hidden></div>\n'
+            f'<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="{hls.HLS[hl]["html_lang"]}">\n'
+            f'  <div class="gm-head"><p id="gnb-menu-h">Menu</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="Close menu">{gnb.ICON_X}</button></div>\n'
+            + pick +
+            f'  <p class="gm-sec">{ {"en": "English", "ja": "Japanese", "de": "German"}[lang]} with English notes</p>\n' + rows +
+            "</div>\n<!-- /gnb -->\n")
+
+
+# 해설 언어 페이지 메뉴 열고 닫기(언어 시트가 없는 짧은 판, 동작은 gnb.SCRIPT 의 메뉴와 같다)
+HL_MENU_JS = r"""<script id="hl-menu">(function(){var b=document.getElementById('gnb-burger'),m=document.getElementById('gnb-menu'),s=document.getElementById('gnb-scrim'),r=document.documentElement;
+if(!b||!m||!s)return;
+function f(){return [].slice.call(m.querySelectorAll('a[href],button'));}
+function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];
+if(document.activeElement===m){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!m.contains(document.activeElement)){e.preventDefault();a.focus();}}
+function shut(){m.hidden=true;s.hidden=true;b.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
+function o(){m.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');m.focus();document.addEventListener('keydown',key);}
+function c(){if(m.hidden)return;shut();b.focus();}
+b.addEventListener('click',function(){m.hidden?o():c();});document.getElementById('gnb-menu-x').addEventListener('click',c);s.addEventListener('click',c);
+addEventListener('pageshow',function(){if(!m.hidden)shut();});})();</script>
+"""
 
 
 def publish_hl(lang, day, hl="en"):

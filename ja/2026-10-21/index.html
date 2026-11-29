@@ -377,10 +377,17 @@
   .gm-sec { margin: 14px 20px 4px; font-size: 12.5px; font-weight: 700; color: #6b7684; }
   .gm-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px 0 20px; font-size: 15.5px; font-weight: 600; }
   .gm-row svg { width: 18px; height: 18px; color: #b0b8c1; }
+  .gm-row .gm-d { display: block; font-size: 12.5px; font-weight: 500; color: #6b7684; margin-top: 2px; }
+  .gm-row[aria-current="page"] { color: var(--gnb-blue, #1b64da); }
+  .gnb-menu .gm-row > span { padding: 6px 0; }
   .gnb-menu .gs-review { margin: 0 8px; }
-  .gm-seg { display: flex; margin: 6px 16px 0; padding: 4px; border-radius: 12px; background: #f2f4f6; }
-  .gm-seg a { flex: 1; text-align: center; padding: 9px 0; border-radius: 9px; font-size: 14px; font-weight: 700; color: #6b7684; }
-  .gm-seg a[aria-current="true"] { background: #fff; color: #191f28; box-shadow: 0 1px 3px rgba(16,24,40,.08); }
+  /* 언어 고르기(시안 design/gnb-mobile G16, G18). 언어 이름은 그 언어로, 고른 값은 브라우저에 남긴다(localStorage hl) */
+  .gm-sec svg { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; }
+  .gm-lang { display: flex; gap: 8px; margin: 6px 16px 0; }
+  .gm-lang a { flex: 1; display: flex; align-items: center; justify-content: space-between; height: 48px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #e2e6ea; font-size: 15px; font-weight: 700; color: #4e5968; }
+  .gm-lang a svg { display: none; width: 16px; height: 16px; }
+  .gm-lang a[aria-current="true"] { border-color: var(--gnb-blue, #1b64da); background: #e8f3ff; color: var(--gnb-blue, #1b64da); }
+  .gm-lang a[aria-current="true"] svg { display: block; }
   .gm-hl[hidden] { display: none; }
   .gm-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 16px 20px 24px; border-top: 1px solid #e5e8eb; font-size: 13px; color: #6b7684; }
   .gnb-menu .gm-row:focus-visible, .gnb-menu .gs-review:focus-visible, .gnb-menu .gnb-me:focus-visible { outline-offset: -2px; }
@@ -701,7 +708,7 @@
   <p class="gm-sec">학습</p>
   <a class="gm-row" href="/ja/archive/">지난 지문<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <a class="gs-review" id="gnb-review" data-lang="ja" href="/ja/review/2026-11-29/"><span class="gs-badge" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="13" height="15" rx="2.5"/><path d="M8 3h9.5A3 3 0 0 1 20.5 6v11"/></svg></span><span class="gs-tt"><span class="gs-nm">이번 주 단어 복습</span><span class="gs-ds" id="gnb-review-ds">일본어 단어 83개를 다시 봐요</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-  <div class="gm-hl" id="gnb-hl" hidden><p class="gm-sec">해설 언어</p><nav class="gm-seg" aria-label="해설 언어"><a data-hl="ko" lang="ko">한국어</a><a data-hl="en" lang="en">English</a></nav></div>
+  <div class="gm-hl" id="gnb-hl" hidden><p class="gm-sec"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>언어, Language</p><nav class="gm-lang" aria-label="Language"><a data-hl="ko" lang="ko" aria-current="true">한국어<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a data-hl="en" lang="en">English<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a></nav></div>
   <p class="gm-foot"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/contact/">연락처</a></p>
 </div>
 <!-- /gnb -->
@@ -1456,14 +1463,12 @@ window.dkhEvent=window.dkhEvent||function(o){try{var k='dkh-vid',v=localStorage.
   if(burger&&menu){
     burger.addEventListener('click',function(){cur===menu?close():open(burger,menu);});
     document.getElementById('gnb-menu-x').addEventListener('click',close);
-    // 해설 언어: 같은 날 다른 해설 페이지가 있을 때만(tools/hls.py 의 hreflang). 누르면 그 값을 기억한다(hl-auto)
-    var hk=document.querySelector('link[rel="alternate"][hreflang="ko"]'),he=document.querySelector('link[rel="alternate"][hreflang="en"]'),hl=document.getElementById('gnb-hl');
-    if(hk&&he&&hl){
-      [].forEach.call(hl.querySelectorAll('a[data-hl]'),function(a){var k=a.getAttribute('data-hl'),u=k==='ko'?hk:he;
-        a.href=new URL(u.href).pathname;if((root.lang||'ko').indexOf(k)===0)a.setAttribute('aria-current','true');});
-      hl.hidden=false;
-    }
   }
+  // 언어(메뉴 안): 한국어는 지금 페이지, English 는 같은 날 영어 페이지(hreflang), 없으면 아래 latest.json 의 가장 최근 영어 페이지
+  var hl=document.getElementById('gnb-hl'),hen=hl&&hl.querySelector('[data-hl="en"]'),he=document.querySelector('link[rel="alternate"][hreflang="en"]');
+  if(hl){hl.querySelector('[data-hl="ko"]').href=location.pathname;if(he){hen.href=new URL(he.href).pathname;hl.hidden=false;}}
+  // 고른 언어는 브라우저에 남긴다. 다음에 들어와도 기기 언어보다 이 값을 먼저 따른다(tools/hls.py auto_script)
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-hl]');if(a)try{localStorage.setItem('hl',a.getAttribute('data-hl'));}catch(x){}});
   scrim.addEventListener('click',close);
   addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});
   if(!window.fetch)return;
@@ -1472,6 +1477,7 @@ window.dkhEvent=window.dkhEvent||function(o){try{var k='dkh-vid',v=localStorage.
     [].forEach.call(document.querySelectorAll('[data-today]'),function(a){var x=d.langs[a.getAttribute('data-today')];if(x&&x.latest)a.href='/'+a.getAttribute('data-today')+'/'+x.latest+'/';});
     [].forEach.call(sheet.querySelectorAll('[data-ds]'),function(s){var x=d.langs[s.getAttribute('data-ds')];
       if(x&&x.topic)s.textContent=s.getAttribute('data-level')+', 오늘은 '+String(x.topic).replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1');});
+    if(hl&&hl.hidden&&d.hl&&d.hl.en){hen.href=d.hl.en;hl.hidden=false;}
     var rv=document.getElementById('gnb-review');
     if(rv){var x=d.langs[rv.getAttribute('data-lang')];
       if(x&&x.review&&x.review.day){rv.href='/'+rv.getAttribute('data-lang')+'/review/'+x.review.day+'/';
