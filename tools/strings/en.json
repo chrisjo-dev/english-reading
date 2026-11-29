@@ -92,5 +92,14 @@
  ">그만 보기<": ">Close<",
  ">이전<": ">Back<",
  ">다음<": ">Next<",
- "'다음'": "'Next'"
+ "'다음'": "'Next'",
+ "독일어 독해": "German reading",
+ " 독일어 읽기 — ": " German reading: ",
+ "매일 독일어 읽기": "Daily German reading",
+ "기초 A2~B1": "Basic A2 to B1",
+ "매일 아침 새로 올라오는 B1~B2 독일어 읽기예요.": "A new B1~B2 German reading every morning.",
+ "끊어 읽기": "Chunk reading",
+ "나는 CEFR B1~B2 수준의 한국인 독일어 학습자입니다. 아래는 오늘의 독일어 읽기 연습 지문입니다. 주제: ": "I am a German learner at CEFR B1~B2 level. Below is today’s German reading practice passage. Topic: ",
+ "자주 틀리는 부분(명사 성(der/die/das), 격변화(Kasus), 분리동사(trennbare Verben), 문장 끝 동사 위치(Verbstellung), 복합 명사)도 함께 짚어 주세요.": "Please also point out the areas I often get wrong (noun gender (der/die/das), case endings (Kasus), separable verbs (trennbare Verben), verb position at the end of the sentence (Verbstellung), compound nouns).",
+ "[독일어 지문]": "[German passage]"
 }

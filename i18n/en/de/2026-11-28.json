@@ -1,0 +1,474 @@
+{
+ "title_ko": "Freiburg, where water runs through every lane",
+ "summary_ko": "A B1~B2 German reading, a made-up story about a day spent walking along the Bächle, the little water channels in Freiburg's old town. After hearing that stepping into one means marrying a local, the narrator walks carefully and then climbs the minster tower.",
+ "topic": "Freiburg water channels",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "water channels",
+  "old town",
+  "minster tower",
+  "walking the lanes"
+ ],
+ "words": [
+  [
+   "Altstadt",
+   "old town (feminine die)"
+  ],
+  [
+   "Gasse",
+   "lane, alley (feminine die, plural Gassen)"
+  ],
+  [
+   "Rinne",
+   "gutter, channel (feminine die, plural Rinnen)"
+  ],
+  [
+   "Bächle",
+   "little stream, brook (neuter das, plural Bächle)"
+  ],
+  [
+   "heiraten",
+   "to marry"
+  ],
+  [
+   "treten",
+   "to step, to tread"
+  ],
+  [
+   "Fuß",
+   "foot (masculine der, plural Füße)"
+  ],
+  [
+   "halten",
+   "to hold (in), to dip"
+  ],
+  [
+   "Turm",
+   "tower (masculine der, plural Türme)"
+  ],
+  [
+   "Dach",
+   "roof (neuter das, plural Dächer)"
+  ],
+  [
+   "Pension",
+   "guesthouse, B&B (feminine die, plural Pensionen)"
+  ],
+  [
+   "trocken",
+   "dry"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Konjunktiv II: imagining something that isn't true now",
+   "body": "`Wenn es jetzt Sommer wäre, würde ich ... meine nackten Füße in das kühle Wasser halten.` imagines something the narrator doesn't actually do, because it is November. In the `wenn` clause, `wäre` (Konjunktiv II of sein) goes at the end, and the main clause uses `würde` + infinitive (`halten`). As a fact it would be `Wenn es Sommer ist, halte ich ...`, but as a hypothesis it reads 'if it were summer, I would ...'."
+  },
+  {
+   "title": "dass and wenn clauses: the verb goes to the end",
+   "body": "In sentence 3, `dass man einen Freiburger heiraten muss, wenn man aus Versehen in ein Bächle tritt`, the modal `muss` comes last in the `dass` clause and `tritt` comes last in the `wenn` clause. `treten` is irregular and changes its vowel in the present: `du trittst, er tritt`. You only get the full meaning, 'if you accidentally step in, you have to marry', once you read the verb at the end."
+  }
+ ],
+ "answers": [
+  "On a gray Saturday in November, I came to Freiburg by train and walked into the old town with its narrow lanes.",
+  "Everywhere along the edges of the streets run narrow channels of clear water, which people in Freiburg affectionately call 'Bächle'.",
+  "A man at a stall told me, laughing, that if you accidentally step into a Bächle, you have to marry someone from Freiburg.",
+  "If it were summer now, I would dip my bare feet in the cool water like many children do.",
+  "Then I climbed the minster tower, and although it was foggy, I had a beautiful view over the red roofs.",
+  "In the evening I sat by the window of my little guesthouse with a cup of tea and was glad that my shoes had stayed dry."
+ ],
+ "advanced": [
+  {
+   "word": "Münster",
+   "meaning": "minster, cathedral (neuter das, plural Münster)",
+   "confuse": "das Münster vs. Münster: the neuter noun `das Münster` is a cathedral, while `Münster` without an article is a city in Westphalia.",
+   "example": "Das **Münster** steht mitten auf dem großen Platz.",
+   "example_ko": "The minster stands in the middle of a large square."
+  },
+  {
+   "word": "Kopfsteinpflaster",
+   "meaning": "cobblestone paving (neuter das)",
+   "confuse": null,
+   "example": "Mit dem Koffer war das **Kopfsteinpflaster** ziemlich anstrengend.",
+   "example_ko": "Pulling a suitcase, the cobblestones were quite hard going."
+  },
+  {
+   "word": "ausrutschen",
+   "meaning": "to slip",
+   "confuse": "ausrutschen vs. stolpern: `ausrutschen` is your foot slipping on a wet or slippery surface, `stolpern` is tripping over something.",
+   "example": "Auf den nassen Steinen bin ich fast **ausgerutscht**.",
+   "example_ko": "I almost slipped on the wet stones."
+  },
+  {
+   "word": "Aberglaube",
+   "meaning": "superstition (masculine der)",
+   "confuse": "Aberglaube vs. Glaube: `Glaube` is belief or faith, `Aberglaube` is a groundless superstition.",
+   "example": "Viele Touristen lachen über den alten **Aberglauben**.",
+   "example_ko": "Many tourists laugh when they hear the old superstition."
+  },
+  {
+   "word": "plätschern",
+   "meaning": "to babble, to splash gently",
+   "confuse": null,
+   "example": "Neben dem Weg **plätschert** ein kleiner Bach.",
+   "example_ko": "A little stream babbles beside the path."
+  },
+  {
+   "word": "Wahrzeichen",
+   "meaning": "landmark, emblem (neuter das, plural Wahrzeichen)",
+   "confuse": null,
+   "example": "Der Turm ist das bekannteste **Wahrzeichen** der Stadt.",
+   "example_ko": "The tower is the city's most famous landmark."
+  },
+  {
+   "word": "durchnässt",
+   "meaning": "soaked through",
+   "confuse": "durchnässt vs. nass: `nass` is just 'wet', `durchnässt` is 'soaked through'.",
+   "example": "Nach dem Regen waren meine Socken völlig **durchnässt**.",
+   "example_ko": "After the rain, my socks were completely soaked."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "An einem grauen Samstag im November kam ich mit dem Zug nach Freiburg und lief in die **Altstadt** mit ihren engen **Gassen**.",
+   "b2": false,
+   "chunks": [
+    [
+     "An einem grauen Samstag",
+     "On a gray Saturday"
+    ],
+    [
+     "im November",
+     "in November"
+    ],
+    [
+     "kam ich",
+     "I came"
+    ],
+    [
+     "mit dem Zug",
+     "by train"
+    ],
+    [
+     "nach Freiburg",
+     "to Freiburg"
+    ],
+    [
+     "und lief",
+     "and walked"
+    ],
+    [
+     "in die **Altstadt**",
+     "into the old town"
+    ],
+    [
+     "mit ihren engen **Gassen**.",
+     "with its narrow lanes."
+    ]
+   ]
+  },
+  {
+   "en": "Überall am Rand der Straßen fließen schmale **Rinnen** mit klarem Wasser, die man in Freiburg liebevoll **Bächle** nennt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Überall",
+     "Everywhere"
+    ],
+    [
+     "am Rand der Straßen",
+     "along the edges of the streets"
+    ],
+    [
+     "fließen schmale **Rinnen**",
+     "run narrow channels"
+    ],
+    [
+     "mit klarem Wasser,",
+     "with clear water,"
+    ],
+    [
+     "die man in Freiburg",
+     "which in Freiburg people"
+    ],
+    [
+     "liebevoll **Bächle** nennt.",
+     "affectionately call Bächle."
+    ]
+   ]
+  },
+  {
+   "en": "Ein Mann an einem Stand erzählte mir lachend, dass man einen Freiburger **heiraten** muss, wenn man aus Versehen in ein Bächle **tritt**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ein Mann an einem Stand",
+     "A man at a stall"
+    ],
+    [
+     "erzählte mir lachend,",
+     "told me, laughing,"
+    ],
+    [
+     "dass man",
+     "that you"
+    ],
+    [
+     "einen Freiburger **heiraten** muss,",
+     "have to marry someone from Freiburg,"
+    ],
+    [
+     "wenn man aus Versehen",
+     "if you accidentally"
+    ],
+    [
+     "in ein Bächle **tritt**.",
+     "step into a Bächle."
+    ]
+   ]
+  },
+  {
+   "en": "Wenn es jetzt Sommer wäre, würde ich wie viele Kinder meine nackten **Füße** in das kühle Wasser **halten**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Wenn es jetzt Sommer wäre,",
+     "If it were summer now,"
+    ],
+    [
+     "würde ich",
+     "I would"
+    ],
+    [
+     "wie viele Kinder",
+     "like many children"
+    ],
+    [
+     "meine nackten **Füße**",
+     "my bare feet"
+    ],
+    [
+     "in das kühle Wasser **halten**.",
+     "dip in the cool water."
+    ]
+   ]
+  },
+  {
+   "en": "Danach stieg ich auf den **Turm** des Münsters, und obwohl es neblig war, hatte ich eine schöne Aussicht über die roten **Dächer**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Danach stieg ich",
+     "Then I climbed"
+    ],
+    [
+     "auf den **Turm** des Münsters,",
+     "the tower of the minster,"
+    ],
+    [
+     "und obwohl es neblig war,",
+     "and although it was foggy,"
+    ],
+    [
+     "hatte ich",
+     "I had"
+    ],
+    [
+     "eine schöne Aussicht",
+     "a beautiful view"
+    ],
+    [
+     "über die roten **Dächer**.",
+     "over the red roofs."
+    ]
+   ]
+  },
+  {
+   "en": "Am Abend saß ich mit einer Tasse Tee am Fenster meiner kleinen **Pension** und war froh, dass meine Schuhe **trocken** geblieben waren.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Abend",
+     "In the evening"
+    ],
+    [
+     "saß ich",
+     "I sat"
+    ],
+    [
+     "mit einer Tasse Tee",
+     "with a cup of tea"
+    ],
+    [
+     "am Fenster",
+     "by the window"
+    ],
+    [
+     "meiner kleinen **Pension**",
+     "of my little guesthouse"
+    ],
+    [
+     "und war froh,",
+     "and was glad"
+    ],
+    [
+     "dass meine Schuhe",
+     "that my shoes"
+    ],
+    [
+     "**trocken** geblieben waren.",
+     "had stayed dry."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In November I went by train to Freiburg's old town.",
+    "Beside the streets, clear water flows in narrow channels called Bächle.",
+    "A man told me: \"Whoever steps into a Bächle has to marry someone from Freiburg.\"",
+    "In summer, children dip their feet in the cool water.",
+    "Although it was foggy, I saw many red roofs from the tower.",
+    "In the evening I drank tea in my guesthouse, and my shoes were dry."
+   ],
+   "sentences": [
+    {
+     "en": "Im November fuhr ich mit dem Zug nach Freiburg in die **Altstadt**.",
+     "chunks": [
+      [
+       "Im November",
+       "In November"
+      ],
+      [
+       "fuhr ich",
+       "I went"
+      ],
+      [
+       "mit dem Zug",
+       "by train"
+      ],
+      [
+       "nach Freiburg",
+       "to Freiburg"
+      ],
+      [
+       "in die **Altstadt**.",
+       "into the old town."
+      ]
+     ]
+    },
+    {
+     "en": "Neben den Straßen fließt klares Wasser in schmalen **Rinnen**, den **Bächle**.",
+     "chunks": [
+      [
+       "Neben den Straßen",
+       "Beside the streets"
+      ],
+      [
+       "fließt klares Wasser",
+       "clear water flows"
+      ],
+      [
+       "in schmalen **Rinnen**,",
+       "in narrow channels,"
+      ],
+      [
+       "den **Bächle**.",
+       "the Bächle."
+      ]
+     ]
+    },
+    {
+     "en": "Ein Mann sagte mir: Wer in ein Bächle **tritt**, muss einen Freiburger **heiraten**.",
+     "chunks": [
+      [
+       "Ein Mann sagte mir:",
+       "A man told me:"
+      ],
+      [
+       "Wer in ein Bächle **tritt**,",
+       "whoever steps into a Bächle"
+      ],
+      [
+       "muss einen Freiburger **heiraten**.",
+       "has to marry someone from Freiburg."
+      ]
+     ]
+    },
+    {
+     "en": "Im Sommer **halten** Kinder ihre **Füße** ins kühle Wasser.",
+     "chunks": [
+      [
+       "Im Sommer",
+       "In summer"
+      ],
+      [
+       "**halten** Kinder",
+       "children dip"
+      ],
+      [
+       "ihre **Füße**",
+       "their feet"
+      ],
+      [
+       "ins kühle Wasser.",
+       "in the cool water."
+      ]
+     ]
+    },
+    {
+     "en": "Obwohl es neblig war, sah ich vom **Turm** viele rote **Dächer**.",
+     "chunks": [
+      [
+       "Obwohl es neblig war,",
+       "Although it was foggy,"
+      ],
+      [
+       "sah ich",
+       "I saw"
+      ],
+      [
+       "vom **Turm**",
+       "from the tower"
+      ],
+      [
+       "viele rote **Dächer**.",
+       "many red roofs."
+      ]
+     ]
+    },
+    {
+     "en": "Am Abend trank ich Tee in meiner **Pension**, und meine Schuhe waren **trocken**.",
+     "chunks": [
+      [
+       "Am Abend",
+       "In the evening"
+      ],
+      [
+       "trank ich Tee",
+       "I drank tea"
+      ],
+      [
+       "in meiner **Pension**,",
+       "in my guesthouse,"
+      ],
+      [
+       "und meine Schuhe",
+       "and my shoes"
+      ],
+      [
+       "waren **trocken**.",
+       "were dry."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

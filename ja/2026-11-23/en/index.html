@@ -324,8 +324,8 @@
   .src { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
   .src a { color: var(--sub); }
   .made { font-size: 13px; color: var(--muted); margin: 4px 0 0; line-height: 1.6; }
-  /* 끊어 읽기(영어만): 문장을 의미 덩어리로 나눠 보여 준다. 덩어리 뜻은 해석과 같은 규칙으로 열린다.
-     Show translation를 켜거나 문장을 누르면 그 문장의 .ko 가 열리고, 끊어 읽기 중에는 문장 해석 대신 덩어리 뜻을 보여 준다. */
+  /* Chunk reading(영어만): 문장을 의미 덩어리로 나눠 보여 준다. 덩어리 뜻은 해석과 같은 규칙으로 열린다.
+     Show translation를 켜거나 문장을 누르면 그 문장의 .ko 가 열리고, Chunk reading 중에는 문장 해석 대신 덩어리 뜻을 보여 준다. */
   #passage .chunks { display: none; flex-wrap: wrap; gap: 6px 0; cursor: pointer; }
   #passage .chunks-a { flex-wrap: wrap; gap: 6px 0; cursor: pointer; }
   body.chunked #passage .chunks { display: flex; }
@@ -388,8 +388,15 @@
 </head>
 <body>
 <!-- gnb -->
-<header class="gnb"><div class="gnb-in"><a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a><button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu" aria-label="Menu"><span class="gnb-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span></button></div></header>
+<header class="gnb"><div class="gnb-in"><a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a><button class="gnb-tap gnb-chip" id="gnb-chip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-sheet" aria-label="Choose a language, now Japanese"><span class="gnb-pill">Japanese<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button><button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu" aria-label="Menu"><span class="gnb-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span></button></div></header>
 <div class="gnb-scrim" id="gnb-scrim" hidden></div>
+<div class="gnb-sheet" id="gnb-sheet" role="dialog" aria-modal="true" aria-labelledby="gnb-sheet-h" tabindex="-1" hidden lang="en">
+  <div class="gs-handle"></div>
+  <p class="gs-title" id="gnb-sheet-h">Which language are you learning?</p>
+  <p class="gs-hint">Tap a language to open today’s reading with English notes</p>
+  <div class="gs-row on"><a class="gs-tx" href="/ja/2026-11-29/en/" aria-current="true"><span class="gs-badge" aria-hidden="true">JA</span><span class="gs-tt"><span class="gs-nm">Japanese<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="gs-ds">JLPT N3, today: Choosing next year&#x27;s planner at a stationery store</span></span></a></div>
+  <div class="gs-row"><a class="gs-tx" href="/de/2026-11-29/en/"><span class="gs-badge" aria-hidden="true">DE</span><span class="gs-tt"><span class="gs-nm">German</span><span class="gs-ds">B1~B2, today: A secret gift drawn from a hat</span></span></a></div>
+</div>
 <div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="en">
   <div class="gm-head"><p id="gnb-menu-h">Menu</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="gm-hl" id="gnb-hl"><p class="gm-sec"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Language</p><nav class="gm-lang" aria-label="Language"><a data-hl="ko" lang="ko" href="/ja/2026-11-23/">한국어<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a data-hl="en" lang="en" href="/ja/2026-11-23/en/" aria-current="true">English<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a></nav></div>
@@ -540,7 +547,7 @@
     }
     gaEvent('ko_toggle', { on: on, lang: _gaLang, day: _gaDay });
   });
-  // 끊어 읽기 줄(.chunks)도 같은 규칙: 누르면 그 문장의 .ko 가 열리고, 끊어 읽기 중에는 덩어리 뜻으로 보인다.
+  // Chunk reading 줄(.chunks)도 같은 규칙: 누르면 그 문장의 .ko 가 열리고, Chunk reading 중에는 덩어리 뜻으로 보인다.
   [].forEach.call(document.querySelectorAll('#passage .say .en, #passage .say .chunks, #passage .say .en-a, #passage .say .chunks-a'), function (en) {
     en.style.cursor = 'pointer';
     en.addEventListener('click', function () {
@@ -977,17 +984,19 @@
     gaEvent('furigana_toggle', {on: !off});
   });
 </script>
-<script id="hl-menu">(function(){var b=document.getElementById('gnb-burger'),m=document.getElementById('gnb-menu'),s=document.getElementById('gnb-scrim'),r=document.documentElement;
-if(!b||!m||!s)return;
-function f(){return [].slice.call(m.querySelectorAll('a[href],button'));}
-function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];
-if(document.activeElement===m){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
-else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!m.contains(document.activeElement)){e.preventDefault();a.focus();}}
-function shut(){m.hidden=true;s.hidden=true;b.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
-function o(){m.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');m.focus();document.addEventListener('keydown',key);}
-function c(){if(m.hidden)return;shut();b.focus();}
-b.addEventListener('click',function(){m.hidden?o():c();});document.getElementById('gnb-menu-x').addEventListener('click',c);s.addEventListener('click',c);
-addEventListener('pageshow',function(){if(!m.hidden)shut();});})();</script>
+<script id="hl-menu">(function(){var r=document.documentElement,s=document.getElementById('gnb-scrim'),cur=null,btn=null;
+if(!s)return;
+function f(){return [].slice.call(cur.querySelectorAll('a[href],button'));}
+function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];if(!a)return;
+if(document.activeElement===cur){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!cur.contains(document.activeElement)){e.preventDefault();a.focus();}}
+function shut(){cur.hidden=true;s.hidden=true;btn.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
+function o(b,p){if(cur)shut();cur=p;btn=b;p.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');p.focus();document.addEventListener('keydown',key);}
+function c(){if(!cur)return;var b=btn;shut();cur=null;btn=null;b.focus();}
+[['gnb-chip','gnb-sheet'],['gnb-burger','gnb-menu']].forEach(function(x){var b=document.getElementById(x[0]),p=document.getElementById(x[1]);
+if(b&&p)b.addEventListener('click',function(){cur===p?c():o(b,p);});});
+var x=document.getElementById('gnb-menu-x');if(x)x.addEventListener('click',c);s.addEventListener('click',c);
+addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});})();</script>
 <script id="track-js">
 (function () {
   if (!('IntersectionObserver' in window)) return;

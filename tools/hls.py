@@ -22,9 +22,15 @@ HLS = {
     "en": {"html_lang": "en"},
 }
 
-# 덧씌우는 칸(통째로 바꾼다). levels.a.answers 는 apply 가 따로 본다.
-# 일본어는 끊어 읽기(chunks)가 꺼져 있어 sentences 는 넣지 않았다. en, de 지문을 켤 때 chunks 를 더한다.
+# 덧씌우는 칸(통째로 바꾼다). levels.a 는 apply 가 따로 본다.
 FIELDS = ["title_ko", "summary_ko", "topic", "chips", "keywords", "words", "points", "answers", "advanced"]
+# 끊어 읽기(chunks)를 쓰는 언어(langs.py chunks=True, 독일어 등)는 sentences 도 덧씌운다: 원문(en)은 그대로, 덩어리 뜻(chunks[i][1])만 그 언어로
+CHUNK_FIELDS = ["sentences"]
+
+
+def fields(c):
+    """이 지문에서 덧씌워야 하는 칸. 덩어리 뜻이 있는 지문만 sentences 를 더한다."""
+    return FIELDS + (CHUNK_FIELDS if any(x.get("chunks") for x in c.get("sentences", [])) else [])
 
 HANGUL = re.compile(r"[가-힣]")
 
@@ -85,14 +91,17 @@ def days(hl, lang):
 def apply(c, hl, lang, day):
     """원본 지문 c 에 덧씌우기를 얹은 새 dict. FIELDS 가 하나라도 빠지면 실패한다(빠진 칸을 한국어로 두지 않는다)."""
     o = json.loads(overlay(hl, lang, day).read_text(encoding="utf-8"))
-    miss = [f for f in FIELDS if f in c and f not in o]
-    if c.get("levels", {}).get("a") and "answers" not in (o.get("levels") or {}).get("a", {}):
-        miss.append("levels.a.answers")
+    want = fields(c)
+    miss = [f for f in want if f in c and f not in o]
+    a, oa = (c.get("levels") or {}).get("a"), (o.get("levels") or {}).get("a", {})
+    a_want = ["answers"] + (["sentences"] if a and any(x.get("chunks") for x in a.get("sentences", [])) else [])
+    if a:
+        miss += [f"levels.a.{f}" for f in a_want if f not in oa]
     if miss:
         raise SystemExit(f"i18n/{hl}/{lang}/{day}.json 에 없는 칸: {', '.join(miss)}")
-    c = {**c, **{f: o[f] for f in FIELDS if f in o}}
-    if c.get("levels", {}).get("a"):
-        c["levels"] = {**c["levels"], "a": {**c["levels"]["a"], "answers": o["levels"]["a"]["answers"]}}
+    c = {**c, **{f: o[f] for f in want if f in o}}
+    if a:
+        c["levels"] = {**c["levels"], "a": {**a, **{f: oa[f] for f in a_want}}}
     return c
 
 

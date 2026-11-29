@@ -1,0 +1,462 @@
+{
+ "title_ko": "A secret gift drawn from a hat",
+ "summary_ko": "A B1~B2 German everyday-life story about friends drawing names from a hat on the first Sunday of Advent to decide their Secret Santa. It is a made-up story for learning: the narrator draws someone they barely know and ends up making a voucher for a home-cooked dinner.",
+ "topic": "Secret Santa",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "Secret Santa",
+  "drawing names",
+  "gift exchange",
+  "friends' get-together"
+ ],
+ "words": [
+  [
+   "Wichteln",
+   "Secret Santa gift exchange (neuter das)"
+  ],
+  [
+   "Zettel",
+   "slip of paper, note (masculine der, plural Zettel)"
+  ],
+  [
+   "Mütze",
+   "woolly hat, cap (feminine die, plural Mützen)"
+  ],
+  [
+   "Geschenk",
+   "gift, present (neuter das, plural Geschenke)"
+  ],
+  [
+   "ziehen",
+   "to draw (a name), to pull"
+  ],
+  [
+   "ausgerechnet",
+   "of all people, of all things"
+  ],
+  [
+   "besitzen",
+   "to own, to possess"
+  ],
+  [
+   "Suche",
+   "search (feminine die)"
+  ],
+  [
+   "tauschen",
+   "to swap, to exchange"
+  ],
+  [
+   "Gutschein",
+   "voucher, gift certificate (masculine der, plural Gutscheine)"
+  ],
+  [
+   "Gesicht",
+   "face, expression (neuter das, plural Gesichter)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Past Konjunktiv II: Hätte ich gewusst, hätte ich ...",
+   "body": "Sentence 5, `Hätte ich vorher gewusst, ..., hätte ich den Zettel sofort ... getauscht`, imagines the opposite of what happened. It means 'if I had known beforehand, I would have swapped (but I didn't know and didn't swap)'. It is formed with `hätte/wäre` + past participle. If you drop `wenn` and put `Hätte` first, that alone makes it a condition, and the main clause after the comma also starts with the finite verb `hätte`."
+  },
+  {
+   "title": "Indirect questions: wen er gezogen hat",
+   "body": "In sentence 3, `niemand verrät ..., wen er gezogen hat`, `wen` means 'whom' (accusative). It is a subordinate clause led by a question word, so the finite verb `hat` goes to the end. As a direct question it is `Wen hast du gezogen?`, but inside a sentence it becomes `..., wen er gezogen hat`. `wie schwierig die Suche ist` in sentence 5 has the same structure."
+  }
+ ],
+ "answers": [
+  "On the first Sunday of Advent, the six of us sat around a cup of tea in my kitchen to plan the Secret Santa gift exchange.",
+  "After everyone had written their name on a slip of paper, we threw all the slips into an old woolly hat and mixed them well.",
+  "The rules were simple: each gift can cost at most ten euros, and nobody reveals before the evening whom they have drawn.",
+  "Unfortunately, of all people I drew Jonas, my sister's new boyfriend, whom I barely know and who supposedly already owns everything.",
+  "If I had known beforehand how hard the search would be, I would have swapped the slip with my sister right away.",
+  "In the end I made him a voucher for a home-cooked dinner, and I'm already looking forward to his face when he unwraps it."
+ ],
+ "advanced": [
+  {
+   "word": "verraten",
+   "meaning": "to reveal, to give away",
+   "confuse": "verraten vs. raten: `raten` is 'to guess, to advise', while `verraten` is 'to give away' a secret.",
+   "example": "Bitte **verrate** niemandem, wen du gezogen hast!",
+   "example_ko": "Don't tell anyone whom you drew!"
+  },
+  {
+   "word": "Kleinigkeit",
+   "meaning": "small gift, trifle (feminine die)",
+   "confuse": null,
+   "example": "Zum Wichteln reicht eine **Kleinigkeit** völlig aus.",
+   "example_ko": "A small gift is enough for Secret Santa."
+  },
+  {
+   "word": "einpacken",
+   "meaning": "to wrap, to pack",
+   "confuse": "einpacken vs. auspacken: `einpacken` is 'to wrap', `auspacken` is 'to unwrap'.",
+   "example": "Ich habe das Geschenk in rotes Papier **eingepackt**.",
+   "example_ko": "I wrapped the gift in red paper."
+  },
+  {
+   "word": "überraschen",
+   "meaning": "to surprise",
+   "confuse": "überraschen vs. erschrecken: `überraschen` is to surprise someone with something unexpected and pleasant, `erschrecken` is to frighten.",
+   "example": "Mit dem Gutschein möchte ich ihn wirklich **überraschen**.",
+   "example_ko": "I really want to surprise him with the voucher."
+  },
+  {
+   "word": "Wunschzettel",
+   "meaning": "wish list (masculine der)",
+   "confuse": null,
+   "example": "Jonas hat leider keinen **Wunschzettel** geschrieben.",
+   "example_ko": "Unfortunately, Jonas didn't write a wish list."
+  },
+  {
+   "word": "sich bedanken",
+   "meaning": "to say thank you",
+   "confuse": "sich bedanken vs. danken: `danken` takes the dative directly, as in `Ich danke dir`, while `sich bedanken` uses bei and für, as in `Ich bedanke mich bei dir für ...`.",
+   "example": "Er hat sich am nächsten Tag herzlich **bedankt**.",
+   "example_ko": "He thanked me warmly the next day."
+  },
+  {
+   "word": "geheim",
+   "meaning": "secret",
+   "confuse": "geheim vs. heimlich: `geheim` describes information that is secret, `heimlich` describes doing something on the quiet.",
+   "example": "Der Name bleibt bis zum Abend **geheim**.",
+   "example_ko": "The names stay secret until that evening."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Am ersten Adventssonntag saßen wir zu sechst bei einer Tasse Tee in meiner Küche, um das **Wichteln** zu planen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am ersten Adventssonntag",
+     "On the first Sunday of Advent"
+    ],
+    [
+     "saßen wir zu sechst",
+     "the six of us sat"
+    ],
+    [
+     "bei einer Tasse Tee",
+     "over a cup of tea"
+    ],
+    [
+     "in meiner Küche,",
+     "in my kitchen,"
+    ],
+    [
+     "um das **Wichteln**",
+     "the Secret Santa"
+    ],
+    [
+     "zu planen.",
+     "to plan."
+    ]
+   ]
+  },
+  {
+   "en": "Nachdem jeder seinen Namen auf einen **Zettel** geschrieben hatte, warfen wir alle Zettel in eine alte **Mütze** und mischten sie gut.",
+   "b2": false,
+   "chunks": [
+    [
+     "Nachdem jeder",
+     "After everyone"
+    ],
+    [
+     "seinen Namen",
+     "their name"
+    ],
+    [
+     "auf einen **Zettel**",
+     "on a slip of paper"
+    ],
+    [
+     "geschrieben hatte,",
+     "had written,"
+    ],
+    [
+     "warfen wir",
+     "we threw"
+    ],
+    [
+     "alle Zettel",
+     "all the slips"
+    ],
+    [
+     "in eine alte **Mütze**",
+     "into an old woolly hat"
+    ],
+    [
+     "und mischten sie gut.",
+     "and mixed them well."
+    ]
+   ]
+  },
+  {
+   "en": "Die Regeln waren einfach: Jedes **Geschenk** darf höchstens zehn Euro kosten, und niemand verrät vor dem Abend, wen er **gezogen** hat.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Regeln waren einfach:",
+     "The rules were simple:"
+    ],
+    [
+     "Jedes **Geschenk**",
+     "each gift"
+    ],
+    [
+     "darf höchstens zehn Euro kosten,",
+     "may cost at most ten euros,"
+    ],
+    [
+     "und niemand verrät",
+     "and nobody reveals"
+    ],
+    [
+     "vor dem Abend,",
+     "before the evening"
+    ],
+    [
+     "wen er **gezogen** hat.",
+     "whom they have drawn."
+    ]
+   ]
+  },
+  {
+   "en": "Leider zog ich **ausgerechnet** Jonas, den neuen Freund meiner Schwester, den ich kaum kenne und der angeblich schon alles **besitzt**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Leider zog ich",
+     "Unfortunately I drew"
+    ],
+    [
+     "**ausgerechnet** Jonas,",
+     "of all people Jonas,"
+    ],
+    [
+     "den neuen Freund meiner Schwester,",
+     "my sister's new boyfriend,"
+    ],
+    [
+     "den ich kaum kenne",
+     "whom I barely know"
+    ],
+    [
+     "und der angeblich",
+     "and who supposedly"
+    ],
+    [
+     "schon alles **besitzt**.",
+     "already owns everything."
+    ]
+   ]
+  },
+  {
+   "en": "Hätte ich vorher gewusst, wie schwierig die **Suche** ist, hätte ich den Zettel sofort mit meiner Schwester **getauscht**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Hätte ich vorher gewusst,",
+     "If I had known beforehand"
+    ],
+    [
+     "wie schwierig",
+     "how hard"
+    ],
+    [
+     "die **Suche** ist,",
+     "the search is,"
+    ],
+    [
+     "hätte ich den Zettel",
+     "I would have the slip"
+    ],
+    [
+     "sofort",
+     "right away"
+    ],
+    [
+     "mit meiner Schwester **getauscht**.",
+     "swapped with my sister."
+    ]
+   ]
+  },
+  {
+   "en": "Am Ende bastelte ich ihm einen **Gutschein** für ein selbst gekochtes Abendessen, und ich freue mich schon auf sein **Gesicht** beim Auspacken.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Ende bastelte ich ihm",
+     "In the end I made him"
+    ],
+    [
+     "einen **Gutschein**",
+     "a voucher"
+    ],
+    [
+     "für ein selbst gekochtes Abendessen,",
+     "for a home-cooked dinner,"
+    ],
+    [
+     "und ich freue mich schon",
+     "and I'm already looking forward"
+    ],
+    [
+     "auf sein **Gesicht**",
+     "to his face"
+    ],
+    [
+     "beim Auspacken.",
+     "when he unwraps it."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the first Sunday of Advent, the six of us plan the Secret Santa in my kitchen.",
+    "Everyone writes their name on a slip of paper and puts it in a woolly hat.",
+    "Each gift can cost at most ten euros, and the name you drew stays secret.",
+    "Of all people I draw Jonas, and he already has almost everything.",
+    "The search is hard, and I'd really like to swap with my sister.",
+    "In the end I give him a voucher for a dinner, and I'm already looking forward to it."
+   ],
+   "sentences": [
+    {
+     "en": "Am ersten Advent planen wir zu sechst in meiner Küche das **Wichteln**.",
+     "chunks": [
+      [
+       "Am ersten Advent",
+       "On the first Sunday of Advent"
+      ],
+      [
+       "planen wir zu sechst",
+       "the six of us plan"
+      ],
+      [
+       "in meiner Küche",
+       "in my kitchen"
+      ],
+      [
+       "das **Wichteln**.",
+       "the Secret Santa."
+      ]
+     ]
+    },
+    {
+     "en": "Jeder schreibt seinen Namen auf einen **Zettel** und legt ihn in eine **Mütze**.",
+     "chunks": [
+      [
+       "Jeder schreibt",
+       "Everyone writes"
+      ],
+      [
+       "seinen Namen",
+       "their name"
+      ],
+      [
+       "auf einen **Zettel**",
+       "on a slip of paper"
+      ],
+      [
+       "und legt ihn",
+       "and puts it"
+      ],
+      [
+       "in eine **Mütze**.",
+       "in a woolly hat."
+      ]
+     ]
+    },
+    {
+     "en": "Jedes **Geschenk** darf höchstens zehn Euro kosten, und der Name bleibt geheim.",
+     "chunks": [
+      [
+       "Jedes **Geschenk**",
+       "Each gift"
+      ],
+      [
+       "darf höchstens zehn Euro kosten,",
+       "may cost at most ten euros,"
+      ],
+      [
+       "und der Name",
+       "and the name"
+      ],
+      [
+       "bleibt geheim.",
+       "stays secret."
+      ]
+     ]
+    },
+    {
+     "en": "Ich ziehe **ausgerechnet** Jonas, und er **besitzt** schon fast alles.",
+     "chunks": [
+      [
+       "Ich ziehe",
+       "I draw"
+      ],
+      [
+       "**ausgerechnet** Jonas,",
+       "of all people Jonas,"
+      ],
+      [
+       "und er **besitzt**",
+       "and he owns"
+      ],
+      [
+       "schon fast alles.",
+       "almost everything already."
+      ]
+     ]
+    },
+    {
+     "en": "Die **Suche** ist schwer, und ich möchte gern mit meiner Schwester **tauschen**.",
+     "chunks": [
+      [
+       "Die **Suche** ist schwer,",
+       "The search is hard,"
+      ],
+      [
+       "und ich möchte gern",
+       "and I would really like"
+      ],
+      [
+       "mit meiner Schwester **tauschen**.",
+       "to swap with my sister."
+      ]
+     ]
+    },
+    {
+     "en": "Am Ende schenke ich ihm einen **Gutschein** für ein Abendessen und freue mich schon.",
+     "chunks": [
+      [
+       "Am Ende schenke ich ihm",
+       "In the end I give him"
+      ],
+      [
+       "einen **Gutschein**",
+       "a voucher"
+      ],
+      [
+       "für ein Abendessen",
+       "for a dinner"
+      ],
+      [
+       "und freue mich schon.",
+       "and I'm already looking forward to it."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

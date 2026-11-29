@@ -1,0 +1,426 @@
+{
+ "title_ko": "The right to all-day care for primary school children",
+ "summary_ko": "A B1~B2 German reading about the right to all-day care for primary school children in Germany. It applies to first graders first from August 2026 and expands by one grade each year, but parents are free to decide whether to use it.",
+ "topic": "All-day care",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "all-day care",
+  "primary school",
+  "after school",
+  "how the system works"
+ ],
+ "words": [
+  [
+   "Rechtsanspruch",
+   "legal right, legal entitlement (masculine der, plural Rechtsansprüche)"
+  ],
+  [
+   "Betreuung",
+   "care, supervision (feminine die)"
+  ],
+  [
+   "Gesetz",
+   "law (neuter das, plural Gesetze)"
+  ],
+  [
+   "Angebot",
+   "offer, program (neuter das, plural Angebote)"
+  ],
+  [
+   "Klassenstufe",
+   "grade, year group (feminine die, plural Klassenstufen)"
+  ],
+  [
+   "Grundschule",
+   "primary school (feminine die, plural Grundschulen)"
+  ],
+  [
+   "Einführung",
+   "introduction (feminine die)"
+  ],
+  [
+   "Pflicht",
+   "obligation, duty (feminine die, plural Pflichten)"
+  ],
+  [
+   "Jugendarbeit",
+   "youth work (feminine die)"
+  ],
+  [
+   "Träger",
+   "provider, operating organization (masculine der, plural Träger)"
+  ],
+  [
+   "Hort",
+   "after-school care center (masculine der, plural Horte)"
+  ],
+  [
+   "Unterricht",
+   "lessons, classes (masculine der)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Past passive: wurde ... gebracht",
+   "body": "`Das Gesetz dazu wurde bereits 2021 auf den Weg gebracht` means 'the law for this was already set in motion in 2021'. The past tense of `werden`, `wurde`, takes second position and the past participle `gebracht` goes to the end, forming a frame (Verbklammer). The passive is used because the fact that the law was made matters more than who made it. `etwas auf den Weg bringen` is an idiom meaning 'to set something in motion, to launch'."
+  },
+  {
+   "title": "Nominal style: Mit der Einführung ... ist ... verbunden",
+   "body": "`Mit der Einführung des Rechtsanspruchs ist jedoch keine Pflicht verbunden` means 'introducing the legal right does not come with an obligation'. Instead of the verb `einführen`, it uses the noun `die Einführung`, and `des Rechtsanspruchs` after it is in the genitive, showing what is being introduced. `mit etwas verbunden sein` means 'to come with, to be tied to' and appears often in official texts."
+  }
+ ],
+ "answers": [
+  "Since August 1, 2026, first-grade children in Germany have a legal right to all-day care.",
+  "The law for this was already set in motion in 2021, and since then the federal government, the states, and the municipalities have been expanding new programs together.",
+  "The right is extended by one grade every year until, in the 2029/30 school year, it applies to all four grades of primary school.",
+  "However, introducing the legal right does not come with an obligation, because parents can freely choose whether their child uses the program.",
+  "Since August, during school holidays, youth work programs can also fulfill the right if they come from recognized non-profit providers.",
+  "Depending on where they live, the children spend the time at school or in an after-school care center, where they play and learn after lessons."
+ ],
+ "advanced": [
+  {
+   "word": "der Erstklässler",
+   "meaning": "first grader",
+   "confuse": "For a girl it is `die Erstklässlerin`.",
+   "example": "Mein Sohn ist seit September **Erstklässler**.",
+   "example_ko": "My son is a first grader from September."
+  },
+  {
+   "word": "die Ganztagsschule",
+   "meaning": "all-day school",
+   "confuse": "The opposite of `die Halbtagsschule` (half-day school).",
+   "example": "Unsere **Ganztagsschule** endet erst um 16 Uhr.",
+   "example_ko": "Our all-day school only ends at 4 p.m."
+  },
+  {
+   "word": "erfüllen",
+   "meaning": "to fulfill, to meet",
+   "confuse": "`füllen` (to fill, to pour) is used for filling things.",
+   "example": "Das Angebot **erfüllt** alle Bedingungen.",
+   "example_ko": "The program meets all the conditions."
+  },
+  {
+   "word": "gemeinnützig",
+   "meaning": "non-profit, for the public good",
+   "confuse": null,
+   "example": "Der Verein ist **gemeinnützig** und arbeitet ohne Gewinn.",
+   "example_ko": "The association is a non-profit and works without profit."
+  },
+  {
+   "word": "die Kommune",
+   "meaning": "municipality, local authority",
+   "confuse": "In everyday speech `die Gemeinde` and `die Stadt` are more common.",
+   "example": "Die **Kommune** baut eine neue Mensa für die Schule.",
+   "example_ko": "The municipality is building a new cafeteria at the school."
+  },
+  {
+   "word": "der Jahrgang",
+   "meaning": "year group, class of a given year",
+   "confuse": "With wine it also means 'vintage'.",
+   "example": "Im neuen **Jahrgang** gibt es drei Klassen.",
+   "example_ko": "The new year group has three classes."
+  },
+  {
+   "word": "erweitern",
+   "meaning": "to extend, to expand",
+   "confuse": "`verlängern` (to lengthen) is used for extending time.",
+   "example": "Die Stadt will das Angebot im Sommer **erweitern**.",
+   "example_ko": "The city wants to expand the program in summer."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Seit dem 1. August 2026 haben Kinder der ersten Klasse in Deutschland einen **Rechtsanspruch** auf ganztägige **Betreuung**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Seit dem 1. August 2026",
+     "Since August 1, 2026"
+    ],
+    [
+     "haben Kinder der ersten Klasse",
+     "first-grade children have"
+    ],
+    [
+     "in Deutschland",
+     "in Germany"
+    ],
+    [
+     "einen **Rechtsanspruch**",
+     "a legal right"
+    ],
+    [
+     "auf ganztägige **Betreuung**.",
+     "to all-day care."
+    ]
+   ]
+  },
+  {
+   "en": "Das **Gesetz** dazu wurde bereits 2021 auf den Weg gebracht, und seitdem bauen Bund, Länder und Kommunen gemeinsam neue **Angebote** aus.",
+   "b2": false,
+   "chunks": [
+    [
+     "Das **Gesetz** dazu",
+     "The law for this"
+    ],
+    [
+     "wurde bereits 2021",
+     "was already in 2021"
+    ],
+    [
+     "auf den Weg gebracht,",
+     "set in motion,"
+    ],
+    [
+     "und seitdem bauen",
+     "and since then expand"
+    ],
+    [
+     "Bund, Länder und Kommunen",
+     "the federal government, states, and municipalities"
+    ],
+    [
+     "gemeinsam",
+     "together"
+    ],
+    [
+     "neue **Angebote** aus.",
+     "new programs."
+    ]
+   ]
+  },
+  {
+   "en": "Der Anspruch wird jedes Jahr um eine **Klassenstufe** erweitert, bis er im Schuljahr 2029/30 für alle vier Jahrgänge der **Grundschule** gilt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Der Anspruch wird",
+     "The right is"
+    ],
+    [
+     "jedes Jahr",
+     "every year"
+    ],
+    [
+     "um eine **Klassenstufe** erweitert,",
+     "extended by one grade,"
+    ],
+    [
+     "bis er im Schuljahr 2029/30",
+     "until, in the 2029/30 school year,"
+    ],
+    [
+     "für alle vier Jahrgänge der **Grundschule** gilt.",
+     "it applies to all four grades of primary school."
+    ]
+   ]
+  },
+  {
+   "en": "Mit der **Einführung** des Rechtsanspruchs ist jedoch keine **Pflicht** verbunden, denn Eltern können frei wählen, ob ihr Kind das Angebot nutzt.",
+   "b2": true,
+   "chunks": [
+    [
+     "Mit der **Einführung** des Rechtsanspruchs",
+     "With the introduction of the legal right"
+    ],
+    [
+     "ist jedoch keine **Pflicht** verbunden,",
+     "however, no obligation comes,"
+    ],
+    [
+     "denn Eltern können frei wählen,",
+     "because parents can freely choose"
+    ],
+    [
+     "ob ihr Kind das Angebot nutzt.",
+     "whether their child uses the program."
+    ]
+   ]
+  },
+  {
+   "en": "In den Schulferien können seit August auch Angebote der **Jugendarbeit** den Anspruch erfüllen, wenn sie von anerkannten gemeinnützigen **Trägern** kommen.",
+   "b2": false,
+   "chunks": [
+    [
+     "In den Schulferien",
+     "During school holidays"
+    ],
+    [
+     "können seit August",
+     "since August can"
+    ],
+    [
+     "auch Angebote der **Jugendarbeit**",
+     "youth work programs too"
+    ],
+    [
+     "den Anspruch erfüllen,",
+     "fulfill the right,"
+    ],
+    [
+     "wenn sie von anerkannten gemeinnützigen **Trägern** kommen.",
+     "if they come from recognized non-profit providers."
+    ]
+   ]
+  },
+  {
+   "en": "Die Kinder verbringen die Zeit je nach Ort in der Schule oder im **Hort**, wo sie nach dem **Unterricht** spielen und lernen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Kinder verbringen die Zeit",
+     "The children spend the time"
+    ],
+    [
+     "je nach Ort",
+     "depending on the place"
+    ],
+    [
+     "in der Schule oder im **Hort**,",
+     "at school or in the after-school center,"
+    ],
+    [
+     "wo sie nach dem **Unterricht**",
+     "where, after lessons, they"
+    ],
+    [
+     "spielen und lernen.",
+     "play and learn."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Since August 2026, first-grade children have a legal right to care.",
+    "The law came in 2021, and since then new programs have been appearing.",
+    "Higher grades follow later than first grade, and by 2029/30 all are included.",
+    "But the program is not an obligation; parents decide freely.",
+    "During school holidays too, there are youth work programs from recognized providers.",
+    "After lessons, the children stay at school or in the after-school care center."
+   ],
+   "sentences": [
+    {
+     "en": "Seit August 2026 haben Kinder der ersten Klasse einen **Rechtsanspruch** auf **Betreuung**.",
+     "chunks": [
+      [
+       "Seit August 2026",
+       "Since August 2026"
+      ],
+      [
+       "haben Kinder der ersten Klasse",
+       "first-grade children have"
+      ],
+      [
+       "einen **Rechtsanspruch**",
+       "a legal right"
+      ],
+      [
+       "auf **Betreuung**.",
+       "to care."
+      ]
+     ]
+    },
+    {
+     "en": "Das **Gesetz** kam schon 2021, und seitdem entstehen neue **Angebote**.",
+     "chunks": [
+      [
+       "Das **Gesetz** kam",
+       "The law came"
+      ],
+      [
+       "schon 2021,",
+       "already in 2021,"
+      ],
+      [
+       "und seitdem entstehen",
+       "and since then appear"
+      ],
+      [
+       "neue **Angebote**.",
+       "new programs."
+      ]
+     ]
+    },
+    {
+     "en": "Höhere **Klassenstufen** folgen später als die erste Klasse, bis 2029/30 alle dabei sind.",
+     "chunks": [
+      [
+       "Höhere **Klassenstufen**",
+       "Higher grades"
+      ],
+      [
+       "folgen später",
+       "follow later"
+      ],
+      [
+       "als die erste Klasse,",
+       "than first grade,"
+      ],
+      [
+       "bis 2029/30 alle dabei sind.",
+       "until in 2029/30 all are included."
+      ]
+     ]
+    },
+    {
+     "en": "Das Angebot ist aber keine **Pflicht**, die Eltern entscheiden frei.",
+     "chunks": [
+      [
+       "Das Angebot ist",
+       "The program is"
+      ],
+      [
+       "aber keine **Pflicht**,",
+       "but not an obligation,"
+      ],
+      [
+       "die Eltern entscheiden frei.",
+       "the parents decide freely."
+      ]
+     ]
+    },
+    {
+     "en": "Auch in den Schulferien gibt es Angebote der **Jugendarbeit** von anerkannten **Trägern**.",
+     "chunks": [
+      [
+       "Auch in den Schulferien",
+       "During school holidays too"
+      ],
+      [
+       "gibt es Angebote der **Jugendarbeit**",
+       "there are youth work programs"
+      ],
+      [
+       "von anerkannten **Trägern**.",
+       "from recognized providers."
+      ]
+     ]
+    },
+    {
+     "en": "Die Kinder bleiben nach dem **Unterricht** in der Schule oder im **Hort**.",
+     "chunks": [
+      [
+       "Die Kinder bleiben",
+       "The children stay"
+      ],
+      [
+       "nach dem **Unterricht**",
+       "after lessons"
+      ],
+      [
+       "in der Schule oder im **Hort**.",
+       "at school or in the after-school center."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
