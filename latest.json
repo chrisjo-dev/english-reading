@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "words_total": 1181,
+ "date": "2026-11-30",
+ "words_total": 1193,
  "langs": {
   "en": {
    "count": 58,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 33,
-   "latest": "2026-11-29",
-   "topic": "비밀 선물 교환",
+   "count": 34,
+   "latest": "2026-11-30",
+   "topic": "열차 시간표",
    "sentences": [
-    "Am ersten Adventssonntag saßen wir zu sechst bei einer Tasse Tee in meiner Küche, um das **Wichteln** zu planen.",
-    "Nachdem jeder seinen Namen auf einen **Zettel** geschrieben hatte, warfen wir alle Zettel in eine alte **Mütze** und mischten sie gut.",
-    "Die Regeln waren einfach: Jedes **Geschenk** darf höchstens zehn Euro kosten, und niemand verrät vor dem Abend, wen er **gezogen** hat.",
-    "Leider zog ich **ausgerechnet** Jonas, den neuen Freund meiner Schwester, den ich kaum kenne und der angeblich schon alles **besitzt**."
+    "Am 13. Dezember tritt bei der Deutschen Bahn der neue **Fahrplan** in Kraft, und viele **Fahrgäste** können sich auf schnellere Züge freuen.",
+    "Neu ist zum Beispiel ein **Sprinter** zwischen Hamburg und München, der dreimal täglich in jede **Richtung** fährt.",
+    "Weil er **unterwegs** nur in Hannover und Nürnberg hält, ist er nach Angaben der Bahn etwa 20 Minuten **schneller**.",
+    "Mehr Züge fahren auch ins **Ausland**: Zwischen Hamburg und Kopenhagen gibt es ab März sieben statt fünf **Verbindungen** täglich."
    ],
    "chips": [
     "6문장",
@@ -160,51 +160,55 @@
     "B2 1문장",
     "약 4분"
    ],
-   "answer": "대림절 첫째 일요일, 우리 여섯 명은 비밀 선물 교환을 계획하려고 우리 집 부엌에서 차 한 잔씩을 두고 둘러앉았습니다.",
+   "answer": "12월 13일 독일 철도의 새 시간표가 시행되고, 많은 승객이 더 빠른 기차를 기대할 수 있습니다.",
    "words": [
     [
-     "Wichteln",
-     "비밀 선물 교환, 비밀 산타 (중성 das)"
+     "Fahrplan",
+     "시간표, 운행표 (남성 der, 복수 Fahrpläne)"
     ],
     [
-     "Zettel",
-     "쪽지, 메모지 (남성 der, 복수 Zettel)"
+     "Fahrgast",
+     "승객 (남성 der, 복수 Fahrgäste)"
     ],
     [
-     "Mütze",
-     "털모자, 모자 (여성 die, 복수 Mützen)"
+     "Sprinter",
+     "고속 직행열차 (남성 der, 복수 Sprinter)"
     ],
     [
-     "Geschenk",
-     "선물 (중성 das, 복수 Geschenke)"
+     "Richtung",
+     "방향 (여성 die, 복수 Richtungen)"
     ],
     [
-     "ziehen",
-     "(제비를) 뽑다, 당기다"
+     "unterwegs",
+     "도중에, 가는 길에"
     ],
     [
-     "ausgerechnet",
-     "하필, 공교롭게도"
+     "schnell",
+     "빠른"
     ],
     [
-     "besitzen",
-     "소유하다, 가지다"
+     "Ausland",
+     "외국, 해외 (중성 das)"
     ],
     [
-     "Suche",
-     "찾기, 탐색 (여성 die)"
+     "Verbindung",
+     "연결편, 노선 (여성 die, 복수 Verbindungen)"
     ],
     [
-     "tauschen",
-     "바꾸다, 교환하다"
+     "außerdem",
+     "그 밖에, 게다가"
     ],
     [
-     "Gutschein",
-     "상품권, 쿠폰 (남성 der, 복수 Gutscheine)"
+     "Partner",
+     "협력사, 파트너 (남성 der, 복수 Partner)"
     ],
     [
-     "Gesicht",
-     "얼굴, 표정 (중성 das, 복수 Gesichter)"
+     "Fernverkehr",
+     "장거리 교통 (남성 der)"
+    ],
+    [
+     "stabil",
+     "안정된, 변동 없는"
     ]
    ],
    "review": {
@@ -215,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-11-30",
+   "topic": "열차 시간표"
+  },
   {
    "lang": "en",
    "day": "2026-11-29",
@@ -314,14 +323,9 @@
    "lang": "ja",
    "day": "2026-11-23",
    "topic": "햇와인 바비큐"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-23",
-   "topic": "본 크리스마스 시장"
   }
  ],
  "hl": {
-  "en": "/ja/2026-11-29/en/"
+  "en": "/de/2026-11-30/en/"
  }
 }
