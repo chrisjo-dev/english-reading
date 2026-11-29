@@ -1,16 +1,16 @@
 {
  "date": "2026-11-30",
- "words_total": 1205,
+ "words_total": 1217,
  "langs": {
   "en": {
-   "count": 58,
-   "latest": "2026-11-29",
-   "topic": "첫 면담",
+   "count": 59,
+   "latest": "2026-11-30",
+   "topic": "유클리드 혜성",
    "sentences": [
-    "Three months after joining a small design company, Jiho had his first **one-on-one** meeting with his team leader, and he felt **anxious** all morning.",
-    "He **expected** a long list of complaints, but Ms. Han simply asked which part of his job still felt **confusing**.",
-    "After a moment of silence, Jiho **admitted** that he did not understand the weekly sales report and had been **pretending** to follow it in meetings.",
-    "She smiled and told him that she had **struggled** with the same report as a new employee, and she offered to **go through** it with him on Friday."
+    "A space **telescope** that was sent to study **distant** galaxies has just found something much closer to home: a new **comet**.",
+    "This was a **surprise**, because Europe's Euclid telescope **rarely** looks at the part of the sky where most comets are found.",
+    "A PhD student in Helsinki had written special **software** for small moving objects, and it **flagged** a long **streak** in images from September.",
+    "Around the streak was a **fuzzy** cloud, which **suggests** that the comet is active and is losing dust and gas."
    ],
    "chips": [
     "6문장",
@@ -18,51 +18,55 @@
     "B2 1문장",
     "약 3분"
    ],
-   "answer": "작은 디자인 회사에 들어간 지 석 달 만에 지호는 팀장님과 첫 일대일 면담을 했고, 아침 내내 불안했다.",
+   "answer": "먼 은하들을 연구하려고 보낸 우주 망원경이 훨씬 가까운 곳에서 새로운 혜성을 막 찾아냈다.",
    "words": [
     [
-     "one-on-one",
-     "일대일의"
+     "telescope",
+     "망원경"
     ],
     [
-     "anxious",
-     "불안한, 초조한"
+     "distant",
+     "먼, 멀리 떨어진"
     ],
     [
-     "expect",
-     "예상하다, 기대하다"
+     "comet",
+     "혜성"
     ],
     [
-     "confusing",
-     "헷갈리는, 혼란스러운"
+     "surprise",
+     "놀라운 일, 뜻밖의 일"
     ],
     [
-     "admit",
-     "인정하다, 털어놓다"
+     "rarely",
+     "좀처럼 ~하지 않는"
     ],
     [
-     "pretend",
-     "~인 척하다"
+     "software",
+     "소프트웨어"
     ],
     [
-     "struggle",
-     "애쓰다, 고생하다"
+     "flag",
+     "표시하다"
     ],
     [
-     "go through",
-     "살펴보다, 검토하다"
+     "streak",
+     "줄, 줄무늬"
     ],
     [
-     "relieved",
-     "안도한, 안심한"
+     "fuzzy",
+     "흐릿한"
     ],
     [
-     "hesitate",
-     "망설이다, 주저하다"
+     "suggest",
+     "시사하다, 보여 주다"
     ],
     [
-     "habit",
-     "습관"
+     "match",
+     "일치, 짝"
+    ],
+    [
+     "circle",
+     "(주위를) 돌다"
     ]
    ],
    "review": {
@@ -220,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-11-30",
+   "topic": "유클리드 혜성"
+  },
+  {
    "lang": "ja",
    "day": "2026-11-30",
    "topic": "은행나무 축제"
@@ -318,11 +327,6 @@
    "lang": "de",
    "day": "2026-11-24",
    "topic": "바르바라 가지"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-23",
-   "topic": "보이저 1호"
   }
  ],
  "hl": {
