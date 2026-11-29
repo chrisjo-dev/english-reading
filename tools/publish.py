@@ -697,7 +697,17 @@ def patch_page(lang, day, hl="ko"):
         page = migrate.apply(page)  # 예전 주소의 학습 기록 받기
     else:
         page = hls.translate(page, hl)
+    page = HL_HEAD_RE.sub("", page)
+    if ko and hls.overlay("en", lang, day).exists():
+        page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + hls.auto_script("en/"), 1)
+    if not ko:
+        page = page.replace('<base href="../">', '<base href="../">\n' + hls.auto_script(), 1)
+    if not ko or hls.overlay("en", lang, day).exists():
+        page = page.replace('<link rel="stylesheet"', hls.alternates(SITE, lang, day) + '<link rel="stylesheet"', 1)
     path.write_text(page, encoding="utf-8")
+
+
+HL_HEAD_RE = re.compile(r'<script id="hl-auto">.*?</script>\n|<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n')
 
 
 HL_LINK_CSS = ("  .hl-link { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px; margin: 0 0 14px;"
@@ -715,7 +725,7 @@ def hl_link(page, lang, day):
         return page
     if ".hl-link {" not in page:
         page = page.replace("  .gnb {", HL_LINK_CSS + "  .gnb {", 1)
-    a = ('    <a class="hl-link" href="en/" lang="en"><span>Read with English notes</span>'
+    a = ('    <a class="hl-link" href="en/" lang="en" data-hl="en"><span>Read with English notes</span>'
          '<small>Translations and word meanings in English</small><b aria-hidden="true">›</b></a>\n')
     return page.replace(LEVEL_SEG, a + LEVEL_SEG, 1)
 
@@ -725,7 +735,7 @@ def hl_header(lang, day):
     return ("<!-- gnb -->\n"
             '<header class="gnb"><div class="gnb-in">'
             '<a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
-            f'<a class="gnb-tap gnb-chip" href="/{lang}/{day}/" lang="ko"><span class="gnb-pill">한국어 해설</span></a>'
+            f'<a class="gnb-tap gnb-chip" href="/{lang}/{day}/" lang="ko" data-hl="ko"><span class="gnb-pill">한국어 해설</span></a>'
             "</div></header>\n<!-- /gnb -->\n")
 
 
@@ -890,6 +900,10 @@ def rebuild_root():
                 data["words_total"] += len(json.loads(f.read_text(encoding="utf-8")).get("words", []))
         recent += [{"lang": code, "day": d, "topic": entry(code, d)["topic"]} for d in days[:7]]
     order = list(langs.LANGS)
+    en_days = [(d, code) for code in data["langs"] for d in hls.days("en", code)]
+    if en_days:
+        d, code = max(en_days)
+        data["hl"] = {"en": f"/{code}/{d}/en/"}
     data["recent"] = sorted(recent, key=lambda r: (r["day"], -order.index(r["lang"])), reverse=True)[:7 * len(data["langs"])]
     (ROOT / "latest.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     try:  # 안내 페이지가 실패해도 지문 발행은 계속한다
@@ -924,6 +938,7 @@ def write_sitemap():
     for code, days in by_lang.items():
         entries.append((f"{SITE}/{code}/", days[0]))
         entries += [(f"{SITE}/{code}/{d}/", d) for d in days]
+        entries += [(f"{SITE}/{code}/{d}/{hl}/", d) for hl in hls.HLS if hl != "ko" for d in hls.days(hl, code) if d in days]
         rdir = ROOT / code / "review"
         if rdir.exists():
             entries += [(f"{SITE}/{code}/review/{r.name}/", r.name) for r in sorted(rdir.iterdir()) if r.is_dir()]
