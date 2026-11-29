@@ -50,6 +50,23 @@ const X = () => (
     <path d="M6 6l12 12M18 6L6 18" />
   </svg>
 );
+const Check = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M5 12.5l4.5 4.5L19 7.5" />
+  </svg>
+);
+const Globe = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="9" />
+    <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+  </svg>
+);
+// 고른 언어는 브라우저에 남긴다(tools/gnb.py SCRIPT, tools/hls.py auto_script 와 같은 키 hl)
+const keepLang = (v: string) => {
+  try {
+    localStorage.setItem("hl", v);
+  } catch {}
+};
 const Right = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
     <path d="M9 6l6 6-6 6" />
@@ -57,7 +74,9 @@ const Right = () => (
 );
 
 export default function Nav() {
-  const data = useLatest().langs;
+  const latest = useLatest();
+  const data = latest.langs;
+  const enHref = latest.hl?.en;
   // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
   const [panel, setPanel] = useState<"sheet" | "menu" | null>(null);
   const open = panel === "sheet";
@@ -239,6 +258,25 @@ export default function Nav() {
           </button>
         </div>
         <MeButton />
+        {/* 언어(시안 design/gnb-mobile G16). 영어 해설 페이지가 있을 때만 */}
+        {enHref && (
+          <div className="gm-hl" id="gnb-hl">
+            <p className="gm-sec">
+              <Globe />
+              언어, Language
+            </p>
+            <nav className="gm-lang" aria-label="Language">
+              <Link data-hl="ko" lang="ko" href="/" prefetch={false} aria-current="true" onClick={() => keepLang("ko")}>
+                한국어
+                <Check />
+              </Link>
+              <a data-hl="en" lang="en" href={enHref} onClick={() => keepLang("en")}>
+                English
+                <Check />
+              </a>
+            </nav>
+          </div>
+        )}
         <p className="gm-foot">
           <a href="/about/">소개</a>
           <a href="/privacy/">개인정보처리방침</a>

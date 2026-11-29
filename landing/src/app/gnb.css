@@ -109,10 +109,17 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gm-sec { margin: 14px 20px 4px; font-size: 12.5px; font-weight: 700; color: #6b7684; }
 .gm-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px 0 20px; font-size: 15.5px; font-weight: 600; }
 .gm-row svg { width: 18px; height: 18px; color: #b0b8c1; }
+.gm-row .gm-d { display: block; font-size: 12.5px; font-weight: 500; color: #6b7684; margin-top: 2px; }
+.gm-row[aria-current="page"] { color: var(--gnb-blue, #1b64da); }
+.gnb-menu .gm-row > span { padding: 6px 0; }
 .gnb-menu .gs-review { margin: 0 8px; }
-.gm-seg { display: flex; margin: 6px 16px 0; padding: 4px; border-radius: 12px; background: #f2f4f6; }
-.gm-seg a { flex: 1; text-align: center; padding: 9px 0; border-radius: 9px; font-size: 14px; font-weight: 700; color: #6b7684; }
-.gm-seg a[aria-current="true"] { background: #fff; color: #191f28; box-shadow: 0 1px 3px rgba(16,24,40,.08); }
+/* 언어 고르기(시안 design/gnb-mobile G16, G18). 언어 이름은 그 언어로, 고른 값은 브라우저에 남긴다(localStorage hl) */
+.gm-sec svg { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; }
+.gm-lang { display: flex; gap: 8px; margin: 6px 16px 0; }
+.gm-lang a { flex: 1; display: flex; align-items: center; justify-content: space-between; height: 48px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #e2e6ea; font-size: 15px; font-weight: 700; color: #4e5968; }
+.gm-lang a svg { display: none; width: 16px; height: 16px; }
+.gm-lang a[aria-current="true"] { border-color: var(--gnb-blue, #1b64da); background: #e8f3ff; color: var(--gnb-blue, #1b64da); }
+.gm-lang a[aria-current="true"] svg { display: block; }
 .gm-hl[hidden] { display: none; }
 .gm-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 16px 20px 24px; border-top: 1px solid #e5e8eb; font-size: 13px; color: #6b7684; }
 .gnb-menu .gm-row:focus-visible, .gnb-menu .gs-review:focus-visible, .gnb-menu .gnb-me:focus-visible { outline-offset: -2px; }

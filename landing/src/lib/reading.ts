@@ -42,5 +42,16 @@ export function loadLatest(): LatestData {
   data.recent = recent
     .sort((a, b) => (a.day === b.day ? LANGS.indexOf(a.lang) - LANGS.indexOf(b.lang) : a.day < b.day ? 1 : -1))
     .slice(0, LANGS.length * 7);
+  // 가장 최근 영어 해설 페이지(publish.py rebuild_root 의 hl.en 과 같은 규칙: i18n/en/<언어>/<날짜>.json 중 가장 새 날)
+  let en: [string, string] | null = null;
+  for (const lang of LANGS) {
+    const dir = path.join(ROOT, "i18n", "en", lang);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir)) {
+      const d = f.replace(/\.json$/, "");
+      if (f.endsWith(".json") && (!en || d > en[0])) en = [d, lang];
+    }
+  }
+  if (en) data.hl = { en: `/${en[1]}/${en[0]}/en/` };
   return data;
 }
