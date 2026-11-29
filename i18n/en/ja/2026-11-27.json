@@ -1,0 +1,148 @@
+{
+ "title_ko": "The secret of the pufferfish that closes its eyes",
+ "summary_ko": "A JLPT N3 Japanese reading about research on how pufferfish close their eyes, published by Kaikyokan, an aquarium in Shimonoseki. The muscle that closes a pufferfish's eyes seems to have developed from the muscle it uses to puff up its body.",
+ "topic": "The winking pufferfish",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "pufferfish",
+  "aquarium",
+  "muscle",
+  "science news"
+ ],
+ "words": [
+  [
+   "{仲間|なかま}",
+   "companion, the same group"
+  ],
+  [
+   "{飼育|しいく}する",
+   "to raise, to keep (animals)"
+  ],
+  [
+   "{閉|と}じる",
+   "to close (the eyes)"
+  ],
+  [
+   "めずらしい",
+   "rare, unusual"
+  ],
+  [
+   "{解剖|かいぼう}する",
+   "to dissect"
+  ],
+  [
+   "{筋肉|きんにく}",
+   "muscle"
+  ],
+  [
+   "{結果|けっか}",
+   "result"
+  ],
+  [
+   "わかる",
+   "to understand, to become clear"
+  ],
+  [
+   "ふくらませる",
+   "to puff up, to inflate"
+  ],
+  [
+   "{変化|へんか}する",
+   "to change"
+  ],
+  [
+   "つつく",
+   "to peck, to poke"
+  ],
+  [
+   "{記録|きろく}する",
+   "to record"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～らしいです (a guess based on evidence)",
+   "body": "`{変化|へんか}したらしいです` is used when you say \"it seems that ~, apparently ~\" based on evidence such as a research paper. With `～によると` before it, the sense of reported information becomes even clearer. When you are guessing only from your own feeling, `～と{思|おも}います` sounds natural."
+  },
+  {
+   "title": "～と{違|ちが}って (unlike ~)",
+   "body": "`ほかの{多|おお}くの{魚|さかな}と{違|ちが}って` means \"unlike many other fish\". Put the particle `と` on the thing you compare with, then say how it is different. Be careful not to use `が` or `に`."
+  }
+ ],
+ "answers": [
+  "At 'Kaikyokan', an aquarium in Shimonoseki, Yamaguchi Prefecture, about 100 species of the pufferfish group are kept.",
+  "Unlike many other fish, the pufferfish is a rare fish that can close its eyes.",
+  "Aquarium staff dissected 51 species of the pufferfish group and compared the muscles around their eyes.",
+  "As a result, they found that only fish in the pufferfish family have muscles for closing their eyes.",
+  "According to a paper published in August, this muscle seems to have changed from the muscle used to puff up the body.",
+  "In the sea as well, pufferfish were recorded closing their eyes when small fish pecked at their bodies."
+ ],
+ "advanced": [
+  {
+   "word": "{進化|しんか}する",
+   "meaning": "to evolve",
+   "confuse": "{変化|へんか}する is change in general, while {進化|しんか}する is how living things change over a long period of time.",
+   "example": "フグの{目|め}を{閉|と}じる{筋肉|きんにく}は、{長|なが}い{時間|じかん}をかけて**{進化|しんか}**しました。",
+   "example_ko": "The muscle that closes a pufferfish's eyes evolved over a long time."
+  },
+  {
+   "word": "{野生|やせい}",
+   "meaning": "in the wild, wild",
+   "confuse": null,
+   "example": "**{野生|やせい}**のフグが{目|め}を{閉|と}じる{様子|ようす}が{記録|きろく}されました。",
+   "example_ko": "Wild pufferfish were recorded closing their eyes."
+  },
+  {
+   "word": "{特有|とくゆう}",
+   "meaning": "unique to, peculiar to",
+   "confuse": null,
+   "example": "{目|め}を{閉|と}じる{筋肉|きんにく}は、フグ{科|か}に**{特有|とくゆう}**のものです。",
+   "example_ko": "The eye-closing muscle is unique to the pufferfish family."
+  },
+  {
+   "word": "{防|ふせ}ぐ",
+   "meaning": "to prevent",
+   "confuse": "{守|まも}る is to protect something, while {防|ふせ}ぐ is to stop something bad from happening.",
+   "example": "フグは{目|め}を{閉|と}じて、けがを**{防|ふせ}いで**いるのかもしれません。",
+   "example_ko": "Pufferfish may be closing their eyes to prevent injury."
+  },
+  {
+   "word": "{刺激|しげき}",
+   "meaning": "stimulus",
+   "confuse": null,
+   "example": "{小|ちい}さな{魚|さかな}につつかれる**{刺激|しげき}**で、フグは{目|め}を{閉|と}じました。",
+   "example_ko": "Pufferfish closed their eyes at the stimulus of being pecked by small fish."
+  },
+  {
+   "word": "{論文|ろんぶん}",
+   "meaning": "research paper",
+   "confuse": null,
+   "example": "この{研究|けんきゅう}の**{論文|ろんぶん}**は、アメリカの{雑誌|ざっし}に{載|の}りました。",
+   "example_ko": "The paper on this research was published in an American academic journal."
+  },
+  {
+   "word": "{比較|ひかく}する",
+   "meaning": "to compare",
+   "confuse": "It means the same as {比|くら}べる, but is used more often in writing and research.",
+   "example": "51{種類|しゅるい}の{魚|さかな}の{筋肉|きんにく}を**{比較|ひかく}**しました。",
+   "example_ko": "They compared the muscles of 51 species of fish."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "The aquarium in Yamaguchi Prefecture has many fish in the pufferfish group.",
+    "The pufferfish is a rare fish that can close its eyes.",
+    "People at the aquarium looked inside the bodies of 51 species of fish.",
+    "Only pufferfish had a muscle for closing their eyes.",
+    "This muscle changed from the muscle that puffs up the body.",
+    "In the sea, some pufferfish also closed their eyes when small fish pecked them."
+   ]
+  }
+ }
+}

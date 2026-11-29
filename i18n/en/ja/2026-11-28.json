@@ -1,0 +1,141 @@
+{
+ "title_ko": "Winter illuminations by the river",
+ "summary_ko": "A JLPT N3 everyday-life story in Japanese about a Saturday evening trip to a small riverside town to see winter illuminations. It is a made-up story for learning: the main character sips warm amazake and walks along a riverbank lined with blue lights.",
+ "topic": "Winter illuminations",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "illuminations",
+  "amazake",
+  "riverside",
+  "evening outing"
+ ],
+ "words": [
+  [
+   "{夕方|ゆうがた}",
+   "evening, dusk"
+  ],
+  [
+   "イルミネーション",
+   "illuminations, light displays"
+  ],
+  [
+   "{電球|でんきゅう}",
+   "light bulb"
+  ],
+  [
+   "{並|なら}ぶ",
+   "to line up, to stand in a row"
+  ],
+  [
+   "{寒|さむ}さ",
+   "the cold"
+  ],
+  [
+   "{手袋|てぶくろ}",
+   "gloves"
+  ],
+  [
+   "{屋台|やたい}",
+   "food stall, street stand"
+  ],
+  [
+   "{甘酒|あまざけ}",
+   "amazake (a sweet drink made from rice)"
+  ],
+  [
+   "{光|ひかり}",
+   "light"
+  ],
+  [
+   "{撮|と}る",
+   "to take (a photo)"
+  ],
+  [
+   "{旅|たび}",
+   "trip"
+  ],
+  [
+   "{思|おも}い{出|で}",
+   "memory"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ば～ほど (the more ~, the more ~)",
+   "body": "`{進|すす}めば{進|すす}むほど` means 'the further you go, the more ~'. Use the same verb twice, once in the `ば` form and once in the dictionary form, and add `ほど`: as the first thing increases, the second grows along with it. For adjectives, say `{寒|さむ}ければ{寒|さむ}いほど`."
+  },
+  {
+   "title": "～ながら (while ~ing)",
+   "body": "`{飲|の}みながら{歩|ある}きました` is 'I walked while drinking'. Drop `ます` from the ます form of a verb and add `ながら` to show one person doing two actions at the same time. The main action is the one that comes after, `{歩|ある}きました`."
+  }
+ ],
+ "answers": [
+  "On Saturday evening, I went to see illuminations in a riverside town about an hour away by train.",
+  "When I walked along the river from the station, countless blue bulbs were lined up on the trees, just like a road of stars.",
+  "As night fell, the cold got harsher, so I put on the gloves I had brought from home and wrapped a scarf around my neck too.",
+  "I bought warm amazake at a food stall near the bridge and walked slowly along the river, sipping it little by little.",
+  "The further in I went, the more the color of the lights changed, so I stopped many times to take photos.",
+  "It was a short trip, but those lights I saw on a cold night will surely become a precious winter memory."
+ ],
+ "advanced": [
+  {
+   "word": "{幻想的|げんそうてき}",
+   "meaning": "magical, dreamlike",
+   "confuse": null,
+   "example": "{青|あお}い{電球|でんきゅう}が{並|なら}ぶ{川|かわ}のそばは、とても**{幻想的|げんそうてき}**でした。",
+   "example_ko": "The riverside lined with blue bulbs was truly magical."
+  },
+  {
+   "word": "{点灯|てんとう}する",
+   "meaning": "to be switched on (lights)",
+   "confuse": null,
+   "example": "{夕方|ゆうがた}になると、イルミネーションが**{点灯|てんとう}し**ました。",
+   "example_ko": "As evening came, the illuminations were switched on."
+  },
+  {
+   "word": "{冷|ひ}え{込|こ}む",
+   "meaning": "to get bitterly cold",
+   "confuse": "Used when the temperature drops sharply and the cold becomes severe, more strongly than {冷|ひ}える.",
+   "example": "{夜|よる}になって**{冷|ひ}え{込|こ}んだ**ので、{手袋|てぶくろ}をはめました。",
+   "example_ko": "Night came and it got bitterly cold, so I put on gloves."
+  },
+  {
+   "word": "{散策|さんさく}",
+   "meaning": "a stroll",
+   "confuse": "Similar to {散歩|さんぽ}, but it is a written word with a stronger sense of walking slowly while enjoying the scenery.",
+   "example": "{甘酒|あまざけ}を{飲|の}みながら{川|かわ}のそばを**{散策|さんさく}**しました。",
+   "example_ko": "I strolled along the river while drinking amazake."
+  },
+  {
+   "word": "{見|み}とれる",
+   "meaning": "to gaze, entranced",
+   "confuse": null,
+   "example": "{光|ひかり}の{色|いろ}が{変|か}わるたびに、{思|おも}わず**{見|み}とれ**ました。",
+   "example_ko": "Each time the color of the lights changed, I found myself gazing at it, entranced."
+  },
+  {
+   "word": "{名残惜|なごりお}しい",
+   "meaning": "sad to leave",
+   "confuse": "{残念|ざんねん} is disappointment that things did not go as hoped, while {名残惜|なごりお}しい is feeling sorry to part.",
+   "example": "{帰|かえ}りの{電車|でんしゃ}に{乗|の}るとき、とても**{名残惜|なごりお}しく**{感|かん}じました。",
+   "example_ko": "I felt very sad to leave when I got on the train home."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On Saturday evening, I went to see illuminations.",
+    "Blue bulbs were lined up on the trees near the river.",
+    "It was very cold at night, so I put on gloves.",
+    "I bought warm amazake at a food stall and drank it.",
+    "As I walked, the color of the lights changed, so I took photos.",
+    "It was a short trip, but it became a good memory."
+   ]
+  }
+ }
+}

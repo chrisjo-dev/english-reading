@@ -12,6 +12,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import langs  # noqa: E402
+import hls  # noqa: E402
 import prepare_site  # noqa: E402
 import publish  # noqa: E402
 
@@ -42,7 +43,8 @@ class FooterTest(unittest.TestCase):
             s = p.read_text(encoding="utf-8")
             self.assertEqual(WSPACE_HREF.findall(s), [], p)
             if "site-footer" in s and p.parent.name not in INFO:
-                self.assertIn(publish.footer_links(), s, p)
+                hl = p.parent.name if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.parent.parent.name) else "ko"  # /<lang>/<day>/<hl>/ 는 그 언어로 바꾼 링크
+                self.assertIn(publish.footer_links() if hl == "ko" else hls.translate(publish.footer_links(), hl), s, p)
 
     def test_landing_footer_links(self):
         src = (ROOT / "landing/src/components/Footer.tsx").read_text(encoding="utf-8")

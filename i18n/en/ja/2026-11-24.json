@@ -1,0 +1,141 @@
+{
+ "title_ko": "Yukizuri: protecting pine trees from snow",
+ "summary_ko": "A JLPT N3 Japanese reading introducing yukizuri, the practice of hanging ropes from pine branches every winter at Kenrokuen, a garden in Kanazawa. On the Karasaki Pine, the first tree they work on, about 800 straw ropes are spread out like an umbrella from five poles.",
+ "topic": "Yukizuri",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar",
+  "About 4 min"
+ ],
+ "keywords": [
+  "yukizuri",
+  "Kenrokuen",
+  "pine tree",
+  "winter preparation"
+ ],
+ "words": [
+  [
+   "{守|まも}る",
+   "to protect"
+  ],
+  [
+   "{雪吊|ゆきづ}り",
+   "yukizuri (tying ropes to branches to guard against snow)"
+  ],
+  [
+   "{枝|えだ}",
+   "branch"
+  ],
+  [
+   "{折|お}れる",
+   "to break, to snap"
+  ],
+  [
+   "{作業|さぎょう}",
+   "work, task"
+  ],
+  [
+   "{縄|なわ}",
+   "straw rope, rope"
+  ],
+  [
+   "{傘|かさ}",
+   "umbrella"
+  ],
+  [
+   "{方法|ほうほう}",
+   "method, way"
+  ],
+  [
+   "わら",
+   "straw"
+  ],
+  [
+   "{庭師|にわし}",
+   "gardener"
+  ],
+  [
+   "{支|ささ}える",
+   "to support, to hold up"
+  ],
+  [
+   "{積|つ}もる",
+   "to pile up (snow)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～てきました (a gradual change)",
+   "body": "Unlike plain 'it got cold', `{寒|さむ}くなってきました` gives the feeling that things changed little by little until reaching the current state. It is often used with `だんだん` (gradually)."
+  },
+  {
+   "title": "～のように (like ~)",
+   "body": "`{傘|かさ}のように{広|ひろ}がる` means 'to spread out like an umbrella'. After a noun, add `の` to make `{傘|かさ}のように`. Use `ように` before a verb and `ような` before a noun."
+  }
+ ],
+ "answers": [
+  "At Kenrokuen in Kanazawa, every year in early November, 'yukizuri' begins to protect the trees from snow.",
+  "Snow in the Hokuriku region is wet and heavy, so if left alone, pine branches can end up breaking.",
+  "The first job is a large pine called the 'Karasaki Pine', where about 800 ropes are strung from five poles.",
+  "This method, where the ropes spread out like an umbrella from the top of the pole, is called 'apple hanging (ringozuri)'.",
+  "About 4,000 kilograms of straw rope are used, and seven gardeners carry on the work little by little until mid-December.",
+  "It has gradually gotten colder, but because the ropes hold the branches from above, they rarely break even when snow piles up."
+ ],
+ "advanced": [
+  {
+   "word": "{樹木|じゅもく}",
+   "meaning": "trees",
+   "confuse": "{木|き} is the everyday word, while {樹木|じゅもく} often appears in formal writing such as garden or park signs.",
+   "example": "{雪吊|ゆきづ}りは、{雪|ゆき}から**{樹木|じゅもく}**を{守|まも}るために{行|おこな}われます。",
+   "example_ko": "Yukizuri is carried out to protect trees from snow."
+  },
+  {
+   "word": "{庭園|ていえん}",
+   "meaning": "garden",
+   "confuse": "{庭|にわ} broadly includes a house's yard, while {庭園|ていえん} means a large, carefully designed garden.",
+   "example": "{兼六園|けんろくえん}は{金沢|かなざわ}にある{有名|ゆうめい}な**{庭園|ていえん}**です。",
+   "example_ko": "Kenrokuen is a famous garden in Kanazawa."
+  },
+  {
+   "word": "{冬支度|ふゆじたく}",
+   "meaning": "preparing for winter",
+   "confuse": null,
+   "example": "{雪吊|ゆきづ}りは{兼六園|けんろくえん}の**{冬支度|ふゆじたく}**です。",
+   "example_ko": "Yukizuri is Kenrokuen's preparation for winter."
+  },
+  {
+   "word": "{職人|しょくにん}",
+   "meaning": "craftsman, artisan",
+   "confuse": null,
+   "example": "{庭師|にわし}などの**{職人|しょくにん}**が、{縄|なわ}を1{本|ぽん}ずつ{張|は}ります。",
+   "example_ko": "Craftsmen such as gardeners string the ropes one by one."
+  },
+  {
+   "word": "{重|おも}み",
+   "meaning": "weight",
+   "confuse": "{重|おも}さ is weight you can measure, while {重|おも}み is used more for the felt weight pressing down on something.",
+   "example": "{雪|ゆき}の**{重|おも}み**で{松|まつ}の{枝|えだ}が{折|お}れることがあります。",
+   "example_ko": "Pine branches can break under the weight of the snow."
+  },
+  {
+   "word": "{伝統|でんとう}",
+   "meaning": "tradition",
+   "confuse": null,
+   "example": "{雪吊|ゆきづ}りは{金沢|かなざわ}の{冬|ふゆ}の**{伝統|でんとう}**として{知|し}られています。",
+   "example_ko": "Yukizuri is known as a winter tradition of Kanazawa."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "At Kenrokuen in Kanazawa, they protect the trees with 'yukizuri' in November.",
+    "The snow is heavy, so pine branches sometimes break.",
+    "The first one is a big pine tree, and they use about 800 ropes.",
+    "The name of this method is 'ringozuri'.",
+    "The work is hard, but seven gardeners work until December.",
+    "The ropes hold up the branches, so it is fine even when it snows."
+   ]
+  }
+ }
+}
