@@ -63,7 +63,7 @@
       // 필수 동의 기록이 없으면(로그인 화면에서 처음 만들고 동의 화면을 떠난 계정) 동의 화면부터(K33)
       if (p.data && !p.data.agreed_at) { location.replace("/join/agree/?" + new URLSearchParams({ next: "/me/" }).toString()); return; }
       head(row.nickname, prov);
-      try { localStorage.setItem("dkh-me", JSON.stringify({ n: row.nickname || "" })); } catch (e) {}
+      try { var k0 = JSON.parse(localStorage.getItem("dkh-me")) || {}; k0.n = row.nickname || ""; localStorage.setItem("dkh-me", JSON.stringify(k0)); } catch (e) {}
       mailPaint(row);
       $("mailTg").disabled = false; $("mailEdit").disabled = false;
       if (want) turnOn(row);
@@ -113,6 +113,8 @@
   function mailSay(t, err) { var m = $("mailMsg"); m.textContent = t; m.classList.toggle("err", !!err); m.hidden = !t; }
   function mailPaint(p) {
     mail = p;
+    // 위 메뉴의 '아침 메일 설정' 설명(tools/gnb.py SCRIPT)이 쓰도록 이 기기에 남긴다: ml 받을 언어, mo 받는 중인지
+    try { var k = JSON.parse(localStorage.getItem("dkh-me")) || {}; k.ml = p.mail_lang || "en"; k.mo = !!p.mail_opt_in; localStorage.setItem("dkh-me", JSON.stringify(k)); } catch (e) {}
     $("mailAddr").textContent = p.email || "받을 주소가 없어요";
     $("mailTg").setAttribute("aria-checked", String(!!p.mail_opt_in));
     $("mailWait").hidden = !(p.mail_opt_in && p.mail_wait);

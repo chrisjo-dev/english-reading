@@ -61,6 +61,38 @@ const Globe = () => (
     <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
   </svg>
 );
+// 오늘 복습할 단어: 오늘까지 복습할 단어 수와, 가장 많은 언어의 최신 지문 단어 카드 주소(마이페이지 me.js 와 같은 규칙)
+function dueToday(langs: Record<string, { latest?: string }>): { n: number; href: string } | null {
+  try {
+    const db = JSON.parse(localStorage.getItem("drill:v1") || "null") || {};
+    const t = new Date();
+    const ty = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+    const by: Record<string, number> = {};
+    let n = 0;
+    for (const it of Object.values(db.items || {}) as { due?: string; l?: string }[]) {
+      if (it.due && it.due <= ty) {
+        n++;
+        by[String(it.l)] = (by[String(it.l)] || 0) + 1;
+      }
+    }
+    const l = Object.keys(by).sort((a, b) => by[b] - by[a])[0];
+    // 개수는 이동할 언어의 것(마이페이지 '○○ 오늘 복습 N개 풀기'와 같다)
+    return n && l && langs[l]?.latest ? { n: by[l], href: `/${l}/${langs[l].latest}/#drill` } : null;
+  } catch {
+    return null;
+  }
+}
+// 아침 메일 설정 설명: 마이페이지(me.js)가 이 기기에 남긴 dkh-me 의 ml(받을 언어), mo(받는 중). tools/gnb.py SCRIPT 와 같은 문구
+function mailNote(): string {
+  try {
+    const k = JSON.parse(localStorage.getItem("dkh-me") || "null") || {};
+    if (typeof k.mo !== "boolean") return "";
+    const names: Record<string, string> = { en: "영어", ja: "일본어", de: "독일어" };
+    return k.mo ? `${names[k.ml] || "영어"}, 매일 아침` : "받지 않는 중";
+  } catch {
+    return "";
+  }
+}
 // 고른 언어는 브라우저에 남긴다(tools/gnb.py SCRIPT, tools/hls.py auto_script 와 같은 키 hl)
 const keepLang = (v: string) => {
   try {
@@ -77,6 +109,15 @@ export default function Nav() {
   const latest = useLatest();
   const data = latest.langs;
   const enHref = latest.hl?.en;
+  // 로그인 여부(아침 메일 설정 줄)와 오늘 복습할 단어(이 기기 drill:v1, tools/gnb.py SCRIPT 와 같은 규칙)
+  const [signedIn, setSignedIn] = useState(false);
+  const [mailDesc, setMailDesc] = useState("");
+  const [due, setDue] = useState<{ n: number; href: string } | null>(null);
+  useEffect(() => {
+    setSignedIn(readMe().on);
+    setMailDesc(mailNote());
+    setDue(dueToday(data));
+  }, [data]);
   // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
   const [panel, setPanel] = useState<"sheet" | "menu" | null>(null);
   const open = panel === "sheet";
@@ -258,6 +299,32 @@ export default function Nav() {
           </button>
         </div>
         <MeButton />
+        {signedIn && (
+          <a className="gm-row" id="gnb-mailset" href="/me/#mailcard">
+            <span>
+              아침 메일 설정
+              <small className="gm-d" id="gnb-mailset-d">
+                {mailDesc}
+              </small>
+            </span>
+            <Right />
+          </a>
+        )}
+        {/* 학습(시안 G21, G22). 첫 화면은 언어가 없어 오늘 복습할 단어와 내 해석 노트만 */}
+        <p className="gm-sec">학습</p>
+        {due && (
+          <a className="gm-row" id="gnb-due" href={due.href}>
+            <span>오늘 복습할 단어</span>
+            <b className="gm-n" id="gnb-due-n">
+              {due.n}
+            </b>
+            <Right />
+          </a>
+        )}
+        <a className="gm-row" href="/me/notes/">
+          내 해석 노트
+          <Right />
+        </a>
         {/* 언어(시안 design/gnb-mobile G16). 영어 해설 페이지가 있을 때만 */}
         {enHref && (
           <div className="gm-hl" id="gnb-hl">

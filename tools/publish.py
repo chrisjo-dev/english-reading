@@ -1177,7 +1177,7 @@ def info_ld(folder, title, desc, kind):
 def rebuild_info_pages():
     """소개, 개인정보처리방침, 연락처 페이지를 만든다. 여러 번 돌려도 같다."""
     # 언어가 없는 페이지지만 '지난 지문'과 시트를 쓰려고 영어를 기본으로 두고, 언어 탭의 '지금 보는 중' 표시만 뺀다
-    head = gnb.header_html("en", "/#subscribe").replace(' class="on" aria-current="page"', "", 1)
+    head = gnb.header_html(None, "/#subscribe")  # 언어가 없는 페이지: 메뉴에 특정 언어의 지난 지문, 복습을 두지 않는다
     for folder, title, desc, kind, body in info_pages():
         url = f"{SITE}/{folder}/"
         footer = f'<footer class="site-footer">{footer_links(f"/{folder}/")}</footer>\n'
@@ -1200,7 +1200,7 @@ def rebuild_info_pages():
 
 # 로그인 페이지(/join/, /join/callback/, /me/, 시안 design/kakao-login K02, K03, K04, K06). 검색에는 내보내지 않는다.
 # 스크립트: assets/auth.js(설정과 Supabase 연결) 다음에 화면별 스크립트. 콜백 페이지는 광고와 통계를 부르지 않는다.
-ACCOUNT_V = "14"
+ACCOUNT_V = "15"
 ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, .gbtn 처럼 display 를 정한 요소도 hidden 이면 숨긴다 */
   :root { --blue: #2a52d4; --blue-soft: #eff3fd; --green: #0f9d6b; --green-soft: #e8f7f1; --coral: #f04452; --coral-soft: #ffeeee; --opt: #f4f6f8; --line: #eef0f3; }
   .step { font-size: 13px; font-weight: 700; color: var(--blue); }
@@ -1435,7 +1435,7 @@ def account_pages():
 
 def rebuild_account_pages():
     """가입, 로그인 콜백, 내 기록 페이지를 만든다. 여러 번 돌려도 같다."""
-    head = gnb.header_html("en", "/#subscribe").replace(' class="on" aria-current="page"', "", 1)
+    head = gnb.header_html(None, "/#subscribe")  # 언어가 없는 페이지: 메뉴에 특정 언어의 지난 지문, 복습을 두지 않는다
     for folder, title, body, js, with_ga in account_pages():
         footer = f'<footer class="site-footer">{footer_links()}</footer>\n'
         mine = folder.startswith("me")  # 내 해석 노트와 그 카드(시안 mine-notes)
