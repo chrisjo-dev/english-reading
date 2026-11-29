@@ -211,6 +211,7 @@ class TestDaily(unittest.TestCase):
             ("chips", lambda o: o.__setitem__("chips", [])),
             ("meaning", lambda o: o["words"][0].__setitem__(1, " ")),
             ("points body", lambda o: o["points"][0].pop("body")),
+            ("title number", lambda o: o.__setitem__("title_ko", 3)),
         ]
         with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
             (Path(t) / "content" / lang).mkdir(parents=True)
@@ -223,6 +224,29 @@ class TestDaily(unittest.TestCase):
                     (Path(t) / "i18n" / hl / lang / f"{day}.json").write_text(json.dumps(o, ensure_ascii=False), encoding="utf-8")
                     self.assertTrue(hls.problems(hl, lang, day))
                     self.assertFalse(hls.has(hl, lang, day))
+
+    def test_top_level_not_object(self):
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "overlay", lambda *a: Path(t) / "x.json"):
+            for bad in ("null", "3", "[]"):
+                (Path(t) / "x.json").write_text(bad, encoding="utf-8")
+                self.assertEqual(hls.problems("en", "de", "2026-11-28"), ["모양이 원본과 다름: 맨 위가 객체가 아님"])
+
+    def test_english_failure_does_not_stop_korean_publish(self):
+        """publish_day: 영어판 만들기가 무슨 예외를 내도 한국어 페이지는 이어서 만든다."""
+        import publish
+        from unittest import mock
+        calls = []
+        with mock.patch.object(publish, "publish_hl", side_effect=AttributeError("boom")), \
+             mock.patch.object(publish.hls, "has", return_value=True), \
+             mock.patch.object(publish.hls, "days", return_value=[]), \
+             mock.patch.object(publish.thumb, "build"), \
+             mock.patch.object(publish, "patch_page", side_effect=lambda *a: calls.append(a)), \
+             mock.patch.object(publish, "neighbors", return_value=[]), \
+             mock.patch.object(publish, "rebuild_lists"), mock.patch.object(publish, "rebuild_root"):
+            publish.publish_day("ja", "2026-11-29", "life")
+        self.assertIn(("ja", "2026-11-29"), calls)
 
     def test_routines_write_en_notes(self):
         for lang in ("ja", "de"):

@@ -90,6 +90,8 @@ def problems(hl, lang, day, c=None):
         o = json.loads(overlay(hl, lang, day).read_text(encoding="utf-8"))
     except (OSError, ValueError) as e:
         return [f"읽을 수 없음: {e}"]
+    if not isinstance(o, dict):
+        return ["모양이 원본과 다름: 맨 위가 객체가 아님"]
     out = [f"없는 칸: {f}" for f in fields(c) if f in c and f not in o]
     try:
         out += _shape(c, o)
@@ -106,7 +108,7 @@ def _text(x):
 
 def _shape(c, o):
     """덧씌우기 o 가 원본 c 와 같은 모양인지. 원문 칸은 같아야 하고, 옮긴 칸은 비어 있으면 안 된다."""
-    out = []
+    out = [f"{f} 가 비어 있거나 글자가 아님" for f in ("title_ko", "topic", "summary_ko") if f in c and not _text(o.get(f))]
     for f in ("chips", "keywords"):
         if f in c and (len(o.get(f, [])) != len(c[f]) or not all(_text(x) for x in o.get(f, []))):
             out.append(f"{f} 는 원본과 같은 수의 글자여야 함")

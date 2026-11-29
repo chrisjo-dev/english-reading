@@ -1649,7 +1649,10 @@ def publish_day(lang, day, cat=None):
         if hl != "ko" and hls.has(hl, lang, day):
             # 그날 영어판과, 메뉴 날짜 목록이 바뀌는 최근 영어판 페이지들(메뉴가 최근 7일을 보여 준다)
             for d in [day] + [x for x in hls.days(hl, lang)[:8] if x != day]:
-                publish_hl(lang, d, hl)
+                try:
+                    publish_hl(lang, d, hl)
+                except Exception as e:  # noqa: BLE001  영어판이 무슨 이유로 실패해도 한국어 발행과 메일은 이어 간다
+                    print(f"::warning::영어판 {lang}/{d}/{hl}/ 를 만들지 못했어요: {type(e).__name__} {e}", file=sys.stderr)
     patch_page(lang, day)
     # 바로 앞, 뒤 날짜 페이지의 '다른 날 지문' 카드도 새 지문에 맞춘다(전날 페이지의 "내일 아침에 올라와요"를 오늘 링크로)
     for d in neighbors(lang, day):
