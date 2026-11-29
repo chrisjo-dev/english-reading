@@ -1177,7 +1177,7 @@ def info_ld(folder, title, desc, kind):
 def rebuild_info_pages():
     """소개, 개인정보처리방침, 연락처 페이지를 만든다. 여러 번 돌려도 같다."""
     # 언어가 없는 페이지지만 '지난 지문'과 시트를 쓰려고 영어를 기본으로 두고, 언어 탭의 '지금 보는 중' 표시만 뺀다
-    head = gnb.header_html("en", "/#subscribe").replace(' class="on" aria-current="page"', "", 1)
+    head = gnb.header_html(None, "/#subscribe")  # 언어가 없는 페이지: 메뉴에 특정 언어의 지난 지문, 복습을 두지 않는다
     for folder, title, desc, kind, body in info_pages():
         url = f"{SITE}/{folder}/"
         footer = f'<footer class="site-footer">{footer_links(f"/{folder}/")}</footer>\n'
@@ -1435,7 +1435,7 @@ def account_pages():
 
 def rebuild_account_pages():
     """가입, 로그인 콜백, 내 기록 페이지를 만든다. 여러 번 돌려도 같다."""
-    head = gnb.header_html("en", "/#subscribe").replace(' class="on" aria-current="page"', "", 1)
+    head = gnb.header_html(None, "/#subscribe")  # 언어가 없는 페이지: 메뉴에 특정 언어의 지난 지문, 복습을 두지 않는다
     for folder, title, body, js, with_ga in account_pages():
         footer = f'<footer class="site-footer">{footer_links()}</footer>\n'
         mine = folder.startswith("me")  # 내 해석 노트와 그 카드(시안 mine-notes)

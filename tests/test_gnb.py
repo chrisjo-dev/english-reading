@@ -173,6 +173,26 @@ class TestMenuMarkup(unittest.TestCase):
             self.assertIn(x, nav)
         self.assertLess(nav.index('id="gnb-menu"'), nav.index("<MeButton />"))
 
+    def test_menu_more_rows(self):
+        """시안 G21, G22: 학습 묶음(오늘 지문, 오늘 복습할 단어, 내 해석 노트), 로그인 뒤 아침 메일 설정. 언어 없는 페이지는 특정 언어 줄을 두지 않는다."""
+        h = gnb.header_html("ja")
+        menu = h[h.index('id="gnb-menu"'):]
+        for x in ('id="gnb-mailset" href="/me/#mailcard" hidden', 'data-today="ja" href="/ja/"', 'data-ds-today="ja"',
+                  'id="gnb-due" href="/me/" hidden', 'href="/ja/archive/">지난 지문', 'href="/me/notes/">내 해석 노트'):
+            self.assertIn(x, menu)
+        self.assertLess(menu.index("오늘 지문"), menu.index("오늘 복습할 단어"))
+        n = gnb.header_html(None)
+        nmenu = n[n.index('id="gnb-menu"'):]
+        self.assertIn('id="gnb-due"', nmenu)
+        self.assertIn('href="/me/notes/"', nmenu)
+        self.assertNotIn("archive", nmenu)
+        self.assertNotIn("data-today", nmenu)
+        for f in ("me/index.html", "privacy/index.html", "login/index.html"):
+            page = (ROOT / f).read_text(encoding="utf-8")
+            self.assertNotIn('class="gm-row" href="/en/archive/"', page, f)
+        self.assertIn("ms.hidden=false", gnb.SCRIPT)  # 로그인이면 메일 설정
+        self.assertIn("'/#drill'", gnb.SCRIPT.replace("'/'+d.langs[dl].latest+'/#drill'", "'/#drill'"))
+
     def test_landing_uses_same_css(self):
         css = (ROOT / "landing" / "src" / "app" / "gnb.css").read_text(encoding="utf-8")
         self.assertTrue(css.endswith(gnb.CSS))

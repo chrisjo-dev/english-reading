@@ -129,6 +129,8 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gm-sec { margin: 14px 20px 4px; font-size: 12.5px; font-weight: 700; color: #6b7684; }
 .gm-row { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px 0 20px; font-size: 15.5px; font-weight: 600; }
 .gm-row svg { width: 18px; height: 18px; color: #b0b8c1; }
+.gm-row .gm-n { margin-left: auto; margin-right: 6px; min-width: 22px; height: 22px; padding: 0 7px; box-sizing: border-box; border-radius: 999px; background: #f04452; color: #fff; font-size: 12px; font-weight: 800; display: inline-grid; place-items: center; }
+.gm-row[hidden] { display: none; }
 .gm-row .gm-d { display: block; font-size: 12.5px; font-weight: 500; color: #6b7684; margin-top: 2px; }
 .gm-row[aria-current="page"] { color: var(--gnb-blue, #1b64da); }
 .gnb-menu .gm-row > span { padding: 6px 0; }
@@ -261,7 +263,14 @@ def header_html(lang=None, mail="#subscribe", on_archive=False):
         '<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden>\n'
         f'  <div class="gm-head"><p id="gnb-menu-h">메뉴</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="메뉴 닫기">{ICON_X}</button></div>\n'
         "  " + ME_HTML + "\n"
-        + (f'  <p class="gm-sec">학습</p>\n  <a class="gm-row" href="/{lang}/archive/">지난 지문{ICON_RIGHT}</a>\n' + review if lang else "") +
+        # 시안 G21, G22: 로그인 뒤 아침 메일 설정, 학습 묶음(오늘 지문, 오늘 복습할 단어, 이번 주 단어 복습, 지난 지문, 내 해석 노트)
+        f'  <a class="gm-row" id="gnb-mailset" href="/me/#mailcard" hidden>아침 메일 설정{ICON_RIGHT}</a>\n'
+        '  <p class="gm-sec">학습</p>\n'
+        + (f'  <a class="gm-row" data-today="{lang}" href="/{lang}/"><span>오늘 지문<small class="gm-d" data-ds-today="{lang}">'
+           f'{langs.LANGS[lang]["name"]}</small></span>{ICON_RIGHT}</a>\n' if lang else "")
+        + f'  <a class="gm-row" id="gnb-due" href="/me/" hidden><span>오늘 복습할 단어</span><b class="gm-n" id="gnb-due-n"></b>{ICON_RIGHT}</a>\n'
+        + (review + f'  <a class="gm-row" href="/{lang}/archive/">지난 지문{ICON_RIGHT}</a>\n' if lang else "")
+        + f'  <a class="gm-row" href="/me/notes/">내 해석 노트{ICON_RIGHT}</a>\n' +
         # 언어: 영어로 볼 곳(같은 날 영어 페이지, 없으면 가장 최근 영어 페이지)이 있을 때 SCRIPT 가 보인다(tools/hls.py)
         LANG_PICK +
         f'  <p class="gm-foot">{FOOT_LINKS}</p>\n'
@@ -291,6 +300,7 @@ SCRIPT = r"""<script id="gnb-js">(function(){
       me.querySelector('.gm-av').textContent=nick?nick.charAt(0):'나';
       me.querySelector('.gm-t').textContent='마이페이지';
       var b=me.querySelector('.gm-b');if(n){b.textContent='\ud83d\udd25'+n;b.hidden=false;}
+      var ms=document.getElementById('gnb-mailset');if(ms)ms.hidden=false;
     }else if(/^\/[A-Za-z0-9._\/-]*$/.test(location.pathname)&&location.pathname.indexOf('/join/')!==0&&location.pathname.indexOf('/login/')!==0){
       me.href='/login/?next='+encodeURIComponent(location.pathname);
     }
@@ -364,6 +374,15 @@ SCRIPT = r"""<script id="gnb-js">(function(){
     [].forEach.call(sheet.querySelectorAll('[data-ds]'),function(s){var x=d.langs[s.getAttribute('data-ds')];
       if(x&&x.topic)s.textContent=s.getAttribute('data-level')+', 오늘은 '+String(x.topic).replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1');});
     if(hl&&hl.hidden&&d.hl&&d.hl.en){hen.href=d.hl.en;hl.hidden=false;}
+    [].forEach.call(document.querySelectorAll('[data-ds-today]'),function(s){var c=s.getAttribute('data-ds-today'),x=d.langs[c];
+      if(x&&x.topic)s.textContent=s.textContent.split(',')[0]+', 오늘은 '+String(x.topic).replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1');});
+    // 오늘 복습할 단어: 이 기기 단어 기록(drill:v1)에서 오늘까지 복습할 것. 가장 많은 언어의 최신 지문 단어 카드로(마이페이지 me.js 와 같은 규칙)
+    var dg=document.getElementById('gnb-due');
+    if(dg)try{var db=JSON.parse(localStorage.getItem('drill:v1')||'null')||{},t=new Date(),ty=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2),dn={},dt=0;
+      Object.keys(db.items||{}).forEach(function(k){var it=db.items[k];if(it.due&&it.due<=ty){dt++;dn[it.l]=(dn[it.l]||0)+1;}});
+      var dl=Object.keys(dn).sort(function(a,b){return dn[b]-dn[a];})[0];
+      if(dt&&dl&&d.langs[dl]&&d.langs[dl].latest){dg.href='/'+dl+'/'+d.langs[dl].latest+'/#drill';document.getElementById('gnb-due-n').textContent=dt;dg.hidden=false;}
+    }catch(x){}
     var rv=document.getElementById('gnb-review');
     if(rv){var x=d.langs[rv.getAttribute('data-lang')];
       if(x&&x.review&&x.review.day){rv.href='/'+rv.getAttribute('data-lang')+'/review/'+x.review.day+'/';
