@@ -98,7 +98,11 @@ test('저장 키: 로그인 흐름이 쓰는 키와 위 메뉴가 읽는 키가 
   assert.match(auth, /var STORAGE_KEY = "dkh-auth";/);
   assert.match(auth, /var DRILL_KEY = "drill:v1";/);
   assert.match(fs.readFileSync(new URL('../assets/drill.js', import.meta.url), 'utf8'), /var KEY = 'drill:v1'/);
-  for (const f of ['../assets/join-callback.js', '../assets/me.js']) {
-    assert.match(fs.readFileSync(new URL(f, import.meta.url), 'utf8'), /localStorage\.setItem\("dkh-me", JSON\.stringify\(\{ n: /, f);
-  }
+  assert.match(fs.readFileSync(new URL('../assets/join-callback.js', import.meta.url), 'utf8'), /localStorage\.setItem\("dkh-me", JSON\.stringify\(\{ n: /);
+  // 마이페이지는 같은 dkh-me 에 닉네임(n)과 메일 설정(ml 받을 언어, mo 받는 중)을 더해 쓴다. 위 메뉴 '아침 메일 설정' 설명이 읽는다
+  const me = fs.readFileSync(new URL('../assets/me.js', import.meta.url), 'utf8');
+  assert.match(me, /k0\.n = row\.nickname/);
+  assert.match(me, /k\.ml = p\.mail_lang \|\| "en"; k\.mo = !!p\.mail_opt_in; localStorage\.setItem\("dkh-me"/);
+  const gnb = fs.readFileSync(new URL('../tools/gnb.py', import.meta.url), 'utf8');
+  assert.match(gnb, /typeof info\.mo==='boolean'/);
 });

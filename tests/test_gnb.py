@@ -191,7 +191,8 @@ class TestMenuMarkup(unittest.TestCase):
             page = (ROOT / f).read_text(encoding="utf-8")
             self.assertNotIn('class="gm-row" href="/en/archive/"', page, f)
         self.assertIn("ms.hidden=false", gnb.SCRIPT)  # 로그인이면 메일 설정
-        self.assertIn("'/#drill'", gnb.SCRIPT.replace("'/'+d.langs[dl].latest+'/#drill'", "'/#drill'"))
+        self.assertIn("dg.href='/'+dl+'/'+d.langs[dl].latest+'/#drill'", gnb.SCRIPT)  # 가장 많은 언어의 최신 지문 단어 카드
+        self.assertIn("textContent=dn[dl]", gnb.SCRIPT)  # 개수도 그 언어의 것(마이페이지 단추와 같다)
 
     def test_landing_uses_same_css(self):
         css = (ROOT / "landing" / "src" / "app" / "gnb.css").read_text(encoding="utf-8")

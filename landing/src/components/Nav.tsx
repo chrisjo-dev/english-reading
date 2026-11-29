@@ -70,15 +70,27 @@ function dueToday(langs: Record<string, { latest?: string }>): { n: number; href
     const by: Record<string, number> = {};
     let n = 0;
     for (const it of Object.values(db.items || {}) as { due?: string; l?: string }[]) {
-      if (it.due && it.due <= ty && it.l) {
+      if (it.due && it.due <= ty) {
         n++;
-        by[it.l] = (by[it.l] || 0) + 1;
+        by[String(it.l)] = (by[String(it.l)] || 0) + 1;
       }
     }
     const l = Object.keys(by).sort((a, b) => by[b] - by[a])[0];
-    return n && l && langs[l]?.latest ? { n, href: `/${l}/${langs[l].latest}/#drill` } : null;
+    // 개수는 이동할 언어의 것(마이페이지 '○○ 오늘 복습 N개 풀기'와 같다)
+    return n && l && langs[l]?.latest ? { n: by[l], href: `/${l}/${langs[l].latest}/#drill` } : null;
   } catch {
     return null;
+  }
+}
+// 아침 메일 설정 설명: 마이페이지(me.js)가 이 기기에 남긴 dkh-me 의 ml(받을 언어), mo(받는 중). tools/gnb.py SCRIPT 와 같은 문구
+function mailNote(): string {
+  try {
+    const k = JSON.parse(localStorage.getItem("dkh-me") || "null") || {};
+    if (typeof k.mo !== "boolean") return "";
+    const names: Record<string, string> = { en: "영어", ja: "일본어", de: "독일어" };
+    return k.mo ? `${names[k.ml] || "영어"}, 매일 아침` : "받지 않는 중";
+  } catch {
+    return "";
   }
 }
 // 고른 언어는 브라우저에 남긴다(tools/gnb.py SCRIPT, tools/hls.py auto_script 와 같은 키 hl)
@@ -99,9 +111,11 @@ export default function Nav() {
   const enHref = latest.hl?.en;
   // 로그인 여부(아침 메일 설정 줄)와 오늘 복습할 단어(이 기기 drill:v1, tools/gnb.py SCRIPT 와 같은 규칙)
   const [signedIn, setSignedIn] = useState(false);
+  const [mailDesc, setMailDesc] = useState("");
   const [due, setDue] = useState<{ n: number; href: string } | null>(null);
   useEffect(() => {
     setSignedIn(readMe().on);
+    setMailDesc(mailNote());
     setDue(dueToday(data));
   }, [data]);
   // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
@@ -287,7 +301,12 @@ export default function Nav() {
         <MeButton />
         {signedIn && (
           <a className="gm-row" id="gnb-mailset" href="/me/#mailcard">
-            아침 메일 설정
+            <span>
+              아침 메일 설정
+              <small className="gm-d" id="gnb-mailset-d">
+                {mailDesc}
+              </small>
+            </span>
             <Right />
           </a>
         )}
