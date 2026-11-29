@@ -83,6 +83,21 @@ class TestCards(unittest.TestCase):
         self.assertIn("<b>sinkende</b>", c["ex"])
         self.assertEqual(c["ca"], "sinkende")
 
+    def test_forms_find_changed_word(self):
+        """규칙으로 못 맞추는 본문 꼴(treten → tritt, ziehen → gezogen)은 forms 로 찾는다."""
+        c = next(x for x in drill.cards("de", "2026-11-28") if x["w"] == "treten")
+        self.assertIn("<b>tritt</b>", c["ex"])
+        c = next(x for x in drill.cards("de", "2026-11-29") if x["w"] == "ziehen")
+        self.assertIn("<b>gezogen</b>", c["ex"])
+        import check_content  # noqa: PLC0415
+        bad = {"words": [["treten", "밟다"]], "sentences": [{"en": "Er **tritt** ins Wasser."}]}
+        path = ROOT / "content" / "de" / "2099-01-01.json"
+        self.assertEqual(len(check_content.check_word_found(bad, path)), 1)
+        self.assertEqual(check_content.check_word_found({**bad, "forms": {"treten": ["tritt"]}}, path), [])
+        sents = [{"en": "Er **tritt** ins Wasser."}]
+        self.assertIsNone(drill._find_forms("treten", "밟다", sents)[0])
+        self.assertEqual(drill._find_forms("treten", "밟다", sents, ["tritt"])[:2], (0, "tritt"))
+
     def test_every_word_has_an_example(self):
         for f in sorted((ROOT / "content").glob("*/*.json")):
             for c in drill.cards(f.parent.name, f.stem):

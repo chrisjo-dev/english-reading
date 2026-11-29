@@ -180,6 +180,7 @@ def check(path):
     errors += overlap(path, c)
     errors += check_word_meanings(c, path)
     errors += check_synonyms(c, path)
+    errors += check_word_found(c, path)
     errors += check_word_count(c, path)
     errors += check_duplicate_meanings(c, path)
     errors += check_de_noun_gender(c, path)
@@ -437,6 +438,25 @@ def check_synonyms(c, path):
                 out.append(f"{where}: '{w}' 의 동의어에 그 단어 자신이 들어 있어요(정답이 안내로 바뀝니다).")
             elif heads & {drill.base(v) for v in vs}:
                 out.append(f"{where}: '{w}' 의 동의어 {sorted(heads & {drill.base(v) for v in vs})} 는 그날 다른 카드의 단어예요. 그 카드의 정답이라 빼세요.")
+    return out
+
+
+def check_word_found(c, path):
+    """주요 단어마다 본문 예문을 찾아야 단어 연습 카드에 예문과 빈칸 문제가 생긴다(tests/test_drill.py 가 발행 뒤에야 잡던 것).
+    규칙으로 못 맞추는 꼴(독일어 tritt, gezogen)은 content 의 forms({"treten": ["tritt"]}), 지난 지문은 tools/forms_backfill.json."""
+    import drill  # noqa: PLC0415
+    lang, day = path.parent.name, path.stem
+    back = drill.FORMS_BACKFILL.get(lang, {}).get(day, {}) if path.resolve().parent.parent == drill.ROOT / "content" else {}
+    forms = {**back, **(c.get("forms") or {})}
+    out = []
+    for w, vs in (c.get("forms") or {}).items():
+        if not isinstance(vs, list) or not vs or not all(isinstance(v, str) and v.strip() for v in vs):
+            out.append(f"forms: '{w}' 의 꼴은 글자 목록이어야 해요: {vs}")
+    sents = c.get("sentences") or []
+    for w, m in c.get("words") or []:
+        if drill._find_forms(w, m, sents, forms.get(drill.base(w), ()))[0] is None:
+            out.append(f"words: '{w}' 를 본문에서 못 찾았어요. 본문에 나온 꼴이 규칙 밖이면 forms 에 적으세요: "
+                       f'{{"{drill.base(w)}": ["본문 꼴"]}}')
     return out
 
 
