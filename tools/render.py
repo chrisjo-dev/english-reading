@@ -344,8 +344,6 @@ def render(lang, day, hl="ko"):
         # 음성, 사진, 썸네일은 한 칸 위(한국어 페이지 폴더)의 것을 그대로 쓴다. 본문에 #앵커 링크가 없어 base 로 충분하다
         page = page.replace('<html lang="ko">', f'<html lang="{hls.HLS[hl]["html_lang"]}">', 1)
         page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1)
-        if 'name="robots"' not in page:
-            page = page.replace('<link rel="stylesheet"', '<meta name="robots" content="noindex">\n<link rel="stylesheet"', 1)
         out_dir = out_dir / hl
     out = out_dir / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)

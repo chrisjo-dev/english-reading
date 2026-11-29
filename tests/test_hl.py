@@ -76,7 +76,11 @@ class TestPages(unittest.TestCase):
                 page = (ROOT / lang / day / hl / "index.html").read_text(encoding="utf-8")
                 self.assertIn(f'<html lang="{hls.HLS[hl]["html_lang"]}">', page)
                 self.assertIn('<base href="../">', page)  # 음성, 사진은 한국어 페이지 폴더의 것을 쓴다
-                self.assertIn('<meta name="robots" content="noindex">', page)
+                self.assertNotIn('name="robots"', page)  # 검색에 노출한다
+                self.assertIn(f'<link rel="alternate" hreflang="ko" href="https://dokhaehanip.com/{lang}/{day}/">', page)
+                self.assertIn(f'hreflang="en" href="https://dokhaehanip.com/{lang}/{day}/en/"', page)
+                self.assertIn('<script id="hl-auto">', page)
+                self.assertNotIn("location.replace", page.split('<script id="hl-auto">')[1].split("</script>")[0])  # 해설 페이지는 넘기지 않는다
                 self.assertIn(f'<meta property="og:image" content="https://dokhaehanip.com/{lang}/{day}/thumb.png">', page)
                 self.assertIn(f'href="/{lang}/{day}/" lang="ko"', page)  # 한국어 해설로 돌아가기
                 for gone in ('id="subscribe"', 'id="gnb-sheet"', 'id="drill-data"', 'application/ld+json'):
@@ -103,7 +107,23 @@ class TestPages(unittest.TestCase):
         for lang in ("ja",):
             for d in sorted((ROOT / lang).glob("20*-*-*"))[-10:]:
                 page = (d / "index.html").read_text(encoding="utf-8")
-                self.assertEqual('class="hl-link" href="en/"' in page, hls.overlay("en", lang, d.name).exists(), d.name)
+                has = hls.overlay("en", lang, d.name).exists()
+                self.assertEqual('class="hl-link" href="en/"' in page, has, d.name)
+                self.assertEqual("location.replace('en/'" in page, has, d.name)  # 영어 기기 자동 전환
+                self.assertEqual('hreflang="en"' in page, has, d.name)
+
+    def test_sitemap_and_latest(self):
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        latest = json.loads((ROOT / "latest.json").read_text(encoding="utf-8"))
+        days = hls.days("en", "ja")
+        for d in days:
+            self.assertIn(f"https://dokhaehanip.com/ja/{d}/en/</loc>", sitemap)
+        self.assertEqual(latest["hl"]["en"], f"/ja/{days[0]}/en/")
+
+    def test_landing_same_rule(self):
+        src = (ROOT / "landing/src/lib/hl.ts").read_text(encoding="utf-8")
+        self.assertIn(f'BOT_RE = "{hls.BOT_RE}"', src)
+        self.assertIn('id="hl-auto"', (ROOT / "index.html").read_text(encoding="utf-8"))
 
 
 class TestTranslate(unittest.TestCase):
