@@ -1,0 +1,148 @@
+{
+ "title_ko": "A golden festival of 10,000 ginkgo trees",
+ "summary_ko": "This JLPT N3 Japanese reading covers a ginkgo yellow leaf festival held in Inazawa, Aichi. The Yamazaki district of Sobue Town has about 10,000 ginkgo trees, and the festival ran from November 21 to 29.",
+ "topic": "Ginkgo festival",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "ginkgo trees",
+  "ginkgo nuts",
+  "yellow leaves",
+  "local news"
+ ],
+ "words": [
+  [
+   "{黄葉|こうよう}",
+   "yellow autumn leaves (of ginkgo)"
+  ],
+  [
+   "{開|ひら}く",
+   "to open, to hold (an event)"
+  ],
+  [
+   "{地区|ちく}",
+   "district, area"
+  ],
+  [
+   "{色|いろ}づく",
+   "to change color, to turn (yellow/red)"
+  ],
+  [
+   "{産地|さんち}",
+   "production area, home of a product"
+  ],
+  [
+   "{全国|ぜんこく}",
+   "the whole country, nationwide"
+  ],
+  [
+   "ライトアップ",
+   "light-up, night illumination"
+  ],
+  [
+   "{毎晩|まいばん}",
+   "every night"
+  ],
+  [
+   "{試食|ししょく}",
+   "tasting, free sample"
+  ],
+  [
+   "{演奏|えんそう}",
+   "musical performance"
+  ],
+  [
+   "{混|こ}む",
+   "to be crowded, to be busy"
+  ],
+  [
+   "すすめる",
+   "to recommend, to suggest"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Passive {知|し}られている (being widely known)",
+   "body": "`よく{知|し}られている` is the passive `{知|し}られる` (from `{知|し}る`, to know) plus `～ている`, describing a current state: \"is well known (by many people)\". Like `{開|ひら}かれました` and `すすめられました`, the passive is common in news when what happened matters more than who did it."
+  },
+  {
+   "title": "～として (as ...)",
+   "body": "`ぎんなんの{産地|さんち}として` means \"as a ginkgo nut producing area\". It shows the role or capacity in which something is viewed. It is often followed by `{知|し}られている` or `{有名|ゆうめい}だ`."
+  }
+ ],
+ "answers": [
+  "In Inazawa City, Aichi Prefecture, the \"Sobue Ginkgo Yellow Leaf Festival\" was held from November 21 to 29.",
+  "The Yamazaki district of Sobue Town has about 10,000 ginkgo trees, and every year at the end of autumn they turn yellow.",
+  "Inazawa is a city that has long been well known across the country as a ginkgo nut producing area.",
+  "At the park venue, the ginkgo trees were lit up every night from 5 to 8 p.m. until the 28th.",
+  "On Saturdays, Sundays and holidays, there was also a corner where you could taste ginkgo nuts, plus taiko drum performances and more.",
+  "Because roads get crowded with cars during the festival, people were advised to come by train from nearby Yamazaki Station."
+ ],
+ "advanced": [
+  {
+   "word": "{開催|かいさい}する",
+   "meaning": "to hold (an event)",
+   "confuse": "More formal than {開|ひら}く; often used in notices and news",
+   "example": "まつりは11{月|がつ}21{日|にち}から29{日|にち}まで**{開催|かいさい}**されました。",
+   "example_ko": "The festival was held from November 21 to 29."
+  },
+  {
+   "word": "{名所|めいしょ}",
+   "meaning": "famous spot",
+   "confuse": null,
+   "example": "{稲沢市|いなざわし}は、イチョウの{黄葉|こうよう}の**{名所|めいしょ}**です。",
+   "example_ko": "Inazawa is a famous spot for yellow ginkgo leaves."
+  },
+  {
+   "word": "{混雑|こんざつ}",
+   "meaning": "congestion, crowding",
+   "confuse": "{混|こ}む is a verb; {混雑|こんざつ} is a noun, used as {混雑|こんざつ}する",
+   "example": "まつりの{間|あいだ}は、{道|みち}の**{混雑|こんざつ}**が{心配|しんぱい}されました。",
+   "example_ko": "During the festival, people worried about crowded roads."
+  },
+  {
+   "word": "{渋滞|じゅうたい}",
+   "meaning": "traffic jam",
+   "confuse": "{混雑|こんざつ} means many people or cars; {渋滞|じゅうたい} means cars can barely move",
+   "example": "{車|くるま}で{行|い}くと**{渋滞|じゅうたい}**するかもしれないので、{電車|でんしゃ}が{便利|べんり}です。",
+   "example_ko": "If you go by car you may get stuck in traffic, so the train is convenient."
+  },
+  {
+   "word": "{特産|とくさん}",
+   "meaning": "local specialty",
+   "confuse": null,
+   "example": "ぎんなんは{稲沢市|いなざわし}の**{特産|とくさん}**です。",
+   "example_ko": "Ginkgo nuts are a specialty of Inazawa."
+  },
+  {
+   "word": "{照明|しょうめい}",
+   "meaning": "lighting",
+   "confuse": null,
+   "example": "{夜|よる}は**{照明|しょうめい}**で、イチョウの{木|き}が{明|あか}るく{見|み}えました。",
+   "example_ko": "At night, the lighting made the ginkgo trees look bright."
+  },
+  {
+   "word": "{入場|にゅうじょう}",
+   "meaning": "admission, entry",
+   "confuse": null,
+   "example": "このまつりの**{入場|にゅうじょう}**は{無料|むりょう}でした。",
+   "example_ko": "Admission to this festival was free."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "There was a festival of yellow ginkgo leaves in Aichi.",
+    "The Yamazaki district has about 10,000 ginkgo trees.",
+    "This town is a place where many ginkgo nuts are harvested.",
+    "Until the 28th, the trees were lit up every night.",
+    "On Saturdays and Sundays, there was also ginkgo nut tasting.",
+    "The roads get crowded, so you go by train and walk from the station."
+   ]
+  }
+ }
+}
