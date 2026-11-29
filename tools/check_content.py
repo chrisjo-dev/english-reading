@@ -181,6 +181,9 @@ def check(path):
     errors += check_word_meanings(c, path)
     errors += check_synonyms(c, path)
     errors += check_word_found(c, path)
+    e, w = check_en_notes(c, path)
+    errors += e
+    warnings += w
     errors += check_word_count(c, path)
     errors += check_duplicate_meanings(c, path)
     errors += check_de_noun_gender(c, path)
@@ -439,6 +442,20 @@ def check_synonyms(c, path):
             elif heads & {drill.base(v) for v in vs}:
                 out.append(f"{where}: '{w}' 의 동의어 {sorted(heads & {drill.base(v) for v in vs})} 는 그날 다른 카드의 단어예요. 그 카드의 정답이라 빼세요.")
     return out
+
+
+EN_NOTES_FROM = "2026-11-30"  # 이날부터 일본어, 독일어 지문은 영어판(i18n/en/<lang>/<day>.json)을 같이 쓴다(tools/ROUTINE.en-notes.md)
+
+
+def check_en_notes(c, path):
+    """영어판 덧씌우기. 없으면 경고(그날은 영어판 없이 발행된다), 있는데 원본과 안 맞으면 오류(영어판이 다른 지문을 설명하게 된다)."""
+    import hls  # noqa: PLC0415
+    lang, day = path.parent.name, path.stem
+    if lang not in ("ja", "de") or path.resolve().parent.parent != hls.ROOT / "content":
+        return [], []
+    if not hls.overlay("en", lang, day).exists():
+        return [], ([f"영어판 i18n/en/{lang}/{day}.json 이 없어요. tools/ROUTINE.en-notes.md 대로 같이 써 주세요."] if day >= EN_NOTES_FROM else [])
+    return [f"영어판 i18n/en/{lang}/{day}.json: {x}" for x in hls.problems("en", lang, day, c)], []
 
 
 def check_word_found(c, path):

@@ -98,8 +98,9 @@
    - `::warning`(뜻풀이가 설명 같음, 제목이 길다): 해당 필드를 고쳐 다시 실행한다. 경고는 발행을 막지 않지만 그대로 올리지 않는다.
    - `::warning`(fit, 출처, grammar, keywords, 소재 반복, 문장 길이): 해당 필드나 소재를 고쳐 다시 실행합니다. 소재 반복 경고는 같은 소재나 장면일 때만 고치고, 낱말만 겹치면 그대로 둡니다. 출처를 끝내 못 찾았으면 일반 글로 쓰고 `fit`은 그대로 둔 채 마지막 답변에 이유를 적습니다.
 4. **확인 후 되돌리기**: `git checkout -- . && git clean -fd -- de/YYYY-MM-DD`로 생성 파일 삭제, content 파일만 유지.
-5. **push**: `git add content/de/YYYY-MM-DD.json && git -c user.name="chrisjo" -c user.email="wonsang.dev@gmail.com" commit -m "Add de YYYY-MM-DD: 주제어 Refs #9" && git push origin HEAD:main`. 커밋 메시지에 Co-Authored-By 줄 금지.
-6. **마지막 답변**: 한두 문장과 페이지 주소 `https://dokhaehanip.com/de/YYYY-MM-DD/`. 실패하면 원인 명시. 소식이나 설명 날에 출처 없이 썼다면 그 이유를 한 줄로 적는다.
+5. **영어판**: `tools/ROUTINE.en-notes.md`를 따라 `i18n/en/de/YYYY-MM-DD.json`을 쓰고 `python3 tools/hls.py check de YYYY-MM-DD`가 `ok`일 때까지 고친다(2026-11-29 사용자 결정).
+6. **push**: `git add content/de/YYYY-MM-DD.json i18n/en/de/YYYY-MM-DD.json && git -c user.name="chrisjo" -c user.email="wonsang.dev@gmail.com" commit -m "Add de YYYY-MM-DD: 주제어 Refs #9" && git push origin HEAD:main`. 커밋 메시지에 Co-Authored-By 줄 금지.
+7. **마지막 답변**: 한두 문장과 페이지 주소 `https://dokhaehanip.com/de/YYYY-MM-DD/`. 실패하면 원인 명시. 소식이나 설명 날에 출처 없이 썼다면 그 이유를 한 줄로 적는다.
 
 ## 주의사항
 - 음성(TTS)이 없는 날에는 페이지가 브라우저 내장 SpeechSynthesis(de-DE)로 동작.

@@ -162,6 +162,99 @@ class TestPages(unittest.TestCase):
         self.assertIn('id="hl-auto"', (ROOT / "index.html").read_text(encoding="utf-8"))
 
 
+class TestDaily(unittest.TestCase):
+    """매일 영어판(tools/ROUTINE.en-notes.md): 밑그림, 확인, 원본과 안 맞는 덧씌우기 막기."""
+
+    def test_skeleton_then_check(self):
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang, day = "en", "de", "2026-11-28"
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / f"{day}.json", Path(t) / "content" / lang / f"{day}.json")
+            out = hls.skeleton(hl, lang, day)
+            left = hls.problems(hl, lang, day)  # 밑그림은 한국어 그대로, 남은 칸의 경로를 알려 준다
+            self.assertIn("한글이 남아 있음: words[0][1]", left)
+            self.assertIn("한글이 남아 있음: sentences[0].chunks[0][1]", left)
+            self.assertFalse(hls.has(hl, lang, day))
+            shutil.copy(ROOT / "i18n" / hl / lang / f"{day}.json", out)  # 다 옮긴 판
+            self.assertEqual(hls.problems(hl, lang, day), [])
+            self.assertEqual(hls.days(hl, lang), [day])
+
+    def test_swapped_passage_is_not_published(self):
+        """발행 직전 비축분으로 바뀐 날: 덧씌우기가 다른 지문을 설명하므로 영어판을 내지 않는다."""
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang = "en", "ja"
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            (Path(t) / "i18n" / hl / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / "2026-11-28.json", Path(t) / "content" / lang / "2026-11-29.json")  # 다른 지문
+            shutil.copy(ROOT / "i18n" / hl / lang / "2026-11-29.json", Path(t) / "i18n" / hl / lang / "2026-11-29.json")
+            self.assertIn("words 의 단어(첫 칸)가 원본과 다름", hls.problems(hl, lang, "2026-11-29"))
+            self.assertFalse(hls.has(hl, lang, "2026-11-29"))
+            self.assertEqual(hls.days(hl, lang), [])
+
+    def test_broken_overlay_does_not_stop_publishing(self):
+        """모양이 깨진 덧씌우기(칸 하나짜리 단어 등)는 예외 없이 '맞지 않음'이 되어 영어판만 빠진다(한국어 발행은 이어진다)."""
+        import shutil
+        import tempfile
+        from unittest import mock
+        hl, lang, day = "en", "de", "2026-11-28"
+        good = json.loads((ROOT / "i18n" / hl / lang / f"{day}.json").read_text(encoding="utf-8"))
+        broken = [
+            ("words", lambda o: o["words"].__setitem__(1, [o["words"][1][0]])),
+            ("chunks", lambda o: o["sentences"][0]["chunks"].__setitem__(0, ["x"])),
+            ("advanced", lambda o: o["advanced"].__setitem__(0, "x")),
+            ("chips", lambda o: o.__setitem__("chips", [])),
+            ("meaning", lambda o: o["words"][0].__setitem__(1, " ")),
+            ("points body", lambda o: o["points"][0].pop("body")),
+            ("title number", lambda o: o.__setitem__("title_ko", 3)),
+        ]
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "ROOT", Path(t)):
+            (Path(t) / "content" / lang).mkdir(parents=True)
+            (Path(t) / "i18n" / hl / lang).mkdir(parents=True)
+            shutil.copy(ROOT / "content" / lang / f"{day}.json", Path(t) / "content" / lang / f"{day}.json")
+            for name, spoil in broken:
+                with self.subTest(name):
+                    o = json.loads(json.dumps(good))
+                    spoil(o)
+                    (Path(t) / "i18n" / hl / lang / f"{day}.json").write_text(json.dumps(o, ensure_ascii=False), encoding="utf-8")
+                    self.assertTrue(hls.problems(hl, lang, day))
+                    self.assertFalse(hls.has(hl, lang, day))
+
+    def test_top_level_not_object(self):
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(hls, "overlay", lambda *a: Path(t) / "x.json"):
+            for bad in ("null", "3", "[]"):
+                (Path(t) / "x.json").write_text(bad, encoding="utf-8")
+                self.assertEqual(hls.problems("en", "de", "2026-11-28"), ["모양이 원본과 다름: 맨 위가 객체가 아님"])
+
+    def test_english_failure_does_not_stop_korean_publish(self):
+        """publish_day: 영어판 만들기가 무슨 예외를 내도 한국어 페이지는 이어서 만든다."""
+        import publish
+        from unittest import mock
+        calls = []
+        with mock.patch.object(publish, "publish_hl", side_effect=AttributeError("boom")), \
+             mock.patch.object(publish.hls, "has", return_value=True), \
+             mock.patch.object(publish.hls, "days", return_value=[]), \
+             mock.patch.object(publish.thumb, "build"), \
+             mock.patch.object(publish, "patch_page", side_effect=lambda *a: calls.append(a)), \
+             mock.patch.object(publish, "neighbors", return_value=[]), \
+             mock.patch.object(publish, "rebuild_lists"), mock.patch.object(publish, "rebuild_root"):
+            publish.publish_day("ja", "2026-11-29", "life")
+        self.assertIn(("ja", "2026-11-29"), calls)
+
+    def test_routines_write_en_notes(self):
+        for lang in ("ja", "de"):
+            r = (ROOT / "tools" / f"ROUTINE.{lang}.md").read_text(encoding="utf-8")
+            self.assertIn("tools/ROUTINE.en-notes.md", r)
+            self.assertIn(f"git add content/{lang}/YYYY-MM-DD.json i18n/en/{lang}/YYYY-MM-DD.json", r)
+
+
 class TestTranslate(unittest.TestCase):
     def test_rules_before_strings(self):
         out = hls.translate("<time>2026년 11월 29일 일요일</time> 약 4분 <b>3번 문장 듣기</b>", "en")
