@@ -22,6 +22,8 @@ RUBY = re.compile(r"\{([^|{}]+)\|([^{}]+)\}")
 # 지난 지문의 동의어 {lang: {day: {단어: [동의어]}}}. content/ 를 고치면 그날이 다시 발행돼 메일이 나가므로 따로 둔다.
 # 새 지문은 content JSON 의 syn 에 쓴다(ROUTINE). 일본어 값은 {漢字|かな} 로 적어 읽기로 써도 알아본다
 SYN_BACKFILL = json.loads((ROOT / "tools" / "synonyms_backfill.json").read_text(encoding="utf-8"))
+# 본문에 모양이 바뀌어 나온 꼴(content 의 forms, 지난 지문은 이 파일). {lang: {day: {단어: [꼴, ...]}}}
+FORMS_BACKFILL = json.loads((ROOT / "tools" / "forms_backfill.json").read_text(encoding="utf-8"))
 
 
 def base(s):
@@ -160,15 +162,16 @@ def _short(sent, bold=None, lang="en"):
     return ("… " if a > 0 else "") + part + (" …" if b < len(ch) else "")
 
 
-def _find_forms(word, m, sents):
-    """원형 표제어로 문장을 찾고, 못 찾으면 뜻 괄호의 불규칙 꼴((복수 shelves), (과거 rose))로 찾는다. (문장 번호, 강조 낱말, 찾은 꼴)"""
+def _find_forms(word, m, sents, forms=()):
+    """원형 표제어로 문장을 찾고, 못 찾으면 본문 꼴(forms: 독일어 tritt, gezogen 처럼 규칙으로 못 맞추는 꼴)과
+    뜻 괄호의 불규칙 꼴((복수 shelves), (과거 rose))로 찾는다. (문장 번호, 강조 낱말, 찾은 꼴)"""
     k, b = _find(word, sents)
     if k is None:
-        for g in re.findall(r"\((?:복수|과거)\s+([^()]+)\)", m):
-            for f in re.split(r"[,\s]+", g.strip()):
-                k, b = _find(f, sents)
-                if k is not None:
-                    return k, b, f
+        extra = list(forms) + [f for g in re.findall(r"\((?:복수|과거)\s+([^()]+)\)", m) for f in re.split(r"[,\s]+", g.strip())]
+        for f in extra:
+            k, b = _find(f, sents)
+            if k is not None:
+                return k, b, f
     return k, b, word
 
 
@@ -303,6 +306,7 @@ def cards(lang, day):
     d = json.loads(p.read_text(encoding="utf-8"))
     words, sents, answers = d.get("words") or [], d.get("sentences") or [], d.get("answers") or []
     syn = {**SYN_BACKFILL.get(lang, {}).get(day, {}), **(d.get("syn") or {})}
+    forms = {**FORMS_BACKFILL.get(lang, {}).get(day, {}), **(d.get("forms") or {})}
     out = []
     for i, (w, m) in enumerate(words):
         c = {"w": base(w), "m": m}
@@ -319,7 +323,7 @@ def cards(lang, day):
         r = reading(w)
         if r and r != c["w"]:
             c["r"] = r
-        k, b, fw = _find_forms(w, m, sents)
+        k, b, fw = _find_forms(w, m, sents, forms.get(base(w), ()))
         if k is not None:
             raw = sents[k]["en"]
             span = _target(raw, fw, b)

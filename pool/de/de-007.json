@@ -377,5 +377,6 @@
       ]
     }
   },
-  "photo_scene": "A cyclist in a bright yellow rain jacket riding along a wet tree-lined path in Germany on a rainy autumn afternoon, golden fallen leaves on the wet ground."
+  "photo_scene": "A cyclist in a bright yellow rain jacket riding along a wet tree-lined path in Germany on a rainy autumn afternoon, golden fallen leaves on the wet ground.",
+  "forms": {"Herbst": ["Herbstmonate"]}
 }

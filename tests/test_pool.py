@@ -36,7 +36,7 @@ def make_content(topic="테스트주제", date="") -> dict:
         "topic": topic,
         "chips": ["5문장", "B1 위주", "B2 1문장", "약 3분"],
         "sentences": [
-            {"en": f"This {tag}{i} sentence is about {tag}.", "b2": i == 4}
+            {"en": f"This **{tag}{i}** sentence is about {tag}.", "b2": i == 4}
             for i in range(5)
         ],
         "words": [[f"{tag}{i}", "뜻"] for i in range(5)],

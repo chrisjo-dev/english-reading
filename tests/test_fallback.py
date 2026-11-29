@@ -51,7 +51,7 @@ def make_content(topic="테스트주제", date="") -> dict:
         "source": None,
         "example": True,  # 출처 없는 수치 경고를 피하기 위해
     }
-    c["sentences"] = [{"en": f"This {tag}{i} sentence is about {tag}.", "b2": i == 4} for i in range(5)]
+    c["sentences"] = [{"en": f"This **{tag}{i}** sentence is about {tag}.", "b2": i == 4} for i in range(5)]
     c["words"] = [[f"{tag}{i}", "뜻"] for i in range(5)]
     return c
 
