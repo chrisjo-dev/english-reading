@@ -120,6 +120,16 @@ class TestPages(unittest.TestCase):
             self.assertIn(f"https://dokhaehanip.com/ja/{d}/en/</loc>", sitemap)
         self.assertEqual(latest["hl"]["en"], f"/ja/{days[0]}/en/")
 
+    def test_bot_rule_catches_search_robots(self):
+        bots = ["Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+                "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+                "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)",
+                "Mozilla/5.0 (compatible; Daum/4.1; +http://cs.daum.net/faq/15/4118.html)",
+                "Mozilla/5.0 (compatible; Google-InspectionTool/1.0)"]
+        for ua in bots:
+            self.assertTrue(re.search(hls.BOT_RE, ua, re.I), ua)
+        self.assertFalse(re.search(hls.BOT_RE, "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile Safari/604.1", re.I))
+
     def test_landing_same_rule(self):
         src = (ROOT / "landing/src/lib/hl.ts").read_text(encoding="utf-8")
         self.assertIn(f'BOT_RE = "{hls.BOT_RE}"', src)

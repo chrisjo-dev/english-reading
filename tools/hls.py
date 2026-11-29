@@ -51,13 +51,13 @@ RULES = {
 # 기기 언어로 해설 언어 고르기(시안 design/hl-en). 한국어 페이지는 영어 해설이 있는 날만 넣는다.
 # - 고른 적이 있으면(localStorage hl) 그 값을, 없으면 기기 언어 목록에 한국어가 없을 때 영어 해설로 넘긴다
 # - 검색 로봇은 넘기지 않는다(한국어 페이지가 검색에서 빠지지 않게). 해설 언어 버튼(data-hl)을 누르면 그 값을 기억한다
-BOT_RE = "bot|crawl|spider|slurp|lighthouse|headless|preview"
+BOT_RE = "bot|crawl|spider|slurp|yeti|daum|inspectiontool|lighthouse|headless|preview"
 
 
 def auto_script(to=None):
     """to 가 있으면 조건이 맞을 때 그 주소로 넘기는 스크립트, 없으면 고른 값만 기억하는 스크립트."""
     go = ("var p=s.getItem('hl'),L=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();"
-          f"if(!/{BOT_RE}/i.test(navigator.userAgent)&&(p==='en'||(!p&&!/(^|,)ko/.test(L))))location.replace('{to}'+location.search);") if to else ""
+          f"if(!/{BOT_RE}/i.test(navigator.userAgent)&&(p==='en'||(!p&&!/(^|,)ko/.test(L))))location.replace('{to}'+location.search+location.hash);") if to else ""
     return ('<script id="hl-auto">try{(function(){var s=localStorage;' + go +
             "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-hl]');"
             "if(a)try{s.setItem('hl',a.getAttribute('data-hl'))}catch(x){}});})()}catch(e){}</script>\n")
