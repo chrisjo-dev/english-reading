@@ -1495,6 +1495,12 @@ html:not(.js) .sw {
   margin-left: auto;
 }
 
+/* 글자 높이 그대로 보이고 누르는 높이만 44px 가까이(배치는 음수 바깥 여백으로 그대로) */
+.foot-links a {
+  padding: 12px 0;
+  margin: -12px 0;
+}
+
 .foot-links a:hover {
   color: var(--ink);
 }

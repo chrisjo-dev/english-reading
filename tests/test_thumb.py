@@ -100,6 +100,23 @@ class TestThumb(unittest.TestCase):
             self.assertLessEqual(d.textlength(line, font=f), 640 * thumb.S)
 
 
+class TestPhotoCap(unittest.TestCase):
+    """날짜 페이지 첫 화면 사진은 휴대폰 회선에서 빨리 뜨도록 용량 상한 안에 저장한다(2026-11-30 모바일 점검)."""
+
+    def test_noisy_photo_fits_cap(self):
+        import random
+        import thumb
+        rnd = random.Random(1)
+        img = Image.new("RGB", (1200, 630))
+        img.putdata([(rnd.randrange(256), rnd.randrange(256), rnd.randrange(256)) for _ in range(1200 * 630)])
+        img = img.resize((300, 158)).resize((1200, 630), Image.NEAREST)  # 촘촘한 무늬
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "photo.jpg"
+            thumb.save_photo(img, out)
+            self.assertLessEqual(out.stat().st_size, thumb.PHOTO_CAP)
+            self.assertAlmostEqual(Image.open(out).size[0] / Image.open(out).size[1], 1200 / 630, places=2)
+
+
 if __name__ == "__main__":
     unittest.main()
 
