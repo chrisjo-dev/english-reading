@@ -25,7 +25,7 @@ class TestVoteApply(unittest.TestCase):
         self.assertEqual(p.count("/* vote-css */"), 1)
         # 화면 날짜는 연도와 <time> 으로 바뀌었다(design/seo-ui S04)
         self.assertIn('<time class="date" datetime="2026-10-29">2026년 10월 29일 목요일 <span class="cat cat-future">미래</span></time>', p)
-        self.assertIn('<span class="today">목 미래</span>', p)
+        self.assertIn('<span class="today">목 설명</span>', p)  # 요일 안내는 글 유형(소식, 설명, 생활)
         self.assertIn('data-cat="future" data-wd="3"', p)
 
     def test_apply_is_idempotent_and_replaces_old_version(self):
@@ -39,8 +39,10 @@ class TestVoteApply(unittest.TestCase):
         self.assertEqual(again.count('<script id="vote-js">'), 1)
 
     def test_week_follows_language(self):
-        self.assertIn('<span class="today">목 일과 학교</span>', vote.week_html("ja", "2026-10-29"))
-        self.assertIn("월 일상생활", vote.week_html("de", "2026-10-29"))
+        # 요일 안내는 세 언어 모두 글 유형(ROUTINE.common.md 1절, 소개 페이지와 같다)
+        self.assertIn('<span class="today">목 설명</span>', vote.week_html("ja", "2026-10-29"))
+        self.assertIn("월 소식", vote.week_html("de", "2026-10-29"))
+        self.assertIn("토 생활", vote.week_html("en", "2026-10-29"))
 
 
 class TestVoteEmail(unittest.TestCase):

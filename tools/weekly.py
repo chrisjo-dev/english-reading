@@ -161,6 +161,7 @@ PAGE = r"""<!doctype html>
 <meta property="og:title" content="이번 주 __LANG_NAME__ 단어 복습 (__SPAN__) | 독해한입"><meta property="og:description" content="__DESC__">
 <meta property="og:url" content="__URL__"><meta property="og:image" content="__OG_IMAGE__"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="__URL__">
+<meta name="robots" content="noindex, follow">
 __LD__<link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-icon.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/static/pretendard.min.css">
 __HEAD_EXTRA__
@@ -185,8 +186,6 @@ __GNB_CSS__  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px;
   .w[aria-expanded="true"] { background: #eff3fd; }
   .w[aria-expanded="true"] .ko { visibility: visible; }
 __FOOTER_CSS__</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097"
-     crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-43L9WRDB2N',{anonymize_ip:true});</script>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yxuphaowch");</script>
