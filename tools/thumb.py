@@ -294,6 +294,24 @@ def _wrap(d, text, f, max_w):
     return lines
 
 
+PHOTO_CAP = 90_000
+
+
+def save_photo(img, path, cap=PHOTO_CAP):
+    """날짜 페이지 첫 화면 사진(LCP). 무늬가 촘촘한 그림은 quality 82 로 180KB 를 넘어 느린 휴대폰 회선에서 7초 넘게 늦게 떴다
+    (2026-11-30 측정, 68KB 사진은 1.3초). 품질을 조금씩 낮추고, 그래도 넘으면 크기를 줄여 cap 안에 넣는다."""
+    import io
+    # 품질을 64 아래로 내리면 뭉개짐이 보여서, 그래도 넘으면 크기를 960px 로 줄인다(휴대폰 화면 폭 390px x 3배 가까이)
+    for im, qs in ((img, (82, 76, 70, 64)), (img.resize((960, round(img.height * 960 / img.width)), Image.LANCZOS), (76, 70, 64, 58))):
+        for q in qs:
+            buf = io.BytesIO()
+            im.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
+            if buf.tell() <= cap:
+                path.write_bytes(buf.getvalue())
+                return
+    path.write_bytes(buf.getvalue())
+
+
 def cover(pic, w, h):
     """가운데를 기준으로 잘라 w x h 를 꽉 채운다."""
     k = max(w / pic.width, h / pic.height)
@@ -369,7 +387,7 @@ def build(lang, day, cat=None, pic=None):
             # 사진 PNG 는 0.6~1MB 라 메일에 무겁다. 256색으로 줄이면 겉보기는 같고 200~400KB 가 된다(파일 이름 thumb.png 는 그대로)
             small.quantize(palette=_palette(small), dither=Image.Dither.FLOYDSTEINBERG).save(out, optimize=True, pnginfo=meta)
             # 날짜 페이지 배너와 지난 지문 목록에는 글 없는 사진을 쓴다(시안 P1, P4)
-            cover(pic, 1200, 630).save(out.with_name("photo.jpg"), quality=82, optimize=True, progressive=True)
+            save_photo(cover(pic, 1200, 630), out.with_name("photo.jpg"))
             cover(pic, 112, 112).save(out.with_name("thumb-sq.jpg"), quality=80, optimize=True)
             return out
         except Exception as e:

@@ -63,8 +63,11 @@ SUB_CSS = (
 
 
 # 모든 페이지 공통 하단: 독해한입 자체 안내 페이지 3개(시안 design/own-pages O02). 애드센스 심사에서 정책 페이지로 가는 길이 모든 페이지에 있어야 한다.
+# 바닥 링크는 글자 높이 그대로 보이고 누르는 높이만 44px(위아래 여백을 음수 바깥 여백으로 되돌려 배치는 그대로)
+FOOTER_A = ".site-footer a { color: #4e5968; text-decoration: none; padding: 14px 0; margin: -14px 0; }"
 FOOTER_CSS = (".site-footer { max-width: 560px; margin: 0 auto; padding: 8px 20px 40px; font-size: 13px; color: #6b7684; "
-              "display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer a { color: #4e5968; text-decoration: none; }\n")
+              "display: flex; flex-wrap: wrap; gap: 6px 16px; } " + FOOTER_A + "\n")
+FOOTER_A_OLD = ".site-footer a { color: #4e5968; text-decoration: none; }"
 FOOTER_PAGES = (("/about/", "소개"), ("/privacy/", "개인정보처리방침"), ("/contact/", "연락처"))
 
 
@@ -651,6 +654,16 @@ def patch_page(lang, day, hl="ko"):
         "  .no::before { content: \'\'; position: absolute; inset: -6px; }",
         1,
     )
+    # 휴대폰 터치 영역(2026-11-30 모바일 점검): 단어 발음 버튼은 28px 그대로 보이고 누르는 영역만 44px.
+    # 도구 줄은 영어판처럼 글자가 길면 430px 폭에서 넘쳐서 줄바꿈을 늘 허용하고 2칸 배치를 480px 까지 넓힌다
+    if ".wbtn::before" not in page:
+        page = page.replace("color: var(--muted); cursor: pointer; display: grid; place-items: center; padding: 0; }",
+                            "color: var(--muted); cursor: pointer; display: grid; place-items: center; padding: 0; position: relative; }\n"
+                            "  .wbtn::before { content: ''; position: absolute; inset: -8px; }", 1)
+    page = page.replace("  .tools { display: flex; gap: 8px; margin: -4px 0 16px; }",
+                        "  .tools { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 16px; }", 1)
+    page = page.replace("@media (max-width: 420px) { #passage .tools", "@media (max-width: 480px) { #passage .tools", 1)
+    page = page.replace(FOOTER_A_OLD, FOOTER_A, 1)
     # 읽기 수준: 예전 '기초로 보기' 링크를 카드 맨 아래 [기초|중급] 세그먼트로(시안 A G01). 저장 키 read_level:<언어> 는 그대로
     if 'id="to-level-a"' in page:
         page = re.sub(r'<p class="level-link" id="level-link">.*?</p>\n', "", page, count=1)
@@ -1557,14 +1570,15 @@ __RSS____LD__<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossori
 __GNB_CSS__  .ltabs { display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; border-radius: 14px; background: #e8ebef; }
   .ltabs a { flex: 1; text-align: center; font-size: 15px; font-weight: 700; color: var(--sub); padding: 10px 0; border-radius: 10px; text-decoration: none; }
   .ltabs a.on { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(16,24,40,.08); }
-  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px; font-weight: 600; color: #2a52d4; text-decoration: none; }
+  .back { display: inline-block; padding: 14px 0; margin: -14px 8px -2px; font-size: 14px; font-weight: 600; color: #2a52d4; text-decoration: none; }
   .search { display: block; width: 100%; box-sizing: border-box; height: 48px; border: 1.5px solid transparent; border-radius: 12px; background: #fff; box-shadow: 0 2px 10px rgba(16,24,40,.06);
             padding: 0 16px; font: 400 16px Pretendard, -apple-system, sans-serif; color: #191f28; outline: 0; }
   .search:focus { border-color: #2a52d4; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0 8px; }
   .chips::-webkit-scrollbar { display: none; }
   .chip { flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: #fff; color: #4e5968;
-          font: 600 14px Pretendard, -apple-system, sans-serif; cursor: pointer; }
+          font: 600 14px Pretendard, -apple-system, sans-serif; cursor: pointer; position: relative; }
+  .chip::after { content: ""; position: absolute; inset: -5px -3px; }
   .chip[aria-pressed="true"] { background: #2a52d4; color: #fff; }
   .month h2 { font-size: 15px; font-weight: 700; color: #4e5968; margin: 20px 8px 8px; }
   .card { background: #fff; border-radius: 20px; padding: 4px 20px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
