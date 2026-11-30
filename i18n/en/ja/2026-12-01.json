@@ -1,0 +1,141 @@
+{
+ "title_ko": "Pumpkin and Red Beans for the Winter Solstice",
+ "summary_ko": "A JLPT N3 Japanese reading about why people in Japan eat pumpkin on the winter solstice, the day with the shortest daylight. Foods with the sound 'n' were thought to bring luck (un), so people came to eat pumpkin, also called nankin, and lotus root.",
+ "topic": "Solstice foods",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "winter solstice",
+  "pumpkin",
+  "azuki beans",
+  "seasonal food"
+ ],
+ "words": [
+  [
+   "{昼|ひる}",
+   "daytime"
+  ],
+  [
+   "{暦|こよみ}",
+   "calendar"
+  ],
+  [
+   "{運|うん}",
+   "luck, fortune"
+  ],
+  [
+   "{弱|よわ}る",
+   "to weaken"
+  ],
+  [
+   "{願|ねが}う",
+   "to wish, to pray for"
+  ],
+  [
+   "{習慣|しゅうかん}",
+   "custom, habit"
+  ],
+  [
+   "{付|つ}く",
+   "to be attached, to include"
+  ],
+  [
+   "れんこん",
+   "lotus root"
+  ],
+  [
+   "{保存|ほぞん}する",
+   "to store, to preserve"
+  ],
+  [
+   "{甘|あま}い",
+   "sweet"
+  ],
+  [
+   "{小豆|あずき}",
+   "azuki beans, red beans"
+  ],
+  [
+   "{煮|に}る",
+   "to simmer, to boil"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～なら (if you are going to)",
+   "body": "`{食|た}べるなら` means 'if you are going to eat (it)'. It picks up something the listener plans to do and adds information or a suggestion: 'in that case, there is also this'. Unlike `{食|た}べたら` ('after/when you eat'), it assumes the action has not happened yet."
+  },
+  {
+   "title": "～ようになったそうです (change + hearsay)",
+   "body": "`{食|た}べるようになった` shows a change: people came to do something they did not do before. Adding `そうです` marks it as something heard or read: 'it is said that they came to eat'. Attach `ようになる` to the dictionary form of a verb."
+  }
+ ],
+ "answers": [
+  "The winter solstice is the day when daytime is the shortest and night is the longest of the year; in today's calendar it falls around December 22.",
+  "People in the past thought that in this season of short days, their luck went down and their bodies grew weak.",
+  "So it is said that a custom arose of calling in good fortune and wishing not to get sick.",
+  "Foods containing the sound 'n' were thought to call in 'un' (luck), and it is said people came to eat carrots (ninjin) and lotus root (renkon).",
+  "Pumpkin is also called 'nankin'; it is really a summer vegetable, but it becomes sweeter if you store it.",
+  "If you are going to eat pumpkin on the winter solstice, there is also a dish called 'itoko-ni', simmered together with azuki beans."
+ ],
+ "advanced": [
+  {
+   "word": "{風習|ふうしゅう}",
+   "meaning": "custom, tradition",
+   "confuse": "{習慣|しゅうかん} can also mean a personal habit, but {風習|ふうしゅう} is only used for customs passed down in a region or society.",
+   "example": "{冬至|とうじ}にかぼちゃを{食|た}べるのは、{古|ふる}い**{風習|ふうしゅう}**です。",
+   "example_ko": "Eating pumpkin on the winter solstice is an old custom."
+  },
+  {
+   "word": "{幸運|こううん}",
+   "meaning": "good luck, good fortune",
+   "confuse": null,
+   "example": "「ん」が{付|つ}く{食|た}べ{物|もの}は**{幸運|こううん}**を{呼|よ}ぶと{考|かんが}えられました。",
+   "example_ko": "Foods with the sound 'n' were thought to bring good luck."
+  },
+  {
+   "word": "{貯蔵|ちょぞう}",
+   "meaning": "storage",
+   "confuse": "{保存|ほぞん} is the general word; {貯蔵|ちょぞう} is for keeping large amounts stored for a long time.",
+   "example": "{夏|なつ}にとったかぼちゃを**{貯蔵|ちょぞう}**すると、{甘|あま}みが{増|ふ}えます。",
+   "example_ko": "If you store pumpkins picked in summer, they get sweeter."
+  },
+  {
+   "word": "{旬|しゅん}",
+   "meaning": "peak season",
+   "confuse": null,
+   "example": "かぼちゃの**{旬|しゅん}**は、{本当|ほんとう}は{夏|なつ}です。",
+   "example_ko": "The peak season for pumpkin is really summer."
+  },
+  {
+   "word": "{栄養|えいよう}",
+   "meaning": "nutrition",
+   "confuse": null,
+   "example": "かぼちゃは**{栄養|えいよう}**が{多|おお}く、{冬|ふゆ}にぴったりの{野菜|やさい}です。",
+   "example_ko": "Pumpkin is full of nutrients and is a perfect vegetable for winter."
+  },
+  {
+   "word": "{祈|いの}る",
+   "meaning": "to pray",
+   "confuse": "{願|ねが}う is also used for everyday wishes, while {祈|いの}る has a stronger feeling of praying to the gods or heaven.",
+   "example": "{昔|むかし}の{人|ひと}は、{冬至|とうじ}に{病気|びょうき}をしないように**{祈|いの}りました**。",
+   "example_ko": "People in the past prayed on the winter solstice that they would not get sick."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "The winter solstice is the day with the shortest daytime, around December 22.",
+    "People in the past thought luck was bad at this time.",
+    "So they prayed not to get sick.",
+    "People eat carrots and lotus root, which contain the sound 'n'.",
+    "Pumpkin is a summer vegetable, but it gets sweeter if you keep it.",
+    "I think 'itoko-ni', simmered with azuki beans, is good too."
+   ]
+  }
+ }
+}
