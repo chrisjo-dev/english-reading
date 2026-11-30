@@ -33,6 +33,8 @@
 
 
 
+
+
 <script id="mig">try{(function(){var h=location.hash;if(h.slice(0,5)!=='#mig=')return;var s=h.slice(5).replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var j=0;j<b.length;j++)u[j]=b.charCodeAt(j);var d=JSON.parse(new TextDecoder().decode(u)),K=['drill:v1','drill:pref','read_speed','read_level','lily.justListen'],P=['read_level:','vote:'];for(var k in d){if(!Object.prototype.hasOwnProperty.call(d,k)||typeof d[k]!=='string')continue;var ok=K.indexOf(k)>=0;for(var i=0;i<P.length;i++)if(k.indexOf(P[i])===0)ok=true;if(ok&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k]);}})()}catch(e){}try{if(location.hash.slice(0,5)==='#mig=')history.replaceState(null,'',location.pathname+location.search)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
@@ -58,8 +60,8 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/static/pretendard.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap">
-<style>.en, .en-a, .adv .ex, .word .w, .adv .w { font-family: "Noto Sans JP", Pretendard, sans-serif; } .en, .en-a, .adv .ex { word-break: normal; line-break: strict; } .en, .en-a { line-height: 2.2; } rt { font-size: 0.55em; font-weight: 500; color: var(--sub); }</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap" media="(min-width: 768px)">
+<style>.en, .en-a, .adv .ex, .word .w, .adv .w { font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", Pretendard, sans-serif; } .en, .en-a, .adv .ex { word-break: normal; line-break: strict; } .en, .en-a { line-height: 2.2; } rt { font-size: 0.55em; font-weight: 500; color: var(--sub); }</style>
 <style>
   :root {
     --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684;

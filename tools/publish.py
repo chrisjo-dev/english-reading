@@ -706,6 +706,11 @@ def patch_page(lang, day, hl="ko"):
     # 글꼴 CDN 미리 연결과 첫 화면 사진 우선 로딩(LCP)
     if 'href="https://cdnjs.cloudflare.com" crossorigin' not in page:
         page = page.replace('<link rel="stylesheet" href="https://cdnjs.cloudflare.com', PRECONNECT + '<link rel="stylesheet" href="https://cdnjs.cloudflare.com', 1)
+    # 일본어 웹 글꼴은 768px 이상에서만(langs.py head_extra 와 같게). 지난 페이지도 맞춘다
+    if lang == "ja":
+        page = page.replace('family=Noto+Sans+JP:wght@500;700&display=swap">', 'family=Noto+Sans+JP:wght@500;700&display=swap" media="(min-width: 768px)">', 1)
+        page = page.replace('font-family: "Noto Sans JP", Pretendard, sans-serif;',
+                            'font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", Pretendard, sans-serif;', 1)
     if lang == "ja" and PRECONNECT_JA not in page:
         page = page.replace('<link rel="stylesheet" href="https://fonts.googleapis.com', PRECONNECT_JA + '<link rel="stylesheet" href="https://fonts.googleapis.com', 1)
     page = page.replace('<div class="hero"><img src="photo.jpg" width="1200" height="630" alt="">',
