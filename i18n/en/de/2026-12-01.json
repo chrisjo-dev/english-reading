@@ -1,0 +1,462 @@
+{
+  "title_ko": "The story behind the Advent calendar",
+  "summary_ko": "A B1–B2 German text about the history of the Advent calendar, whose first door is opened on 1 December. A wreath in Hamburg on which one candle was lit each day in 1839 counts as its forerunner, and the first calendar with chocolate appeared in 1926.",
+  "topic": "Advent calendar",
+  "chips": [
+    "6 sentences",
+    "Mostly B1",
+    "1 B2 sentence",
+    "About 4 min"
+  ],
+  "keywords": [
+    "Advent calendar",
+    "chocolate",
+    "printed calendar",
+    "culture explainer"
+  ],
+  "words": [
+    [
+      "Türchen",
+      "little door (neuter das, plural Türchen)"
+    ],
+    [
+      "Überraschung",
+      "surprise (feminine die, plural Überraschungen)"
+    ],
+    [
+      "Vorläufer",
+      "forerunner (masculine der, plural Vorläufer)"
+    ],
+    [
+      "Kerze",
+      "candle (feminine die, plural Kerzen)"
+    ],
+    [
+      "Heim",
+      "home, residential home (neuter das, plural Heime)"
+    ],
+    [
+      "Heiligabend",
+      "Christmas Eve (masculine der)"
+    ],
+    [
+      "bekannt",
+      "known"
+    ],
+    [
+      "stammen",
+      "to come from, to date from"
+    ],
+    [
+      "Verleger",
+      "publisher (masculine der, plural Verleger)"
+    ],
+    [
+      "Bild",
+      "picture (neuter das, plural Bilder)"
+    ],
+    [
+      "Schokolade",
+      "chocolate (feminine die)"
+    ],
+    [
+      "erscheinen",
+      "to appear, to be published"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Preposition + relative pronoun — in dem",
+      "body": "In sentence 2, `im Hamburger „Rauhen Haus“, in dem Pastor ... anzündete`, `in dem` means 'in which' and refers back to `Haus` (neuter). The gender comes from the noun (das Haus); the case comes from the preposition `in`, which takes the dative for a location, so the pronoun is `dem`. Because this is a relative clause, the finite verb `anzündete` goes to the very end."
+    },
+    {
+      "title": "Dative verb verdanken — Ihm verdankt man",
+      "body": "Sentence 6, `Ihm verdankt man ... den ersten Kalender`, means 'we owe the first calendar to him'. With `jemandem etwas verdanken`, the person you owe it to is in the dative (`ihm`) and the thing you owe is in the accusative (`den ersten Kalender`). Even with the dative `Ihm` in first position, the finite verb `verdankt` stays in second position and the subject `man` follows it (V2)."
+    }
+  ],
+  "answers": [
+    "On 1 December many children open the first little door of their Advent calendar, and there is often a small surprise waiting behind it.",
+    "Its forerunner is said to be a large wooden wreath in Hamburg's 'Rauhes Haus', where in 1839 Pastor Johann Hinrich Wichern lit one candle every day.",
+    "The Rauhes Haus was a home for young people, and the number of lights grew every day from the first Sunday of Advent to Christmas Eve.",
+    "According to the German Christmas Museum, the oldest printed Advent calendar known today dates from 1900 and comes from Munich.",
+    "The best-known name is the Munich publisher Gerhard Lang, who brought out new calendars decorated with pictures again and again in the early 20th century.",
+    "According to the museum, we also owe him the first calendar with chocolate, which appeared in 1926."
+  ],
+  "advanced": [
+    {
+      "word": "Vorfreude",
+      "meaning": "(eager) anticipation (feminine die)",
+      "confuse": "`Freude` is joy about something now; `Vorfreude` is joy about something still to come",
+      "example": "Der Kalender steigert die **Vorfreude** auf Weihnachten.",
+      "example_ko": "The calendar builds anticipation for Christmas."
+    },
+    {
+      "word": "basteln",
+      "meaning": "to make by hand, to do crafts",
+      "confuse": "`bauen` is to build something large, like a house or a machine",
+      "example": "Manche Familien **basteln** ihren Kalender selbst.",
+      "example_ko": "Some families make their calendar themselves."
+    },
+    {
+      "word": "Verlag",
+      "meaning": "publishing house (masculine der, plural Verlage)",
+      "confuse": "`Verleger` is the person (publisher); `Verlag` is the company",
+      "example": "Der **Verlag** druckte jedes Jahr neue Motive.",
+      "example_ko": "The publishing house printed new designs every year."
+    },
+    {
+      "word": "herausbringen",
+      "meaning": "to bring out, to publish",
+      "confuse": "can also mean 'to carry something outside'",
+      "example": "Die Firma **bringt** im Herbst einen neuen Kalender **heraus**.",
+      "example_ko": "The company brings out a new calendar in autumn."
+    },
+    {
+      "word": "Ursprung",
+      "meaning": "origin (masculine der, plural Ursprünge)",
+      "confuse": null,
+      "example": "Viele Menschen kennen den **Ursprung** dieses Brauchs nicht.",
+      "example_ko": "Many people do not know the origin of this custom."
+    },
+    {
+      "word": "sich verbreiten",
+      "meaning": "to spread",
+      "confuse": "without `sich`, `verbreiten` means 'to spread something'",
+      "example": "Der Adventskalender **verbreitete sich** schnell in ganz Deutschland.",
+      "example_ko": "The Advent calendar quickly spread across all of Germany."
+    },
+    {
+      "word": "Wartezeit",
+      "meaning": "waiting time (feminine die, plural Wartezeiten)",
+      "confuse": null,
+      "example": "Jedes Türchen verkürzt die **Wartezeit** bis zum Fest.",
+      "example_ko": "Every little door shortens the wait until the holiday."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Am 1. Dezember öffnen viele Kinder das erste **Türchen** ihres Adventskalenders, und dahinter wartet oft eine kleine **Überraschung**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am 1. Dezember",
+          "On 1 December"
+        ],
+        [
+          "öffnen viele Kinder",
+          "many children open"
+        ],
+        [
+          "das erste **Türchen**",
+          "the first little door"
+        ],
+        [
+          "ihres Adventskalenders,",
+          "of their Advent calendar,"
+        ],
+        [
+          "und dahinter wartet oft",
+          "and behind it there is often"
+        ],
+        [
+          "eine kleine **Überraschung**.",
+          "a small surprise."
+        ]
+      ]
+    },
+    {
+      "en": "Als **Vorläufer** gilt ein großer Holzkranz im Hamburger „Rauhen Haus“, in dem Pastor Johann Hinrich Wichern 1839 jeden Tag eine **Kerze** anzündete.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als **Vorläufer** gilt",
+          "Its forerunner is said to be"
+        ],
+        [
+          "ein großer Holzkranz",
+          "a large wooden wreath"
+        ],
+        [
+          "im Hamburger „Rauhen Haus“,",
+          "in Hamburg's 'Rauhes Haus',"
+        ],
+        [
+          "in dem Pastor Johann Hinrich Wichern",
+          "in which Pastor Johann Hinrich Wichern"
+        ],
+        [
+          "1839",
+          "in 1839"
+        ],
+        [
+          "jeden Tag eine **Kerze** anzündete.",
+          "lit a candle every day."
+        ]
+      ]
+    },
+    {
+      "en": "Das Rauhe Haus war ein **Heim** für Jugendliche, und die Zahl der Lichter wuchs vom ersten Adventssonntag bis **Heiligabend** täglich.",
+      "b2": false,
+      "chunks": [
+        [
+          "Das Rauhe Haus",
+          "The Rauhes Haus"
+        ],
+        [
+          "war ein **Heim**",
+          "was a home"
+        ],
+        [
+          "für Jugendliche,",
+          "for young people,"
+        ],
+        [
+          "und die Zahl der Lichter",
+          "and the number of lights"
+        ],
+        [
+          "wuchs",
+          "grew"
+        ],
+        [
+          "vom ersten Adventssonntag bis **Heiligabend**",
+          "from the first Sunday of Advent to Christmas Eve"
+        ],
+        [
+          "täglich.",
+          "every day."
+        ]
+      ]
+    },
+    {
+      "en": "Der älteste heute **bekannte** gedruckte Adventskalender **stammt** nach Angaben des Deutschen Weihnachtsmuseums aus dem Jahr 1900 und kommt aus München.",
+      "b2": false,
+      "chunks": [
+        [
+          "Der älteste heute **bekannte**",
+          "The oldest known today"
+        ],
+        [
+          "gedruckte Adventskalender",
+          "printed Advent calendar"
+        ],
+        [
+          "**stammt**",
+          "dates"
+        ],
+        [
+          "nach Angaben des Deutschen Weihnachtsmuseums",
+          "according to the German Christmas Museum"
+        ],
+        [
+          "aus dem Jahr 1900",
+          "from 1900"
+        ],
+        [
+          "und kommt aus München.",
+          "and comes from Munich."
+        ]
+      ]
+    },
+    {
+      "en": "Bekannt wurde vor allem der Münchner **Verleger** Gerhard Lang, der Anfang des 20. Jahrhunderts immer neue, mit **Bildern** gestaltete Kalender herausbrachte.",
+      "b2": true,
+      "chunks": [
+        [
+          "Bekannt wurde vor allem",
+          "Especially famous became"
+        ],
+        [
+          "der Münchner **Verleger** Gerhard Lang,",
+          "the Munich publisher Gerhard Lang,"
+        ],
+        [
+          "der Anfang des 20. Jahrhunderts",
+          "who in the early 20th century"
+        ],
+        [
+          "immer neue,",
+          "ever new"
+        ],
+        [
+          "mit **Bildern** gestaltete Kalender",
+          "calendars decorated with pictures"
+        ],
+        [
+          "herausbrachte.",
+          "brought out."
+        ]
+      ]
+    },
+    {
+      "en": "Ihm verdankt man laut dem Museum auch den ersten Kalender mit **Schokolade**, der im Jahr 1926 **erschien**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ihm verdankt man",
+          "To him we owe"
+        ],
+        [
+          "laut dem Museum",
+          "according to the museum"
+        ],
+        [
+          "auch den ersten Kalender",
+          "also the first calendar"
+        ],
+        [
+          "mit **Schokolade**,",
+          "with chocolate,"
+        ],
+        [
+          "der im Jahr 1926",
+          "which in 1926"
+        ],
+        [
+          "**erschien**.",
+          "appeared."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "On 1 December many children open the first little door in their Advent calendar.",
+        "In 1839 Pastor Wichern lit a new candle every day in Hamburg.",
+        "It was a home for young people, and more and more candles burned until Christmas Eve.",
+        "The oldest known Advent calendar dates from 1900.",
+        "The Munich publisher Gerhard Lang later made many calendars with colourful pictures.",
+        "In 1926 the first calendar with chocolate came from him."
+      ],
+      "sentences": [
+        {
+          "en": "Am 1. Dezember öffnen viele Kinder das erste **Türchen** im Adventskalender.",
+          "chunks": [
+            [
+              "Am 1. Dezember",
+              "On 1 December"
+            ],
+            [
+              "öffnen viele Kinder",
+              "many children open"
+            ],
+            [
+              "das erste **Türchen**",
+              "the first little door"
+            ],
+            [
+              "im Adventskalender.",
+              "in the Advent calendar."
+            ]
+          ]
+        },
+        {
+          "en": "Pastor Wichern zündete 1839 in Hamburg jeden Tag eine neue **Kerze** an.",
+          "chunks": [
+            [
+              "Pastor Wichern",
+              "Pastor Wichern"
+            ],
+            [
+              "zündete 1839",
+              "lit in 1839"
+            ],
+            [
+              "in Hamburg",
+              "in Hamburg"
+            ],
+            [
+              "jeden Tag",
+              "every day"
+            ],
+            [
+              "eine neue **Kerze** an.",
+              "a new candle."
+            ]
+          ]
+        },
+        {
+          "en": "Das war ein **Heim** für Jugendliche, und bis **Heiligabend** brannten immer mehr Kerzen.",
+          "chunks": [
+            [
+              "Das war",
+              "That was"
+            ],
+            [
+              "ein **Heim** für Jugendliche,",
+              "a home for young people,"
+            ],
+            [
+              "und bis **Heiligabend**",
+              "and until Christmas Eve"
+            ],
+            [
+              "brannten immer mehr Kerzen.",
+              "more and more candles burned."
+            ]
+          ]
+        },
+        {
+          "en": "Aus dem Jahr 1900 **stammt** der älteste bekannte Adventskalender.",
+          "chunks": [
+            [
+              "Aus dem Jahr 1900",
+              "From 1900"
+            ],
+            [
+              "**stammt**",
+              "comes"
+            ],
+            [
+              "der älteste bekannte Adventskalender.",
+              "the oldest known Advent calendar."
+            ]
+          ]
+        },
+        {
+          "en": "Der Münchner **Verleger** Gerhard Lang machte später viele Kalender mit bunten **Bildern**.",
+          "chunks": [
+            [
+              "Der Münchner **Verleger** Gerhard Lang",
+              "The Munich publisher Gerhard Lang"
+            ],
+            [
+              "machte später",
+              "later made"
+            ],
+            [
+              "viele Kalender",
+              "many calendars"
+            ],
+            [
+              "mit bunten **Bildern**.",
+              "with colourful pictures."
+            ]
+          ]
+        },
+        {
+          "en": "Im Jahr 1926 gab es bei ihm den ersten Kalender mit **Schokolade**.",
+          "chunks": [
+            [
+              "Im Jahr 1926",
+              "In 1926"
+            ],
+            [
+              "gab es bei ihm",
+              "he produced"
+            ],
+            [
+              "den ersten Kalender",
+              "the first calendar"
+            ],
+            [
+              "mit **Schokolade**.",
+              "with chocolate."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
