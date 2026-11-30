@@ -198,5 +198,18 @@ class TestCssDeclarations(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
+class TestReviewPagesOutOfSearch(unittest.TestCase):
+    """주간 복습은 지난 지문 단어를 모은 페이지라 검색 제외, 광고 없음, 사이트맵에 없음(애드센스 대비, 2026-11-30 사용자 결정)."""
+
+    def test_review_pages(self):
+        pages = sorted(ROOT.glob("*/review/20*/index.html"))
+        self.assertTrue(pages)
+        for p in pages:
+            t = p.read_text(encoding="utf-8")
+            self.assertIn('<meta name="robots" content="noindex, follow">', t, p)
+            self.assertNotIn("adsbygoogle", t, p)
+        self.assertNotIn("/review/", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()
