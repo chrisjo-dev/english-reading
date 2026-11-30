@@ -104,8 +104,9 @@ class TestPages(unittest.TestCase):
                 self.assertIn(f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">', page)
                 self.assertIn('id="gnb-burger"', page)  # 한국어 페이지와 같은 ☰(시안 G17, G18)
                 self.assertIn('<script id="hl-menu">', page)
-                for d in built(hl, lang)[:7]:
-                    self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
+                if day in built(hl, lang)[:8]:  # 매일 발행은 최근 8일치만 다시 만든다(publish.py 하루 발행). 그보다 앞 페이지 목록은 그때 것
+                    for d in built(hl, lang)[:7]:
+                        self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
                 # 위 메뉴는 한국어 페이지와 같은 틀(로고, 언어 칩, ☰, 시안 G19, G20). 메일로 받기만 없다
                 self.assertIn('id="gnb-chip"', page)
                 sheet = page[page.index('id="gnb-sheet"'):page.index('id="gnb-menu"')]
