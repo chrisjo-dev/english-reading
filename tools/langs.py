@@ -70,9 +70,11 @@ LANGS = {
         "credit": "음성: VOICEVOX:冥鳴ひまり",
         "copy_head": "나는 JLPT N3 수준의 한국인 일본어 학습자입니다. 아래는 오늘의 일본어 읽기 연습 지문입니다.",
         "copy_weak": "자주 틀리는 부분(조사 は・が・を・に・で, 동사 활용과 시제, 한자 읽기, 숫자와 조수사)도 함께 짚어 주세요.",
+        # 휴대폰(768px 미만)은 웹 글꼴(지문 하나에 파일 26개, 약 570KB)을 받지 않고
+        # 기기 글꼴(아이폰 히라기노, 안드로이드 Noto CJK)을 쓴다. 느린 회선에서 첫 화면이 늦게 뜨던 원인(2026-11-30 사용자 결정)
         # 지문은 일본어 글꼴로, 후리가나(<rt>)는 작게. 끄기 버튼은 템플릿 스크립트가 처리한다.
-        "head_extra": '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap">\n'
-                      "<style>.en, .en-a, .adv .ex, .word .w, .adv .w { font-family: \"Noto Sans JP\", Pretendard, sans-serif; } "
+        "head_extra": '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap" media="(min-width: 768px)">\n'
+                      "<style>.en, .en-a, .adv .ex, .word .w, .adv .w { font-family: \"Noto Sans JP\", \"Hiragino Sans\", \"Hiragino Kaku Gothic ProN\", \"Noto Sans CJK JP\", Pretendard, sans-serif; } "
                       ".en, .en-a, .adv .ex { word-break: normal; line-break: strict; } .en, .en-a { line-height: 2.2; } rt { font-size: 0.55em; font-weight: 500; color: var(--sub); }</style>",
         "tools_extra": "",
         "furi_btn": '\n      <button class="tool" id="furi" type="button" aria-pressed="true">후리가나 끄기</button>',
