@@ -92,16 +92,9 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/<\//g, "<\\/") }}
         />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097"
-          crossOrigin="anonymous"
-        />
-        {/* Google Analytics 4 */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N" />
         <script dangerouslySetInnerHTML={{ __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-43L9WRDB2N',{anonymize_ip:true});" }} />
-        {/* Microsoft Clarity */}
-        <script dangerouslySetInnerHTML={{ __html: "(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','yxuphaowch');" }} />
+        {/* 광고(AdSense), GA, Clarity 는 페이지가 다 뜬 뒤에 부른다(tools/late3p.py 와 같은 코드, 느린 휴대폰 회선에서 첫 화면이 늦게 뜨던 것) */}
+        <script id="late-3p" dangerouslySetInnerHTML={{ __html: "addEventListener('load',function(){setTimeout(function(){function a(s,x){var e=document.createElement('script');e.async=true;e.src=s;if(x)e.crossOrigin='anonymous';document.head.appendChild(e)}a('https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N');a('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097',1);(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src=\"https://www.clarity.ms/tag/\"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,\"clarity\",\"script\",\"yxuphaowch\")},0)});" }} />
       </head>
       <body>{children}</body>
     </html>
