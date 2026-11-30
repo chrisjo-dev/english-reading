@@ -19,6 +19,7 @@ import vote  # noqa: E402
 import drill  # noqa: E402
 import gnb  # noqa: E402
 import feedback  # noqa: E402
+import late3p  # noqa: E402
 import track  # noqa: E402
 import seek  # noqa: E402
 import linewrite  # noqa: E402
@@ -720,7 +721,7 @@ def patch_page(lang, day, hl="ko"):
         page = page.replace('<base href="../">', '<base href="../">\n' + hls.auto_script(), 1)
     if not ko or hls.has("en", lang, day):
         page = page.replace('<link rel="stylesheet"', hls.alternates(SITE, lang, day) + '<link rel="stylesheet"', 1)
-    path.write_text(page, encoding="utf-8")
+    path.write_text(late3p.apply(page), encoding="utf-8")
 
 
 HL_HEAD_RE = re.compile(r'<script id="hl-auto">.*?</script>\n|<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n')
@@ -897,7 +898,7 @@ def rebuild_lists(lang):
         if L.get("noindex", False):
             page = page.replace('<link rel="stylesheet"', '<meta name="robots" content="noindex">\n<link rel="stylesheet"', 1)
         out.mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(page, encoding="utf-8")
+        (out / "index.html").write_text(late3p.apply(page), encoding="utf-8")
 
 
 LIST_LD_SIZE = 30
@@ -1212,7 +1213,7 @@ def rebuild_info_pages():
         page = migrate.apply(page)
         out = ROOT / folder
         out.mkdir(exist_ok=True)
-        (out / "index.html").write_text(page, encoding="utf-8")
+        (out / "index.html").write_text(late3p.apply(page), encoding="utf-8")
 
 
 
@@ -1467,7 +1468,7 @@ def rebuild_account_pages():
                 .replace("__AUTH_V__", drill.AUTH_V).replace("__JS__", js).replace("__V__", ACCOUNT_V))
         out = ROOT / folder
         out.mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(page, encoding="utf-8")
+        (out / "index.html").write_text(late3p.apply(page), encoding="utf-8")
 
 RSS_SIZE = 30
 
