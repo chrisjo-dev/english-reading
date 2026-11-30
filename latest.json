@@ -1,16 +1,16 @@
 {
  "date": "2026-12-01",
- "words_total": 1241,
+ "words_total": 1253,
  "langs": {
   "en": {
-   "count": 59,
-   "latest": "2026-11-30",
-   "topic": "유클리드 혜성",
+   "count": 60,
+   "latest": "2026-12-01",
+   "topic": "GPS",
    "sentences": [
-    "A space **telescope** that was sent to study **distant** galaxies has just found something much closer to home: a new **comet**.",
-    "This was a **surprise**, because Europe's Euclid telescope **rarely** looks at the part of the sky where most comets are found.",
-    "A PhD student in Helsinki had written special **software** for small moving objects, and it **flagged** a long **streak** in images from September.",
-    "Around the streak was a **fuzzy** cloud, which **suggests** that the comet is active and is losing dust and gas."
+    "When your phone shows a blue dot on a map, it is listening to radio **signals** from **satellites** high above the Earth.",
+    "The GPS system has 31 satellites, which carry **atomic clocks** that keep extremely **accurate** time.",
+    "Each satellite keeps sending out the exact time, and your phone **compares** it with its own clock to find the tiny **delay**.",
+    "By **multiplying** that delay by the speed of light, the phone can **calculate** how far away each satellite is."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 1문장",
     "약 3분"
    ],
-   "answer": "먼 은하들을 연구하려고 보낸 우주 망원경이 훨씬 가까운 곳에서 새로운 혜성을 막 찾아냈다.",
+   "answer": "휴대폰이 지도 위에 파란 점을 보여 줄 때, 휴대폰은 지구 위 높은 곳에 있는 위성들의 무선 신호를 듣고 있다.",
    "words": [
     [
-     "telescope",
-     "망원경"
+     "signal",
+     "신호"
     ],
     [
-     "distant",
-     "먼, 멀리 떨어진"
+     "satellite",
+     "위성"
     ],
     [
-     "comet",
-     "혜성"
+     "atomic clock",
+     "원자시계"
     ],
     [
-     "surprise",
-     "놀라운 일, 뜻밖의 일"
+     "accurate",
+     "정확한"
     ],
     [
-     "rarely",
-     "좀처럼 ~하지 않는"
+     "compare",
+     "비교하다"
     ],
     [
-     "software",
-     "소프트웨어"
+     "delay",
+     "지연, 늦어짐"
     ],
     [
-     "flag",
-     "표시하다"
+     "multiply",
+     "곱하다"
     ],
     [
-     "streak",
-     "줄, 줄무늬"
+     "calculate",
+     "계산하다"
     ],
     [
-     "fuzzy",
-     "흐릿한"
+     "sphere",
+     "구, 구체"
     ],
     [
-     "suggest",
-     "시사하다, 보여 주다"
+     "position",
+     "위치"
     ],
     [
-     "match",
-     "일치, 짝"
+     "correct",
+     "바로잡다, 고치다"
     ],
     [
-     "circle",
-     "(주위를) 돌다"
+     "precise",
+     "정밀한"
     ]
    ],
    "review": {
@@ -224,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-01",
+   "topic": "GPS"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-01",
    "topic": "동지 음식"
@@ -322,11 +327,6 @@
    "lang": "de",
    "day": "2026-11-25",
    "topic": "편지 요금"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-24",
-   "topic": "QR 코드"
   }
  ],
  "hl": {
