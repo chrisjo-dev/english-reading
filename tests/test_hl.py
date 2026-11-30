@@ -32,6 +32,18 @@ def overlays():
                 yield hl, lang_dir.name, f.stem
 
 
+def built(hl, lang):
+    """페이지까지 만든 영어판 날짜(새 날짜부터). 예약 작업은 지문과 덧씌우기를 먼저 push 하고 publish 가 뒤이어 페이지를 만든다.
+    그 사이 push 에서 도는 ci 는 아직 안 만든 날을 빼고 본다. 한국어 페이지가 있는 날(이미 발행한 날)은 영어판도 있어야 한다."""
+    return [d for d in hls.days(hl, lang) if (ROOT / lang / d / "index.html").exists()]
+
+
+def built_overlays():
+    for hl, lang, day in overlays():
+        if day in built(hl, lang):
+            yield hl, lang, day
+
+
 class TestOverlay(unittest.TestCase):
     def test_some_overlays(self):
         self.assertGreaterEqual(len(list(overlays())), 7)
@@ -77,7 +89,7 @@ class TestOverlay(unittest.TestCase):
 
 class TestPages(unittest.TestCase):
     def test_hl_page(self):
-        for hl, lang, day in overlays():
+        for hl, lang, day in built_overlays():
             with self.subTest(f"{lang}/{day}/{hl}"):
                 page = (ROOT / lang / day / hl / "index.html").read_text(encoding="utf-8")
                 self.assertIn(f'<html lang="{hls.HLS[hl]["html_lang"]}">', page)
@@ -92,13 +104,13 @@ class TestPages(unittest.TestCase):
                 self.assertIn(f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">', page)
                 self.assertIn('id="gnb-burger"', page)  # 한국어 페이지와 같은 ☰(시안 G17, G18)
                 self.assertIn('<script id="hl-menu">', page)
-                for d in hls.days(hl, lang)[:7]:
+                for d in built(hl, lang)[:7]:
                     self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
                 # 위 메뉴는 한국어 페이지와 같은 틀(로고, 언어 칩, ☰, 시안 G19, G20). 메일로 받기만 없다
                 self.assertIn('id="gnb-chip"', page)
                 sheet = page[page.index('id="gnb-sheet"'):page.index('id="gnb-menu"')]
                 for code in ("en", "ja", "de"):
-                    self.assertEqual(f'<span class="gs-badge" aria-hidden="true">{code.upper()}</span>' in sheet, bool(hls.days(hl, code)), code)
+                    self.assertEqual(f'<span class="gs-badge" aria-hidden="true">{code.upper()}</span>' in sheet, bool(built(hl, code)), code)
                 for gone in ('id="subscribe"', 'class="gnb-tap gnb-mail"', 'id="drill-data"', 'application/ld+json'):
                     self.assertNotIn(gone, page)
                 rest = visible(page)
@@ -110,7 +122,7 @@ class TestPages(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "node 없음")
     def test_scripts_still_parse(self):
         """문구를 바꾼 뒤에도 페이지 스크립트가 문법 오류 없이 읽혀야 한다(따옴표 든 번역이 JS 문자열을 끊은 일)."""
-        for hl, lang, day in overlays():
+        for hl, lang, day in built_overlays():
             page = (ROOT / lang / day / hl / "index.html").read_text(encoding="utf-8")
             for i, js in enumerate(re.findall(r"<script(?![^>]*(?:src=|application/))[^>]*>([\s\S]*?)</script>", page)):
                 with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
@@ -131,10 +143,11 @@ class TestPages(unittest.TestCase):
     def test_sitemap_and_latest(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         latest = json.loads((ROOT / "latest.json").read_text(encoding="utf-8"))
-        days = hls.days("en", "ja")
-        for d in days:
-            self.assertIn(f"https://dokhaehanip.com/ja/{d}/en/</loc>", sitemap)
-        self.assertEqual(latest["hl"]["en"], f"/ja/{days[0]}/en/")
+        en_days = [(d, code) for code in latest["langs"] for d in built("en", code)]
+        for d, code in en_days:
+            self.assertIn(f"https://dokhaehanip.com/{code}/{d}/en/</loc>", sitemap)
+        d, code = max(en_days)  # 언어를 가리지 않고 가장 새 영어판(publish.py 의 latest.json 과 같은 규칙)
+        self.assertEqual(latest["hl"]["en"], f"/{code}/{d}/en/")
 
     def test_choice_is_kept(self):
         """고른 언어는 브라우저에 남긴다: 메뉴(gnb.SCRIPT)와 해설 페이지(auto_script) 모두 data-hl 을 누르면 저장한다."""
