@@ -181,5 +181,22 @@ class TestNoOldBlue(unittest.TestCase):
         self.assertNotIn("#f04452", gnb.CSS)  # 배지 빨강은 흰 바탕과 #ffeeee 모두 4.5:1 이상인 #d12c38
 
 
+class TestCssDeclarations(unittest.TestCase):
+    """만든 페이지 CSS 에 세미콜론이 빠져 두 선언이 붙은 곳이 없다(붙으면 둘 다 버려진다, 2026-11-30 리뷰에서 잡힌 일)."""
+
+    def test_no_merged_declarations(self):
+        import subprocess
+        pat = re.compile(r"(?<![-\w])[a-z-]+:\s[^;{}]*?\s[a-z][a-z-]+:\s")
+        files = subprocess.run(["git", "ls-files", "*.html"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+        bad = []
+        for f in files:
+            if f.startswith(("design/", "tests/")):
+                continue
+            text = (ROOT / f).read_text(encoding="utf-8", errors="ignore")
+            for style in re.findall(r"<style[^>]*>(.*?)</style>", text, re.S):
+                bad += [f"{f}: {d.strip()[:80]}" for blk in re.findall(r"\{([^{}]*)\}", style) for d in blk.split(";") if pat.search(d)]
+        self.assertEqual(bad, [])
+
+
 if __name__ == "__main__":
     unittest.main()
