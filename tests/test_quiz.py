@@ -88,6 +88,22 @@ class TestQuizApply(unittest.TestCase):
         once = self.apply(self.page)
         self.assertEqual(self.apply(once), once)
 
+    def test_malformed_quiz_is_skipped_not_crashing(self):
+        bad = json.loads(json.dumps(QUIZ))
+        bad[0]["options"].append("D")
+        self.assertFalse(quiz.valid(bad))
+        self.assertFalse(quiz.valid([QUIZ[0], QUIZ[1], "x"]))
+        no_ans = json.loads(json.dumps(QUIZ)); del no_ans[1]["answer"]
+        self.assertFalse(quiz.valid(no_ans))
+        bad_ref = json.loads(json.dumps(QUIZ)); bad_ref[2]["ref"] = ["5"]
+        self.assertFalse(quiz.valid(bad_ref))
+        self.assertTrue(quiz.valid(QUIZ))
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(quiz, "ROOT", Path(d)):
+            p = Path(d) / "content" / "en" / "2026-12-02.json"
+            p.parent.mkdir(parents=True)
+            p.write_text(json.dumps({"quiz": bad}), encoding="utf-8")
+            self.assertIsNone(quiz.load("en", "2026-12-02"))
+
     def test_no_quiz_leaves_page_alone(self):
         self.assertEqual(self.apply(self.page, q=None), self.page)
         self.assertEqual(quiz.apply(self.page, "en", "2026-11-30"), self.page)  # 지난 지문 JSON 에는 quiz 가 없다

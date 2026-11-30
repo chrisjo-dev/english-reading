@@ -104,7 +104,20 @@ ANCHOR = '  <section class="card">\n    <div class="step" id="step-words">'
 def load(lang, day):
     p = ROOT / "content" / lang / f"{day}.json"
     q = json.loads(p.read_text(encoding="utf-8")).get("quiz") if p.exists() else None
-    return q if isinstance(q, list) and len(q) == 3 else None
+    return q if valid(q) else None
+
+
+def valid(quiz):
+    """check_content.check_quiz 와 같은 기준. 틀린 quiz 는 카드 없이 발행한다(페이지와 메일이 멈추지 않게)."""
+    def one(q):
+        o = q.get("options") if isinstance(q, dict) else None
+        ref = q.get("ref") if isinstance(q, dict) else None
+        return (isinstance(q, dict) and isinstance(q.get("q"), str) and q["q"].strip()
+                and isinstance(o, list) and len(o) == 3 and all(isinstance(x, str) and x.strip() for x in o)
+                and q.get("answer") in (0, 1, 2) and not isinstance(q.get("answer"), bool)
+                and isinstance(ref, list) and ref and all(isinstance(r, int) and not isinstance(r, bool) and r > 0 for r in ref)
+                and isinstance(q.get("why"), str) and q["why"].strip())
+    return isinstance(quiz, list) and len(quiz) == 3 and all(one(q) for q in quiz)
 
 
 def card_html(quiz):
