@@ -127,8 +127,8 @@ def load(lang, day):
         problems.append(f"category 는 {sorted(CATEGORIES)} 중 하나")
     if not c.get("topic"):
         problems.append("topic 없음")
-    if not 4 <= n <= 6:
-        problems.append("문장은 4~6개")
+    if not 4 <= n <= 10:  # 2026-12-02 지문부터 중급 8~10문장(그 전과 비축분은 4~6)
+        problems.append("문장은 4~10개")
     if len(c.get("answers", [])) != n:
         problems.append("answers 개수가 문장 수와 다름")
     if not 5 <= len(c.get("words", [])) <= 12:  # 2026-11-16 매일 지문부터 10~12개, 비축분과 그 전 지문은 5~7개

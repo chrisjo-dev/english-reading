@@ -107,11 +107,22 @@
   .me-av { width: 48px; height: 48px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; }
   .me-head b { display: block; font-size: 18px; font-weight: 700; }
   .me-head span { font-size: 13px; color: var(--muted); }
-  .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 8px; }
-  .wd { text-align: center; font-size: 12px; color: var(--muted); }
-  .wd i { display: block; height: 30px; border-radius: 9px; background: var(--opt); margin-bottom: 4px; }
-  .wd.on i { background: var(--blue); }
-  .wd.today i { box-shadow: inset 0 0 0 2px var(--blue); }
+  .cal-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .cal-h h2 { margin: 0; }
+  .cal-st { flex: none; font-size: 13px; font-weight: 700; color: var(--coral); background: var(--coral-soft); border-radius: 999px; padding: 5px 10px; }
+  .cal-d { margin: 8px 0 14px; font-size: 14px; line-height: 1.6; color: var(--sub); }
+  .cal-d b { color: var(--blue); }
+  .cal-g { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
+  .cal-g .wd { font-size: 12px; color: var(--muted); padding-bottom: 2px; }
+  .cd { aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; font-size: 14px; color: var(--sub); }
+  .cd.read { background: var(--blue); color: #fff; font-weight: 700; }
+  .cd.today { box-shadow: inset 0 0 0 2px var(--blue); }
+  .cd.read.today { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--blue); }
+  .cd.fut { color: #c5ccd6; }
+  .cal-k { display: flex; gap: 14px; margin-top: 12px; font-size: 12px; color: var(--muted); }
+  .cal-k span { display: flex; align-items: center; gap: 5px; }
+  .kd { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: var(--blue); }
+  .kd.t { background: none; box-shadow: inset 0 0 0 2px var(--blue); }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .stat { background: var(--bg); border-radius: 12px; padding: 12px; }
   .stat b { display: block; font-size: 18px; font-weight: 800; }
@@ -352,7 +363,7 @@
 <section class="card" id="signedOut" hidden><h1>로그인하면 마이페이지를 볼 수 있어요</h1><p>외운 단어, 복습 날짜, 연속 학습일을 어느 기기에서든 이어서 봐요.</p><a class="btn" href="/login/?next=/me/">로그인하러 가기</a></section>
 <div id="signedIn" hidden><section class="card"><div class="me-head"><div class="me-av" id="av"></div><div><b id="nick"></b><span id="who"></span></div></div></section>
 <section class="mc" data-mine-card><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/></svg>내 해석 노트<span class="mc-new" hidden>NEW</span></h2><div class="mc-tiles"><div><b data-n="w">0</b><span>최근 7일 쓴 문장</span></div><div><b data-n="s">0</b><span>헷갈림 ★</span></div><div><b data-n="a">0</b><span>붙인 AI 답</span></div></div><div class="mc-row"><a href="/me/notes/">노트 열기</a><a data-n="retry" href="/me/notes/#retry" hidden></a></div></section>
-<section class="card"><h2 id="streak"></h2><p class="eff" id="best"></p><div class="week" id="week"></div></section><section class="card"><div class="stats"><div class="stat"><b id="nWords">0</b><span>외운 단어</span></div><div class="stat"><b id="nDue">0</b><span>오늘 복습</span></div><div class="stat"><b id="nPages">0</b><span>푼 지문</span></div></div><a class="btn" id="dueGo" href="/" hidden></a></section><section class="card" id="mailcard"><div class="mailrow"><div><b>아침 지문 메일</b><span id="mailAddr">받을 주소가 없어요</span></div><button class="tg" type="button" id="mailTg" role="switch" aria-checked="false" aria-label="아침 지문 메일 받기"></button></div><span class="pend" id="mailPend" hidden>확인 메일을 기다리는 중</span><span class="pend" id="mailWait" hidden>대기 명단에 있어요</span><div class="pick" id="mailPick"><div class="h">받을 메일</div><div class="seg" id="pickLang"><button type="button" data-v="en">영어</button><button type="button" data-v="ja">일본어</button><button type="button" data-v="de">독일어</button></div><div class="seg" id="pickLevel"><button type="button" data-v="a">기초<small id="rangeA">A2~B1</small></button><button type="button" data-v="b">중급<small id="rangeB">B1~B2</small></button></div><p class="t" id="pickNote">바꾼 내용은 다음 날 아침 메일부터 적용돼요.</p></div><form id="mailForm" hidden novalidate><input class="field" id="mail" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@example.com"><button class="btn" type="submit">저장</button></form><button class="btn line" type="button" id="mailEdit">주소 바꾸기</button><p class="msg" id="mailMsg" role="status" hidden></p></section><section class="card rows"><button type="button" id="logout">로그아웃</button><button type="button" class="danger" id="del">탈퇴하고 기록 지우기</button><p class="msg" id="msg" role="status" hidden></p></section></div>
+<section class="card cal"><div class="cal-h"><h2 id="calT">이번 달 공부한 날</h2><span class="cal-st" id="streak" hidden></span></div><p class="cal-d" id="best"></p><div class="cal-g" id="cal"></div><div class="cal-k"><span><i class="kd"></i>공부한 날</span><span><i class="kd t"></i>오늘</span></div></section><section class="card"><div class="stats"><div class="stat"><b id="nWords">0</b><span>외운 단어</span></div><div class="stat"><b id="nDue">0</b><span>오늘 복습</span></div><div class="stat"><b id="nPages">0</b><span>푼 지문</span></div></div><a class="btn" id="dueGo" href="/" hidden></a></section><section class="card" id="mailcard"><div class="mailrow"><div><b>아침 지문 메일</b><span id="mailAddr">받을 주소가 없어요</span></div><button class="tg" type="button" id="mailTg" role="switch" aria-checked="false" aria-label="아침 지문 메일 받기"></button></div><span class="pend" id="mailPend" hidden>확인 메일을 기다리는 중</span><span class="pend" id="mailWait" hidden>대기 명단에 있어요</span><div class="pick" id="mailPick"><div class="h">받을 메일</div><div class="seg" id="pickLang"><button type="button" data-v="en">영어</button><button type="button" data-v="ja">일본어</button><button type="button" data-v="de">독일어</button></div><div class="seg" id="pickLevel"><button type="button" data-v="a">기초<small id="rangeA">A2~B1</small></button><button type="button" data-v="b">중급<small id="rangeB">B1~B2</small></button></div><p class="t" id="pickNote">바꾼 내용은 다음 날 아침 메일부터 적용돼요.</p></div><form id="mailForm" hidden novalidate><input class="field" id="mail" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@example.com"><button class="btn" type="submit">저장</button></form><button class="btn line" type="button" id="mailEdit">주소 바꾸기</button><p class="msg" id="mailMsg" role="status" hidden></p></section><section class="card rows"><button type="button" id="logout">로그아웃</button><button type="button" class="danger" id="del">탈퇴하고 기록 지우기</button><p class="msg" id="msg" role="status" hidden></p></section></div>
 </main>
 <footer class="site-footer"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/contact/">연락처</a></footer>
 <script id="gnb-js">(function(){
@@ -468,5 +479,5 @@
 })();</script>
 <script src="/assets/auth.js?v=3" defer></script>
 <script id="mine-js" src="/assets/mine.js?v=2" defer></script>
-<script src="/assets/me.js?v=15" defer></script>
+<script src="/assets/me.js?v=16" defer></script>
 </body></html>

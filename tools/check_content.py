@@ -197,6 +197,46 @@ def check(path):
     errors += style_errors
     warnings += style_warnings
     warnings += check_plan(c, path)
+    e, w = check_quiz(c, path)
+    errors += e
+    warnings += w
+    return errors, warnings
+
+
+QUIZ_FROM = dt.date(2026, 12, 2)  # 이날 지문부터 중급 8~10문장과 내용 확인 문제 3개(시안 design/reading-habit H01~H03)
+
+
+def check_quiz(c, path):
+    """내용 확인 문제(quiz)와 늘어난 문장 수. 발행 전에 고칠 수 있게 형식 오류는 error, 빠짐과 길이는 warning."""
+    errors, warnings = [], []
+    try:
+        new = path.parent.parent.name != "pool" and dt.date.fromisoformat(path.stem) >= QUIZ_FROM
+    except ValueError:
+        new = False
+    n = len(c.get("sentences", []))
+    if new and not 8 <= n <= 10:
+        warnings.append(f"중급 지문은 8~10문장이에요(지금 {n}문장).")
+    quiz = c.get("quiz")
+    if quiz is None:
+        if new:
+            warnings.append("quiz(내용 확인 문제 3개)가 없어요. ROUTINE.common.md 9절을 보세요.")
+        return errors, warnings
+    if not isinstance(quiz, list) or len(quiz) != 3:
+        return errors + ["quiz: 문제는 3개여야 해요."], warnings
+    for i, q in enumerate(quiz, 1):
+        opts = q.get("options") if isinstance(q, dict) else None
+        if not isinstance(q, dict) or not str(q.get("q") or "").strip():
+            errors.append(f"quiz {i}: q(질문)가 비어 있어요.")
+            continue
+        if not isinstance(opts, list) or len(opts) != 3 or not all(isinstance(o, str) and o.strip() for o in opts) or len(set(opts)) != 3:
+            errors.append(f"quiz {i}: options 는 서로 다른 보기 3개여야 해요.")
+        if q.get("answer") not in (0, 1, 2) or isinstance(q.get("answer"), bool):
+            errors.append(f"quiz {i}: answer 는 정답 보기 번호 0, 1, 2 중 하나예요.")
+        ref = q.get("ref")
+        if not isinstance(ref, list) or not ref or not all(isinstance(r, int) and not isinstance(r, bool) and 1 <= r <= n for r in ref):
+            errors.append(f"quiz {i}: ref 는 근거 문장 번호 목록이에요(1~{n}).")
+        if not str(q.get("why") or "").strip():
+            errors.append(f"quiz {i}: why(틀렸을 때 보여 줄 해설)가 비어 있어요.")
     return errors, warnings
 
 
