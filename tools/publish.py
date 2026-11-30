@@ -1015,9 +1015,7 @@ def write_sitemap():
         entries.append((f"{SITE}/{code}/", days[0]))
         entries += [(f"{SITE}/{code}/{d}/", d) for d in days]
         entries += [(f"{SITE}/{code}/{d}/{hl}/", d) for hl in hls.HLS if hl != "ko" for d in hls.days(hl, code) if d in days]
-        rdir = ROOT / code / "review"
-        if rdir.exists():
-            entries += [(f"{SITE}/{code}/review/{r.name}/", r.name) for r in sorted(rdir.iterdir()) if r.is_dir()]
+        # 주간 복습은 지난 지문 단어를 모은 페이지라 검색에 내보내지 않는다(애드센스 '가치 낮은 콘텐츠' 대비, 2026-11-30 사용자 결정)
     entries += [(f"{SITE}{h}", INFO_DATE) for h, _ in FOOTER_PAGES]
     body = "".join(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod></url>\n" for u, lm in entries)
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1089,6 +1087,10 @@ INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #
 MAIL_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>'
 
 
+# 소개와 연락처에 밝히는 운영자 필명(애드센스 심사 대비 운영자 표기, 2026-11-30 사용자 결정: 필명과 짧은 소개)
+OPERATOR = "크리스"
+
+
 def info_pages():
     """(폴더, 페이지 제목, 설명, 구조화 데이터 @type, 본문 HTML). 문구는 승인 시안 그대로."""
     mail = f'<a class="ln" href="mailto:{feedback.MAIL}">{feedback.MAIL}</a>'
@@ -1106,9 +1108,13 @@ def info_pages():
         f'<section class="card"><h2>{NUM.format(3)}어떻게 만드나요</h2><ul class="dots">'
         '<li><b>AI 도구가 초안을 써요.</b> 언어마다 정해 둔 작성 규칙(수준, 문장 길이, 표기, 요일별 글 유형)을 따라요.</li>'
         '<li><b>자동 검사를 통과해야 올라가요.</b> 길이와 표기, 형식, 최근 지문과 겹치는 소재와 단어를 검사하고, 오류가 나오면 고쳐서 다시 검사해요.</li>'
+        '<li><b>게시 전에 운영자가 읽고 확인해요.</b> 사실이 출처와 맞는지, 해석과 단어 설명이 맞는지, 어색한 표현이 없는지 봐요.</li>'
         '<li><b>기사 문장을 옮기지 않아요.</b> 소식과 설명 날에는 원문 기사나 자료를 열어 사실을 확인한 뒤 새로 쓰고, 출처를 페이지에 밝혀요. 기사 없이 쓴 글은 그렇다고 표시해요.</li>'
         '<li><b>음성은 합성 음성이에요.</b> 사람이 녹음하지 않고 음성 합성 프로그램으로 만들어요.</li>'
         '<li>틀린 내용을 발견하시면 <a class="ln" href="/contact/">연락처</a>로 알려 주세요. 확인한 뒤 고쳐요.</li></ul></section>\n'
+        f'<section class="card"><h2>{NUM.format(4)}누가 만드나요</h2><ul class="dots">'
+        f'<li>독해한입은 <b>{OPERATOR}</b>가 혼자 만들고 운영해요. 개발자로 일하면서 출퇴근길에 외국어 글 한 편씩 읽는 습관을 만들고 싶어 시작했어요.</li>'
+        f'<li>지문 오류 제보와 의견은 운영자가 직접 읽고 답해요. {mail}</li></ul></section>\n'
     )
     d = dt.date.fromisoformat(INFO_DATE)
     privacy = (
@@ -1137,13 +1143,13 @@ def info_pages():
         f'<section class="card" id="retention"><h2>{NUM.format(4)}보관과 구독 해지</h2><ul class="dots"><li>이메일 주소는 수신거부하거나 삭제를 요청할 때까지 보관하고, 요청을 받으면 지체 없이 지워요.</li>'
         '<li>모든 메일 맨 아래 <b>수신거부</b> 링크를 누르면 바로 해지돼요.</li><li>아침 지문 메일은 마이페이지에서 끄면 바로 보내지 않아요. 적은 주소는 탈퇴할 때 계정과 함께 지워지고, 그 전에 지우고 싶으면 아래 메일로 요청해 주세요.</li><li>로그인 계정과 단어 기록은 탈퇴할 때까지 보관해요. <a class="ln" href="/me/">마이페이지</a>에서 탈퇴하면 바로 지워져요.</li><li>내 정보 열람, 정정, 삭제, 처리 정지는 아래 메일로 요청해 주세요.</li>'
         '<li>만 14세 미만은 로그인할 수 없고, 만 14세 미만 아동의 개인정보는 알면서 모으지 않아요.</li><li>내용이 바뀌면 이 페이지에 새 시행일과 함께 알려요.</li></ul></section>\n'
-        f'<section class="card" id="ask"><h2>{NUM.format(5)}문의</h2><p>개인정보 문의: {mail} (운영자)</p></section>\n'
+        f'<section class="card" id="ask"><h2>{NUM.format(5)}문의</h2><p>개인정보 문의: {mail} (운영자 {OPERATOR})</p></section>\n'
     )
     buttons = (f'<div class="fb-row"><a class="fb-btn" data-fb="idea" href="{html.escape(feedback.mailto(feedback.IDEA_SUBJECT, feedback.idea_body()))}">{feedback.IDEA_ICON}기능 건의</a>'
                f'<a class="fb-btn" data-fb="bug" href="{html.escape(feedback.mailto(feedback.BUG_SUBJECT, feedback.bug_body(f"{SITE}/contact/")))}">{feedback.BUG_ICON}버그 제보</a></div>')
     contact = (
         '<div class="top"><div class="date">독해한입 안내</div><h1>연락처</h1><p class="lead">지문 오류 제보, 기능 의견, 구독과 개인정보 요청은 메일로 보내 주세요. 운영자가 직접 읽어요.</p></div>\n'
-        f'<section class="card"><h2>이메일</h2><div class="mailbox">{MAIL_ICON}<div><b>{feedback.MAIL}</b><span>운영자</span></div></div>'
+        f'<section class="card"><h2>이메일</h2><div class="mailbox">{MAIL_ICON}<div><b>{feedback.MAIL}</b><span>운영자 {OPERATOR}</span></div></div>'
         f'<a class="btn" href="mailto:{feedback.MAIL}">메일 쓰기</a></section>\n'
         f'<section class="card"><h2>양식이 있는 메일로 보내기</h2><p>누르면 메일 앱이 열리고 제목과 본문 양식이 미리 채워져요. 버그 제보에는 페이지 주소, 기기, 화면 크기가 들어가요.</p>{buttons}</section>\n'
         '<section class="card"><h2>이런 내용을 보내 주세요</h2><ul class="dots"><li>지문, 해석, 단어 뜻에서 틀린 내용이나 이상한 음성</li><li>화면이 깨지거나 버튼이 안 눌리는 문제</li>'

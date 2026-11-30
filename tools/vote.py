@@ -15,14 +15,11 @@ import thumb
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = langs.SITE
-VERSION = "5"
+VERSION = "6"  # 6: 요일 안내를 글 유형(소식, 설명, 생활)으로
 
 # 요일별 분야와 글 형태(tools/ROUTINE*.md 와 같아야 한다). 월요일부터.
-WEEK = {
-    "en": ["과학", "기술", "사회", "미래", "과학", "일상과 문화", "우주"],
-    "ja": ["생활", "일본 문화", "쉬운 뉴스", "일과 학교", "과학과 자연", "여행과 장소", "계절과 날씨"],
-    "de": ["일상생활", "독일어권 문화", "쉬운 뉴스", "일과 학교", "과학과 자연", "여행과 장소", "계절과 날씨"],
-}
+# 요일별 글 유형(ROUTINE.common.md 1절, 소개 페이지와 같다). 예전 요일별 분야 이름은 실제 분류와 맞지 않아 바꿨다
+WEEK = {lang: ["소식", "설명", "소식", "설명", "소식", "생활", "생활"] for lang in ("en", "ja", "de")}
 DAYS = "월화수목금토일"
 
 
@@ -74,7 +71,7 @@ def card_html(lang, day, cat):
         '      <button class="vote-btn" type="button" data-vote="down" aria-pressed="false"><img src="/assets/vote-down.png" alt="">별로였어요</button>\n'
         "    </div>\n"
         '    <p class="thanks" hidden>고마워요. 다음 주제를 고를 때 참고할게요. 다시 누르면 바꿀 수 있어요.</p>\n'
-        f'    <p class="week"><b>요일마다 분야가 바뀌어요</b><br>{week_html(lang, day)}</p>\n'
+        f'    <p class="week"><b>요일마다 글 유형이 바뀌어요</b><br>{week_html(lang, day)}</p>\n'
         "  </section>\n"
     )
 
