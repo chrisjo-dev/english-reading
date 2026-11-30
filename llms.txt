@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-11-30
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-01
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 59편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 58편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 34편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 35편
 
 ## 최근 지문
 - [영어, 2026-11-30, 은하 망원경이 찾아낸 새 혜성](https://dokhaehanip.com/en/2026-11-30/): 출처 A space telescope hunting for dark matter just discovered something unexpected (ScienceDaily/ESA, 2026-11-25)
@@ -27,13 +27,13 @@
 - [일본어, 2026-11-26, 1월의 대학 입시 공통테스트](https://dokhaehanip.com/ja/2026-11-26/): 출처 大学入試センターの取組について (大学入試センター, 文部科学省)
 - [일본어, 2026-11-25, 아이들의 발명 작품 전시회](https://dokhaehanip.com/ja/2026-11-25/): 출처 報道発表 2026年11月「第69回東京都児童生徒発明くふう展受賞作品90点を決定」 (東京都, 2026-11-24)
 - [일본어, 2026-11-24, 눈에서 소나무를 지키는 유키즈리](https://dokhaehanip.com/ja/2026-11-24/): 출처 兼六園の雪吊りについて (石川県 金沢城・兼六園管理事務所, 2025-10-27)
+- [독일어, 2026-12-01, 문 뒤에 숨은 대림절 달력의 역사](https://dokhaehanip.com/de/2026-12-01/): 출처 Die Kunst des Wartens: Fünf Fakten über Adventskalender (evangelisch.de)
 - [독일어, 2026-11-30, 더 빨라지는 독일 겨울 열차 시간표](https://dokhaehanip.com/de/2026-11-30/): 출처 Neuer Bahn-Fahrplan: Schnellere Züge und mehr Reisen in EU-Städte (ZDFheute)
 - [독일어, 2026-11-29, 모자 속 쪽지로 정한 비밀 선물](https://dokhaehanip.com/de/2026-11-29/)
 - [독일어, 2026-11-28, 골목마다 물이 흐르는 프라이부르크](https://dokhaehanip.com/de/2026-11-28/)
 - [독일어, 2026-11-27, 주목 대신 항암제를 만드는 담배 식물](https://dokhaehanip.com/de/2026-11-27/): 출처 Krebsmedikament erfolgreich in Tabakpflanze hergestellt (wissenschaft.de)
 - [독일어, 2026-11-26, 초등학생 종일 돌봄 권리](https://dokhaehanip.com/de/2026-11-26/): 출처 Recht auf Ganztag startet (Bundesregierung)
 - [독일어, 2026-11-25, 1유로를 넘는 독일 편지 요금](https://dokhaehanip.com/de/2026-11-25/): 출처 Deutsche Post AG passt Briefporto und Produkte zum 1. Januar 2027 an (DHL Group)
-- [독일어, 2026-11-24, 크리스마스에 꽃 피는 바르바라 가지](https://dokhaehanip.com/de/2026-11-24/): 출처 Barbaratag: So gibt es ein Blütenwunder an Weihnachten (NABU)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-11-29](https://dokhaehanip.com/en/review/2026-11-29/): 그 주 지문의 주요 단어 81개

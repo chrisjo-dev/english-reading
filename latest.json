@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "words_total": 1217,
+ "date": "2026-12-01",
+ "words_total": 1229,
  "langs": {
   "en": {
    "count": 59,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 34,
-   "latest": "2026-11-30",
-   "topic": "열차 시간표",
+   "count": 35,
+   "latest": "2026-12-01",
+   "topic": "대림절 달력",
    "sentences": [
-    "Am 13. Dezember tritt bei der Deutschen Bahn der neue **Fahrplan** in Kraft, und viele **Fahrgäste** können sich auf schnellere Züge freuen.",
-    "Neu ist zum Beispiel ein **Sprinter** zwischen Hamburg und München, der dreimal täglich in jede **Richtung** fährt.",
-    "Weil er **unterwegs** nur in Hannover und Nürnberg hält, ist er nach Angaben der Bahn etwa 20 Minuten **schneller**.",
-    "Mehr Züge fahren auch ins **Ausland**: Zwischen Hamburg und Kopenhagen gibt es ab März sieben statt fünf **Verbindungen** täglich."
+    "Am 1. Dezember öffnen viele Kinder das erste **Türchen** ihres Adventskalenders, und dahinter wartet oft eine kleine **Überraschung**.",
+    "Als **Vorläufer** gilt ein großer Holzkranz im Hamburger „Rauhen Haus“, in dem Pastor Johann Hinrich Wichern 1839 jeden Tag eine **Kerze** anzündete.",
+    "Das Rauhe Haus war ein **Heim** für Jugendliche, und die Zahl der Lichter wuchs vom ersten Adventssonntag bis **Heiligabend** täglich.",
+    "Der älteste heute **bekannte** gedruckte Adventskalender **stammt** nach Angaben des Deutschen Weihnachtsmuseums aus dem Jahr 1900 und kommt aus München."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,55 @@
     "B2 1문장",
     "약 4분"
    ],
-   "answer": "12월 13일 독일 철도의 새 시간표가 시행되고, 많은 승객이 더 빠른 기차를 기대할 수 있습니다.",
+   "answer": "12월 1일에 많은 아이들이 대림절 달력의 첫 번째 문을 여는데, 그 뒤에는 작은 깜짝 선물이 기다리고 있을 때가 많습니다.",
    "words": [
     [
-     "Fahrplan",
-     "시간표, 운행표 (남성 der, 복수 Fahrpläne)"
+     "Türchen",
+     "작은 문 (중성 das, 복수 Türchen)"
     ],
     [
-     "Fahrgast",
-     "승객 (남성 der, 복수 Fahrgäste)"
+     "Überraschung",
+     "깜짝 선물, 놀라움 (여성 die, 복수 Überraschungen)"
     ],
     [
-     "Sprinter",
-     "고속 직행열차 (남성 der, 복수 Sprinter)"
+     "Vorläufer",
+     "선구자, 전신 (남성 der, 복수 Vorläufer)"
     ],
     [
-     "Richtung",
-     "방향 (여성 die, 복수 Richtungen)"
+     "Kerze",
+     "초, 양초 (여성 die, 복수 Kerzen)"
     ],
     [
-     "unterwegs",
-     "도중에, 가는 길에"
+     "Heim",
+     "시설, 보호소 (중성 das, 복수 Heime)"
     ],
     [
-     "schnell",
-     "빠른"
+     "Heiligabend",
+     "성탄 전야 (남성 der)"
     ],
     [
-     "Ausland",
-     "외국, 해외 (중성 das)"
+     "bekannt",
+     "알려진"
     ],
     [
-     "Verbindung",
-     "연결편, 노선 (여성 die, 복수 Verbindungen)"
+     "stammen",
+     "유래하다"
     ],
     [
-     "außerdem",
-     "그 밖에, 게다가"
+     "Verleger",
+     "출판인 (남성 der, 복수 Verleger)"
     ],
     [
-     "Partner",
-     "협력사, 파트너 (남성 der, 복수 Partner)"
+     "Bild",
+     "그림 (중성 das, 복수 Bilder)"
     ],
     [
-     "Fernverkehr",
-     "장거리 교통 (남성 der)"
+     "Schokolade",
+     "초콜릿 (여성 die)"
     ],
     [
-     "stabil",
-     "안정된, 변동 없는"
+     "erscheinen",
+     "나오다, 출간되다"
     ]
    ],
    "review": {
@@ -223,6 +223,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-01",
+   "topic": "대림절 달력"
+  },
   {
    "lang": "en",
    "day": "2026-11-30",
@@ -322,14 +327,9 @@
    "lang": "ja",
    "day": "2026-11-24",
    "topic": "유키즈리"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-24",
-   "topic": "바르바라 가지"
   }
  ],
  "hl": {
-  "en": "/ja/2026-11-30/en/"
+  "en": "/de/2026-12-01/en/"
  }
 }
