@@ -17,6 +17,7 @@ from render import ruby  # noqa: E402
 from publish import FOOTER_CSS, FOOTER_HTML, crumbs_ld, ld_script, site_nodes, ORG_ID, WEBSITE_ID  # noqa: E402
 import gnb  # noqa: E402
 import feedback  # noqa: E402
+import late3p  # noqa: E402
 import linewrite  # noqa: E402
 import migrate  # noqa: E402
 
@@ -112,7 +113,7 @@ def build_page(lang, end):
     page = linewrite.weekly(page, lang, end)
     out = ROOT / lang / "review" / end / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page, encoding="utf-8")
+    out.write_text(late3p.apply(page), encoding="utf-8")
     return out
 
 
