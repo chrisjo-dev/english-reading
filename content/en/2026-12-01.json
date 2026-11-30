@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-01",
+  "category": "tech",
+  "topic": "GPS",
+  "title_ko": "시계로 위치를 찾는 GPS",
+  "headline": "How Your Phone Knows Where You Are",
+  "summary_ko": "휴대폰 GPS가 위성 신호로 위치를 알아내는 원리를 다룬 B1~B2 영어 지문이에요. 위성의 원자시계가 보낸 시각과 휴대폰 시계를 비교해 거리를 계산하고, 위성 네 개의 신호로 정확한 위치를 찾아요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 3분"
+  ],
+  "fit": "explain",
+  "grammar": {
+    "b": [
+      "b-nonrestrictive-relative",
+      "b-although"
+    ],
+    "a": [
+      "a-there-is"
+    ]
+  },
+  "keywords": [
+    "GPS",
+    "위성",
+    "원자시계",
+    "원리 설명"
+  ],
+  "sentences": [
+    {
+      "en": "When your phone shows a blue dot on a map, it is listening to radio **signals** from **satellites** high above the Earth.",
+      "b2": false,
+      "chunks": [
+        [
+          "When your phone shows",
+          "휴대폰이 보여 줄 때"
+        ],
+        [
+          "a blue dot on a map,",
+          "지도 위에 파란 점을"
+        ],
+        [
+          "it is listening",
+          "그것은 듣고 있다"
+        ],
+        [
+          "to radio **signals**",
+          "무선 신호를"
+        ],
+        [
+          "from **satellites**",
+          "위성들에서 오는"
+        ],
+        [
+          "high above the Earth.",
+          "지구 위 높은 곳의"
+        ]
+      ]
+    },
+    {
+      "en": "The GPS system has 31 satellites, which carry **atomic clocks** that keep extremely **accurate** time.",
+      "b2": false,
+      "chunks": [
+        [
+          "The GPS system has 31 satellites,",
+          "GPS 시스템에는 위성이 31개 있다"
+        ],
+        [
+          "which carry **atomic clocks**",
+          "그리고 그 위성들은 원자시계를 싣고 있다"
+        ],
+        [
+          "that keep extremely **accurate** time.",
+          "매우 정확한 시간을 지키는"
+        ]
+      ]
+    },
+    {
+      "en": "Each satellite keeps sending out the exact time, and your phone **compares** it with its own clock to find the tiny **delay**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Each satellite keeps sending out",
+          "각 위성은 계속 내보낸다"
+        ],
+        [
+          "the exact time,",
+          "정확한 시각을"
+        ],
+        [
+          "and your phone **compares** it",
+          "그리고 휴대폰은 그것을 비교한다"
+        ],
+        [
+          "with its own clock",
+          "자기 시계와"
+        ],
+        [
+          "to find the tiny **delay**.",
+          "아주 작은 지연을 찾으려고"
+        ]
+      ]
+    },
+    {
+      "en": "By **multiplying** that delay by the speed of light, the phone can **calculate** how far away each satellite is.",
+      "b2": false,
+      "chunks": [
+        [
+          "By **multiplying** that delay",
+          "그 지연에 곱해서"
+        ],
+        [
+          "by the speed of light,",
+          "빛의 속도를"
+        ],
+        [
+          "the phone can **calculate**",
+          "휴대폰은 계산할 수 있다"
+        ],
+        [
+          "how far away each satellite is.",
+          "각 위성이 얼마나 멀리 있는지를"
+        ]
+      ]
+    },
+    {
+      "en": "Although one distance only tells the phone that it is somewhere on a huge imaginary **sphere** around the satellite, signals from four satellites can find its exact **position**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Although one distance only tells the phone",
+          "거리 하나는 휴대폰에게 알려 줄 뿐이지만"
+        ],
+        [
+          "that it is somewhere",
+          "자신이 어딘가에 있다는 것만"
+        ],
+        [
+          "on a huge imaginary **sphere**",
+          "거대한 상상의 구 위"
+        ],
+        [
+          "around the satellite,",
+          "위성을 둘러싼"
+        ],
+        [
+          "signals from four satellites",
+          "위성 네 개에서 온 신호는"
+        ],
+        [
+          "can find its exact **position**.",
+          "정확한 위치를 찾을 수 있다"
+        ]
+      ]
+    },
+    {
+      "en": "The fourth satellite also helps the phone **correct** its own clock, which is far less **precise** than the clocks in space.",
+      "b2": false,
+      "chunks": [
+        [
+          "The fourth satellite also helps",
+          "네 번째 위성은 또한 돕는다"
+        ],
+        [
+          "the phone **correct** its own clock,",
+          "휴대폰이 자기 시계를 바로잡도록"
+        ],
+        [
+          "which is far less **precise**",
+          "그 시계는 훨씬 덜 정밀하다"
+        ],
+        [
+          "than the clocks in space.",
+          "우주에 있는 시계들보다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "signal",
+      "신호"
+    ],
+    [
+      "satellite",
+      "위성"
+    ],
+    [
+      "atomic clock",
+      "원자시계"
+    ],
+    [
+      "accurate",
+      "정확한"
+    ],
+    [
+      "compare",
+      "비교하다"
+    ],
+    [
+      "delay",
+      "지연, 늦어짐"
+    ],
+    [
+      "multiply",
+      "곱하다"
+    ],
+    [
+      "calculate",
+      "계산하다"
+    ],
+    [
+      "sphere",
+      "구, 구체"
+    ],
+    [
+      "position",
+      "위치"
+    ],
+    [
+      "correct",
+      "바로잡다, 고치다"
+    ],
+    [
+      "precise",
+      "정밀한"
+    ]
+  ],
+  "syn": {
+    "accurate": [
+      "exact"
+    ],
+    "calculate": [
+      "compute",
+      "work out"
+    ],
+    "position": [
+      "location"
+    ],
+    "delay": [
+      "lag"
+    ],
+    "correct": [
+      "fix",
+      "adjust"
+    ],
+    "precise": [
+      "exact"
+    ]
+  },
+  "points": [
+    {
+      "title": "31 satellites, which carry: 계속 용법 관계절",
+      "body": "2번 문장의 `31 satellites, which carry atomic clocks`처럼 쉼표 뒤에 which가 오면 앞말을 꾸며 좁히는 게 아니라 '그리고 그것들은 ~'하고 정보를 덧붙여요. 앞에서부터 '위성이 31개 있는데, 그 위성들은 원자시계를 싣고 있다'로 읽으면 돼요. 6번 문장의 `its own clock, which is far less precise`도 같은 구조예요. 5번 문장의 `Although ..., signals ...`는 '~이지만'으로 앞뒤를 대조해요."
+    },
+    {
+      "title": "multiplying that delay by the speed of light: multiply A by B",
+      "body": "`multiply A by B`는 'A에 B를 곱하다'예요. by를 '~에 의해'로 읽으면 뜻이 꼬여요. 앞의 `By multiplying`의 By는 '~함으로써'라서, 한 문장에 by가 두 번 다른 뜻으로 나와요. 4번 문장 끝의 `how far away each satellite is`는 문장 속에 들어간 질문이라 주어 + 동사 순서예요."
+    }
+  ],
+  "answers": [
+    "휴대폰이 지도 위에 파란 점을 보여 줄 때, 휴대폰은 지구 위 높은 곳에 있는 위성들의 무선 신호를 듣고 있다.",
+    "GPS 시스템에는 위성이 31개 있는데, 이 위성들은 매우 정확한 시간을 지키는 원자시계를 싣고 있다.",
+    "각 위성은 정확한 시각을 계속 내보내고, 휴대폰은 그것을 자기 시계와 비교해 아주 작은 지연을 찾아낸다.",
+    "그 지연에 빛의 속도를 곱해서, 휴대폰은 각 위성이 얼마나 멀리 있는지 계산할 수 있다.",
+    "거리 하나만으로는 휴대폰이 위성을 둘러싼 거대한 상상의 구 위 어딘가에 있다는 것밖에 알 수 없지만, 위성 네 개의 신호가 있으면 정확한 위치를 찾을 수 있다.",
+    "네 번째 위성은 휴대폰이 자기 시계를 바로잡는 것도 돕는데, 휴대폰 시계는 우주의 시계들보다 훨씬 덜 정밀하기 때문이다."
+  ],
+  "advanced": [
+    {
+      "word": "receiver",
+      "meaning": "수신기",
+      "confuse": "recipient(받는 사람)와 혼동 주의",
+      "example": "Your phone works as a GPS **receiver** that picks up signals from space.",
+      "example_ko": "휴대폰은 우주에서 오는 신호를 받는 GPS 수신기 역할을 합니다."
+    },
+    {
+      "word": "orbit",
+      "meaning": "궤도를 돌다",
+      "confuse": null,
+      "example": "Thirty-one satellites **orbit** the Earth for the GPS system.",
+      "example_ko": "GPS 시스템을 위해 위성 31개가 지구 궤도를 돕니다."
+    },
+    {
+      "word": "transmit",
+      "meaning": "전송하다, 송신하다",
+      "confuse": null,
+      "example": "Each satellite **transmits** the exact time without stopping.",
+      "example_ko": "각 위성은 쉬지 않고 정확한 시각을 전송합니다."
+    },
+    {
+      "word": "discrepancy",
+      "meaning": "차이, 불일치",
+      "confuse": null,
+      "example": "The phone measures the **discrepancy** between the two clocks.",
+      "example_ko": "휴대폰은 두 시계 사이의 차이를 잽니다."
+    },
+    {
+      "word": "pinpoint",
+      "meaning": "정확히 찾아내다",
+      "confuse": null,
+      "example": "With four signals, the phone can **pinpoint** where you are standing.",
+      "example_ko": "신호 네 개가 있으면 휴대폰은 여러분이 서 있는 곳을 정확히 찾아낼 수 있습니다."
+    },
+    {
+      "word": "synchronize",
+      "meaning": "동기화하다, 맞추다",
+      "confuse": null,
+      "example": "The fourth satellite helps **synchronize** the phone's clock with the clocks in space.",
+      "example_ko": "네 번째 위성은 휴대폰 시계를 우주의 시계들과 맞추도록 돕습니다."
+    },
+    {
+      "word": "intersect",
+      "meaning": "교차하다, 만나다",
+      "confuse": "interact(상호 작용하다)와 혼동 주의",
+      "example": "The phone is at the point where the imaginary spheres **intersect**.",
+      "example_ko": "휴대폰은 상상의 구들이 만나는 지점에 있습니다."
+    }
+  ],
+  "source": {
+    "title": "How Does GPS Work? (Britannica)",
+    "url": "https://britannica.com/story/how-does-gps-work"
+  },
+  "photo_scene": "Close-up of a hand holding a smartphone showing a simple map with a glowing blue dot, on a quiet city street at early morning, soft golden sunlight and a clear blue sky above.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Your phone gets radio **signals** from **satellites** high above the Earth.",
+          "chunks": [
+            [
+              "Your phone gets radio **signals**",
+              "휴대폰은 무선 신호를 받는다"
+            ],
+            [
+              "from **satellites**",
+              "위성들로부터"
+            ],
+            [
+              "high above the Earth.",
+              "지구 위 높은 곳의"
+            ]
+          ]
+        },
+        {
+          "en": "There are 31 GPS satellites, and each one has an **atomic clock**.",
+          "chunks": [
+            [
+              "There are 31 GPS satellites,",
+              "GPS 위성이 31개 있다"
+            ],
+            [
+              "and each one has",
+              "그리고 하나하나가 가지고 있다"
+            ],
+            [
+              "an **atomic clock**.",
+              "원자시계를"
+            ]
+          ]
+        },
+        {
+          "en": "Each satellite sends the time, and your phone **compares** it with its own clock.",
+          "chunks": [
+            [
+              "Each satellite sends the time,",
+              "각 위성은 시각을 보낸다"
+            ],
+            [
+              "and your phone **compares** it",
+              "그리고 휴대폰은 그것을 비교한다"
+            ],
+            [
+              "with its own clock.",
+              "자기 시계와"
+            ]
+          ]
+        },
+        {
+          "en": "Then the phone uses the speed of light to **calculate** the distance.",
+          "chunks": [
+            [
+              "Then the phone uses",
+              "그다음 휴대폰은 쓴다"
+            ],
+            [
+              "the speed of light",
+              "빛의 속도를"
+            ],
+            [
+              "to **calculate** the distance.",
+              "거리를 계산하려고"
+            ]
+          ]
+        },
+        {
+          "en": "With signals from four satellites, the phone can find its exact **position**.",
+          "chunks": [
+            [
+              "With signals from four satellites,",
+              "위성 네 개의 신호가 있으면"
+            ],
+            [
+              "the phone can find",
+              "휴대폰은 찾을 수 있다"
+            ],
+            [
+              "its exact **position**.",
+              "자신의 정확한 위치를"
+            ]
+          ]
+        },
+        {
+          "en": "The fourth satellite also helps the phone **correct** its clock.",
+          "chunks": [
+            [
+              "The fourth satellite also helps",
+              "네 번째 위성은 또한 돕는다"
+            ],
+            [
+              "the phone **correct** its clock.",
+              "휴대폰이 자기 시계를 바로잡도록"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "휴대폰은 지구 위 높은 곳의 위성들로부터 무선 신호를 받는다.",
+        "GPS 위성은 31개가 있고, 하나하나에 원자시계가 있다.",
+        "각 위성은 시각을 보내고, 휴대폰은 그것을 자기 시계와 비교한다.",
+        "그다음 휴대폰은 빛의 속도를 써서 거리를 계산한다.",
+        "위성 네 개의 신호가 있으면 휴대폰은 자신의 정확한 위치를 찾을 수 있다.",
+        "네 번째 위성은 휴대폰이 자기 시계를 바로잡는 것도 돕는다."
+      ]
+    }
+  }
+}
