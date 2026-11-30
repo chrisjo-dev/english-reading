@@ -23,6 +23,7 @@ import late3p  # noqa: E402
 import track  # noqa: E402
 import seek  # noqa: E402
 import linewrite  # noqa: E402
+import quiz  # noqa: E402
 import migrate  # noqa: E402
 import hls  # noqa: E402
 from render import LEVEL_SEG, MADE_HTML, date_label, page_title  # noqa: E402
@@ -636,6 +637,7 @@ def patch_page(lang, day, hl="ko"):
     page = page.replace("localStorage.setItem('read_level', to);", "localStorage.setItem('read_level:' + _gaLang, to);")
     if ko:
         page = drill.apply(page, lang, day)  # 단어 암기 반복과 복습 띠(#16)
+        page = quiz.apply(page, lang, day)  # 지문 아래 내용 확인 문제(design/reading-habit H01~H03)
     # a11y-b1-contrast: 대비 상향, .no 버튼 B1 크기 (모든 기존 페이지 멱등 반영)
     page = page.replace("color: #8b95a1; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer",
                         "color: #6b7684; display: flex; flex-wrap: wrap; gap: 6px 16px; } .site-footer")
@@ -1230,7 +1232,7 @@ def rebuild_info_pages():
 
 # 로그인 페이지(/join/, /join/callback/, /me/, 시안 design/kakao-login K02, K03, K04, K06). 검색에는 내보내지 않는다.
 # 스크립트: assets/auth.js(설정과 Supabase 연결) 다음에 화면별 스크립트. 콜백 페이지는 광고와 통계를 부르지 않는다.
-ACCOUNT_V = "15"
+ACCOUNT_V = "16"
 ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, .gbtn 처럼 display 를 정한 요소도 hidden 이면 숨긴다 */
   :root { --blue: #2a52d4; --blue-soft: #eff3fd; --green: #0f9d6b; --green-soft: #e8f7f1; --coral: #f04452; --coral-soft: #ffeeee; --opt: #f4f6f8; --line: #eef0f3; }
   .step { font-size: 13px; font-weight: 700; color: var(--blue); }
@@ -1283,11 +1285,22 @@ ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, 
   .me-av { width: 48px; height: 48px; border-radius: 50%; background: var(--blue-soft); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; }
   .me-head b { display: block; font-size: 18px; font-weight: 700; }
   .me-head span { font-size: 13px; color: var(--muted); }
-  .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 8px; }
-  .wd { text-align: center; font-size: 12px; color: var(--muted); }
-  .wd i { display: block; height: 30px; border-radius: 9px; background: var(--opt); margin-bottom: 4px; }
-  .wd.on i { background: var(--blue); }
-  .wd.today i { box-shadow: inset 0 0 0 2px var(--blue); }
+  .cal-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .cal-h h2 { margin: 0; }
+  .cal-st { flex: none; font-size: 13px; font-weight: 700; color: var(--coral); background: var(--coral-soft); border-radius: 999px; padding: 5px 10px; }
+  .cal-d { margin: 8px 0 14px; font-size: 14px; line-height: 1.6; color: var(--sub); }
+  .cal-d b { color: var(--blue); }
+  .cal-g { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
+  .cal-g .wd { font-size: 12px; color: var(--muted); padding-bottom: 2px; }
+  .cd { aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; font-size: 14px; color: var(--sub); }
+  .cd.read { background: var(--blue); color: #fff; font-weight: 700; }
+  .cd.today { box-shadow: inset 0 0 0 2px var(--blue); }
+  .cd.read.today { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--blue); }
+  .cd.fut { color: #c5ccd6; }
+  .cal-k { display: flex; gap: 14px; margin-top: 12px; font-size: 12px; color: var(--muted); }
+  .cal-k span { display: flex; align-items: center; gap: 5px; }
+  .kd { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: var(--blue); }
+  .kd.t { background: none; box-shadow: inset 0 0 0 2px var(--blue); }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .stat { background: var(--bg); border-radius: 12px; padding: 12px; }
   .stat b { display: block; font-size: 18px; font-weight: 800; }
@@ -1417,7 +1430,9 @@ def account_pages():
         '<div id="signedIn" hidden>'
         '<section class="card"><div class="me-head"><div class="me-av" id="av"></div><div><b id="nick"></b><span id="who"></span></div></div></section>\n'
         + linewrite.me_card() +
-        '<section class="card"><h2 id="streak"></h2><p class="eff" id="best"></p><div class="week" id="week"></div></section>'
+        '<section class="card cal"><div class="cal-h"><h2 id="calT">이번 달 공부한 날</h2><span class="cal-st" id="streak" hidden></span></div>'
+        '<p class="cal-d" id="best"></p><div class="cal-g" id="cal"></div>'
+        '<div class="cal-k"><span><i class="kd"></i>공부한 날</span><span><i class="kd t"></i>오늘</span></div></section>'
         '<section class="card"><div class="stats"><div class="stat"><b id="nWords">0</b><span>외운 단어</span></div><div class="stat"><b id="nDue">0</b><span>오늘 복습</span></div>'
         '<div class="stat"><b id="nPages">0</b><span>푼 지문</span></div></div><a class="btn" id="dueGo" href="/" hidden></a></section>'
         '<section class="card" id="mailcard"><div class="mailrow"><div><b>아침 지문 메일</b><span id="mailAddr">받을 주소가 없어요</span></div>'

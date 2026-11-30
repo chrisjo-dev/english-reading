@@ -1,4 +1,4 @@
-// 마이페이지(/me/, 시안 design/kakao-login K06): 닉네임, 연속 학습일과 최근 7일, 외운 단어, 오늘 복습, 로그아웃, 탈퇴.
+// 마이페이지(/me/, 시안 design/kakao-login K06): 닉네임, 연속 학습일과 이번 달 공부한 날 달력, 외운 단어, 오늘 복습, 로그아웃, 탈퇴.
 // 숫자는 계정 기록과 이 기기 기록을 합친 값(dkhAuth.sync)으로 센다.
 (function () {
   "use strict";
@@ -84,17 +84,24 @@
   function paint(db, latest) {
     var days = db.days || [], st = A.streak(days), set = {};
     days.forEach(function (d) { set[d] = 1; });
-    $("streak").textContent = st.now ? "연속 " + st.now + "일째" : "오늘 첫 기록을 남겨 볼까요?";
-    $("best").textContent = "최고 기록 " + st.best + "일";
-    var wk = $("week"); wk.textContent = "";
-    for (var i = 6; i >= 0; i--) {
-      var d = new Date(); d.setDate(d.getDate() - i);
-      var el = document.createElement("div");
-      el.className = "wd" + (set[ymd(d)] ? " on" : "") + (i === 0 ? " today" : "");
-      el.appendChild(document.createElement("i"));
-      el.appendChild(document.createTextNode(WD[d.getDay()]));
-      wk.appendChild(el);
+    // 이번 달 공부한 날 달력(시안 design/reading-habit H09). 단어 외우기나 내용 확인 문제를 마친 날이 days 에 남는다
+    var now = new Date(), Y = now.getFullYear(), M = now.getMonth(), last = new Date(Y, M + 1, 0).getDate(), td = now.getDate(), n = 0;
+    var g = $("cal"); g.textContent = "";
+    WD.forEach(function (w) { var h = document.createElement("span"); h.className = "wd"; h.textContent = w; g.appendChild(h); });
+    for (var b = new Date(Y, M, 1).getDay(); b > 0; b--) g.appendChild(document.createElement("span"));
+    for (var dd = 1; dd <= last; dd++) {
+      var on = !!set[ymd(new Date(Y, M, dd))], el = document.createElement("span");
+      if (on) n++;
+      el.className = "cd" + (on ? " read" : "") + (dd === td ? " today" : "") + (dd > td ? " fut" : "");
+      el.textContent = dd;
+      if (on) el.setAttribute("aria-label", (M + 1) + "월 " + dd + "일 공부함");
+      g.appendChild(el);
     }
+    $("calT").textContent = (M + 1) + "월 공부한 날";
+    $("streak").textContent = "연속 " + st.now + "일"; $("streak").hidden = !st.now;
+    $("best").innerHTML = "";
+    var bb = document.createElement("b"); bb.textContent = n + "번";
+    $("best").append(n ? "이번 달 " : "", n ? bb : "", (n ? " 공부했어요. " : "오늘 첫 기록을 남겨 볼까요? ") + "단어 외우기나 내용 확인 문제를 마치면 그날이 칠해져요." + (st.best > 1 ? " 최고 기록은 연속 " + st.best + "일이에요." : ""));
     var t = ymd(new Date()), words = 0, due = {}, dueN = 0, pages = {};
     Object.keys(db.items || {}).forEach(function (k) {
       var it = db.items[k]; words++; pages[it.l + "|" + it.d] = 1;
