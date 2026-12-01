@@ -24,6 +24,7 @@ import track  # noqa: E402
 import seek  # noqa: E402
 import linewrite  # noqa: E402
 import quiz  # noqa: E402
+import declutter  # noqa: E402
 import migrate  # noqa: E402
 import hls  # noqa: E402
 from render import LEVEL_SEG, MADE_HTML, date_label, page_title  # noqa: E402
@@ -162,12 +163,12 @@ def sub_html(lang):
     """메일 받기 칸(시안 design/kakao-login K22). 메일은 가입한 사람만 받는다(2026-11-18).
     폼은 가입 화면(/join/)으로 GET 으로 넘긴다: mail=1, lang, level(a=기초, b=중급, 기본 중급), next(스크립트가 채움).
     스크립트가 없어도 가입 화면으로 간다. levels=False 언어는 수준 고르기 없이 같은 버튼만.
-    버전 마커: data-v="7" — patch_page 가 이 값으로 이전 카드를 교체한다.
+    버전 마커: data-v="8" — patch_page 가 이 값으로 이전 카드를 교체한다. 8: 설명 줄, 수준 설명, 마이페이지 안내를 뺐다(design/page-declutter D02).
     """
     L = langs.get(lang)
     level_html = ""
     if langs.LANGS[lang].get("levels", False):
-        range_a, desc_a, range_b, desc_b = LEVEL_CHOICES.get(lang, LEVEL_CHOICES["en"])
+        range_a, _, range_b, _ = LEVEL_CHOICES.get(lang, LEVEL_CHOICES["en"])
         level_html = (
             '      <fieldset class="levels">\n'
             '        <legend>수준을 골라 주세요</legend>\n'
@@ -175,20 +176,17 @@ def sub_html(lang):
             '          <input type="radio" name="level" value="a">\n'
             '          <span class="lv-t">기초 <span class="lv-chk">&#10003;</span></span>\n'
             f'          <span class="lv-r">{range_a}</span>\n'
-            f'          <span class="lv-d">{desc_a}</span>\n'
             '        </label>\n'
             '        <label class="lvopt">\n'
             '          <input type="radio" name="level" value="b" checked>\n'
             '          <span class="lv-t">중급 <span class="lv-chk">&#10003;</span></span>\n'
             f'          <span class="lv-r">{range_b}</span>\n'
-            f'          <span class="lv-d">{desc_b}</span>\n'
             '        </label>\n'
             '      </fieldset>\n'
         )
     return (
-        '  <section class="card sub" id="subscribe" data-v="7">' + SUB_V4_CSS + "\n"
+        '  <section class="card sub" id="subscribe" data-v="8">' + SUB_V4_CSS + "\n"
         f"    <h2>매일 아침 {L['name']} 지문 받기</h2>\n"
-        f"    <p>가입하면 새 {L['name']} 지문을 아침에 메일로 보내 드려요.</p>\n"
         '    <form action="/join/" method="get">\n'
         f'      <input type="hidden" name="mail" value="1"><input type="hidden" name="lang" value="{lang}">'
         '<input type="hidden" name="next" value="/"><input type="hidden" name="from" value="page">\n'
@@ -197,7 +195,6 @@ def sub_html(lang):
         '      <button type="submit">가입하고 아침 메일 받기</button>\n'
         f'      <p class="join-note">{SEATS_NOTE}</p>\n'
         "    </form>\n"
-        '    <p class="note">이미 가입했다면 마이페이지에서 아침 메일을 켜고 끌 수 있어요.</p>\n'
         + _sub_script(lang) +
         "  </section>\n"
     )
@@ -274,7 +271,6 @@ def intro_source(page, c):
 PN_RE = re.compile(r' *<nav class="card pn" [^>]*>.*?</nav>\n', re.S)
 PN_CSS_RE = re.compile(r"  /\* pn-css \*/\n.*?  /\* /pn-css \*/\n", re.S)
 PN_ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'
-PN_CLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
 PN_CSS = (
     "  /* pn-css */\n"
     "  .pn .pn-h { font-size: 17px; margin: 0 0 12px; }\n"
@@ -286,11 +282,8 @@ PN_CSS = (
     "  .pn-d b { color: var(--sub); font-weight: 600; }\n"
     "  .pn-n { font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.4; }\n"
     "  .pn .cat { margin-left: 0; }\n"
-    "  .pn-wait .pn-n { color: var(--muted); font-weight: 600; font-size: 15px; }\n"
-    "  .pn-ic { width: 76px; height: 52px; border-radius: 12px; background: var(--bg); color: var(--muted); display: flex; align-items: center; justify-content: center; flex: none; }\n"
     "  .pn-all { display: flex; align-items: center; justify-content: center; gap: 2px; height: 48px; margin-top: 12px; border-radius: 12px; background: var(--bg); font-size: 15px; font-weight: 700; color: var(--sub); text-decoration: none; }\n"
     "  .pn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }\n"
-    "  .pn-ic svg { width: 22px; height: 22px; }\n"
     "  /* /pn-css */\n"
 )
 
@@ -321,11 +314,8 @@ def pn_html(lang, day):
     L = langs.get(lang)
     prev, nxt = neighbors(lang, day)
     rows = pn_item(lang, prev, "이전 지문") if prev else ""
-    if nxt:
+    if nxt:  # 내일 지문을 기다리는 칸은 두지 않는다(design/page-declutter D02)
         rows += pn_item(lang, nxt, "다음 지문")
-    else:
-        rows += (f'    <div class="pn-i pn-wait"><span class="pn-ic">{PN_CLOCK}</span><span class="pn-t"><span class="pn-d">다음 지문</span>'
-                 f'<span class="pn-n">내일 아침에 새 {L["name"]} 지문이 올라와요</span></span></div>\n')
     return ('  <nav class="card pn" aria-label="이전, 다음 지문">\n    <h2 class="pn-h">다른 날 지문</h2>\n' + rows
             + f'    <a class="pn-all" href="../archive/">{L["name"]} 지난 지문 전체 보기{PN_ARROW}</a>\n  </nav>\n')
 
@@ -579,7 +569,7 @@ def patch_page(lang, day, hl="ko"):
             page = page.replace("  .intro {", INTRO_CSS + "  .gnb {", 1)
             page = page.replace("</main>", sub_html(lang) + "</main>", 1)
             page = page.replace(TOP_END, "\n" + intro_html(lang) + TOP_END[1:], 1)
-    elif 'id="subscribe" data-v="7"' not in page:  # data-v 는 다른 요소(주제 카드 등)에도 있어 카드 표시로 본다
+    elif 'id="subscribe" data-v="8"' not in page:  # data-v 는 다른 요소(주제 카드 등)에도 있어 카드 표시로 본다
         # 수준 선택이 새로 생긴 언어(ja, 2026-10-29)의 지난 페이지 카드도 같은 방식으로 바꾼다.
         # 이전 버전 카드가 있는 경우: 카드 HTML만 교체하고 수준 선택 CSS를 추가한다
         page = re.sub(
@@ -696,6 +686,7 @@ def patch_page(lang, day, hl="ko"):
     # 문장마다 내 해석 쓰기(시안 design/mine-notes)
     if ko:
         page = linewrite.apply(page)
+        page = declutter.apply(page)  # 문구 정리(design/page-declutter D02)
         page = hl_link(page, lang, day)
     # 구조화 데이터(JSON-LD): 있으면 통째로 바꾸고 없으면 첫 stylesheet 앞에 넣는다(지난 페이지 백필, 도메인 변경 반영)
     ld = reading_ld(lang, day, c, topic_text, new_desc) if ko else ""

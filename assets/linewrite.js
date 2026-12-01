@@ -34,7 +34,7 @@
     var n = count(), st = $('lw-st');
     $('lw-n').textContent = rows.length + '문장 중 ' + n + '문장';
     st.className = state;
-    st.textContent = state === 'bad' ? '저장하지 못했어요' : dirty ? '저장하는 중' : state === 'ok' ? '이 기기에 저장됨' : '쓰면 이 기기에 저장돼요';
+    st.textContent = state === 'bad' ? '저장하지 못했어요' : dirty ? '저장하는 중' : state === 'ok' ? '이 기기에 저장됨' : '';
     cmps.forEach(function (c, i) { c.hidden = !has(i); });
     var left = rows.length - n;
     accN.textContent = left ? left + '문장 남음' : '다 썼어요';
@@ -52,7 +52,7 @@
   }
   function setOn(on, keep) {
     root.classList.toggle('lw-off', !on); sw.setAttribute('aria-checked', String(on));
-    if (hintEl) hintEl.textContent = on ? '번호를 누르면 그 문장이 들려요. 문장 아래에 해석을 쓰면 모범 해석과 맞춰 볼 수 있어요.' : hint0;
+    if (hintEl) hintEl.textContent = on ? '다 쓰면 AI에게 물어보기로 복사해 쓰는 AI 채팅에 붙여 보세요. 문장별로 피드백해 줘요.' : hint0;
     if (keep) { try { localStorage.setItem(ON, on ? '1' : '0'); } catch (e) {} }
     if (on) tas.forEach(grow);
   }

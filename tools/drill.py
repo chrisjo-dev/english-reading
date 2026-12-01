@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "21"
+VERSION = "22"  # 22: 설명 문장과 단어 칩을 뺐다(STEP 2 주요 단어와 같아서, design/page-declutter D02)
 SPEECH = {"en": "en-US", "ja": "ja-JP", "de": "de-DE"}
 DAYS = "월화수목금토일"
 
@@ -371,8 +371,6 @@ def problems(lang, day):
 
 
 CSS = """  .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6; margin: -8px 0 16px; }
-  .dr-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
-  .dr-chip { font-size: 13px; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--bg); color: var(--sub); }
   .dr-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
   .dr-mode { font: inherit; color: var(--ink); border: 1.5px solid #e2e6ea; background: #f4f6f8; border-radius: 12px; padding: 12px 14px; text-align: left; cursor: pointer; }
   .dr-mode[aria-pressed=true] { border-color: #2a52d4; background: #eff3fd; }
@@ -565,15 +563,12 @@ DUE_HTML = (
 
 def card_html(lang, day, items, step):
     n = len(items)
-    chips = "".join(f'<span class="dr-chip" lang="{lang}">{html.escape(c["w"])}</span>' for c in items)
     mins = max(1, round(n * 25 / 60))
     return (
         "<!-- drill-card -->\n"
         f'  <section class="card dr-card" id="drill" data-v="{VERSION}">\n'
         f'    <div class="step">STEP {step}</div>\n'
         "    <h2>오늘 단어 외우기</h2>\n"
-        f'    <p class="desc">지문에 나온 단어 {n}개를 외울 때까지 반복해요. 몰랐던 단어는 다시 나와요.</p>\n'
-        f'    <div class="dr-chips">{chips}</div>\n'
         '    <div class="dr-modes">\n'
         '      <button class="dr-mode" type="button" data-mode="card" aria-pressed="true"><b>카드로 외우기</b><span>단어를 보고 뜻을 떠올려요</span></button>\n'
         '      <button class="dr-mode" type="button" data-mode="quiz" aria-pressed="false"><b>문제 풀기</b><span>문제 종류를 골라요</span></button>\n'

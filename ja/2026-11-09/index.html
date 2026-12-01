@@ -248,8 +248,6 @@
   .intro a { color: var(--blue); font-weight: 600; text-decoration: none; margin-right: 6px; }
   /* drill-css */
   .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6; margin: -8px 0 16px; }
-  .dr-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
-  .dr-chip { font-size: 13px; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--bg); color: var(--sub); }
   .dr-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 12px; }
   .dr-mode { font: inherit; color: var(--ink); border: 1.5px solid #e2e6ea; background: #f4f6f8; border-radius: 12px; padding: 12px 14px; text-align: left; cursor: pointer; }
   .dr-mode[aria-pressed=true] { border-color: #2a52d4; background: #eff3fd; }
@@ -436,11 +434,8 @@
   .pn-d b { color: var(--sub); font-weight: 600; }
   .pn-n { font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.4; }
   .pn .cat { margin-left: 0; }
-  .pn-wait .pn-n { color: var(--muted); font-weight: 600; font-size: 15px; }
-  .pn-ic { width: 76px; height: 52px; border-radius: 12px; background: var(--bg); color: var(--muted); display: flex; align-items: center; justify-content: center; flex: none; }
   .pn-all { display: flex; align-items: center; justify-content: center; gap: 2px; height: 48px; margin-top: 12px; border-radius: 12px; background: var(--bg); font-size: 15px; font-weight: 700; color: var(--sub); text-decoration: none; }
   .pn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-  .pn-ic svg { width: 22px; height: 22px; }
   /* /pn-css */
   /* vote-css */
   .cat-science { color: #2a52d4; background: #eff3fd; }
@@ -450,25 +445,23 @@
   .cat-culture { color: #a25c00; background: #fff5e0; }
   .cat-space { color: #3d4cc4; background: #eaecfc; }
   .cat { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
-  .vote h2 { margin: 0 0 6px; }
-  .vote .desc { font-size: 14px; color: var(--sub); line-height: 1.6; margin: 0 0 14px; }
-  .vote .desc .cat { margin-left: 0; }
+  .vote h2 { margin: 0 0 14px; }
   .vote-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .vote-btn { display: flex; align-items: center; justify-content: center; gap: 6px; height: 48px; border-radius: 12px; border: 1.5px solid #e2e6ea; background: #fff; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; }
   .vote-btn img { width: 22px; height: 22px; }
   .vote-btn[aria-pressed=true] { border-color: #2a52d4; background: #eff3fd; color: #2a52d4; }
   .vote.done .vote-btn[aria-pressed=false] { opacity: .55; }
   .vote .thanks { font-size: 14px; font-weight: 600; color: #2a52d4; margin: 12px 0 0; }
-  .vote .week { font-size: 12.5px; color: var(--sub); line-height: 1.6; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #e2e6ea; }
-  .vote .week b { color: var(--ink); }
-  .vote .week .today { font-weight: 700; }
-  .vote[data-cat="science"] .week .today { color: #2a52d4; }
-  .vote[data-cat="tech"] .week .today { color: #6b5cf6; }
-  .vote[data-cat="society"] .week .today { color: #f07040; }
-  .vote[data-cat="future"] .week .today { color: #12ac7c; }
-  .vote[data-cat="culture"] .week .today { color: #a25c00; }
-  .vote[data-cat="space"] .week .today { color: #3d4cc4; }
   /* /vote-css */
+  /* declutter-css */
+  .top .chips .chip:not(:first-child):not(:last-child) { display: none; }
+  #passage .tools:not(.tools-x) { flex-wrap: nowrap; }
+  #passage .tools:not(.tools-x) .tool { flex: 1 1 0; max-width: none; }
+  #passage .tools .tool.more { flex: 0 0 52px; }
+  #passage .tools .tool.more svg { width: 20px; height: 20px; }
+  #passage .tools.tools-x { margin-top: -8px; }
+  #passage .tools.tools-x[hidden] { display: none; }
+  /* /declutter-css */
   .gnb { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid #e5e8eb; font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; letter-spacing: -0.01em; line-height: normal; }
   /* gnb-a */
   .gnb a, .gnb button { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
@@ -705,7 +698,6 @@
   /* fb */
   .fb { max-width: 560px; margin: 0 auto; padding: 20px 20px 4px; box-sizing: border-box; }
   .fb-q { margin: 0; font-size: 15px; font-weight: 700; color: #191f28; }
-  .fb-d { margin: 3px 0 0; font-size: 13px; color: #6b7684; }
   .fb-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .fb-btn { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 16px; box-sizing: border-box; border-radius: 22px; background: #fff; border: 1px solid #e5e8eb; font-size: 14px; font-weight: 600; color: #191f28; text-decoration: none; -webkit-tap-highlight-color: transparent; }
   .fb-btn:hover { background: #f9fafb; }
@@ -763,7 +755,6 @@
       <span class="chip easy">기초 N4~N5</span>
       <span class="chip">약 3분</span>
     </div>
-    <p class="intro">매일 아침 새로 올라오는 JLPT N3(기초 N4~N5) 일본어 읽기예요. 출처: 横浜市(2026년 10월 16일 기사). 듣고, 해석하고, AI에게 피드백을 받아 보세요.</p>
     <div class="lvl" id="level-link"><span class="lb">읽기 수준</span><nav class="lvl-seg" aria-label="읽기 수준"><a href="?level=a" id="to-level-a">기초</a><a href="?level=b" id="to-level-b">중급</a></nav></div>
   </div>
 
@@ -772,17 +763,20 @@
     <div class="h2row"><h2>오늘의 지문</h2><button class="howto" id="howto" type="button">학습 방법</button></div>
     <div class="tools">
       <button class="tool main" id="play" type="button"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M6 4.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 6 4.5z"/></svg><span>전체 듣기</span></button>
-      <button class="tool" id="copy" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="9.5" height="9.5" rx="2"/><path d="M4.5 13V5.5a2 2 0 0 1 2-2H13"/></svg><span>지문 복사</span></button>
       <button class="tool" id="kobtn" type="button" aria-pressed="false">해석 보기</button>
+      <button class="tool more" id="morebtn" type="button" aria-expanded="false" aria-controls="tools-x" aria-label="더 보기"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4.5" cy="10" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="15.5" cy="10" r="1.6"/></svg></button>
+    </div>
+    <div class="tools tools-x" id="tools-x" hidden>
+      <button class="tool" id="copy" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="9.5" height="9.5" rx="2"/><path d="M4.5 13V5.5a2 2 0 0 1 2-2H13"/></svg><span>지문 복사</span></button>
       <button class="tool" id="furi" type="button" aria-pressed="true">후리가나 끄기</button>
     </div>
     <!-- lw-bar --><script>try{if(localStorage.getItem('mine:on')==='0')document.documentElement.classList.add('lw-off')}catch(e){}</script><button class="lw-bar" id="lw-sw" type="button" role="switch" aria-checked="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/></svg><span>문장마다 해석 쓰기</span><i></i></button><!-- /lw-bar -->
     <div class="sent"><button class="no" type="button" data-i="0" aria-label="1번 문장 듣기">1</button><div class="say"><div class="en" lang="ja"><ruby>横浜市<rp>(</rp><rt>よこはまし</rt><rp>)</rp></ruby>の<ruby>中区<rp>(</rp><rt>なかく</rt><rp>)</rp></ruby>は<ruby>先月<rp>(</rp><rt>せんげつ</rt><rp>)</rp></ruby>、<b><ruby>地域<rp>(</rp><rt>ちいき</rt><rp>)</rp></ruby></b>で<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>するグループが<ruby>集<rp>(</rp><rt>あつ</rt><rp>)</rp></ruby>まるお<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りを11<ruby>月<rp>(</rp><rt>がつ</rt><rp>)</rp></ruby>8<ruby>日<rp>(</rp><rt>か</rt><rp>)</rp></ruby>の<ruby>日曜日<rp>(</rp><rt>にちようび</rt><rp>)</rp></ruby>に<ruby>開<rp>(</rp><rt>ひら</rt><rp>)</rp></ruby>くと<b><ruby>発表<rp>(</rp><rt>はっぴょう</rt><rp>)</rp></ruby></b>しました。</div><div class="ko" hidden>요코하마시 중구는 지난달, 지역에서 활동하는 그룹이 모이는 축제를 11월 8일 일요일에 연다고 발표했습니다.</div><div class="en-a" lang="ja"><ruby>横浜<rp>(</rp><rt>よこはま</rt><rp>)</rp></ruby>の<ruby>中区<rp>(</rp><rt>なかく</rt><rp>)</rp></ruby>は、11<ruby>月<rp>(</rp><rt>がつ</rt><rp>)</rp></ruby>8<ruby>日<rp>(</rp><rt>か</rt><rp>)</rp></ruby>に<b><ruby>地域<rp>(</rp><rt>ちいき</rt><rp>)</rp></ruby></b>のお<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りをすると<b><ruby>発表<rp>(</rp><rt>はっぴょう</rt><rp>)</rp></ruby></b>しました。</div><div class="ko-a" hidden>요코하마 중구는 11월 8일에 지역 축제를 한다고 발표했습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="1번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="1번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
-    <div class="sent"><button class="no" type="button" data-i="1" aria-label="2번 문장 듣기">2</button><div class="say"><div class="en" lang="ja"><ruby>会場<rp>(</rp><rt>かいじょう</rt><rp>)</rp></ruby>は「<ruby>横浜市開港記念会館<rp>(</rp><rt>よこはましかいこうきねんかいかん</rt><rp>)</rp></ruby>」で、<ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>10<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>から<ruby>夕方<rp>(</rp><rt>ゆうがた</rt><rp>)</rp></ruby>4<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>まで<ruby>開<rp>(</rp><rt>ひら</rt><rp>)</rp></ruby>かれる<ruby>予定<rp>(</rp><rt>よてい</rt><rp>)</rp></ruby>だと<ruby>案内<rp>(</rp><rt>あんない</rt><rp>)</rp></ruby>されていました。<span class="badge">N3</span></div><div class="ko" hidden>행사장은 '요코하마시 개항기념회관'이고, 아침 10시부터 저녁 4시까지 열릴 예정이라고 안내되어 있었습니다.</div><div class="en-a" lang="ja"><ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>10<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>から<ruby>夕方<rp>(</rp><rt>ゆうがた</rt><rp>)</rp></ruby>4<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>までの<ruby>予定<rp>(</rp><rt>よてい</rt><rp>)</rp></ruby>でした。</div><div class="ko-a" hidden>아침 10시부터 저녁 4시까지 할 예정이었습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="2번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="2번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
-    <div class="sent"><button class="no" type="button" data-i="2" aria-label="3번 문장 듣기">3</button><div class="say"><div class="en" lang="ja">このお<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りには、<ruby>区<rp>(</rp><rt>く</rt><rp>)</rp></ruby>の<ruby>中<rp>(</rp><rt>なか</rt><rp>)</rp></ruby>でふだんから<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>している32の<b><ruby>団体<rp>(</rp><rt>だんたい</rt><rp>)</rp></ruby></b>が<ruby>参加<rp>(</rp><rt>さんか</rt><rp>)</rp></ruby>することになっていました。<span class="badge">N3</span></div><div class="ko" hidden>이 축제에는 구 안에서 평소에 활동하고 있는 32개 단체가 참가하기로 되어 있었습니다.</div><div class="en-a" lang="ja">お<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りには、32の<b><ruby>団体<rp>(</rp><rt>だんたい</rt><rp>)</rp></ruby></b>が<ruby>出<rp>(</rp><rt>で</rt><rp>)</rp></ruby>ます。</div><div class="ko-a" hidden>축제에는 32개 단체가 나옵니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="3번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="3번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
-    <div class="sent"><button class="no" type="button" data-i="3" aria-label="4번 문장 듣기">4</button><div class="say"><div class="en" lang="ja"><ruby>音楽<rp>(</rp><rt>おんがく</rt><rp>)</rp></ruby>の<ruby>演奏<rp>(</rp><rt>えんそう</rt><rp>)</rp></ruby>や<ruby>作品<rp>(</rp><rt>さくひん</rt><rp>)</rp></ruby>の<b><ruby>展示<rp>(</rp><rt>てんじ</rt><rp>)</rp></ruby></b>、<ruby>体操<rp>(</rp><rt>たいそう</rt><rp>)</rp></ruby>、ワークショップなど、いろいろなことを<b><ruby>体験<rp>(</rp><rt>たいけん</rt><rp>)</rp></ruby></b>できるということでした。</div><div class="ko" hidden>음악 연주와 작품 전시, 체조, 워크숍 등 여러 가지를 체험할 수 있다고 했습니다.</div><div class="en-a" lang="ja"><ruby>音楽<rp>(</rp><rt>おんがく</rt><rp>)</rp></ruby>や<ruby>体操<rp>(</rp><rt>たいそう</rt><rp>)</rp></ruby>、<b><ruby>展示<rp>(</rp><rt>てんじ</rt><rp>)</rp></ruby></b>などを<b><ruby>体験<rp>(</rp><rt>たいけん</rt><rp>)</rp></ruby></b>できます。</div><div class="ko-a" hidden>음악과 체조, 전시 등을 체험할 수 있습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="4번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="4번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
-    <div class="sent"><button class="no" type="button" data-i="4" aria-label="5번 문장 듣기">5</button><div class="say"><div class="en" lang="ja"><ruby>市<rp>(</rp><rt>し</rt><rp>)</rp></ruby>の<ruby>案内<rp>(</rp><rt>あんない</rt><rp>)</rp></ruby>では、<ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>どもから<ruby>大人<rp>(</rp><rt>おとな</rt><rp>)</rp></ruby>まで、だれでも<ruby>楽<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>しめる<ruby>内容<rp>(</rp><rt>ないよう</rt><rp>)</rp></ruby>になっていると<b><ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby></b>されていました。</div><div class="ko" hidden>시의 안내에서는 어린이부터 어른까지 누구나 즐길 수 있는 내용으로 되어 있다고 설명되어 있었습니다.</div><div class="en-a" lang="ja"><ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>どもも<ruby>大人<rp>(</rp><rt>おとな</rt><rp>)</rp></ruby>も<ruby>楽<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>しめると、<ruby>市<rp>(</rp><rt>し</rt><rp>)</rp></ruby>は<b><ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby></b>しています。</div><div class="ko-a" hidden>어린이도 어른도 즐길 수 있다고 시는 설명하고 있습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="5번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="5번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
-    <div class="sent"><button class="no" type="button" data-i="5" aria-label="6번 문장 듣기">6</button><div class="say"><div class="en" lang="ja"><ruby>近<rp>(</rp><rt>ちか</rt><rp>)</rp></ruby>くに<ruby>住<rp>(</rp><rt>す</rt><rp>)</rp></ruby>む<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>にとっては、<ruby>自分<rp>(</rp><rt>じぶん</rt><rp>)</rp></ruby>の<ruby>町<rp>(</rp><rt>まち</rt><rp>)</rp></ruby>でどんな<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>があるのかを<ruby>知<rp>(</rp><rt>し</rt><rp>)</rp></ruby>る、いいきっかけになりそうです。</div><div class="ko" hidden>근처에 사는 사람에게는 자기 동네에 어떤 활동이 있는지 알게 되는 좋은 계기가 될 것 같습니다.</div><div class="en-a" lang="ja"><ruby>近<rp>(</rp><rt>ちか</rt><rp>)</rp></ruby>くに<ruby>住<rp>(</rp><rt>す</rt><rp>)</rp></ruby>む<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>は、<ruby>町<rp>(</rp><rt>まち</rt><rp>)</rp></ruby>の<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>がよくわかりますね。</div><div class="ko-a" hidden>근처에 사는 사람은 동네 활동을 잘 알 수 있겠네요.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="6번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="6번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
+    <div class="sent"><button class="no" type="button" data-i="1" aria-label="2번 문장 듣기">2</button><div class="say"><div class="en" lang="ja"><ruby>会場<rp>(</rp><rt>かいじょう</rt><rp>)</rp></ruby>は「<ruby>横浜市開港記念会館<rp>(</rp><rt>よこはましかいこうきねんかいかん</rt><rp>)</rp></ruby>」で、<ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>10<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>から<ruby>夕方<rp>(</rp><rt>ゆうがた</rt><rp>)</rp></ruby>4<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>まで<ruby>開<rp>(</rp><rt>ひら</rt><rp>)</rp></ruby>かれる<ruby>予定<rp>(</rp><rt>よてい</rt><rp>)</rp></ruby>だと<ruby>案内<rp>(</rp><rt>あんない</rt><rp>)</rp></ruby>されていました。<span class="badge">N3</span></div><div class="ko" hidden>행사장은 '요코하마시 개항기념회관'이고, 아침 10시부터 저녁 4시까지 열릴 예정이라고 안내되어 있었습니다.</div><div class="en-a" lang="ja"><ruby>朝<rp>(</rp><rt>あさ</rt><rp>)</rp></ruby>10<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>から<ruby>夕方<rp>(</rp><rt>ゆうがた</rt><rp>)</rp></ruby>4<ruby>時<rp>(</rp><rt>じ</rt><rp>)</rp></ruby>までの<ruby>予定<rp>(</rp><rt>よてい</rt><rp>)</rp></ruby>でした。</div><div class="ko-a" hidden>아침 10시부터 저녁 4시까지 할 예정이었습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="2번 문장 내 해석"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="2번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
+    <div class="sent"><button class="no" type="button" data-i="2" aria-label="3번 문장 듣기">3</button><div class="say"><div class="en" lang="ja">このお<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りには、<ruby>区<rp>(</rp><rt>く</rt><rp>)</rp></ruby>の<ruby>中<rp>(</rp><rt>なか</rt><rp>)</rp></ruby>でふだんから<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>している32の<b><ruby>団体<rp>(</rp><rt>だんたい</rt><rp>)</rp></ruby></b>が<ruby>参加<rp>(</rp><rt>さんか</rt><rp>)</rp></ruby>することになっていました。<span class="badge">N3</span></div><div class="ko" hidden>이 축제에는 구 안에서 평소에 활동하고 있는 32개 단체가 참가하기로 되어 있었습니다.</div><div class="en-a" lang="ja">お<ruby>祭<rp>(</rp><rt>まつ</rt><rp>)</rp></ruby>りには、32の<b><ruby>団体<rp>(</rp><rt>だんたい</rt><rp>)</rp></ruby></b>が<ruby>出<rp>(</rp><rt>で</rt><rp>)</rp></ruby>ます。</div><div class="ko-a" hidden>축제에는 32개 단체가 나옵니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="3번 문장 내 해석"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="3번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
+    <div class="sent"><button class="no" type="button" data-i="3" aria-label="4번 문장 듣기">4</button><div class="say"><div class="en" lang="ja"><ruby>音楽<rp>(</rp><rt>おんがく</rt><rp>)</rp></ruby>の<ruby>演奏<rp>(</rp><rt>えんそう</rt><rp>)</rp></ruby>や<ruby>作品<rp>(</rp><rt>さくひん</rt><rp>)</rp></ruby>の<b><ruby>展示<rp>(</rp><rt>てんじ</rt><rp>)</rp></ruby></b>、<ruby>体操<rp>(</rp><rt>たいそう</rt><rp>)</rp></ruby>、ワークショップなど、いろいろなことを<b><ruby>体験<rp>(</rp><rt>たいけん</rt><rp>)</rp></ruby></b>できるということでした。</div><div class="ko" hidden>음악 연주와 작품 전시, 체조, 워크숍 등 여러 가지를 체험할 수 있다고 했습니다.</div><div class="en-a" lang="ja"><ruby>音楽<rp>(</rp><rt>おんがく</rt><rp>)</rp></ruby>や<ruby>体操<rp>(</rp><rt>たいそう</rt><rp>)</rp></ruby>、<b><ruby>展示<rp>(</rp><rt>てんじ</rt><rp>)</rp></ruby></b>などを<b><ruby>体験<rp>(</rp><rt>たいけん</rt><rp>)</rp></ruby></b>できます。</div><div class="ko-a" hidden>음악과 체조, 전시 등을 체험할 수 있습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="4번 문장 내 해석"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="4번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
+    <div class="sent"><button class="no" type="button" data-i="4" aria-label="5번 문장 듣기">5</button><div class="say"><div class="en" lang="ja"><ruby>市<rp>(</rp><rt>し</rt><rp>)</rp></ruby>の<ruby>案内<rp>(</rp><rt>あんない</rt><rp>)</rp></ruby>では、<ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>どもから<ruby>大人<rp>(</rp><rt>おとな</rt><rp>)</rp></ruby>まで、だれでも<ruby>楽<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>しめる<ruby>内容<rp>(</rp><rt>ないよう</rt><rp>)</rp></ruby>になっていると<b><ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby></b>されていました。</div><div class="ko" hidden>시의 안내에서는 어린이부터 어른까지 누구나 즐길 수 있는 내용으로 되어 있다고 설명되어 있었습니다.</div><div class="en-a" lang="ja"><ruby>子<rp>(</rp><rt>こ</rt><rp>)</rp></ruby>どもも<ruby>大人<rp>(</rp><rt>おとな</rt><rp>)</rp></ruby>も<ruby>楽<rp>(</rp><rt>たの</rt><rp>)</rp></ruby>しめると、<ruby>市<rp>(</rp><rt>し</rt><rp>)</rp></ruby>は<b><ruby>説明<rp>(</rp><rt>せつめい</rt><rp>)</rp></ruby></b>しています。</div><div class="ko-a" hidden>어린이도 어른도 즐길 수 있다고 시는 설명하고 있습니다.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="5번 문장 내 해석"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="5번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
+    <div class="sent"><button class="no" type="button" data-i="5" aria-label="6번 문장 듣기">6</button><div class="say"><div class="en" lang="ja"><ruby>近<rp>(</rp><rt>ちか</rt><rp>)</rp></ruby>くに<ruby>住<rp>(</rp><rt>す</rt><rp>)</rp></ruby>む<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>にとっては、<ruby>自分<rp>(</rp><rt>じぶん</rt><rp>)</rp></ruby>の<ruby>町<rp>(</rp><rt>まち</rt><rp>)</rp></ruby>でどんな<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>があるのかを<ruby>知<rp>(</rp><rt>し</rt><rp>)</rp></ruby>る、いいきっかけになりそうです。</div><div class="ko" hidden>근처에 사는 사람에게는 자기 동네에 어떤 활동이 있는지 알게 되는 좋은 계기가 될 것 같습니다.</div><div class="en-a" lang="ja"><ruby>近<rp>(</rp><rt>ちか</rt><rp>)</rp></ruby>くに<ruby>住<rp>(</rp><rt>す</rt><rp>)</rp></ruby>む<ruby>人<rp>(</rp><rt>ひと</rt><rp>)</rp></ruby>は、<ruby>町<rp>(</rp><rt>まち</rt><rp>)</rp></ruby>の<ruby>活動<rp>(</rp><rt>かつどう</rt><rp>)</rp></ruby>がよくわかりますね。</div><div class="ko-a" hidden>근처에 사는 사람은 동네 활동을 잘 알 수 있겠네요.</div><!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="6번 문장 내 해석"></textarea><button class="lw-star" type="button" aria-pressed="false" aria-label="6번 문장 헷갈림 표시"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg></button></div><button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw --></div></div>
     <p class="hint"><span id="hinttext">번호를 누르면 그 문장이 들리고, 문장을 누르면 그 문장 해석만 보여요. 먼저 읽어 본 다음에 눌러 보세요.</span></p>
     <p class="src">출처: <a href="https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/naka/2026/centerfest2026.html" target="_blank" rel="noopener">なか区民活動センターまつり2026 (横浜市, 2026-10-16)</a></p>
     <p class="made">AI 도구로 초안을 쓰고 자동 검사를 거쳐 올린 학습용 글이에요.</p>
@@ -813,19 +807,12 @@
     </div>
   </section>
 
-  <section class="card guide">
-    <div class="step">STEP 4</div>
-    <h2>먼저 해석해보세요</h2>
-    <p>모르는 단어가 나와도 문장을 버리지 말고, 아는 부분만이라도 문장 아래 칸에 적어 보세요. 다 쓰면 'AI에게 물어보기'에서 복사해 평소 쓰는 AI 채팅에 붙여넣으세요. 어디를 잘 읽었고 어디를 놓쳤는지 문장별로 알려 줘요.</p>
-  </section>
 
 
 <!-- drill-card -->
-  <section class="card dr-card" id="drill" data-v="21">
-    <div class="step">STEP 5</div>
+  <section class="card dr-card" id="drill" data-v="22">
+    <div class="step">STEP 4</div>
     <h2>오늘 단어 외우기</h2>
-    <p class="desc">지문에 나온 단어 6개를 외울 때까지 반복해요. 몰랐던 단어는 다시 나와요.</p>
-    <div class="dr-chips"><span class="dr-chip" lang="ja">地域</span><span class="dr-chip" lang="ja">発表する</span><span class="dr-chip" lang="ja">団体</span><span class="dr-chip" lang="ja">展示</span><span class="dr-chip" lang="ja">体験する</span><span class="dr-chip" lang="ja">説明する</span></div>
     <div class="dr-modes">
       <button class="dr-mode" type="button" data-mode="card" aria-pressed="true"><b>카드로 외우기</b><span>단어를 보고 뜻을 떠올려요</span></button>
       <button class="dr-mode" type="button" data-mode="quiz" aria-pressed="false"><b>문제 풀기</b><span>문제 종류를 골라요</span></button>
@@ -837,15 +824,13 @@
   </section>
 <!-- /drill-card -->
 
-  <section class="card vote" id="vote" data-v="6" data-cat="society" data-wd="0">
+  <section class="card vote" id="vote" data-v="7" data-cat="society" data-wd="0">
     <h2>오늘 주제 어땠어요?</h2>
-    <p class="desc">오늘은 <span class="cat cat-society">사회</span> 분야였어요. 눌러 주시면 앞으로 어떤 주제를 더 자주 다룰지 정하는 데 써요.</p>
     <div class="vote-btns">
       <button class="vote-btn" type="button" data-vote="up" aria-pressed="false"><img src="/assets/vote-up.png" alt="">재밌었어요</button>
       <button class="vote-btn" type="button" data-vote="down" aria-pressed="false"><img src="/assets/vote-down.png" alt="">별로였어요</button>
     </div>
     <p class="thanks" hidden>고마워요. 다음 주제를 고를 때 참고할게요. 다시 누르면 바꿀 수 있어요.</p>
-    <p class="week"><b>요일마다 글 유형이 바뀌어요</b><br><span class="today">월 소식</span>, 화 설명, 수 소식, 목 설명, 금 소식, 토 생활, 일 생활</p>
   </section>
 
   <details class="card">
@@ -889,9 +874,8 @@
     <a class="pn-i" href="../2026-11-10/"><img src="../2026-11-10/thumb-sq.jpg" width="76" height="76" alt="" loading="lazy" decoding="async"><span class="pn-t"><span class="pn-d">다음 지문 <b>2026년 11월 10일 화요일</b></span><span class="pn-n">아이의 성장을 비는 시치고산</span><span class="cat cat-culture">일상과 문화</span></span></a>
     <a class="pn-all" href="../archive/">일본어 지난 지문 전체 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   </nav>
-  <section class="card sub" id="subscribe" data-v="7"><style>.sub .seat-pill{display:block;width:max-content;margin:6px auto 2px;padding:5px 12px;border-radius:999px;background:#ffeeee;color:#f04452;font-size:13px;font-weight:700}.sub form button[type='submit']{flex:1 1 100%;height:54px;font-size:16px}.sub .join-note{flex-basis:100%;margin:2px 0 0;text-align:center;font-size:13px;color:var(--sub)}</style>
+  <section class="card sub" id="subscribe" data-v="8"><style>.sub .seat-pill{display:block;width:max-content;margin:6px auto 2px;padding:5px 12px;border-radius:999px;background:#ffeeee;color:#f04452;font-size:13px;font-weight:700}.sub form button[type='submit']{flex:1 1 100%;height:54px;font-size:16px}.sub .join-note{flex-basis:100%;margin:2px 0 0;text-align:center;font-size:13px;color:var(--sub)}</style>
     <h2>매일 아침 일본어 지문 받기</h2>
-    <p>가입하면 새 일본어 지문을 아침에 메일로 보내 드려요.</p>
     <form action="/join/" method="get">
       <input type="hidden" name="mail" value="1"><input type="hidden" name="lang" value="ja"><input type="hidden" name="next" value="/"><input type="hidden" name="from" value="page">
       <fieldset class="levels">
@@ -900,20 +884,17 @@
           <input type="radio" name="level" value="a">
           <span class="lv-t">기초 <span class="lv-chk">&#10003;</span></span>
           <span class="lv-r">N4~N5</span>
-          <span class="lv-d">짧고 쉬운 문장. 일본어 읽기를 막 시작했다면</span>
         </label>
         <label class="lvopt">
           <input type="radio" name="level" value="b" checked>
           <span class="lv-t">중급 <span class="lv-chk">&#10003;</span></span>
           <span class="lv-r">N3</span>
-          <span class="lv-d">조금 긴 문장과 N3 문법도 읽어 보고 싶다면</span>
         </label>
       </fieldset>
       <span class="seat-pill">선착순 100명 무료</span>
       <button type="submit">가입하고 아침 메일 받기</button>
       <p class="join-note">카카오나 Google 계정으로 가입해요. 무료예요.</p>
     </form>
-    <p class="note">이미 가입했다면 마이페이지에서 아침 메일을 켜고 끌 수 있어요.</p>
     <script>(function(){
       var sec=document.getElementById("subscribe");if(!sec)return;
       var f=sec.querySelector("form");if(!f)return;
@@ -936,7 +917,7 @@
   </section>
 </main>
 <!-- fb -->
-<section class="fb" aria-label="의견 보내기"><p class="fb-q">독해한입에 바라는 점이 있나요?</p><p class="fb-d">메일 앱이 열려요. 운영자가 직접 읽고 답장해요.</p><div class="fb-row"><a class="fb-btn" data-fb="idea" href="mailto:hello@dokhaehanip.com?subject=%5B%EB%8F%85%ED%95%B4%ED%95%9C%EC%9E%85%5D%20%EA%B8%B0%EB%8A%A5%20%EA%B1%B4%EC%9D%98&amp;body=%EC%96%B4%EB%96%A4%20%EA%B8%B0%EB%8A%A5%EC%9D%B4%20%EC%9E%88%EC%9C%BC%EB%A9%B4%20%EC%A2%8B%EC%9D%84%EA%B9%8C%EC%9A%94%3F%0D%0A%0D%0A%0D%0A%EC%99%9C%20%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%EC%9A%94%3F%20%28%EC%96%B4%EB%96%A4%20%EB%95%8C%20%EB%B6%88%ED%8E%B8%ED%96%88%EB%8A%94%EC%A7%80%29%0D%0A%0D%0A%0D%0A----%0D%0A%EB%B3%B4%EB%8D%98%20%EC%96%B8%EC%96%B4%3A%20%EC%9D%BC%EB%B3%B8%EC%96%B4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>기능 건의</a><a class="fb-btn" data-fb="bug" href="mailto:hello@dokhaehanip.com?subject=%5B%EB%8F%85%ED%95%B4%ED%95%9C%EC%9E%85%5D%20%EB%B2%84%EA%B7%B8%20%EC%A0%9C%EB%B3%B4&amp;body=%EB%AC%B4%EC%8A%A8%20%EC%9D%BC%EC%9D%B4%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0D%0A%28%EC%98%88%3A%20%EC%9D%8C%EC%84%B1%EC%9D%B4%20%EC%95%88%20%EB%82%98%EC%99%80%EC%9A%94%2C%20%EA%B8%80%EC%9E%90%EA%B0%80%20%EA%B2%B9%EC%B3%90%20%EB%B3%B4%EC%97%AC%EC%9A%94%29%0D%0A%0D%0A%0D%0A----%0D%0A%ED%8E%98%EC%9D%B4%EC%A7%80%3A%20https%3A%2F%2Fdokhaehanip.com%2Fja%2F2026-11-09%2F%0D%0A%EA%B8%B0%EA%B8%B0%3A%20%0D%0A%ED%99%94%EB%A9%B4%20%ED%81%AC%EA%B8%B0%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="8" width="10" height="12" rx="5"/><path d="M9 8a3 3 0 0 1 6 0M3 13h4M17 13h4M4 7l3 2M20 7l-3 2M4 19l3-2M20 19l-3-2M12 11v8"/></svg>버그 제보</a></div></section>
+<section class="fb" aria-label="의견 보내기"><p class="fb-q">독해한입에 바라는 점이 있나요?</p><div class="fb-row"><a class="fb-btn" data-fb="idea" href="mailto:hello@dokhaehanip.com?subject=%5B%EB%8F%85%ED%95%B4%ED%95%9C%EC%9E%85%5D%20%EA%B8%B0%EB%8A%A5%20%EA%B1%B4%EC%9D%98&amp;body=%EC%96%B4%EB%96%A4%20%EA%B8%B0%EB%8A%A5%EC%9D%B4%20%EC%9E%88%EC%9C%BC%EB%A9%B4%20%EC%A2%8B%EC%9D%84%EA%B9%8C%EC%9A%94%3F%0D%0A%0D%0A%0D%0A%EC%99%9C%20%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80%EC%9A%94%3F%20%28%EC%96%B4%EB%96%A4%20%EB%95%8C%20%EB%B6%88%ED%8E%B8%ED%96%88%EB%8A%94%EC%A7%80%29%0D%0A%0D%0A%0D%0A----%0D%0A%EB%B3%B4%EB%8D%98%20%EC%96%B8%EC%96%B4%3A%20%EC%9D%BC%EB%B3%B8%EC%96%B4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>기능 건의</a><a class="fb-btn" data-fb="bug" href="mailto:hello@dokhaehanip.com?subject=%5B%EB%8F%85%ED%95%B4%ED%95%9C%EC%9E%85%5D%20%EB%B2%84%EA%B7%B8%20%EC%A0%9C%EB%B3%B4&amp;body=%EB%AC%B4%EC%8A%A8%20%EC%9D%BC%EC%9D%B4%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0D%0A%28%EC%98%88%3A%20%EC%9D%8C%EC%84%B1%EC%9D%B4%20%EC%95%88%20%EB%82%98%EC%99%80%EC%9A%94%2C%20%EA%B8%80%EC%9E%90%EA%B0%80%20%EA%B2%B9%EC%B3%90%20%EB%B3%B4%EC%97%AC%EC%9A%94%29%0D%0A%0D%0A%0D%0A----%0D%0A%ED%8E%98%EC%9D%B4%EC%A7%80%3A%20https%3A%2F%2Fdokhaehanip.com%2Fja%2F2026-11-09%2F%0D%0A%EA%B8%B0%EA%B8%B0%3A%20%0D%0A%ED%99%94%EB%A9%B4%20%ED%81%AC%EA%B8%B0%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="8" width="10" height="12" rx="5"/><path d="M9 8a3 3 0 0 1 6 0M3 13h4M17 13h4M4 7l3 2M20 7l-3 2M4 19l3-2M20 19l-3-2M12 11v8"/></svg>버그 제보</a></div></section>
 <!-- /fb -->
 <footer class="site-footer"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/contact/">연락처</a><span class="credit">음성: VOICEVOX:冥鳴ひまり</span></footer>
 
@@ -1001,7 +982,7 @@
       ['#step-points', '체크 포인트', '헷갈리기 쉬운 문장 구조와 해석 요령이에요. AI 피드백에서 틀린 부분이 있었다면 여기서 이유를 한 번 더 확인하세요.'],
       ['#play', '다시 들으며 마무리', '마지막으로 전체 듣기를 한 번 더 들어 보세요. 처음엔 안 들리던 문장이 들리면 오늘 공부는 성공이에요.'],
       ['#subscribe', '메일로 받기', '매일 아침 새 지문을 메일로 받아 보세요. 출근길 5분이면 충분해요.']
-    ].filter(function (x) { return x && (x[0] === null || document.querySelector(x[0])); });
+    ].filter(function (x) { return x && (x[0] === null || (document.querySelector(x[0]) && !document.querySelector(x[0]).closest('[hidden]'))); });
     var i = 0, spot, tip, block;
     function rectOf(sel) {
       if (sel === null) return null;
@@ -1389,7 +1370,7 @@
 </script>
 <script type="application/json" id="drill-data">[{"w": "地域", "m": "지역", "sy": ["じもと", "ちほう", "地元", "地方"], "r": "ちいき", "cz": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<span class=\"dr-blank\"><\/span>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<ruby>発表<rt>はっぴょう<\/rt><\/ruby>しました。", "ca": "地域", "ex": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<b><ruby>地域<rt>ちいき<\/rt><\/ruby><\/b>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<ruby>発表<rt>はっぴょう<\/rt><\/ruby>しました。", "sh": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<b><ruby>地域<rt>ちいき<\/rt><\/ruby><\/b>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<ruby>発表<rt>はっぴょう<\/rt><\/ruby>しました。", "ek": "요코하마시 중구는 지난달, 지역에서 활동하는 그룹이 모이는 축제를 11월 8일 일요일에 연다고 발표했습니다.", "sa": "/ja/2026-11-09/audio/s1.mp3", "au": "/ja/2026-11-09/audio/w1.mp3", "alts": ["발표하다", "단체", "전시", "체험하다", "설명하다"]}, {"w": "発表する", "m": "발표하다", "sy": ["こうひょうする", "公表する"], "r": "はっぴょうする", "cz": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<ruby>地域<rt>ちいき<\/rt><\/ruby>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<span class=\"dr-blank\"><\/span>しました。", "ca": "発表", "ex": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<ruby>地域<rt>ちいき<\/rt><\/ruby>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<b><ruby>発表<rt>はっぴょう<\/rt><\/ruby><\/b>しました。", "sh": "<ruby>横浜市<rt>よこはまし<\/rt><\/ruby>の<ruby>中区<rt>なかく<\/rt><\/ruby>は<ruby>先月<rt>せんげつ<\/rt><\/ruby>、<ruby>地域<rt>ちいき<\/rt><\/ruby>で<ruby>活動<rt>かつどう<\/rt><\/ruby>するグループが<ruby>集<rt>あつ<\/rt><\/ruby>まるお<ruby>祭<rt>まつ<\/rt><\/ruby>りを11<ruby>月<rt>がつ<\/rt><\/ruby>8<ruby>日<rt>か<\/rt><\/ruby>の<ruby>日曜日<rt>にちようび<\/rt><\/ruby>に<ruby>開<rt>ひら<\/rt><\/ruby>くと<b><ruby>発表<rt>はっぴょう<\/rt><\/ruby><\/b>しました。", "ek": "요코하마시 중구는 지난달, 지역에서 활동하는 그룹이 모이는 축제를 11월 8일 일요일에 연다고 발표했습니다.", "sa": "/ja/2026-11-09/audio/s1.mp3", "au": "/ja/2026-11-09/audio/w2.mp3", "alts": ["지역", "단체", "전시", "체험하다", "설명하다"]}, {"w": "団体", "m": "단체", "sy": ["そしき", "グループ", "組織"], "r": "だんたい", "cz": "このお<ruby>祭<rt>まつ<\/rt><\/ruby>りには、<ruby>区<rt>く<\/rt><\/ruby>の<ruby>中<rt>なか<\/rt><\/ruby>でふだんから<ruby>活動<rt>かつどう<\/rt><\/ruby>している32の<span class=\"dr-blank\"><\/span>が<ruby>参加<rt>さんか<\/rt><\/ruby>することになっていました。", "ca": "団体", "ex": "このお<ruby>祭<rt>まつ<\/rt><\/ruby>りには、<ruby>区<rt>く<\/rt><\/ruby>の<ruby>中<rt>なか<\/rt><\/ruby>でふだんから<ruby>活動<rt>かつどう<\/rt><\/ruby>している32の<b><ruby>団体<rt>だんたい<\/rt><\/ruby><\/b>が<ruby>参加<rt>さんか<\/rt><\/ruby>することになっていました。", "sh": "このお<ruby>祭<rt>まつ<\/rt><\/ruby>りには、<ruby>区<rt>く<\/rt><\/ruby>の<ruby>中<rt>なか<\/rt><\/ruby>でふだんから<ruby>活動<rt>かつどう<\/rt><\/ruby>している32の<b><ruby>団体<rt>だんたい<\/rt><\/ruby><\/b>が<ruby>参加<rt>さんか<\/rt><\/ruby>することになっていました。", "ek": "이 축제에는 구 안에서 평소에 활동하고 있는 32개 단체가 참가하기로 되어 있었습니다.", "sa": "/ja/2026-11-09/audio/s3.mp3", "au": "/ja/2026-11-09/audio/w3.mp3", "alts": ["지역", "발표하다", "전시", "체험하다", "설명하다"]}, {"w": "展示", "m": "전시", "sy": ["ちんれつ", "陳列"], "r": "てんじ", "cz": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<span class=\"dr-blank\"><\/span>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<ruby>体験<rt>たいけん<\/rt><\/ruby>できるということでした。", "ca": "展示", "ex": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<b><ruby>展示<rt>てんじ<\/rt><\/ruby><\/b>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<ruby>体験<rt>たいけん<\/rt><\/ruby>できるということでした。", "sh": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<b><ruby>展示<rt>てんじ<\/rt><\/ruby><\/b>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<ruby>体験<rt>たいけん<\/rt><\/ruby>できるということでした。", "ek": "음악 연주와 작품 전시, 체조, 워크숍 등 여러 가지를 체험할 수 있다고 했습니다.", "sa": "/ja/2026-11-09/audio/s4.mp3", "au": "/ja/2026-11-09/audio/w4.mp3", "alts": ["지역", "발표하다", "단체", "체험하다", "설명하다"]}, {"w": "体験する", "m": "체험하다", "r": "たいけんする", "cz": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<ruby>展示<rt>てんじ<\/rt><\/ruby>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<span class=\"dr-blank\"><\/span>できるということでした。", "ca": "体験", "ex": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<ruby>展示<rt>てんじ<\/rt><\/ruby>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<b><ruby>体験<rt>たいけん<\/rt><\/ruby><\/b>できるということでした。", "sh": "<ruby>音楽<rt>おんがく<\/rt><\/ruby>の<ruby>演奏<rt>えんそう<\/rt><\/ruby>や<ruby>作品<rt>さくひん<\/rt><\/ruby>の<ruby>展示<rt>てんじ<\/rt><\/ruby>、<ruby>体操<rt>たいそう<\/rt><\/ruby>、ワークショップなど、いろいろなことを<b><ruby>体験<rt>たいけん<\/rt><\/ruby><\/b>できるということでした。", "ek": "음악 연주와 작품 전시, 체조, 워크숍 등 여러 가지를 체험할 수 있다고 했습니다.", "sa": "/ja/2026-11-09/audio/s4.mp3", "au": "/ja/2026-11-09/audio/w5.mp3", "alts": ["지역", "발표하다", "단체", "전시", "설명하다"]}, {"w": "説明する", "m": "설명하다", "sy": ["かいせつする", "解説する"], "r": "せつめいする", "cz": "<ruby>市<rt>し<\/rt><\/ruby>の<ruby>案内<rt>あんない<\/rt><\/ruby>では、<ruby>子<rt>こ<\/rt><\/ruby>どもから<ruby>大人<rt>おとな<\/rt><\/ruby>まで、だれでも<ruby>楽<rt>たの<\/rt><\/ruby>しめる<ruby>内容<rt>ないよう<\/rt><\/ruby>になっていると<span class=\"dr-blank\"><\/span>されていました。", "ca": "説明", "ex": "<ruby>市<rt>し<\/rt><\/ruby>の<ruby>案内<rt>あんない<\/rt><\/ruby>では、<ruby>子<rt>こ<\/rt><\/ruby>どもから<ruby>大人<rt>おとな<\/rt><\/ruby>まで、だれでも<ruby>楽<rt>たの<\/rt><\/ruby>しめる<ruby>内容<rt>ないよう<\/rt><\/ruby>になっていると<b><ruby>説明<rt>せつめい<\/rt><\/ruby><\/b>されていました。", "sh": "<ruby>市<rt>し<\/rt><\/ruby>の<ruby>案内<rt>あんない<\/rt><\/ruby>では、<ruby>子<rt>こ<\/rt><\/ruby>どもから<ruby>大人<rt>おとな<\/rt><\/ruby>まで、だれでも<ruby>楽<rt>たの<\/rt><\/ruby>しめる<ruby>内容<rt>ないよう<\/rt><\/ruby>になっていると<b><ruby>説明<rt>せつめい<\/rt><\/ruby><\/b>されていました。", "ek": "시의 안내에서는 어린이부터 어른까지 누구나 즐길 수 있는 내용으로 되어 있다고 설명되어 있었습니다.", "sa": "/ja/2026-11-09/audio/s5.mp3", "au": "/ja/2026-11-09/audio/w6.mp3", "alts": ["지역", "발표하다", "단체", "전시", "체험하다"]}]</script>
 <script id="auth-js" src="/assets/auth.js?v=3" defer></script>
-<script id="drill-js" data-v="21" src="/assets/drill.js?v=21" defer></script>
+<script id="drill-js" data-v="22" src="/assets/drill.js?v=22" defer></script>
 <script id="vote-js">
 window.dkhEvent=window.dkhEvent||function(o){try{var k='dkh-vid',v=localStorage.getItem(k);if(!/^[a-f0-9]{32}$/.test(v||'')){v=[].map.call(crypto.getRandomValues(new Uint8Array(16)),function(b){return('0'+b.toString(16)).slice(-2);}).join('');localStorage.setItem(k,v);}o.vid=v;navigator.sendBeacon('https://api.dokhaehanip.com/events',JSON.stringify(o));}catch(e){}};
 (function () {
@@ -1601,7 +1582,9 @@ window.dkhEvent=window.dkhEvent||function(o){try{var k='dkh-vid',v=localStorage.
   document.addEventListener('visibilitychange', tick);
 })();
 </script>
-<script id="mine-js" src="/assets/mine.js?v=2" defer></script>
-<script id="linewrite-js" src="/assets/linewrite.js?v=2" defer></script>
+<script id="mine-js" src="/assets/mine.js?v=3" defer></script>
+<script id="linewrite-js" src="/assets/linewrite.js?v=3" defer></script>
+<script id="declutter-js">(function(){var b=document.getElementById('morebtn'),x=document.getElementById('tools-x');if(!b||!x)return;
+b.addEventListener('click',function(){x.hidden=!x.hidden;b.setAttribute('aria-expanded',String(!x.hidden));});})();</script>
 </body>
 </html>

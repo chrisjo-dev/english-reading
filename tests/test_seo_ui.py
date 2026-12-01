@@ -63,10 +63,10 @@ class SummaryTest(unittest.TestCase):
         site = Site(self, days=("2026-11-12",), content={"2026-11-12": {"summary_ko": SUMMARY}})
         top = top_card(site.build("2026-11-12"))
         self.assertEqual(top.count('class="sum-b"'), 1)
-        self.assertIn(f'<p class="sum-b">{SUMMARY}</p>', top)
-        # 칩 아래, 소개 문단 위(시안 S03 B)
+        # 화면에는 첫 문장만(지문 내용을 미리 말하지 않게, design/page-declutter D02). 칩 아래(시안 S03 B), 소개 문단은 없다
+        self.assertIn(f'<p class="sum-b">{SUMMARY.split(". ")[0]}.</p>', top)
         self.assertLess(top.index('<div class="chips chips-a">'), top.index('class="sum-b"'))
-        self.assertLess(top.index('class="sum-b"'), top.index('<p class="intro">'))
+        self.assertNotIn('<p class="intro">', top)
         art = json.loads(LD.search(site.page("2026-11-12")).group(1))["@graph"][0]
         self.assertEqual(art["abstract"], SUMMARY)
 
@@ -79,8 +79,7 @@ class SummaryTest(unittest.TestCase):
 
     def test_intro_names_source_medium(self):
         site = Site(self, days=("2026-11-12",))
-        self.assertIn('<p class="intro">매일 아침 새로 올라오는 B1~B2 영어 읽기예요. 출처: Live Science(2013년 1월 9일 기사). 듣고, 해석하고',
-                      site.build("2026-11-12"))
+        self.assertNotIn('<p class="intro">', site.build("2026-11-12"))  # 소개 한 줄은 뺐다. 출처는 지문 아래 출처 줄
 
     def test_source_phrase_forms(self):
         p = lambda t: publish.source_phrase({"source": {"title": t, "url": "https://x"}})
@@ -92,7 +91,7 @@ class SummaryTest(unittest.TestCase):
 
     def test_no_source_day_intro_unchanged(self):
         site = Site(self, days=("2026-11-08",))
-        self.assertIn('<p class="intro">매일 아침 새로 올라오는 B1~B2 영어 읽기예요. 듣고, 해석하고', site.build("2026-11-08"))
+        self.assertNotIn('<p class="intro">', site.build("2026-11-08"))
 
     def test_check_content_summary_rules(self):
         self.assertEqual(check_content.check_summary({}), [])
@@ -208,12 +207,11 @@ class PrevNextTest(unittest.TestCase):
         self.assertEqual(len(imgs), 2)
         self.assertTrue(all('loading="lazy"' in i for i in imgs))
 
-    def test_latest_day_next_is_wait_note(self):
+    def test_latest_day_has_no_wait_note(self):
         site = self.built()
         nav = pn(site.page("2026-11-12"))
         self.assertIn('이전 지문 <b>2026년 11월 11일 수요일</b></span><span class="pn-n">빈 땅에 새로 생긴 동네 공원</span>', nav)
-        self.assertIn('<div class="pn-i pn-wait">', nav)
-        self.assertIn("내일 아침에 새 영어 지문이 올라와요", nav)
+        self.assertNotIn("pn-wait", nav)  # 내일 지문을 기다리는 칸은 뺐다(design/page-declutter D02)
         self.assertEqual(nav.count("<a class=\"pn-i\""), 1)
 
     def test_first_day_has_no_prev(self):
@@ -238,7 +236,7 @@ class PrevNextTest(unittest.TestCase):
         for d in DAYS[:2]:
             render.render("en", d)
             publish.patch_page("en", d)
-        self.assertIn("내일 아침에 새 영어 지문이 올라와요", pn(site.page("2026-11-11")))
+        self.assertNotIn('href="../2026-11-12/"', pn(site.page("2026-11-11")))
         render.render("en", "2026-11-12")
         with mock.patch.object(publish.thumb, "build"), mock.patch.object(publish, "rebuild_lists"), \
                 mock.patch.object(publish, "rebuild_root"):
@@ -246,7 +244,6 @@ class PrevNextTest(unittest.TestCase):
         nav = pn(site.page("2026-11-11"))
         self.assertNotIn("pn-wait", nav)
         self.assertIn('<a class="pn-i" href="../2026-11-12/">', nav)
-        self.assertIn("내일 아침에 새 영어 지문이 올라와요", pn(site.page("2026-11-12")))
 
     def test_patch_page_idempotent_with_card(self):
         site = self.built()

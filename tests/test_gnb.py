@@ -67,15 +67,13 @@ class TestOldPageToNewGnb(unittest.TestCase):
         self.assertTrue(top.rstrip().endswith("</nav></div>\n  </div>".rstrip()), top[-200:])
         self.assertIn('<span class="lb">읽기 수준</span>', top)
         self.assertIn('<a href="?level=a" id="to-level-a">기초</a><a href="?level=b" id="to-level-b">중급</a>', top)
-        self.assertLess(top.index('class="intro"'), top.index('class="lvl"'))
         # 저장 키와 전환 동작은 그대로
         self.assertIn("localStorage.setItem('read_level:' + _gaLang, to);", p)
         self.assertIn("toLevelA.setAttribute('aria-current', String(isA));", p)
         self.assertIn("html.level-a #to-level-a", p)
 
-    def test_intro_has_no_mail_link(self):
-        intro = re.search(r'<p class="intro">.*?</p>', self.once).group(0)
-        self.assertNotIn("<a", intro)
+    def test_no_intro_line(self):
+        self.assertNotIn('<p class="intro">', self.once)  # 소개 한 줄은 뺐다(design/page-declutter D02)
 
 
 class TestMenuMarkup(unittest.TestCase):
