@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "words_total": 1275,
+ "words_total": 1287,
  "langs": {
   "en": {
    "count": 61,
@@ -141,70 +141,70 @@
    }
   },
   "de": {
-   "count": 35,
-   "latest": "2026-12-01",
-   "topic": "대림절 달력",
+   "count": 36,
+   "latest": "2026-12-02",
+   "topic": "오스트리아 올해의 단어",
    "sentences": [
-    "Am 1. Dezember öffnen viele Kinder das erste **Türchen** ihres Adventskalenders, und dahinter wartet oft eine kleine **Überraschung**.",
-    "Als **Vorläufer** gilt ein großer Holzkranz im Hamburger „Rauhen Haus“, in dem Pastor Johann Hinrich Wichern 1839 jeden Tag eine **Kerze** anzündete.",
-    "Das Rauhe Haus war ein **Heim** für Jugendliche, und die Zahl der Lichter wuchs vom ersten Adventssonntag bis **Heiligabend** täglich.",
-    "Der älteste heute **bekannte** gedruckte Adventskalender **stammt** nach Angaben des Deutschen Weihnachtsmuseums aus dem Jahr 1900 und kommt aus München."
+    "Bis zum 1. Dezember konnte in Österreich online über das Wort des Jahres 2026 **abgestimmt** werden.",
+    "Die **Wahl** organisiert jedes Jahr die Gesellschaft für Österreichisches Deutsch in Graz, und am 3. Dezember gibt sie das **Ergebnis** bekannt.",
+    "Es gibt nicht nur ein Wort des Jahres, sondern auch ein **Unwort**, ein Jugendwort sowie einen Spruch und einen Unspruch des Jahres.",
+    "Unter den zehn **Kandidaten** für das Wort des Jahres findet man typisch österreichische Begriffe wie „Schlapfenradius“ oder „Österreichaufschlag“."
    ],
    "chips": [
-    "6문장",
+    "9문장",
     "B1 위주",
-    "B2 1문장",
-    "약 4분"
+    "B2 2문장",
+    "약 6분"
    ],
-   "answer": "12월 1일에 많은 아이들이 대림절 달력의 첫 번째 문을 여는데, 그 뒤에는 작은 깜짝 선물이 기다리고 있을 때가 많습니다.",
+   "answer": "12월 1일까지 오스트리아에서는 2026년 올해의 단어를 뽑는 온라인 투표를 할 수 있었습니다.",
    "words": [
     [
-     "Türchen",
-     "작은 문 (중성 das, 복수 Türchen)"
+     "abstimmen",
+     "투표하다"
     ],
     [
-     "Überraschung",
-     "깜짝 선물, 놀라움 (여성 die, 복수 Überraschungen)"
+     "Wahl",
+     "선정, 선거 (여성 die, 복수 Wahlen)"
     ],
     [
-     "Vorläufer",
-     "선구자, 전신 (남성 der, 복수 Vorläufer)"
+     "Ergebnis",
+     "결과 (중성 das, 복수 Ergebnisse)"
     ],
     [
-     "Kerze",
-     "초, 양초 (여성 die, 복수 Kerzen)"
+     "Unwort",
+     "나쁜 말, 불쾌한 말 (중성 das, 복수 Unwörter)"
     ],
     [
-     "Heim",
-     "시설, 보호소 (중성 das, 복수 Heime)"
+     "Kandidat",
+     "후보 (남성 der, 복수 Kandidaten)"
     ],
     [
-     "Heiligabend",
-     "성탄 전야 (남성 der)"
+     "Hausschuh",
+     "실내화 (남성 der, 복수 Hausschuhe)"
     ],
     [
-     "bekannt",
-     "알려진"
+     "Strecke",
+     "거리, 구간 (여성 die, 복수 Strecken)"
     ],
     [
-     "stammen",
-     "유래하다"
+     "deutlich",
+     "분명히, 눈에 띄게"
     ],
     [
-     "Verleger",
-     "출판인 (남성 der, 복수 Verleger)"
+     "Nachbarland",
+     "이웃 나라 (중성 das, 복수 Nachbarländer)"
     ],
     [
-     "Bild",
-     "그림 (중성 das, 복수 Bilder)"
+     "Marke",
+     "상표, 브랜드 (여성 die, 복수 Marken)"
     ],
     [
-     "Schokolade",
-     "초콜릿 (여성 die)"
+     "gewinnen",
+     "이기다, 우승하다"
     ],
     [
-     "erscheinen",
-     "나오다, 출간되다"
+     "Elch",
+     "엘크, 말코손바닥사슴 (남성 der, 복수 Elche)"
     ]
    ],
    "review": {
@@ -224,6 +224,11 @@
    "lang": "ja",
    "day": "2026-12-02",
    "topic": "서도 문화유산"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-02",
+   "topic": "오스트리아 올해의 단어"
   },
   {
    "lang": "en",
@@ -314,11 +319,6 @@
    "lang": "de",
    "day": "2026-11-26",
    "topic": "초등 종일 돌봄"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-25",
-   "topic": "편지 요금"
   }
  ],
  "hl": {
