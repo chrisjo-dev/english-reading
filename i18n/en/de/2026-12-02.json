@@ -1,0 +1,557 @@
+{
+ "title_ko": "Austria picks its word of the year",
+ "summary_ko": "A B1–B2 German text about Austria's 2026 word of the year vote. Austrian words such as Schlapfenradius, the distance you can walk in slippers, are on the list, and the result is announced in Graz on 3 December.",
+ "topic": "Austria's word of the year",
+ "chips": [
+  "9 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "word of the year",
+  "Austrian German",
+  "vote",
+  "society news"
+ ],
+ "words": [
+  [
+   "abstimmen",
+   "to vote"
+  ],
+  [
+   "Wahl",
+   "selection, election (feminine die, plural Wahlen)"
+  ],
+  [
+   "Ergebnis",
+   "result (neuter das, plural Ergebnisse)"
+  ],
+  [
+   "Unwort",
+   "non-word, bad word (neuter das, plural Unwörter)"
+  ],
+  [
+   "Kandidat",
+   "candidate (masculine der, plural Kandidaten)"
+  ],
+  [
+   "Hausschuh",
+   "slipper (masculine der, plural Hausschuhe)"
+  ],
+  [
+   "Strecke",
+   "distance, stretch (feminine die, plural Strecken)"
+  ],
+  [
+   "deutlich",
+   "clearly, considerably"
+  ],
+  [
+   "Nachbarland",
+   "neighbouring country (neuter das, plural Nachbarländer)"
+  ],
+  [
+   "Marke",
+   "brand (feminine die, plural Marken)"
+  ],
+  [
+   "gewinnen",
+   "to win"
+  ],
+  [
+   "Elch",
+   "moose, elk (masculine der, plural Elche)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "wegen + genitive — Wegen des sogenannten Österreichaufschlags",
+   "body": "`Wegen des sogenannten Österreichaufschlags` means 'because of the so-called Austria surcharge'. The preposition `wegen` takes the genitive, so the masculine noun `der Österreichaufschlag` becomes `des Österreichaufschlags`, with `-s` added to the noun. `weil` starts a subordinate clause and sends the verb to the end (`weil die Produkte mehr kosten`), but `wegen` only adds a noun phrase, so the main clause keeps its verb in second position: `kosten dieselben Markenprodukte`. In speech some people say `wegen dem` with the dative, but in writing the genitive is standard."
+  },
+  {
+   "title": "Separable verb bekannt geben — the first part goes to the end",
+   "body": "In `gibt sie das Ergebnis bekannt`, `bekannt geben` is a separable verb meaning 'to announce'. In a main clause `gibt` stands in second position and `bekannt` goes to the very end, with the subject and object in between. With the passive or a modal verb the parts join again, as in `konnte ... abgestimmt werden` from `abstimmen`, and in the past participle `ge` goes in the middle (`ab-ge-stimmt`)."
+  }
+ ],
+ "answers": [
+  "Until 1 December, people in Austria could vote online for the 2026 word of the year.",
+  "The selection is organised every year by the Society for Austrian German in Graz, and it announces the result on 3 December.",
+  "There is not only a word of the year but also a non-word, a youth word, and a saying and an 'un-saying' of the year.",
+  "Among the ten candidates for word of the year are typically Austrian terms such as 'Schlapfenradius' or 'Österreichaufschlag'.",
+  "'Schlapfen' is the Austrian word for slippers, and the Schlapfenradius is the short distance you can walk in them to important services.",
+  "Because of the so-called Austria surcharge, the same brand-name products cost considerably more in Austria than in neighbouring Germany.",
+  "So if you bought toothpaste of the same brand in Germany, you would pay less for it than at home in Austria.",
+  "The list also includes words such as 'Hitzesommer' (heatwave summer) and 'Koralmbahn' (Koralm railway), which show what people talked about this year.",
+  "Last year the winner was 'Elch Emil', the name of a moose that wandered through Austria in 2025 and became very famous."
+ ],
+ "advanced": [
+  {
+   "word": "Abstimmung",
+   "meaning": "vote, ballot (feminine die, plural Abstimmungen)",
+   "confuse": "`Stimmung` means 'mood, atmosphere'",
+   "example": "Die **Abstimmung** endet am Freitag um Mitternacht.",
+   "example_ko": "The vote ends on Friday at midnight."
+  },
+  {
+   "word": "Bekanntgabe",
+   "meaning": "announcement (feminine die, plural Bekanntgaben)",
+   "confuse": null,
+   "example": "Alle warten gespannt auf die **Bekanntgabe** der Sieger.",
+   "example_ko": "Everyone is waiting eagerly for the winners to be announced."
+  },
+  {
+   "word": "Mundart",
+   "meaning": "dialect (feminine die, plural Mundarten)",
+   "confuse": "Almost the same as `Dialekt`; don't confuse it with `Mund` (mouth)",
+   "example": "Meine Großeltern sprechen zu Hause noch **Mundart**.",
+   "example_ko": "My grandparents still speak dialect at home."
+  },
+  {
+   "word": "Teilnehmer",
+   "meaning": "participant (masculine der, plural Teilnehmer)",
+   "confuse": "The feminine form is `Teilnehmerin`",
+   "example": "An der Umfrage haben viele **Teilnehmer** mitgemacht.",
+   "example_ko": "Many participants took part in the survey."
+  },
+  {
+   "word": "Sieger",
+   "meaning": "winner (masculine der, plural Sieger)",
+   "confuse": "`Sieg` means 'victory'",
+   "example": "Der **Sieger** bekommt einen kleinen Preis.",
+   "example_ko": "The winner gets a small prize."
+  },
+  {
+   "word": "Verbraucher",
+   "meaning": "consumer (masculine der, plural Verbraucher)",
+   "confuse": "`verbrauchen` means 'to consume, use up'",
+   "example": "Viele **Verbraucher** vergleichen die Preise im Internet.",
+   "example_ko": "Many consumers compare prices online."
+  },
+  {
+   "word": "Wortschatz",
+   "meaning": "vocabulary (masculine der)",
+   "confuse": "`Schatz` on its own means 'treasure'",
+   "example": "Durch Lesen wird der **Wortschatz** größer.",
+   "example_ko": "Reading makes your vocabulary bigger."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Bis zum 1. Dezember konnte in Österreich online über das Wort des Jahres 2026 **abgestimmt** werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Bis zum 1. Dezember",
+     "Until 1 December"
+    ],
+    [
+     "konnte in Österreich online",
+     "could in Austria online"
+    ],
+    [
+     "über das Wort des Jahres 2026",
+     "on the 2026 word of the year"
+    ],
+    [
+     "**abgestimmt** werden.",
+     "be voted."
+    ]
+   ]
+  },
+  {
+   "en": "Die **Wahl** organisiert jedes Jahr die Gesellschaft für Österreichisches Deutsch in Graz, und am 3. Dezember gibt sie das **Ergebnis** bekannt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die **Wahl** organisiert jedes Jahr",
+     "The selection organises every year"
+    ],
+    [
+     "die Gesellschaft für Österreichisches Deutsch in Graz,",
+     "the Society for Austrian German in Graz,"
+    ],
+    [
+     "und am 3. Dezember",
+     "and on 3 December"
+    ],
+    [
+     "gibt sie das **Ergebnis** bekannt.",
+     "it announces the result."
+    ]
+   ]
+  },
+  {
+   "en": "Es gibt nicht nur ein Wort des Jahres, sondern auch ein **Unwort**, ein Jugendwort sowie einen Spruch und einen Unspruch des Jahres.",
+   "b2": false,
+   "chunks": [
+    [
+     "Es gibt",
+     "There is"
+    ],
+    [
+     "nicht nur ein Wort des Jahres,",
+     "not only a word of the year,"
+    ],
+    [
+     "sondern auch ein **Unwort**,",
+     "but also a non-word,"
+    ],
+    [
+     "ein Jugendwort",
+     "a youth word"
+    ],
+    [
+     "sowie einen Spruch und einen Unspruch des Jahres.",
+     "as well as a saying and an un-saying of the year."
+    ]
+   ]
+  },
+  {
+   "en": "Unter den zehn **Kandidaten** für das Wort des Jahres findet man typisch österreichische Begriffe wie „Schlapfenradius“ oder „Österreichaufschlag“.",
+   "b2": false,
+   "chunks": [
+    [
+     "Unter den zehn **Kandidaten**",
+     "Among the ten candidates"
+    ],
+    [
+     "für das Wort des Jahres",
+     "for word of the year"
+    ],
+    [
+     "findet man",
+     "you find"
+    ],
+    [
+     "typisch österreichische Begriffe",
+     "typically Austrian terms"
+    ],
+    [
+     "wie „Schlapfenradius“ oder „Österreichaufschlag“.",
+     "such as 'Schlapfenradius' or 'Österreichaufschlag'."
+    ]
+   ]
+  },
+  {
+   "en": "„Schlapfen“ ist das österreichische Wort für **Hausschuhe**, und der Schlapfenradius ist die kurze **Strecke**, die man damit zu wichtigen Angeboten gehen kann.",
+   "b2": false,
+   "chunks": [
+    [
+     "„Schlapfen“ ist",
+     "'Schlapfen' is"
+    ],
+    [
+     "das österreichische Wort für **Hausschuhe**,",
+     "the Austrian word for slippers,"
+    ],
+    [
+     "und der Schlapfenradius ist",
+     "and the Schlapfenradius is"
+    ],
+    [
+     "die kurze **Strecke**,",
+     "the short distance"
+    ],
+    [
+     "die man damit",
+     "that you in them"
+    ],
+    [
+     "zu wichtigen Angeboten gehen kann.",
+     "can walk to important services."
+    ]
+   ]
+  },
+  {
+   "en": "Wegen des sogenannten Österreichaufschlags kosten dieselben Markenprodukte in Österreich **deutlich** mehr als im **Nachbarland** Deutschland.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wegen des sogenannten Österreichaufschlags",
+     "Because of the so-called Austria surcharge"
+    ],
+    [
+     "kosten dieselben Markenprodukte",
+     "the same brand-name products cost"
+    ],
+    [
+     "in Österreich",
+     "in Austria"
+    ],
+    [
+     "**deutlich** mehr",
+     "considerably more"
+    ],
+    [
+     "als im **Nachbarland** Deutschland.",
+     "than in neighbouring Germany."
+    ]
+   ]
+  },
+  {
+   "en": "Wer also eine Zahnpasta derselben **Marke** in Deutschland kaufen würde, müsste dafür weniger bezahlen als zu Hause in Österreich.",
+   "b2": true,
+   "chunks": [
+    [
+     "Wer also eine Zahnpasta",
+     "So whoever toothpaste"
+    ],
+    [
+     "derselben **Marke**",
+     "of the same brand"
+    ],
+    [
+     "in Deutschland kaufen würde,",
+     "would buy in Germany,"
+    ],
+    [
+     "müsste dafür weniger bezahlen",
+     "would have to pay less for it"
+    ],
+    [
+     "als zu Hause in Österreich.",
+     "than at home in Austria."
+    ]
+   ]
+  },
+  {
+   "en": "Auf der Liste stehen außerdem Wörter wie „Hitzesommer“ und „Koralmbahn“, die zeigen, worüber die Menschen in diesem Jahr gesprochen haben.",
+   "b2": false,
+   "chunks": [
+    [
+     "Auf der Liste stehen außerdem",
+     "On the list there are also"
+    ],
+    [
+     "Wörter wie „Hitzesommer“ und „Koralmbahn“,",
+     "words such as 'Hitzesommer' and 'Koralmbahn',"
+    ],
+    [
+     "die zeigen,",
+     "which show"
+    ],
+    [
+     "worüber die Menschen",
+     "what people"
+    ],
+    [
+     "in diesem Jahr gesprochen haben.",
+     "talked about this year."
+    ]
+   ]
+  },
+  {
+   "en": "Im letzten Jahr **gewann** „Elch Emil“, der Name eines **Elchs**, der 2025 durch Österreich wanderte und dabei sehr bekannt wurde.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im letzten Jahr",
+     "Last year"
+    ],
+    [
+     "**gewann** „Elch Emil“,",
+     "'Elch Emil' won,"
+    ],
+    [
+     "der Name eines **Elchs**,",
+     "the name of a moose"
+    ],
+    [
+     "der 2025 durch Österreich wanderte",
+     "that wandered through Austria in 2025"
+    ],
+    [
+     "und dabei sehr bekannt wurde.",
+     "and became very famous along the way."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Until 1 December, people in Austria could vote online.",
+    "A society in Graz organises the selection and shows the result on 3 December.",
+    "There is also a non-word, a youth word and a saying of the year.",
+    "There are ten candidates, for example 'Schlapfenradius' and 'Österreichaufschlag'.",
+    "'Schlapfen' means slippers, and in them you only walk a short distance.",
+    "The same products cost considerably more in Austria than in the neighbouring country.",
+    "Products of the same brand are cheaper in Germany than in Austria.",
+    "The list also includes 'Hitzesommer' and 'Koralmbahn'.",
+    "Last year 'Elch Emil' won, and that was a famous moose."
+   ],
+   "sentences": [
+    {
+     "en": "Bis zum 1. Dezember konnte man in Österreich online **abstimmen**.",
+     "chunks": [
+      [
+       "Bis zum 1. Dezember",
+       "Until 1 December"
+      ],
+      [
+       "konnte man in Österreich",
+       "people in Austria could"
+      ],
+      [
+       "online **abstimmen**.",
+       "vote online."
+      ]
+     ]
+    },
+    {
+     "en": "Eine Gesellschaft in Graz organisiert die **Wahl** und zeigt am 3. Dezember das **Ergebnis**.",
+     "chunks": [
+      [
+       "Eine Gesellschaft in Graz",
+       "A society in Graz"
+      ],
+      [
+       "organisiert die **Wahl**",
+       "organises the selection"
+      ],
+      [
+       "und zeigt am 3. Dezember",
+       "and on 3 December shows"
+      ],
+      [
+       "das **Ergebnis**.",
+       "the result."
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt auch ein **Unwort**, ein Jugendwort und einen Spruch des Jahres.",
+     "chunks": [
+      [
+       "Es gibt auch",
+       "There is also"
+      ],
+      [
+       "ein **Unwort**,",
+       "a non-word,"
+      ],
+      [
+       "ein Jugendwort",
+       "a youth word"
+      ],
+      [
+       "und einen Spruch des Jahres.",
+       "and a saying of the year."
+      ]
+     ]
+    },
+    {
+     "en": "Zehn **Kandidaten** stehen zur Wahl, zum Beispiel „Schlapfenradius“ und „Österreichaufschlag“.",
+     "chunks": [
+      [
+       "Zehn **Kandidaten**",
+       "Ten candidates"
+      ],
+      [
+       "stehen zur Wahl,",
+       "are up for selection,"
+      ],
+      [
+       "zum Beispiel",
+       "for example"
+      ],
+      [
+       "„Schlapfenradius“ und „Österreichaufschlag“.",
+       "'Schlapfenradius' and 'Österreichaufschlag'."
+      ]
+     ]
+    },
+    {
+     "en": "„Schlapfen“ heißt **Hausschuhe**, und man geht damit nur eine kurze **Strecke**.",
+     "chunks": [
+      [
+       "„Schlapfen“ heißt **Hausschuhe**,",
+       "'Schlapfen' means slippers,"
+      ],
+      [
+       "und man geht damit",
+       "and in them you walk"
+      ],
+      [
+       "nur eine kurze **Strecke**.",
+       "only a short distance."
+      ]
+     ]
+    },
+    {
+     "en": "Dieselben Produkte kosten in Österreich **deutlich** mehr als im **Nachbarland**.",
+     "chunks": [
+      [
+       "Dieselben Produkte kosten",
+       "The same products cost"
+      ],
+      [
+       "in Österreich",
+       "in Austria"
+      ],
+      [
+       "**deutlich** mehr",
+       "considerably more"
+      ],
+      [
+       "als im **Nachbarland**.",
+       "than in the neighbouring country."
+      ]
+     ]
+    },
+    {
+     "en": "Produkte derselben **Marke** kosten in Deutschland weniger als in Österreich.",
+     "chunks": [
+      [
+       "Produkte derselben **Marke**",
+       "Products of the same brand"
+      ],
+      [
+       "kosten in Deutschland weniger",
+       "cost less in Germany"
+      ],
+      [
+       "als in Österreich.",
+       "than in Austria."
+      ]
+     ]
+    },
+    {
+     "en": "Auf der Liste stehen auch „Hitzesommer“ und „Koralmbahn“.",
+     "chunks": [
+      [
+       "Auf der Liste stehen auch",
+       "On the list there are also"
+      ],
+      [
+       "„Hitzesommer“ und „Koralmbahn“.",
+       "'Hitzesommer' and 'Koralmbahn'."
+      ]
+     ]
+    },
+    {
+     "en": "Letztes Jahr **gewann** „Elch Emil“, und das war ein bekannter **Elch**.",
+     "chunks": [
+      [
+       "Letztes Jahr",
+       "Last year"
+      ],
+      [
+       "**gewann** „Elch Emil“,",
+       "'Elch Emil' won,"
+      ],
+      [
+       "und das war",
+       "and that was"
+      ],
+      [
+       "ein bekannter **Elch**.",
+       "a famous moose."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

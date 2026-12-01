@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-02",
+ "category": "society",
+ "topic": "오스트리아 올해의 단어",
+ "title_ko": "오스트리아가 고르는 올해의 단어",
+ "headline": "Österreich wählt sein Wort des Jahres",
+ "chips": [
+  "9문장",
+  "B1 위주",
+  "B2 2문장",
+  "약 6분"
+ ],
+ "fit": "news",
+ "grammar": {
+  "b": [
+   "b-wegen",
+   "b-nicht-nur"
+  ],
+  "a": [
+   "a-praeteritum-sein-haben"
+  ]
+ },
+ "keywords": [
+  "올해의 단어",
+  "오스트리아 독일어",
+  "투표",
+  "사회 소식"
+ ],
+ "summary_ko": "오스트리아의 2026년 올해의 단어 투표를 다룬 B1~B2 독일어 지문이에요. 실내화를 신고 걸어갈 수 있는 거리를 뜻하는 슐라펜 반경 같은 오스트리아 말이 후보에 올랐고, 결과는 12월 3일 그라츠에서 발표돼요.",
+ "photo_scene": "Close-up in warm morning light of a pair of grey felt slippers standing on a cobblestone pavement in front of a small Austrian bakery door, soft blurred old town street behind.",
+ "source": {
+  "title": "Von Hitzesommer bis Hydration-break: Die Kandidaten für das Wort des Jahres stehen fest (Tiroler Tageszeitung)",
+  "url": "https://www.tt.com/artikel/30946179/von-hitzesommer-bis-hydration-break-die-kandidaten-fuer-das-wort-des-jahres-stehen-fest"
+ },
+ "sentences": [
+  {
+   "en": "Bis zum 1. Dezember konnte in Österreich online über das Wort des Jahres 2026 **abgestimmt** werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Bis zum 1. Dezember",
+     "12월 1일까지"
+    ],
+    [
+     "konnte in Österreich online",
+     "오스트리아에서 온라인으로"
+    ],
+    [
+     "über das Wort des Jahres 2026",
+     "2026년 올해의 단어에 대해"
+    ],
+    [
+     "**abgestimmt** werden.",
+     "투표할 수 있었다"
+    ]
+   ]
+  },
+  {
+   "en": "Die **Wahl** organisiert jedes Jahr die Gesellschaft für Österreichisches Deutsch in Graz, und am 3. Dezember gibt sie das **Ergebnis** bekannt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die **Wahl** organisiert jedes Jahr",
+     "그 선정을 매년 맡는다"
+    ],
+    [
+     "die Gesellschaft für Österreichisches Deutsch in Graz,",
+     "그라츠의 오스트리아 독일어 협회가"
+    ],
+    [
+     "und am 3. Dezember",
+     "그리고 12월 3일에"
+    ],
+    [
+     "gibt sie das **Ergebnis** bekannt.",
+     "협회는 결과를 발표한다"
+    ]
+   ]
+  },
+  {
+   "en": "Es gibt nicht nur ein Wort des Jahres, sondern auch ein **Unwort**, ein Jugendwort sowie einen Spruch und einen Unspruch des Jahres.",
+   "b2": false,
+   "chunks": [
+    [
+     "Es gibt",
+     "있다"
+    ],
+    [
+     "nicht nur ein Wort des Jahres,",
+     "올해의 단어만이 아니라"
+    ],
+    [
+     "sondern auch ein **Unwort**,",
+     "올해의 나쁜 말도"
+    ],
+    [
+     "ein Jugendwort",
+     "청소년 단어와"
+    ],
+    [
+     "sowie einen Spruch und einen Unspruch des Jahres.",
+     "올해의 말과 나쁜 말까지"
+    ]
+   ]
+  },
+  {
+   "en": "Unter den zehn **Kandidaten** für das Wort des Jahres findet man typisch österreichische Begriffe wie „Schlapfenradius“ oder „Österreichaufschlag“.",
+   "b2": false,
+   "chunks": [
+    [
+     "Unter den zehn **Kandidaten**",
+     "열 개의 후보 가운데에서"
+    ],
+    [
+     "für das Wort des Jahres",
+     "올해의 단어의"
+    ],
+    [
+     "findet man",
+     "볼 수 있다"
+    ],
+    [
+     "typisch österreichische Begriffe",
+     "전형적인 오스트리아 말을"
+    ],
+    [
+     "wie „Schlapfenradius“ oder „Österreichaufschlag“.",
+     "'슐라펜 반경'이나 '오스트리아 추가 요금' 같은"
+    ]
+   ]
+  },
+  {
+   "en": "„Schlapfen“ ist das österreichische Wort für **Hausschuhe**, und der Schlapfenradius ist die kurze **Strecke**, die man damit zu wichtigen Angeboten gehen kann.",
+   "b2": false,
+   "chunks": [
+    [
+     "„Schlapfen“ ist",
+     "'슐라펜'은"
+    ],
+    [
+     "das österreichische Wort für **Hausschuhe**,",
+     "실내화를 뜻하는 오스트리아 말이다"
+    ],
+    [
+     "und der Schlapfenradius ist",
+     "그리고 슐라펜 반경은"
+    ],
+    [
+     "die kurze **Strecke**,",
+     "짧은 거리다"
+    ],
+    [
+     "die man damit",
+     "그것을 신고"
+    ],
+    [
+     "zu wichtigen Angeboten gehen kann.",
+     "중요한 시설까지 걸어갈 수 있는"
+    ]
+   ]
+  },
+  {
+   "en": "Wegen des sogenannten Österreichaufschlags kosten dieselben Markenprodukte in Österreich **deutlich** mehr als im **Nachbarland** Deutschland.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wegen des sogenannten Österreichaufschlags",
+     "이른바 오스트리아 추가 요금 때문에"
+    ],
+    [
+     "kosten dieselben Markenprodukte",
+     "같은 상표 제품이 값이 나간다"
+    ],
+    [
+     "in Österreich",
+     "오스트리아에서"
+    ],
+    [
+     "**deutlich** mehr",
+     "눈에 띄게 더"
+    ],
+    [
+     "als im **Nachbarland** Deutschland.",
+     "이웃 나라 독일에서보다"
+    ]
+   ]
+  },
+  {
+   "en": "Wer also eine Zahnpasta derselben **Marke** in Deutschland kaufen würde, müsste dafür weniger bezahlen als zu Hause in Österreich.",
+   "b2": true,
+   "chunks": [
+    [
+     "Wer also eine Zahnpasta",
+     "그러니까 치약을"
+    ],
+    [
+     "derselben **Marke**",
+     "같은 상표의"
+    ],
+    [
+     "in Deutschland kaufen würde,",
+     "독일에서 산다면"
+    ],
+    [
+     "müsste dafür weniger bezahlen",
+     "그 값으로 덜 내야 할 것이다"
+    ],
+    [
+     "als zu Hause in Österreich.",
+     "오스트리아 집 근처에서보다"
+    ]
+   ]
+  },
+  {
+   "en": "Auf der Liste stehen außerdem Wörter wie „Hitzesommer“ und „Koralmbahn“, die zeigen, worüber die Menschen in diesem Jahr gesprochen haben.",
+   "b2": false,
+   "chunks": [
+    [
+     "Auf der Liste stehen außerdem",
+     "목록에는 그 밖에도 올라 있다"
+    ],
+    [
+     "Wörter wie „Hitzesommer“ und „Koralmbahn“,",
+     "'폭염 여름'과 '코랄름 철도' 같은 단어가"
+    ],
+    [
+     "die zeigen,",
+     "그것들은 보여 준다"
+    ],
+    [
+     "worüber die Menschen",
+     "사람들이 무엇에 대해"
+    ],
+    [
+     "in diesem Jahr gesprochen haben.",
+     "올해 이야기했는지를"
+    ]
+   ]
+  },
+  {
+   "en": "Im letzten Jahr **gewann** „Elch Emil“, der Name eines **Elchs**, der 2025 durch Österreich wanderte und dabei sehr bekannt wurde.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im letzten Jahr",
+     "작년에는"
+    ],
+    [
+     "**gewann** „Elch Emil“,",
+     "'엘크 에밀'이 이겼다"
+    ],
+    [
+     "der Name eines **Elchs**,",
+     "한 엘크의 이름인"
+    ],
+    [
+     "der 2025 durch Österreich wanderte",
+     "2025년 오스트리아를 돌아다닌"
+    ],
+    [
+     "und dabei sehr bekannt wurde.",
+     "그리고 그러면서 아주 유명해진"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "abstimmen",
+   "투표하다"
+  ],
+  [
+   "Wahl",
+   "선정, 선거 (여성 die, 복수 Wahlen)"
+  ],
+  [
+   "Ergebnis",
+   "결과 (중성 das, 복수 Ergebnisse)"
+  ],
+  [
+   "Unwort",
+   "나쁜 말, 불쾌한 말 (중성 das, 복수 Unwörter)"
+  ],
+  [
+   "Kandidat",
+   "후보 (남성 der, 복수 Kandidaten)"
+  ],
+  [
+   "Hausschuh",
+   "실내화 (남성 der, 복수 Hausschuhe)"
+  ],
+  [
+   "Strecke",
+   "거리, 구간 (여성 die, 복수 Strecken)"
+  ],
+  [
+   "deutlich",
+   "분명히, 눈에 띄게"
+  ],
+  [
+   "Nachbarland",
+   "이웃 나라 (중성 das, 복수 Nachbarländer)"
+  ],
+  [
+   "Marke",
+   "상표, 브랜드 (여성 die, 복수 Marken)"
+  ],
+  [
+   "gewinnen",
+   "이기다, 우승하다"
+  ],
+  [
+   "Elch",
+   "엘크, 말코손바닥사슴 (남성 der, 복수 Elche)"
+  ]
+ ],
+ "forms": {
+  "abstimmen": [
+   "abgestimmt"
+  ],
+  "gewinnen": [
+   "gewann"
+  ]
+ },
+ "syn": {
+  "Wahl": [
+   "Abstimmung"
+  ],
+  "Ergebnis": [
+   "Resultat"
+  ],
+  "Hausschuh": [
+   "Pantoffel"
+  ],
+  "Strecke": [
+   "Weg",
+   "Entfernung"
+  ],
+  "deutlich": [
+   "viel",
+   "klar"
+  ],
+  "Marke": [
+   "Hersteller"
+  ],
+  "gewinnen": [
+   "siegen"
+  ]
+ },
+ "points": [
+  {
+   "title": "wegen + 2격 — Wegen des sogenannten Österreichaufschlags",
+   "body": "`Wegen des sogenannten Österreichaufschlags`는 '이른바 오스트리아 추가 요금 때문에'라는 뜻입니다. 전치사 `wegen`은 2격(Genitiv)을 받아서 남성 명사 `der Österreichaufschlag`가 `des Österreichaufschlags`로 바뀌고, 명사 끝에 `-s`가 붙습니다. `weil`은 부문장을 이끌어 동사가 끝으로 가지만(`weil die Produkte mehr kosten`), `wegen`은 명사구만 붙이므로 뒤의 주문장이 `kosten dieselben Markenprodukte`처럼 동사를 둘째 자리에 둡니다. 말할 때는 `wegen dem`처럼 3격을 쓰는 사람도 있지만, 글에서는 2격이 표준이에요."
+  },
+  {
+   "title": "분리동사 bekannt geben — 앞부분은 문장 끝으로",
+   "body": "`gibt sie das Ergebnis bekannt`의 `bekannt geben`은 '발표하다'라는 분리동사입니다. 주문장에서는 `gibt`가 둘째 자리에, `bekannt`가 문장 맨 끝에 가서 그 사이에 주어와 목적어가 들어갑니다. 수동태나 화법조동사와 함께 쓰면 `abstimmen`처럼 다시 붙어서 `konnte ... abgestimmt werden`이 되고, 과거분사에서는 `ge`가 가운데에 들어가요(`ab-ge-stimmt`)."
+  }
+ ],
+ "answers": [
+  "12월 1일까지 오스트리아에서는 2026년 올해의 단어를 뽑는 온라인 투표를 할 수 있었습니다.",
+  "이 선정은 매년 그라츠에 있는 오스트리아 독일어 협회가 맡고, 협회는 12월 3일에 결과를 발표합니다.",
+  "올해의 단어뿐 아니라 올해의 나쁜 말, 청소년 단어, 그리고 올해의 말과 올해의 나쁜 말(문장)도 있습니다.",
+  "올해의 단어 후보 열 개 가운데에는 '슐라펜 반경'이나 '오스트리아 추가 요금'처럼 전형적인 오스트리아 말이 있습니다.",
+  "'슐라펜'은 실내화를 뜻하는 오스트리아 말이고, 슐라펜 반경은 실내화를 신고 중요한 시설까지 걸어갈 수 있는 짧은 거리를 말합니다.",
+  "이른바 오스트리아 추가 요금 때문에 같은 상표 제품이 오스트리아에서는 이웃 나라 독일보다 눈에 띄게 비쌉니다.",
+  "그러니까 같은 상표의 치약을 독일에서 산다면, 오스트리아에서 살 때보다 돈을 덜 내게 될 것입니다.",
+  "목록에는 그 밖에도 '폭염 여름'과 '코랄름 철도' 같은 단어가 올라 있는데, 이 단어들은 사람들이 올해 무엇에 대해 이야기했는지 보여 줍니다.",
+  "작년에는 2025년에 오스트리아를 돌아다니며 아주 유명해진 엘크의 이름 '엘크 에밀'이 뽑혔습니다."
+ ],
+ "advanced": [
+  {
+   "word": "Abstimmung",
+   "meaning": "투표, 표결 (여성 die, 복수 Abstimmungen)",
+   "confuse": "`Stimmung`은 '분위기, 기분'",
+   "example": "Die **Abstimmung** endet am Freitag um Mitternacht.",
+   "example_ko": "투표는 금요일 자정에 끝납니다."
+  },
+  {
+   "word": "Bekanntgabe",
+   "meaning": "발표, 공표 (여성 die, 복수 Bekanntgaben)",
+   "confuse": null,
+   "example": "Alle warten gespannt auf die **Bekanntgabe** der Sieger.",
+   "example_ko": "모두가 우승자 발표를 손꼽아 기다립니다."
+  },
+  {
+   "word": "Mundart",
+   "meaning": "방언, 사투리 (여성 die, 복수 Mundarten)",
+   "confuse": "`Dialekt`와 거의 같은 뜻이고, `Mund`(입)와 헷갈리지 않기",
+   "example": "Meine Großeltern sprechen zu Hause noch **Mundart**.",
+   "example_ko": "우리 조부모님은 집에서 아직도 사투리를 쓰십니다."
+  },
+  {
+   "word": "Teilnehmer",
+   "meaning": "참가자 (남성 der, 복수 Teilnehmer)",
+   "confuse": "여성은 `Teilnehmerin`",
+   "example": "An der Umfrage haben viele **Teilnehmer** mitgemacht.",
+   "example_ko": "설문 조사에 많은 참가자가 참여했습니다."
+  },
+  {
+   "word": "Sieger",
+   "meaning": "우승자, 승자 (남성 der, 복수 Sieger)",
+   "confuse": "`Sieg`는 '승리'",
+   "example": "Der **Sieger** bekommt einen kleinen Preis.",
+   "example_ko": "우승자는 작은 상을 받습니다."
+  },
+  {
+   "word": "Verbraucher",
+   "meaning": "소비자 (남성 der, 복수 Verbraucher)",
+   "confuse": "`verbrauchen`은 '소비하다, 다 쓰다'",
+   "example": "Viele **Verbraucher** vergleichen die Preise im Internet.",
+   "example_ko": "많은 소비자가 인터넷에서 가격을 비교합니다."
+  },
+  {
+   "word": "Wortschatz",
+   "meaning": "어휘 (남성 der)",
+   "confuse": "`Schatz`만 쓰면 '보물'",
+   "example": "Durch Lesen wird der **Wortschatz** größer.",
+   "example_ko": "읽기를 통해 어휘가 늘어납니다."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+   "options": [
+    "오스트리아의 올해의 단어 투표",
+    "오스트리아의 새 실내화 유행",
+    "독일과 오스트리아의 새 철도 노선"
+   ],
+   "answer": 0,
+   "ref": [
+    1,
+    2
+   ],
+   "why": "글은 오스트리아에서 올해의 단어를 투표로 뽑는 일과 그 후보들을 소개해요. 실내화와 철도는 후보 단어에 나온 말이에요."
+  },
+  {
+   "q": "투표 결과는 언제 발표되나요?",
+   "options": [
+    "12월 1일",
+    "11월 5일",
+    "12월 3일"
+   ],
+   "answer": 2,
+   "ref": [
+    2
+   ],
+   "why": "협회가 12월 3일에 결과를 발표해요. 12월 1일은 투표가 끝난 날이에요."
+  },
+  {
+   "q": "7번 문장에서 알 수 있는 것은?",
+   "options": [
+    "같은 상표의 치약은 오스트리아에서 더 싸다",
+    "같은 상표의 치약은 독일에서 사면 돈이 덜 든다",
+    "치약 값은 두 나라가 같다"
+   ],
+   "answer": 1,
+   "ref": [
+    6,
+    7
+   ],
+   "why": "오스트리아 추가 요금 때문에 같은 상표 제품이 오스트리아에서 더 비싸므로, 독일에서 사면 덜 내게 돼요."
+  }
+ ],
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "Bis zum 1. Dezember konnte man in Österreich online **abstimmen**.",
+     "chunks": [
+      [
+       "Bis zum 1. Dezember",
+       "12월 1일까지"
+      ],
+      [
+       "konnte man in Österreich",
+       "오스트리아에서 사람들은 할 수 있었다"
+      ],
+      [
+       "online **abstimmen**.",
+       "온라인으로 투표하는 것을"
+      ]
+     ]
+    },
+    {
+     "en": "Eine Gesellschaft in Graz organisiert die **Wahl** und zeigt am 3. Dezember das **Ergebnis**.",
+     "chunks": [
+      [
+       "Eine Gesellschaft in Graz",
+       "그라츠의 한 협회가"
+      ],
+      [
+       "organisiert die **Wahl**",
+       "선정을 맡는다"
+      ],
+      [
+       "und zeigt am 3. Dezember",
+       "그리고 12월 3일에 보여 준다"
+      ],
+      [
+       "das **Ergebnis**.",
+       "결과를"
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt auch ein **Unwort**, ein Jugendwort und einen Spruch des Jahres.",
+     "chunks": [
+      [
+       "Es gibt auch",
+       "~도 있다"
+      ],
+      [
+       "ein **Unwort**,",
+       "나쁜 말"
+      ],
+      [
+       "ein Jugendwort",
+       "청소년 단어"
+      ],
+      [
+       "und einen Spruch des Jahres.",
+       "그리고 올해의 말"
+      ]
+     ]
+    },
+    {
+     "en": "Zehn **Kandidaten** stehen zur Wahl, zum Beispiel „Schlapfenradius“ und „Österreichaufschlag“.",
+     "chunks": [
+      [
+       "Zehn **Kandidaten**",
+       "열 개의 후보가"
+      ],
+      [
+       "stehen zur Wahl,",
+       "선택을 기다린다"
+      ],
+      [
+       "zum Beispiel",
+       "예를 들면"
+      ],
+      [
+       "„Schlapfenradius“ und „Österreichaufschlag“.",
+       "'슐라펜 반경'과 '오스트리아 추가 요금'"
+      ]
+     ]
+    },
+    {
+     "en": "„Schlapfen“ heißt **Hausschuhe**, und man geht damit nur eine kurze **Strecke**.",
+     "chunks": [
+      [
+       "„Schlapfen“ heißt **Hausschuhe**,",
+       "'슐라펜'은 실내화라는 뜻이다"
+      ],
+      [
+       "und man geht damit",
+       "그리고 그것을 신고 걷는다"
+      ],
+      [
+       "nur eine kurze **Strecke**.",
+       "짧은 거리만"
+      ]
+     ]
+    },
+    {
+     "en": "Dieselben Produkte kosten in Österreich **deutlich** mehr als im **Nachbarland**.",
+     "chunks": [
+      [
+       "Dieselben Produkte kosten",
+       "같은 제품이 값이 나간다"
+      ],
+      [
+       "in Österreich",
+       "오스트리아에서"
+      ],
+      [
+       "**deutlich** mehr",
+       "눈에 띄게 더"
+      ],
+      [
+       "als im **Nachbarland**.",
+       "이웃 나라에서보다"
+      ]
+     ]
+    },
+    {
+     "en": "Produkte derselben **Marke** kosten in Deutschland weniger als in Österreich.",
+     "chunks": [
+      [
+       "Produkte derselben **Marke**",
+       "같은 상표의 제품은"
+      ],
+      [
+       "kosten in Deutschland weniger",
+       "독일에서 덜 든다"
+      ],
+      [
+       "als in Österreich.",
+       "오스트리아에서보다"
+      ]
+     ]
+    },
+    {
+     "en": "Auf der Liste stehen auch „Hitzesommer“ und „Koralmbahn“.",
+     "chunks": [
+      [
+       "Auf der Liste stehen auch",
+       "목록에는 ~도 올라 있다"
+      ],
+      [
+       "„Hitzesommer“ und „Koralmbahn“.",
+       "'폭염 여름'과 '코랄름 철도'"
+      ]
+     ]
+    },
+    {
+     "en": "Letztes Jahr **gewann** „Elch Emil“, und das war ein bekannter **Elch**.",
+     "chunks": [
+      [
+       "Letztes Jahr",
+       "작년에"
+      ],
+      [
+       "**gewann** „Elch Emil“,",
+       "'엘크 에밀'이 이겼다"
+      ],
+      [
+       "und das war",
+       "그리고 그것은 ~였다"
+      ],
+      [
+       "ein bekannter **Elch**.",
+       "유명한 엘크"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "12월 1일까지 오스트리아에서는 온라인으로 투표할 수 있었습니다.",
+    "그라츠의 한 협회가 선정을 맡고, 12월 3일에 결과를 보여 줍니다.",
+    "올해의 나쁜 말, 청소년 단어, 올해의 말도 있습니다.",
+    "후보는 열 개이고, 예를 들면 '슐라펜 반경'과 '오스트리아 추가 요금'이 있습니다.",
+    "'슐라펜'은 실내화라는 뜻이고, 그것을 신고는 짧은 거리만 걷습니다.",
+    "같은 제품이 오스트리아에서는 이웃 나라보다 눈에 띄게 비쌉니다.",
+    "같은 상표의 제품은 오스트리아보다 독일에서 쌉니다.",
+    "목록에는 '폭염 여름'과 '코랄름 철도'도 올라 있습니다.",
+    "작년에는 '엘크 에밀'이 뽑혔는데, 그것은 유명한 엘크였습니다."
+   ]
+  }
+ }
+}
