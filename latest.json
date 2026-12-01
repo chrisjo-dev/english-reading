@@ -1,72 +1,68 @@
 {
  "date": "2026-12-02",
- "words_total": 1264,
+ "words_total": 1275,
  "langs": {
   "en": {
-   "count": 60,
-   "latest": "2026-12-01",
-   "topic": "GPS",
+   "count": 61,
+   "latest": "2026-12-02",
+   "topic": "나눔의 날",
    "sentences": [
-    "When your phone shows a blue dot on a map, it is listening to radio **signals** from **satellites** high above the Earth.",
-    "The GPS system has 31 satellites, which carry **atomic clocks** that keep extremely **accurate** time.",
-    "Each satellite keeps sending out the exact time, and your phone **compares** it with its own clock to find the tiny **delay**.",
-    "By **multiplying** that delay by the speed of light, the phone can **calculate** how far away each satellite is."
+    "After several days of big holiday sales, Tuesday was a day for giving instead of buying.",
+    "The day is called GivingTuesday, and it always **falls on** the Tuesday after Thanksgiving in the United States.",
+    "It began in 2012 as a single day of **generosity**, coming right after the busiest shopping days of the year.",
+    "Since then, the idea has **spread** to more than 110 countries, and it has grown into a **movement** that runs all year."
    ],
    "chips": [
-    "6문장",
+    "10문장",
     "B1 위주",
     "B2 1문장",
-    "약 3분"
+    "약 5분"
    ],
-   "answer": "휴대폰이 지도 위에 파란 점을 보여 줄 때, 휴대폰은 지구 위 높은 곳에 있는 위성들의 무선 신호를 듣고 있다.",
+   "answer": "며칠 동안 이어진 큰 연말 할인 행사 뒤, 화요일은 물건을 사는 대신 나누는 날이었다.",
    "words": [
     [
-     "signal",
-     "신호"
+     "fall on",
+     "(날짜가) ~이다, ~에 해당하다"
     ],
     [
-     "satellite",
-     "위성"
+     "generosity",
+     "너그러움, 베풂"
     ],
     [
-     "atomic clock",
-     "원자시계"
+     "spread",
+     "퍼지다 (과거 spread)"
     ],
     [
-     "accurate",
-     "정확한"
+     "movement",
+     "(사회) 운동"
     ],
     [
-     "compare",
-     "비교하다"
+     "donate",
+     "기부하다"
     ],
     [
-     "delay",
-     "지연, 늦어짐"
+     "raise",
+     "(돈을) 모으다, 모금하다"
     ],
     [
-     "multiply",
-     "곱하다"
+     "goods",
+     "물품, 상품"
     ],
     [
-     "calculate",
-     "계산하다"
+     "cause",
+     "대의, 목적"
     ],
     [
-     "sphere",
-     "구, 구체"
+     "participant",
+     "참여자, 참가자"
     ],
     [
-     "position",
-     "위치"
+     "jump",
+     "급증, 급등"
     ],
     [
-     "correct",
-     "바로잡다, 고치다"
-    ],
-    [
-     "precise",
-     "정밀한"
+     "awareness",
+     "인식, 관심"
     ]
    ],
    "review": {
@@ -220,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-02",
+   "topic": "나눔의 날"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-02",
    "topic": "서도 문화유산"
@@ -313,11 +314,6 @@
    "lang": "de",
    "day": "2026-11-26",
    "topic": "초등 종일 돌봄"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-25",
-   "topic": "휴대폰 금지"
   },
   {
    "lang": "de",

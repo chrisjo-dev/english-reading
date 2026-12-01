@@ -8,18 +8,18 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 60편
+- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 61편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 60편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 35편
 
 ## 최근 지문
+- [영어, 2026-12-02, 쇼핑 다음 날의 나눔 축제](https://dokhaehanip.com/en/2026-12-02/): 출처 GivingTuesday 2025 Results (GivingTuesday, 2025-12-03)
 - [영어, 2026-12-01, 시계로 위치를 찾는 GPS](https://dokhaehanip.com/en/2026-12-01/): 출처 How Does GPS Work? (Britannica)
 - [영어, 2026-11-30, 은하 망원경이 찾아낸 새 혜성](https://dokhaehanip.com/en/2026-11-30/): 출처 A space telescope hunting for dark matter just discovered something unexpected (ScienceDaily/ESA, 2026-11-25)
 - [영어, 2026-11-29, 팀장님과의 첫 일대일 면담](https://dokhaehanip.com/en/2026-11-29/)
 - [영어, 2026-11-28, 유기견 보호소에서 보낸 첫 토요일](https://dokhaehanip.com/en/2026-11-28/)
 - [영어, 2026-11-27, 이산화탄소를 빨아들이는 식물 벽](https://dokhaehanip.com/en/2026-11-27/): 출처 Yale study models plant wall needing 363 modules to reach outdoor CO2 (MarketScale, 2026-11-18)
 - [영어, 2026-11-26, 추수감사절 칠면조와 식곤증](https://dokhaehanip.com/en/2026-11-26/): 출처 The turkey coma — fact or fiction? (Harvard Health Publishing, 2026-04-24)
-- [영어, 2026-11-25, 휴대폰을 잠근 학교의 성적 변화](https://dokhaehanip.com/en/2026-11-25/): 출처 Students Made More Math, Reading Progress After Their Schools Banned Phones (Education Week, 2026-11-18)
 - [일본어, 2026-12-02, 무형문화유산이 된 일본의 서도](https://dokhaehanip.com/ja/2026-12-02/): 출처 日本の「書道」 無形文化遺産に登録決定 ユネスコ (NHKニュース, 2026-12-01)
 - [일본어, 2026-12-01, 동지에 먹는 호박과 팥](https://dokhaehanip.com/ja/2026-12-01/): 출처 かぼちゃを冬至に食べるワケは？ 行事食に込められた先人の知恵 (農林水産省)
 - [일본어, 2026-11-30, 1만 그루 은행나무의 노란 축제](https://dokhaehanip.com/ja/2026-11-30/): 출처 Sobue Ginkgo Yellow Leaf Festival Returns to Inazawa, Aichi, November 21 to 29 with About 10,000 Golden Ginkgo Trees (Holiday Travel, 2026-11-06)
