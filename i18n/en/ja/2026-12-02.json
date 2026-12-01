@@ -1,0 +1,143 @@
+{
+ "title_ko": "Japanese Calligraphy Becomes Intangible Heritage",
+ "summary_ko": "A JLPT N3 Japanese reading about the decision to add Japanese calligraphy (shodo) to UNESCO's list of intangible cultural heritage. Shodo, writing kanji and kana by hand with a brush and ink, is part of many moments of daily life, such as the first writing of the New Year.",
+ "topic": "Shodo heritage",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "calligraphy",
+  "intangible cultural heritage",
+  "UNESCO",
+  "culture news"
+ ],
+ "words": [
+  [
+   "{無形文化遺産|むけいぶんかいさん}",
+   "intangible cultural heritage"
+  ],
+  [
+   "{決定|けってい}",
+   "decision"
+  ],
+  [
+   "{筆|ふで}",
+   "brush"
+  ],
+  [
+   "{墨|すみ}",
+   "ink (ink stick)"
+  ],
+  [
+   "{技術|ぎじゅつ}",
+   "technique, skill"
+  ],
+  [
+   "{場面|ばめん}",
+   "scene, situation"
+  ],
+  [
+   "{授業|じゅぎょう}",
+   "class, lesson"
+  ],
+  [
+   "{意見|いけん}",
+   "opinion"
+  ],
+  [
+   "{世代|せだい}",
+   "generation"
+  ],
+  [
+   "{残|のこ}す",
+   "to leave behind, to preserve"
+  ],
+  [
+   "{興味|きょうみ}",
+   "interest"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ために (purpose)",
+   "body": "`{残|のこ}すために` means 'in order to pass on'. Put `ために` after the dictionary form of a verb (or noun + の) to show a purpose. The subject is the same in both parts, and the action before `ために` is something done on purpose."
+  },
+  {
+   "title": "～によると～そうです (reported news)",
+   "body": "`ニュースによると` tells where the information comes from ('according to the news'), and `そうです` at the end of `{伝|つた}えられたそうです` marks it as something heard: 'it is said that…'. This `そうです` follows the plain form of a verb, unlike the 'looks like' `そうです` in `{降|ふ}りそうです`, which attaches to the verb stem."
+  }
+ ],
+ "answers": [
+  "At a UNESCO meeting, it was decided that Japanese 'shodo' (calligraphy) will be registered as intangible cultural heritage.",
+  "According to the news, this decision was reported on December 1, Japan time.",
+  "Shodo is a culture of writing kanji and kana by hand, using tools such as a brush and ink.",
+  "Calligraphers write beautiful characters while valuing the brush techniques and skills handed down from long ago.",
+  "In Japan, shodo is used in many moments of daily life, such as 'kakizome', the first writing of the New Year.",
+  "Because it is also learned in school classes, many people have probably written characters with a brush as children.",
+  "On November 5, a group made up of UNESCO experts and others had given the opinion that it should be registered.",
+  "Some people share the joy of shodo in classes and exhibitions in order to pass it on to the next generation.",
+  "With this registration, more people around the world may become interested in shodo."
+ ],
+ "advanced": [
+  {
+   "word": "{伝統|でんとう}",
+   "meaning": "tradition",
+   "confuse": null,
+   "example": "{書道|しょどう}は{日本|にほん}の**{伝統|でんとう}**{文化|ぶんか}の{一|ひと}つです。",
+   "example_ko": "Shodo is one part of Japan's traditional culture."
+  },
+  {
+   "word": "{継承|けいしょう}する",
+   "meaning": "to inherit, to carry on",
+   "confuse": "{残|のこ}す is used widely, even for objects and records, while {継承|けいしょう}する means taking over and carrying on a skill or culture.",
+   "example": "{筆|ふで}の{技術|ぎじゅつ}は、{先生|せんせい}から{生徒|せいと}へ**{継承|けいしょう}されて**きました。",
+   "example_ko": "Brush techniques have been passed down from teachers to students."
+  },
+  {
+   "word": "{審査|しんさ}",
+   "meaning": "review, screening",
+   "confuse": null,
+   "example": "{書道|しょどう}の{登録|とうろく}は、ユネスコの**{審査|しんさ}**で{決|き}まりました。",
+   "example_ko": "The registration of shodo was decided through UNESCO's review."
+  },
+  {
+   "word": "{推薦|すいせん}する",
+   "meaning": "to recommend",
+   "confuse": "{勧|すす}める is also used for everyday suggestions, while {推薦|すいせん}する is used for formally putting forward a person or thing.",
+   "example": "{専門家|せんもんか}のグループは、{書道|しょどう}の{登録|とうろく}を**{推薦|すいせん}しました**。",
+   "example_ko": "The group of experts recommended registering shodo."
+  },
+  {
+   "word": "{普及|ふきゅう}",
+   "meaning": "spread, popularization",
+   "confuse": null,
+   "example": "{展覧会|てんらんかい}は{書道|しょどう}の**{普及|ふきゅう}**に{役立|やくだ}っています。",
+   "example_ko": "Exhibitions help spread shodo."
+  },
+  {
+   "word": "{指導|しどう}する",
+   "meaning": "to instruct, to coach",
+   "confuse": "{教|おし}える is the general word for teaching, while {指導|しどう}する has a feeling of guiding someone toward a goal.",
+   "example": "{教室|きょうしつ}では、{先生|せんせい}が{筆|ふで}の{使|つか}い{方|かた}を**{指導|しどう}して**います。",
+   "example_ko": "In the class, the teacher is instructing students in how to use the brush."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Japanese shodo will become intangible cultural heritage.",
+    "The news of this decision came out on December 1.",
+    "You write kanji and kana with a brush and ink.",
+    "You write beautiful characters with skills from long ago.",
+    "People use it in many situations, such as New Year.",
+    "People also learn shodo in school classes.",
+    "On November 5, the experts' opinion was 'good'.",
+    "People who want to pass on shodo are teaching it to children.",
+    "More people around the world will probably be interested."
+   ]
+  }
+ }
+}
