@@ -15,12 +15,8 @@ import thumb
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = langs.SITE
-VERSION = "6"  # 6: 요일 안내를 글 유형(소식, 설명, 생활)으로
+VERSION = "7"  # 7: 설명 문장과 요일 안내를 뺐다(시안 design/page-declutter D02)
 
-# 요일별 분야와 글 형태(tools/ROUTINE*.md 와 같아야 한다). 월요일부터.
-# 요일별 글 유형(ROUTINE.common.md 1절, 소개 페이지와 같다). 예전 요일별 분야 이름은 실제 분류와 맞지 않아 바꿨다
-WEEK = {lang: ["소식", "설명", "소식", "설명", "소식", "생활", "생활"] for lang in ("en", "ja", "de")}
-DAYS = "월화수목금토일"
 
 
 def category(lang, day):
@@ -28,12 +24,6 @@ def category(lang, day):
     cat = json.loads(p.read_text(encoding="utf-8")).get("category") if p.exists() else None
     return cat if cat in thumb.CATS else thumb.WEEKDAY[dt.date.fromisoformat(day).weekday()]
 
-
-def week_html(lang, day):
-    names = WEEK.get(lang, WEEK["en"])
-    wd = dt.date.fromisoformat(day).weekday()
-    parts = [f'<span class="today">{DAYS[i]} {n}</span>' if i == wd else f"{DAYS[i]} {n}" for i, n in enumerate(names)]
-    return ", ".join(parts)
 
 
 def rgb(t):
@@ -44,9 +34,7 @@ CSS = "".join(
     f"  .cat-{k} {{ color: {rgb(v[3] if len(v) > 3 else v[1])}; background: {rgb(v[2])}; }}\n" for k, v in thumb.CATS.items()
 ) + (
     "  .cat { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }\n"
-    "  .vote h2 { margin: 0 0 6px; }\n"
-    "  .vote .desc { font-size: 14px; color: var(--sub); line-height: 1.6; margin: 0 0 14px; }\n"
-    "  .vote .desc .cat { margin-left: 0; }\n"
+    "  .vote h2 { margin: 0 0 14px; }\n"
     "  .vote-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }\n"
     "  .vote-btn { display: flex; align-items: center; justify-content: center; gap: 6px; height: 48px; border-radius: 12px;"
     " border: 1.5px solid #e2e6ea; background: #fff; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer; }\n"
@@ -54,24 +42,18 @@ CSS = "".join(
     "  .vote-btn[aria-pressed=true] { border-color: #2a52d4; background: #eff3fd; color: #2a52d4; }\n"
     "  .vote.done .vote-btn[aria-pressed=false] { opacity: .55; }\n"
     "  .vote .thanks { font-size: 14px; font-weight: 600; color: #2a52d4; margin: 12px 0 0; }\n"
-    "  .vote .week { font-size: 12.5px; color: var(--sub); line-height: 1.6; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #e2e6ea; }\n"
-    "  .vote .week b { color: var(--ink); }\n"
-    "  .vote .week .today { font-weight: 700; }\n"
-) + "".join(f'  .vote[data-cat="{k}"] .week .today {{ color: {rgb(v[3] if len(v) > 3 else v[1])}; }}\n' for k, v in thumb.CATS.items())
+)
 
 
 def card_html(lang, day, cat):
-    label = thumb.CATS[cat][0]
     return (
         f'  <section class="card vote" id="vote" data-v="{VERSION}" data-cat="{cat}" data-wd="{dt.date.fromisoformat(day).weekday()}">\n'
         "    <h2>오늘 주제 어땠어요?</h2>\n"
-        f'    <p class="desc">오늘은 <span class="cat cat-{cat}">{html.escape(label)}</span> 분야였어요. 눌러 주시면 앞으로 어떤 주제를 더 자주 다룰지 정하는 데 써요.</p>\n'
         '    <div class="vote-btns">\n'
         '      <button class="vote-btn" type="button" data-vote="up" aria-pressed="false"><img src="/assets/vote-up.png" alt="">재밌었어요</button>\n'
         '      <button class="vote-btn" type="button" data-vote="down" aria-pressed="false"><img src="/assets/vote-down.png" alt="">별로였어요</button>\n'
         "    </div>\n"
         '    <p class="thanks" hidden>고마워요. 다음 주제를 고를 때 참고할게요. 다시 누르면 바꿀 수 있어요.</p>\n'
-        f'    <p class="week"><b>요일마다 글 유형이 바뀌어요</b><br>{week_html(lang, day)}</p>\n'
         "  </section>\n"
     )
 

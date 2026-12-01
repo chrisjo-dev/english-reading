@@ -24,7 +24,6 @@ MARK_CSS = ("  /* fb */\n", "  /* /fb */\n")
 CSS = (
     "  .fb { max-width: 560px; margin: 0 auto; padding: 20px 20px 4px; box-sizing: border-box; }\n"
     "  .fb-q { margin: 0; font-size: 15px; font-weight: 700; color: #191f28; }\n"
-    "  .fb-d { margin: 3px 0 0; font-size: 13px; color: #6b7684; }\n"
     "  .fb-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }\n"
     "  .fb-btn { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 16px; box-sizing: border-box; border-radius: 22px;"
     " background: #fff; border: 1px solid #e5e8eb; font-size: 14px; font-weight: 600; color: #191f28; text-decoration: none;"
@@ -54,7 +53,7 @@ def block_html(lang=None, url=""):
     idea = html.escape(mailto(IDEA_SUBJECT, idea_body(lang)))
     bug = html.escape(mailto(BUG_SUBJECT, bug_body(url)))
     return ('<!-- fb -->\n<section class="fb" aria-label="의견 보내기"><p class="fb-q">독해한입에 바라는 점이 있나요?</p>'
-            '<p class="fb-d">메일 앱이 열려요. 운영자가 직접 읽고 답장해요.</p><div class="fb-row">'
+            '<div class="fb-row">'
             f'<a class="fb-btn" data-fb="idea" href="{idea}">{IDEA_ICON}기능 건의</a>'
             f'<a class="fb-btn" data-fb="bug" href="{bug}">{BUG_ICON}버그 제보</a></div></section>\n<!-- /fb -->\n')
 

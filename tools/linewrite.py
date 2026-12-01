@@ -7,7 +7,7 @@
 """
 import re
 
-VERSION = "2"
+VERSION = "3"  # 3: 고정 막대의 저장 안내 기본 문구를 뺐다(design/page-declutter D02)
 
 CSS = """  /* linewrite-css */
   .lw-bar { display: flex; align-items: center; gap: 8px; width: 100%; border: 0; text-align: left; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; background: var(--blue-soft); color: var(--blue); border-radius: 12px; padding: 10px 12px; margin: 0 0 14px; min-height: 44px; }
@@ -97,7 +97,7 @@ DOCK = (
 
 def field(n):
     return (
-        f'<!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="{n}번 문장 내 해석" placeholder="내 말로 적어 보세요"></textarea>'
+        f'<!-- lw --><div class="lw"><div class="lw-box"><textarea rows="1" maxlength="1000" enterkeyhint="next" spellcheck="false" aria-label="{n}번 문장 내 해석"{' placeholder="내 말로 적어 보세요"' if n == 1 else ''}></textarea>'
         f'<button class="lw-star" type="button" aria-pressed="false" aria-label="{n}번 문장 헷갈림 표시">{_STAR}</button></div>'
         '<button class="lw-cmp" type="button" hidden>모범 해석과 맞춰 보기</button></div><!-- /lw -->'
     )

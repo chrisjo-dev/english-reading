@@ -243,7 +243,7 @@ class TestApply(unittest.TestCase):
         self.assertLess(p.index('</header>'), p.index('id="dr-due"'))
         self.assertLess(p.index('id="dr-due"'), p.index('<div class="top">'))
         self.assertLess(p.index('id="drill"'), p.index('id="vote"'))
-        self.assertIn('<div class="step">STEP 5</div>\n    <h2>오늘 단어 외우기</h2>', p)
+        self.assertIn('<div class="step">STEP 4</div>\n    <h2>오늘 단어 외우기</h2>', p)
         self.assertIn('aria-pressed="true"><b>카드로 외우기</b>', p)
         self.assertIn("7개 외우기 시작", p)
         self.assertEqual(len(data_of(p)), 7)
