@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-03",
+  "date": "2026-12-03",
   "category": "society",
   "topic": "대중교통",
   "title_ko": "독일 도시의 대중교통 이용법",
@@ -390,5 +390,6 @@
       ]
     }
   },
-  "photo_scene": "A bright yellow tram arriving at an urban stop in Germany on a grey overcast morning, a few passengers waiting on the platform, wide angle street view."
+  "photo_scene": "A bright yellow tram arriving at an urban stop in Germany on a grey overcast morning, a few passengers waiting on the platform, wide angle street view.",
+  "from_pool": "de-003.json"
 }

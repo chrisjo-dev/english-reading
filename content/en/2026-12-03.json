@@ -1,5 +1,5 @@
 {
-  "date": "",
+  "date": "2026-12-03",
   "category": "science",
   "topic": "하늘이 파란 이유",
   "title_ko": "하늘이 파란 이유",
@@ -360,5 +360,6 @@
       ]
     }
   },
-  "photo_scene": "A young child lying on her back in green grass in a park, gazing up at a brilliant blue summer sky dotted with small white clouds, bright sunny afternoon, wide-angle view from ground level."
+  "photo_scene": "A young child lying on her back in green grass in a park, gazing up at a brilliant blue summer sky dotted with small white clouds, bright sunny afternoon, wide-angle view from ground level.",
+  "from_pool": "002-blue-sky.json"
 }

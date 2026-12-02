@@ -1,5 +1,5 @@
 {
-  "date": "",
+  "date": "2026-12-03",
   "category": "culture",
   "topic": "벚꽃 구경",
   "title_ko": "벚꽃 아래 꽃구경",
@@ -157,5 +157,6 @@
       ]
     }
   },
-  "photo_scene": "A family of four sitting together on a blue picnic sheet under fully blooming pink cherry blossom trees in a city park, petals drifting in the air, bright spring daylight."
+  "photo_scene": "A family of four sitting together on a blue picnic sheet under fully blooming pink cherry blossom trees in a city park, petals drifting in the air, bright spring daylight.",
+  "from_pool": "001-hanami.json"
 }
