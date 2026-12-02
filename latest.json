@@ -1,68 +1,48 @@
 {
- "date": "2026-12-02",
- "words_total": 1287,
+ "date": "2026-12-03",
+ "words_total": 1293,
  "langs": {
   "en": {
-   "count": 61,
-   "latest": "2026-12-02",
-   "topic": "나눔의 날",
+   "count": 62,
+   "latest": "2026-12-03",
+   "topic": "하늘이 파란 이유",
    "sentences": [
-    "After several days of big holiday sales, Tuesday was a day for giving instead of buying.",
-    "The day is called GivingTuesday, and it always **falls on** the Tuesday after Thanksgiving in the United States.",
-    "It began in 2012 as a single day of **generosity**, coming right after the busiest shopping days of the year.",
-    "Since then, the idea has **spread** to more than 110 countries, and it has grown into a **movement** that runs all year."
+    "Sunlight looks white, but it is really a **mix** of all the colors of the rainbow.",
+    "Each color travels as a wave, and blue light has shorter waves than red light.",
+    "When sunlight enters the air, it hits tiny gas **molecules**, and these molecules **scatter** short blue waves in every direction much more than long red ones.",
+    "So when you look at any part of the sky, blue light reaches your eyes from all around."
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "B1 위주",
     "B2 1문장",
-    "약 5분"
+    "약 3분"
    ],
-   "answer": "며칠 동안 이어진 큰 연말 할인 행사 뒤, 화요일은 물건을 사는 대신 나누는 날이었다.",
+   "answer": "햇빛은 하얗게 보이지만, 사실은 무지개의 모든 색이 섞인 것이다.",
    "words": [
     [
-     "fall on",
-     "(날짜가) ~이다, ~에 해당하다"
+     "mix",
+     "혼합, 섞인 것"
     ],
     [
-     "generosity",
-     "너그러움, 베풂"
+     "molecule",
+     "분자"
     ],
     [
-     "spread",
-     "퍼지다 (과거 spread)"
+     "scatter",
+     "흩어지게 하다, 흩뿌리다"
     ],
     [
-     "movement",
-     "(사회) 운동"
+     "sensitive",
+     "민감한, 잘 느끼는"
     ],
     [
-     "donate",
-     "기부하다"
+     "rather than",
+     "~라기보다는, ~대신에"
     ],
     [
-     "raise",
-     "(돈을) 모으다, 모금하다"
-    ],
-    [
-     "goods",
-     "물품, 상품"
-    ],
-    [
-     "cause",
-     "대의, 목적"
-    ],
-    [
-     "participant",
-     "참여자, 참가자"
-    ],
-    [
-     "jump",
-     "급증, 급등"
-    ],
-    [
-     "awareness",
-     "인식, 관심"
+     "sunset",
+     "해 질 녘, 일몰"
     ]
    ],
    "review": {
@@ -217,6 +197,11 @@
  "recent": [
   {
    "lang": "en",
+   "day": "2026-12-03",
+   "topic": "하늘이 파란 이유"
+  },
+  {
+   "lang": "en",
    "day": "2026-12-02",
    "topic": "나눔의 날"
   },
@@ -304,11 +289,6 @@
    "lang": "de",
    "day": "2026-11-27",
    "topic": "담배 식물 항암제"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-26",
-   "topic": "칠면조 식곤증"
   },
   {
    "lang": "ja",
