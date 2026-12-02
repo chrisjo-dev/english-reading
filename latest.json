@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "words_total": 1299,
+ "words_total": 1305,
  "langs": {
   "en": {
    "count": 62,
@@ -101,70 +101,46 @@
    }
   },
   "de": {
-   "count": 36,
-   "latest": "2026-12-02",
-   "topic": "오스트리아 올해의 단어",
+   "count": 37,
+   "latest": "2026-12-03",
+   "topic": "대중교통",
    "sentences": [
-    "Bis zum 1. Dezember konnte in Österreich online über das Wort des Jahres 2026 **abgestimmt** werden.",
-    "Die **Wahl** organisiert jedes Jahr die Gesellschaft für Österreichisches Deutsch in Graz, und am 3. Dezember gibt sie das **Ergebnis** bekannt.",
-    "Es gibt nicht nur ein Wort des Jahres, sondern auch ein **Unwort**, ein Jugendwort sowie einen Spruch und einen Unspruch des Jahres.",
-    "Unter den zehn **Kandidaten** für das Wort des Jahres findet man typisch österreichische Begriffe wie „Schlapfenradius“ oder „Österreichaufschlag“."
+    "In deutschen Städten gibt es ein gut ausgebautes **Nahverkehrsnetz** aus U-Bahnen, Straßenbahnen und Bussen, das täglich Millionen von Menschen befördert.",
+    "**Fahrgäste** können mit einem einzigen Ticket alle Verkehrsmittel innerhalb einer Tarifzone nutzen, ohne jedes Mal neu zahlen zu müssen.",
+    "Wer regelmäßig mit den **Öffentlichen** fährt, spart im Vergleich zum Auto nicht nur Geld, sondern schützt auch die Umwelt.",
+    "Das **Deutschlandticket** wurde eingeführt, damit mehr Menschen auf öffentliche Verkehrsmittel umsteigen und weniger mit dem eigenen Auto fahren."
    ],
    "chips": [
-    "9문장",
+    "6문장",
     "B1 위주",
-    "B2 2문장",
-    "약 6분"
+    "B2 1문장",
+    "약 4분"
    ],
-   "answer": "12월 1일까지 오스트리아에서는 2026년 올해의 단어를 뽑는 온라인 투표를 할 수 있었습니다.",
+   "answer": "독일 도시들에는 매일 수백만 명의 사람들을 수송하는 지하철, 트램, 버스로 이루어진 잘 갖춰진 대중교통망이 있습니다.",
    "words": [
     [
-     "abstimmen",
-     "투표하다"
+     "Nahverkehrsnetz",
+     "대중교통망 (중성 das)"
     ],
     [
-     "Wahl",
-     "선정, 선거 (여성 die, 복수 Wahlen)"
+     "Fahrgast",
+     "승객 (남성 der)"
     ],
     [
-     "Ergebnis",
-     "결과 (중성 das, 복수 Ergebnisse)"
+     "Verspätung",
+     "지연, 연착 (여성 die)"
     ],
     [
-     "Unwort",
-     "나쁜 말, 불쾌한 말 (중성 das, 복수 Unwörter)"
+     "Pendler",
+     "통근자 (남성 der)"
     ],
     [
-     "Kandidat",
-     "후보 (남성 der, 복수 Kandidaten)"
+     "Monatskarte",
+     "월정기권 (여성 die)"
     ],
     [
-     "Hausschuh",
-     "실내화 (남성 der, 복수 Hausschuhe)"
-    ],
-    [
-     "Strecke",
-     "거리, 구간 (여성 die, 복수 Strecken)"
-    ],
-    [
-     "deutlich",
-     "분명히, 눈에 띄게"
-    ],
-    [
-     "Nachbarland",
-     "이웃 나라 (중성 das, 복수 Nachbarländer)"
-    ],
-    [
-     "Marke",
-     "상표, 브랜드 (여성 die, 복수 Marken)"
-    ],
-    [
-     "gewinnen",
-     "이기다, 우승하다"
-    ],
-    [
-     "Elch",
-     "엘크, 말코손바닥사슴 (남성 der, 복수 Elche)"
+     "Tarifzone",
+     "요금 구역 (여성 die)"
     ]
    ],
    "review": {
@@ -184,6 +160,11 @@
    "lang": "ja",
    "day": "2026-12-03",
    "topic": "벚꽃 구경"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-03",
+   "topic": "대중교통"
   },
   {
    "lang": "en",
@@ -274,11 +255,6 @@
    "lang": "de",
    "day": "2026-11-27",
    "topic": "담배 식물 항암제"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-26",
-   "topic": "초등 종일 돌봄"
   }
  ],
  "hl": {
