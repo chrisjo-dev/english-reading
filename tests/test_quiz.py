@@ -50,7 +50,9 @@ class TestCheckQuiz(unittest.TestCase):
         self.assertEqual(len(run_check(c(1), day="2026-12-03")[1]), 1)
         self.assertEqual(run_check(c(3), day="2026-12-03"), ([], []))
         self.assertEqual(run_check(c(1), day="2026-12-02"), ([], []))  # 오늘 지문까지는 예전 기준
-        self.assertEqual(run_check(c(1), day="2026-12-03", folder="content/de"), ([], []))  # 영어만
+        for lang in ("ja", "de"):  # 일본어, 독일어도 같은 기준
+            self.assertEqual(len(run_check(c(1), day="2026-12-03", folder=f"content/{lang}")[1]), 1)
+            self.assertEqual(run_check(c(3), day="2026-12-03", folder=f"content/{lang}"), ([], []))
 
     def test_malformed_quiz_is_error(self):
         bad = json.loads(json.dumps(QUIZ))

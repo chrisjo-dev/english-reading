@@ -203,7 +203,7 @@ def check(path):
     return errors, warnings
 
 
-B2_FROM = dt.date(2026, 12, 3)  # 이날 영어 지문부터 B2 문장 3개 안팎(2~4개)
+B2_FROM = dt.date(2026, 12, 3)  # 이날 지문부터 B2(일본어는 N3 문법) 문장 3개 안팎(2~4개). 일본어, 독일어는 사용자 결정으로 같은 날부터
 QUIZ_FROM = dt.date(2026, 12, 2)  # 이날 지문부터 중급 8~10문장과 내용 확인 문제 3개(시안 design/reading-habit H01~H03)
 
 
@@ -218,8 +218,8 @@ def check_quiz(c, path):
     if new and not 8 <= n <= 10:
         warnings.append(f"중급 지문은 8~10문장이에요(지금 {n}문장).")
     b2 = sum(1 for s in c.get("sentences", []) if isinstance(s, dict) and s.get("b2"))
-    if new and path.parent.name == "en" and dt.date.fromisoformat(path.stem) >= B2_FROM and not 2 <= b2 <= 4:
-        warnings.append(f"영어 중급 지문의 B2 문장은 3개 안팎(2~4개)이에요(지금 {b2}개).")
+    if new and dt.date.fromisoformat(path.stem) >= B2_FROM and not 2 <= b2 <= 4:
+        warnings.append(f"중급 지문의 B2(일본어는 N3 문법) 문장은 3개 안팎(2~4개)이에요(지금 {b2}개).")
     quiz = c.get("quiz")
     if quiz is None:
         if new:
