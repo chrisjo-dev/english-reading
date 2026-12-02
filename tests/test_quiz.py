@@ -44,6 +44,14 @@ class TestCheckQuiz(unittest.TestCase):
         self.assertEqual(run_check(content(n=6), day="2026-12-01"), ([], []))  # 지난 지문은 그대로
         self.assertEqual(run_check(content(n=6), folder="pool/en"), ([], []))  # 비축분은 검사하지 않는다
 
+    def test_english_b2_count_from_dec3(self):
+        def c(k):
+            return {"sentences": [{"en": f"s{i}", "b2": i < k} for i in range(10)], "quiz": QUIZ}
+        self.assertEqual(len(run_check(c(1), day="2026-12-03")[1]), 1)
+        self.assertEqual(run_check(c(3), day="2026-12-03"), ([], []))
+        self.assertEqual(run_check(c(1), day="2026-12-02"), ([], []))  # 오늘 지문까지는 예전 기준
+        self.assertEqual(run_check(c(1), day="2026-12-03", folder="content/de"), ([], []))  # 영어만
+
     def test_malformed_quiz_is_error(self):
         bad = json.loads(json.dumps(QUIZ))
         bad[0]["options"] = ["A", "A", "B"]
