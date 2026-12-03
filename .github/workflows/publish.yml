@@ -255,8 +255,8 @@ jobs:
             _pat='latest\.json|sitemap\.xml|robots\.txt|llms\.txt|rss\.xml'
             _add_list='latest.json sitemap.xml robots.txt llms.txt rss.xml'
             for _l in $_all_langs; do
-              _pat="$_pat|${_l}/index\.html|${_l}/archive/index\.html|${_l}/archive/en/index\.html"
-              _add_list="$_add_list ${_l}/index.html ${_l}/archive/index.html"
+              _pat="$_pat|${_l}/index\.html|${_l}/archive/index\.html|${_l}/archive/en/index\.html|${_l}/days\.json"
+              _add_list="$_add_list ${_l}/index.html ${_l}/archive/index.html ${_l}/days.json"
             done
             # 첫 화면 빌드 결과(index.html, _next/)도 생성 파일이다. 아래에서 다시 빌드하고, 실패하면 원격 것을 택한다
             _pat="$_pat|index\.html|_next/.*"

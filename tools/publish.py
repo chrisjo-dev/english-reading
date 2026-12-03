@@ -996,6 +996,7 @@ def rebuild_lists(lang):
             page = page.replace('<link rel="stylesheet"', '<meta name="robots" content="noindex">\n<link rel="stylesheet"', 1)
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(late3p.apply(page), encoding="utf-8")
+    write_days(lang, days)
     for hl in hls.HLS:
         if hl != "ko":
             try:
@@ -1003,6 +1004,30 @@ def rebuild_lists(lang):
             except Exception as e:  # noqa: BLE001  영어판 목록이 무슨 이유로 실패해도 한국어 목록과 발행은 이어 간다
                 print(f"::warning::영어판 목록 {lang}/archive/{hl}/ 를 만들지 못했어요: {type(e).__name__} {e}", file=sys.stderr)
 
+
+
+# 다른 앱(토스 미니앱 dokhaehanip-toss)이 읽는 지문 데이터. 언어 폴더 안에 두어 Pages 배포(prepare_site)에 그대로 실린다.
+# /<lang>/<day>/data.json 은 content JSON 에서 내부용 칸만 뺀 것, /<lang>/days.json 은 날짜 목록(새 날부터).
+# 음성은 같은 폴더의 audio/ 에 있다(s 중급 문장, a 기초 문장, w 단어, v 심화 단어, 번호는 1부터).
+DATA_DROP = ("photo_scene", "from_pool")
+
+
+def write_data(lang, day):
+    src = ROOT / "content" / lang / f"{day}.json"
+    if not src.exists() or not (ROOT / lang / day).is_dir():
+        return
+    c = {k: v for k, v in json.loads(src.read_text(encoding="utf-8")).items() if k not in DATA_DROP}
+    (ROOT / lang / day / "data.json").write_text(json.dumps(c, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def write_days(lang, days):
+    rows = []
+    for d in days:
+        src = ROOT / "content" / lang / f"{d}.json"
+        c = json.loads(src.read_text(encoding="utf-8")) if src.exists() else {}
+        rows.append({"day": d, "topic": c.get("topic") or topic_of(lang, d), "title": c.get("title_ko", ""), "category": c.get("category", ""),
+                     "data": src.exists() and (ROOT / lang / d / "data.json").exists()})
+    (ROOT / lang / "days.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 LIST_LD_SIZE = 30
 
@@ -1803,6 +1828,7 @@ def publish_day(lang, day, cat=None):
                 except Exception as e:  # noqa: BLE001  영어판이 무슨 이유로 실패해도 한국어 발행과 메일은 이어 간다
                     print(f"::warning::영어판 {lang}/{d}/{hl}/ 를 만들지 못했어요: {type(e).__name__} {e}", file=sys.stderr)
     patch_page(lang, day)
+    write_data(lang, day)
     # 바로 앞, 뒤 날짜 페이지의 '다른 날 지문' 카드도 새 지문에 맞춘다(전날 페이지의 "내일 아침에 올라와요"를 오늘 링크로)
     for d in neighbors(lang, day):
         if d:
