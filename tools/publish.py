@@ -1109,7 +1109,7 @@ def public_days():
 def write_sitemap():
     """검색엔진용 사이트맵과 robots.txt, AI 안내(llms.txt), 새 지문 피드(rss.xml). 언어 목록, 날짜 페이지, 주간 복습을 싣는다.
 
-    noindex 언어는 모두에서 제외한다. 지난 지문(/archive/)은 canonical 이 언어 첫 화면이라 사이트맵에 넣지 않는다.
+    noindex 언어는 모두에서 제외한다. 지난 지문(/archive/)은 canonical 이 언어 첫 화면이라 사이트맵에 넣지 않는다(해설 목록 /archive/en/ 은 넣는다).
     """
     by_lang = public_days()
     # (url, lastmod) 쌍의 목록
@@ -1117,7 +1117,11 @@ def write_sitemap():
     for code, days in by_lang.items():
         entries.append((f"{SITE}/{code}/", days[0]))
         entries += [(f"{SITE}/{code}/{d}/", d) for d in days]
-        entries += [(f"{SITE}/{code}/{d}/{hl}/", d) for hl in hls.HLS if hl != "ko" for d in hls.days(hl, code) if d in days]
+        for hl in hls.HLS:
+            hd = [d for d in hls.days(hl, code) if d in days] if hl != "ko" else []
+            if hd:  # 해설 목록(/<lang>/archive/<hl>/, 시안 G26)은 canonical 이 자기 주소라 싣는다. 한국어 /archive/ 와 다르다
+                entries.append((f"{SITE}/{code}/archive/{hl}/", hd[0]))
+            entries += [(f"{SITE}/{code}/{d}/{hl}/", d) for d in hd]
         # 주간 복습은 지난 지문 단어를 모은 페이지라 검색에 내보내지 않는다(애드센스 '가치 낮은 콘텐츠' 대비, 2026-11-30 사용자 결정)
     entries += [(f"{SITE}{h}", INFO_DATE) for h, _ in FOOTER_PAGES]
     body = "".join(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod></url>\n" for u, lm in entries)
