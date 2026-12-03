@@ -4,19 +4,18 @@ import { useEffect, useRef, useState } from "react";
 import { fireGtag } from "@/lib/gtag";
 import { KEY, OPENCHAT_URL, hideWeek, markJoined, readSaved, shouldShow } from "@/lib/openchat";
 
-// 첫 화면 오픈채팅 홍보 팝업(시안 design/openchat-popup O01). 들어오고 2초 뒤 한 번 뜬다. 언제 뜰지는 lib/openchat.ts
+// 첫 화면 오픈채팅 홍보 팝업(시안 design/openchat-popup O01). 들어오면 바로 뜬다. 언제 뜰지는 lib/openchat.ts
 export default function OpenChat() {
   const [open, setOpen] = useState(false);
   const join = useRef<HTMLAnchorElement>(null);
 
   useEffect(() => {
     if (!shouldShow(readSaved(), Date.now())) return;
-    // 2초 사이 다른 탭에서 닫았을 수 있으니 띄우기 직전에 한 번 더 본다
-    const t = setTimeout(() => { if (shouldShow(readSaved(), Date.now())) setOpen(true); }, 2000);
+    setOpen(true);
     // 떠 있는 동안 다른 탭에서 닫거나 들어가면 이 탭도 닫는다
     const onStorage = (e: StorageEvent) => { if (e.key === KEY && !shouldShow(readSaved(), Date.now())) setOpen(false); };
     window.addEventListener("storage", onStorage);
-    return () => { clearTimeout(t); window.removeEventListener("storage", onStorage); };
+    return () => { window.removeEventListener("storage", onStorage); };
   }, []);
 
   useEffect(() => {
