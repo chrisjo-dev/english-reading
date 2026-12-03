@@ -187,6 +187,8 @@ class TestPages(unittest.TestCase):
         en_days = [(d, code) for code in latest["langs"] for d in built("en", code)]
         for d, code in en_days:
             self.assertIn(f"https://dokhaehanip.com/{code}/{d}/en/</loc>", sitemap)
+        for code in {c for _, c in en_days}:  # 해설 목록(시안 G26)
+            self.assertIn(f"<loc>https://dokhaehanip.com/{code}/archive/en/</loc><lastmod>{built('en', code)[0]}</lastmod>", sitemap)
         d, code = max(en_days)  # 언어를 가리지 않고 가장 새 영어판(publish.py 의 latest.json 과 같은 규칙)
         self.assertEqual(latest["hl"]["en"], f"/{code}/{d}/en/")
 
