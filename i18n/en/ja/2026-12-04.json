@@ -1,0 +1,110 @@
+{
+ "title_ko": "The Japanese bento box",
+ "topic": "Bento",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "words": [
+  [
+   "お{弁当|べんとう}",
+   "bento, packed lunch"
+  ],
+  [
+   "おかず",
+   "side dish"
+  ],
+  [
+   "たまご{焼|や}き",
+   "rolled omelette"
+  ],
+  [
+   "{大切|たいせつ}",
+   "important, precious"
+  ],
+  [
+   "{売|う}る",
+   "to sell"
+  ],
+  [
+   "{大変|たいへん}",
+   "hard, tough"
+  ]
+ ],
+ "points": [
+  {
+   "title": "~によって",
+   "body": "によって in `{家|いえ}によって{違|ちが}います` means 'depending on ~'. Use it to say what a result varies with."
+  },
+  {
+   "title": "~ようにする",
+   "body": "~ようにする, as in `{色|いろ}がきれいに{見|み}えるようにします`, means 'to make sure that ~' or 'to try to ~'. Use it when you act with care so that a certain result happens."
+  }
+ ],
+ "answers": [
+  "In Japan, quite a few people take a bento for lunch.",
+  "Some make it at home every morning, while others pack side dishes left over from the previous night's dinner.",
+  "Even the rolled omelette that children love is made sweet or salty depending on the family.",
+  "Also, many people care about how it looks, so they add red and green vegetables to make the colors look nice.",
+  "On busy days, people sometimes buy a bento sold at a convenience store or a station.",
+  "Making one every day is hard work, but many people keep doing it because of the joy of opening the lid."
+ ],
+ "advanced": [
+  {
+   "word": "{手作|てづく}り",
+   "meaning": "homemade, handmade",
+   "confuse": null,
+   "example": "{母|はは}の**{手作|てづく}り**のお{弁当|べんとう}を{持|も}っていきます。",
+   "example_ko": "I take the bento my mother made by hand."
+  },
+  {
+   "word": "{詰|つ}める",
+   "meaning": "to pack (tightly)",
+   "confuse": "Feels fuller and tighter than {入|い}れる (to put in)",
+   "example": "ごはんとおかずをお{弁当|べんとう}に**{詰|つ}めます**。",
+   "example_ko": "I pack rice and side dishes into the bento box."
+  },
+  {
+   "word": "{彩|いろど}り",
+   "meaning": "color scheme, coloring",
+   "confuse": null,
+   "example": "**{彩|いろど}り**のいいお{弁当|べんとう}はおいしそうです。",
+   "example_ko": "A colorful bento looks delicious."
+  },
+  {
+   "word": "{栄養|えいよう}",
+   "meaning": "nutrition",
+   "confuse": null,
+   "example": "{野菜|やさい}を{入|い}れると、**{栄養|えいよう}**がよくなります。",
+   "example_ko": "Adding vegetables makes it more nutritious."
+  },
+  {
+   "word": "{冷|さ}める",
+   "meaning": "to get cold, to cool down",
+   "confuse": "Don't confuse it with {覚|さ}める (to wake up), which sounds the same",
+   "example": "お{弁当|べんとう}は**{冷|さ}めて**もおいしいです。",
+   "example_ko": "A bento is tasty even when it gets cold."
+  },
+  {
+   "word": "{駅弁|えきべん}",
+   "meaning": "ekiben (bento sold at train stations)",
+   "confuse": null,
+   "example": "{駅|えき}で**{駅弁|えきべん}**を{買|か}って、{電車|でんしゃ}で{食|た}べます。",
+   "example_ko": "I buy an ekiben at the station and eat it on the train."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Japan, some people take a bento for lunch.",
+    "They put rice and side dishes in the bento.",
+    "Rolled omelette is popular with children.",
+    "Having nice colors is also very important.",
+    "Convenience stores and stations also sell many kinds of bento.",
+    "Making one every day is hard, but it is fun."
+   ]
+  }
+ }
+}
