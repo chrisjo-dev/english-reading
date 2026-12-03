@@ -142,17 +142,21 @@ class TestPages(unittest.TestCase):
                         rest = rest.replace(k, "")
                     self.assertEqual(re.findall(r"[가-힣]+", rest), [])
 
-    def test_missing_lists_days_without_overlay(self):
+    def test_missing_lists_days_without_matching_overlay(self):
+        """빠진 날: 덧씌우기가 없는 날과, 있어도 원본과 맞지 않는 날(발행 직전 비축분으로 바뀐 날). 최근 3개 지문만 본다."""
         with tempfile.TemporaryDirectory() as t:
             old = hls.ROOT
             hls.ROOT = Path(t)
             try:
                 (Path(t) / "content" / "ja").mkdir(parents=True)
                 (Path(t) / "i18n" / "en" / "ja").mkdir(parents=True)
-                for d in ("2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"):
-                    (Path(t) / "content" / "ja" / f"{d}.json").write_text("{}")
-                (Path(t) / "i18n" / "en" / "ja" / "2026-12-02.json").write_text("{}")
-                self.assertEqual(hls.missing("en", "ja"), ["2026-12-03", "2026-12-01"])  # 최근 3개만, 11-30 은 보지 않는다
+                src = ["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02"]
+                for i, d in enumerate(["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"]):
+                    shutil.copy(old / "content" / "ja" / f"{src[i]}.json", Path(t) / "content" / "ja" / f"{d}.json")
+                # 12-02 는 맞는 짝(원본 12-01 과 그 영어판), 12-01 은 다른 날 영어판이라 맞지 않는다, 12-03 은 없다
+                shutil.copy(old / "i18n" / "en" / "ja" / "2026-12-01.json", Path(t) / "i18n" / "en" / "ja" / "2026-12-02.json")
+                shutil.copy(old / "i18n" / "en" / "ja" / "2026-12-02.json", Path(t) / "i18n" / "en" / "ja" / "2026-12-01.json")
+                self.assertEqual(hls.missing("en", "ja"), ["2026-12-03", "2026-12-01"])
             finally:
                 hls.ROOT = old
 

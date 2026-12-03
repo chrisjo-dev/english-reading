@@ -215,9 +215,10 @@ def skeleton(hl, lang, day):
 
 
 def missing(hl, lang, n=3):
-    """최근 n개 지문 중 해설 덧씌우기가 없는 날(비축분 발행처럼 예약 작업을 거치지 않고 올라간 날). 예약 작업이 채운다(시안 design/gnb-mobile G27)."""
+    """최근 n개 지문 중 원본과 맞는 해설 덧씌우기가 없는 날. 비축분 발행(fallback)으로 올라간 날과, 발행 직전 겹침 검사로
+    원본이 비축분으로 바뀌어 덧씌우기가 맞지 않게 된 날이다. 예약 작업이 채운다(시안 design/gnb-mobile G27)."""
     ds = sorted((f.stem for f in (ROOT / "content" / lang).glob("????-??-??.json")), reverse=True)[:n]
-    return [d for d in ds if not overlay(hl, lang, d).exists()]
+    return [d for d in ds if not has(hl, lang, d)]
 
 
 if __name__ == "__main__":

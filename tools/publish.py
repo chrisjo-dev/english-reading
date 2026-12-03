@@ -1793,6 +1793,9 @@ def publish_day(lang, day, cat=None):
             for d in [day] + [x for x in hls.days(hl, lang)[:8] if x != day]:
                 try:
                     publish_hl(lang, d, hl)
+                    ko = ROOT / lang / d / "index.html"
+                    if d != day and ko.exists() and 'class="hl-link"' not in ko.read_text(encoding="utf-8"):
+                        patch_page(lang, d)  # 며칠 늦게 채운 영어판(시안 G27): 그날 한국어 페이지에도 영어 해설 줄과 hreflang
                 except Exception as e:  # noqa: BLE001  영어판이 무슨 이유로 실패해도 한국어 발행과 메일은 이어 간다
                     print(f"::warning::영어판 {lang}/{d}/{hl}/ 를 만들지 못했어요: {type(e).__name__} {e}", file=sys.stderr)
     patch_page(lang, day)
