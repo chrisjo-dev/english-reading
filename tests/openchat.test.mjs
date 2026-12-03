@@ -36,3 +36,20 @@ test('끝내는 날을 정하면 그날 0시(한국 시각)부터 안 뜬다', (
   assert.equal(shouldShow([null, null], Date.UTC(2026, 11, 30, 14, 59), '2026-12-31'), true);
   assert.equal(shouldShow([null, null], Date.UTC(2026, 11, 30, 15, 0), '2026-12-31'), false);
 });
+
+test('지문 페이지 스크립트(assets/openchat.js)도 첫 화면과 같은 규칙으로 판단한다', async () => {
+  const fs = await import('node:fs');
+  const vm = await import('node:vm');
+  const ctx = { window: {}, document: { body: null } };  // body 가 없으면 판단 함수만 내놓고 그리지 않는다
+  vm.runInNewContext(fs.readFileSync(new URL('../assets/openchat.js', import.meta.url), 'utf8'), ctx);
+  const page = ctx.window.dkhOpenChat;
+  assert.equal(page.WEEK, WEEK);
+  const v = String(now + WEEK);
+  const cases = [[null, null], ['joined', null], [null, 'joined'], [v, null], [null, v], ['garbage', null], [String(now + 30 * day), null], [String(now - day), null]];
+  for (const s of cases) {
+    for (const t of [now, now + 6 * day, now + 8 * day]) {
+      assert.equal(page.shouldShow(s, t, ''), shouldShow(s, t, ''), JSON.stringify([s, t]));
+    }
+  }
+  assert.equal(page.shouldShow([null], now, '2026-12-03'), shouldShow([null], now, '2026-12-03'));
+});

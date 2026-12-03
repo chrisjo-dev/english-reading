@@ -25,6 +25,7 @@ import seek  # noqa: E402
 import linewrite  # noqa: E402
 import quiz  # noqa: E402
 import declutter  # noqa: E402
+import openchat  # noqa: E402
 import migrate  # noqa: E402
 import hls  # noqa: E402
 from render import LEVEL_SEG, MADE_HTML, date_label, page_title  # noqa: E402
@@ -686,6 +687,7 @@ def patch_page(lang, day, hl="ko"):
     # 문장마다 내 해석 쓰기(시안 design/mine-notes)
     if ko:
         page = linewrite.apply(page)
+        page = openchat.apply(page)  # 오픈채팅 홍보 팝업(design/openchat-popup O01). declutter 가 자기 스크립트를 맨 뒤로 옮기니 그 앞에 둔다
         page = declutter.apply(page)  # 문구 정리(design/page-declutter D02)
         page = hl_link(page, lang, day)
     # 구조화 데이터(JSON-LD): 있으면 통째로 바꾸고 없으면 첫 stylesheet 앞에 넣는다(지난 페이지 백필, 도메인 변경 반영)
