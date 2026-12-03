@@ -1,16 +1,16 @@
 {
- "date": "2026-12-03",
- "words_total": 1305,
+ "date": "2026-12-04",
+ "words_total": 1312,
  "langs": {
   "en": {
-   "count": 62,
-   "latest": "2026-12-03",
-   "topic": "하늘이 파란 이유",
+   "count": 63,
+   "latest": "2026-12-04",
+   "topic": "문어의 몸",
    "sentences": [
-    "Sunlight looks white, but it is really a **mix** of all the colors of the rainbow.",
-    "Each color travels as a wave, and blue light has shorter waves than red light.",
-    "When sunlight enters the air, it hits tiny gas **molecules**, and these molecules **scatter** short blue waves in every direction much more than long red ones.",
-    "So when you look at any part of the sky, blue light reaches your eyes from all around."
+    "An octopus may look strange from the outside, but its body is even stranger on the inside.",
+    "It has three hearts: two pump blood through the **gills**, where the blood picks up oxygen, and the third sends that blood around the rest of the body.",
+    "Its blood is blue, not red, because it uses a protein with **copper** to carry oxygen **instead of** the iron in our blood.",
+    "About **two-thirds** of its nerve cells are not in its head but in its eight arms, which helps it move them with great skill."
    ],
    "chips": [
     "6문장",
@@ -18,31 +18,35 @@
     "B2 1문장",
     "약 3분"
    ],
-   "answer": "햇빛은 하얗게 보이지만, 사실은 무지개의 모든 색이 섞인 것이다.",
+   "answer": "문어는 겉에서 보기에도 이상해 보일 수 있지만, 몸 안은 훨씬 더 이상하다.",
    "words": [
     [
-     "mix",
-     "혼합, 섞인 것"
+     "gill",
+     "아가미"
     ],
     [
-     "molecule",
-     "분자"
+     "copper",
+     "구리"
     ],
     [
-     "scatter",
-     "흩어지게 하다, 흩뿌리다"
+     "instead of",
+     "~대신에"
     ],
     [
-     "sensitive",
-     "민감한, 잘 느끼는"
+     "two-thirds",
+     "3분의 2"
     ],
     [
-     "rather than",
-     "~라기보다는, ~대신에"
+     "nerve cell",
+     "신경 세포"
     ],
     [
-     "sunset",
-     "해 질 녘, 일몰"
+     "blend in",
+     "(주변과) 섞여 눈에 띄지 않다"
+    ],
+    [
+     "reminder",
+     "다시 일깨워 주는 것"
     ]
    ],
    "review": {
@@ -153,6 +157,11 @@
  "recent": [
   {
    "lang": "en",
+   "day": "2026-12-04",
+   "topic": "문어의 몸"
+  },
+  {
+   "lang": "en",
    "day": "2026-12-03",
    "topic": "하늘이 파란 이유"
   },
@@ -242,11 +251,6 @@
    "topic": "프라이부르크 물길"
   },
   {
-   "lang": "en",
-   "day": "2026-11-27",
-   "topic": "식물 벽"
-  },
-  {
    "lang": "ja",
    "day": "2026-11-27",
    "topic": "윙크하는 복어"
@@ -258,6 +262,6 @@
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-03/en/"
+  "en": "/de/2026-12-04/en/"
  }
 }

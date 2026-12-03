@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>심장이 셋인 문어의 몸: 영어 독해 B1~B2, 2026년 12월 4일</title>
+    <link>https://dokhaehanip.com/en/2026-12-04/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/en/2026-12-04/</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+    <category>영어</category>
+    <description>B1~B2 영어 읽기 — 심장이 셋인 문어의 몸. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>하늘이 파란 이유: 영어 독해 B1~B2, 2026년 12월 3일</title>
     <link>https://dokhaehanip.com/en/2026-12-03/</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 눈에서 소나무를 지키는 유키즈리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>크리스마스에 꽃 피는 바르바라 가지: 독일어 독해 B1~B2, 2026년 11월 24일</title>
-    <link>https://dokhaehanip.com/de/2026-11-24/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-11-24/</guid>
-    <pubDate>Tue, 24 Nov 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 크리스마스에 꽃 피는 바르바라 가지. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
