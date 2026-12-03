@@ -98,7 +98,7 @@
 
 작업 디렉터리는 사이트 저장소 `chrisjo-dev/english-reading`의 clone입니다(main 브랜치). 날짜는 Asia/Seoul 기준 오늘 `YYYY-MM-DD`입니다. **반드시 맨 먼저 `TZ=Asia/Seoul date +%F`를 실행해 그 결과를 오늘 날짜로 쓰세요.** 실행 알림이나 시스템 메시지에 적힌 시각은 UTC라서 새벽에는 하루 전 날짜가 됩니다. 그 날짜를 쓰면 안 됩니다. 요일도 `TZ=Asia/Seoul date +%a`로 정합니다.
 
-1. **이미 올라간 날인지 확인**: `content/ja/YYYY-MM-DD.json`이 이미 있으면 새로 만들지 말고 끝냅니다.
+1. **이미 올라간 날인지 확인**: `content/ja/YYYY-MM-DD.json`이 이미 있으면 새로 만들지 말고 끝냅니다. 다만 끝내기 전에 `python3 tools/hls.py missing ja`가 날짜를 알려 주면 그날 영어판만 `tools/ROUTINE.en-notes.md`의 "빠진 날 채우기"대로 채워 push합니다.
 2. **content JSON 쓰기**: 위 형식 그대로 중급 본문과 `levels.a`를 함께 넣어 `content/ja/YYYY-MM-DD.json`을 씁니다. 모든 문자열은 일반 텍스트(HTML 태그 금지).
 3. **검증**: `python3 tools/render.py ja YYYY-MM-DD`를 실행해 오류 없이 끝나는지 확인합니다. 만들어진 `ja/YYYY-MM-DD/index.html`에서 `{`나 `|`가 남아 있지 않은지(후리가나 표기 실수) `grep -c '[{|]' ja/YYYY-MM-DD/index.html`로 확인하고, 0이 아니면 JSON을 고칩니다(페이지의 다른 곳에도 `{`가 있으니 지문 부분, 특히 중급 `class="en"`과 기초 `class="en-a"` 줄을 직접 열어 확인). 확인이 끝나면 `git checkout -- . && git clean -fd -- ja/YYYY-MM-DD`로 되돌린 뒤 content 파일만 남깁니다.
    그다음 `python3 tools/check_content.py ja YYYY-MM-DD`를 실행합니다.
@@ -109,6 +109,6 @@
    - `::error`(최근 지문과 내용 겹침): 다른 소재로 다시 씁니다. 겹친 채로 올리면 발행 단계에서 비축분으로 바뀝니다.
    - `::warning`(본문 문장 평균 글자 수가 짧음): 중급 문장을 N3 길이(30~45자)로 다시 씁니다.
    - `::warning`(출처 없이 구체적 수치): 출처를 달거나 수치를 빼고, 학습용으로 지어낸 사례라면 JSON에 `"example": true`를 넣습니다(페이지에 "지어낸 이야기"라고 표시됩니다).
-4. **영어판**: `tools/ROUTINE.en-notes.md`를 따라 `i18n/en/ja/YYYY-MM-DD.json`을 쓰고 `python3 tools/hls.py check ja YYYY-MM-DD`가 `ok`일 때까지 고친다(2026-11-29 사용자 결정).
+4. **영어판**: `tools/ROUTINE.en-notes.md`를 따라 `i18n/en/ja/YYYY-MM-DD.json`을 쓰고 `python3 tools/hls.py check ja YYYY-MM-DD`가 `ok`일 때까지 고친다(2026-11-29 사용자 결정). 그다음 `python3 tools/hls.py missing ja`가 오늘 말고 다른 날짜도 알려 주면(비축분으로 발행해 영어판이 빠진 날) 그날 영어판도 같은 방법으로 쓰고 아래 push에 같이 넣는다(2026-12-03 사용자 결정, 시안 design/gnb-mobile G27).
 5. **push**: `git add content/ja/YYYY-MM-DD.json i18n/en/ja/YYYY-MM-DD.json && git -c user.name="chrisjo" -c user.email="wonsang.dev@gmail.com" commit -m "Add ja YYYY-MM-DD: 주제어" && git push origin HEAD:main`. 커밋 메시지에 Co-Authored-By 같은 작성자 줄을 붙이지 마세요. 다른 브랜치로 push하지 마세요. 거절되면 `git pull --rebase origin main` 후 한 번만 다시 push합니다.
 6. **마지막 답변**: 한두 문장과 페이지 주소 `https://dokhaehanip.com/ja/YYYY-MM-DD/`, 출처가 있으면 `출처: [페이지 제목](URL)` 한 줄. 소식이나 설명 날에 출처 없이 썼다면 그 이유(검색 실패 등)를 한 줄로 적습니다. 실패했다면 원인을 분명히 적습니다.

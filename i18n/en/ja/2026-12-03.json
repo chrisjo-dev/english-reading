@@ -1,0 +1,110 @@
+{
+ "title_ko": "Hanami under the cherry blossoms",
+ "topic": "Cherry blossom viewing",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "words": [
+  [
+   "{景色|けしき}",
+   "scenery, view"
+  ],
+  [
+   "お{花見|はなみ}",
+   "cherry blossom viewing"
+  ],
+  [
+   "{公園|こうえん}",
+   "park"
+  ],
+  [
+   "{終|お}わる",
+   "to end, to be over"
+  ],
+  [
+   "{様子|ようす}",
+   "state, condition"
+  ],
+  [
+   "{難|むずか}しい",
+   "difficult"
+  ]
+ ],
+ "points": [
+  {
+   "title": "~ながら",
+   "body": "Add ながら to the ます-stem of a verb, as in `{食事|しょくじ}をしながら`, to mean 'while doing ~'. Use it for two actions at the same time; the main action comes after."
+  },
+  {
+   "title": "~てしまう",
+   "body": "てしまう in `{終|お}わってしまいます` means 'to end up ~ing' or 'to go and ~'. Here it adds a feeling of regret that the blossoms are already over."
+  }
+ ],
+ "answers": [
+  "When spring comes, Japanese towns fill with cherry blossoms and the scenery changes completely.",
+  "In this season people hold hanami, enjoying the blossoms while eating under the cherry trees.",
+  "Many people go with coworkers or family, so popular parks are packed with people on weekends.",
+  "However, cherry blossoms are over about a week after they open.",
+  "That is why many people check on the blossoms in the news every day.",
+  "The best viewing time changes with the weather, so deciding when to go is not easy."
+ ],
+ "advanced": [
+  {
+   "word": "{咲|さ}く",
+   "meaning": "to bloom (of flowers)",
+   "confuse": null,
+   "example": "{春|はる}になると、さくらが**{咲|さ}きます**。",
+   "example_ko": "Cherry blossoms bloom when spring comes."
+  },
+  {
+   "word": "{満開|まんかい}",
+   "meaning": "full bloom",
+   "confuse": null,
+   "example": "さくらが**{満開|まんかい}**の{日|ひ}に、お{花見|はなみ}をします。",
+   "example_ko": "We go flower viewing on the day the cherry blossoms are in full bloom."
+  },
+  {
+   "word": "{散|ち}る",
+   "meaning": "(of petals) to fall, to scatter",
+   "confuse": "Used for petals falling, unlike {終|お}わる (to end)",
+   "example": "さくらの{花|はな}はすぐに**{散|ち}ります**。",
+   "example_ko": "Cherry blossoms fall quickly."
+  },
+  {
+   "word": "{花|はな}びら",
+   "meaning": "petal",
+   "confuse": null,
+   "example": "{風|かぜ}で**{花|はな}びら**が{飛|と}んでいます。",
+   "example_ko": "Petals are flying in the wind."
+  },
+  {
+   "word": "{場所取|ばしょと}り",
+   "meaning": "saving a spot",
+   "confuse": null,
+   "example": "{朝|あさ}から{木|き}の{下|した}で**{場所取|ばしょと}り**をします。",
+   "example_ko": "We save a spot under the tree from the morning."
+  },
+  {
+   "word": "{天気予報|てんきよほう}",
+   "meaning": "weather forecast",
+   "confuse": null,
+   "example": "**{天気予報|てんきよほう}**を{見|み}て、お{花見|はなみ}の{日|ひ}を{決|き}めます。",
+   "example_ko": "We look at the weather forecast and pick a day for flower viewing."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "When spring comes, cherry blossoms change the town's scenery.",
+    "Japanese people do hanami under the cherry trees.",
+    "They go to the park with friends or family, eat bento and chat.",
+    "But cherry blossoms are over quickly.",
+    "So everyone checks on the blossoms in the news every day.",
+    "Deciding when to go is a little difficult."
+   ]
+  }
+ }
+}

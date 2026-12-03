@@ -255,7 +255,7 @@ jobs:
             _pat='latest\.json|sitemap\.xml|robots\.txt|llms\.txt|rss\.xml'
             _add_list='latest.json sitemap.xml robots.txt llms.txt rss.xml'
             for _l in $_all_langs; do
-              _pat="$_pat|${_l}/index\.html|${_l}/archive/index\.html"
+              _pat="$_pat|${_l}/index\.html|${_l}/archive/index\.html|${_l}/archive/en/index\.html"
               _add_list="$_add_list ${_l}/index.html ${_l}/archive/index.html"
             done
             # 첫 화면 빌드 결과(index.html, _next/)도 생성 파일이다. 아래에서 다시 빌드하고, 실패하면 원격 것을 택한다
@@ -269,6 +269,8 @@ jobs:
             python -c "import sys; sys.path.insert(0,'tools'); import langs, publish; publish.rebuild_root(); [publish.rebuild_lists(c) for c in langs.LANGS]"
             # shellcheck disable=SC2086
             git add -- $_add_list 2>/dev/null || true
+            # 영어 해설 목록(/<lang>/archive/en/)은 영어판이 있는 언어에만 있다
+            git add -A -- '*/archive/en/index.html' 2>/dev/null || true
             # rebase 중 HEAD 는 원격(origin/main) 쪽이다. 랜딩을 다시 빌드하지 못하면 원격의 첫 화면을 그대로 쓴다
             if ! (cd landing && npm run build && bash scripts/deploy-landing.sh); then
               echo "::warning::rebase 중 랜딩 재빌드 실패: 원격 첫 화면을 그대로 둡니다"

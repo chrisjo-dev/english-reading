@@ -214,10 +214,20 @@ def skeleton(hl, lang, day):
     return out
 
 
+def missing(hl, lang, n=3):
+    """최근 n개 지문 중 해설 덧씌우기가 없는 날(비축분 발행처럼 예약 작업을 거치지 않고 올라간 날). 예약 작업이 채운다(시안 design/gnb-mobile G27)."""
+    ds = sorted((f.stem for f in (ROOT / "content" / lang).glob("????-??-??.json")), reverse=True)[:n]
+    return [d for d in ds if not overlay(hl, lang, d).exists()]
+
+
 if __name__ == "__main__":
     import sys
     # python3 tools/hls.py skeleton <lang> <day>  : 밑그림 쓰기
     # python3 tools/hls.py check <lang> <day>     : 원본과 맞는지, 한글이 남았는지
+    # python3 tools/hls.py missing <lang>         : 최근 3개 지문 중 영어판이 빠진 날(한 줄에 하나)
+    if sys.argv[1] == "missing":
+        print("\n".join(missing("en", sys.argv[2])))
+        raise SystemExit
     cmd, lang, day = sys.argv[1:4]
     if cmd == "skeleton":
         print(skeleton("en", lang, day))

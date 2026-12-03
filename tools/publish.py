@@ -751,19 +751,25 @@ LANG_EN = {"en": "English", "ja": "Japanese", "de": "German"}  # 해설 언어 �
 
 
 def hl_header(lang, day, hl="en"):
-    """해설 언어 페이지의 위 메뉴(시안 design/gnb-mobile G19, G20, G18): 한국어 페이지와 같은 틀(로고, 언어 칩, ☰).
-    언어 칩 시트에는 그 해설이 있는 학습 언어만, ☰ 메뉴에는 언어 고르기와 그 언어의 영어 해설 날짜 목록.
-    메일로 받기는 그 언어 뉴스레터가 없어 뺀다. 화면 문구는 처음부터 그 언어로 쓴다."""
+    """해설 언어 페이지의 위 메뉴(시안 design/gnb-mobile G19, G20, G24, G25): 한국어 페이지와 같은 틀(로고, 언어 칩, ☰).
+    로고는 그 언어의 해설 목록(/<lang>/archive/<hl>/, G26)으로 간다. / 는 영어 사용자를 최신 영어판으로 다시 보내 제자리로 돌아왔다.
+    ☰ 메뉴는 한국어 메뉴 순서(오늘 지문, 지난 지문, 언어, 안내 링크)에 맞추고, 영어 화면이 없는 로그인, 메일, 복습은 뺀다.
+    day 가 None 이면 목록 페이지다. 화면 문구는 처음부터 그 언어로 쓴다."""
     def title(code, d):
         return json.loads(hls.overlay(hl, code, d).read_text(encoding="utf-8"))["title_ko"]
+    ko_href = f"/{lang}/{day}/" if day else f"/{lang}/archive/"
+    me_href = f"/{lang}/{day}/{hl}/" if day else f"/{lang}/archive/{hl}/"
     pick = (gnb.LANG_PICK.replace(" hidden>", ">", 1).replace('화면 언어 (Language)', 'Language')
-            .replace('<a data-hl="ko" lang="ko" aria-current="true">', f'<a data-hl="ko" lang="ko" href="/{lang}/{day}/">')
-            .replace(f'<a data-hl="{hl}" lang="{hl}">', f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">'))
-    rows = ""
-    for d in hls.days(hl, lang)[:7]:
-        cur = ' aria-current="page"' if d == day else ""
-        rows += (f'  <a class="gm-row" href="/{lang}/{d}/{hl}/"{cur}><span>{html.escape(title(lang, d))}'
-                 f'<small class="gm-d">{dt.date.fromisoformat(d).strftime("%b %-d")}</small></span>{gnb.ICON_RIGHT}</a>\n')
+            .replace('<a data-hl="ko" lang="ko" aria-current="true">', f'<a data-hl="ko" lang="ko" href="{ko_href}">')
+            .replace(f'<a data-hl="{hl}" lang="{hl}">', f'<a data-hl="{hl}" lang="{hl}" href="{me_href}" aria-current="true">'))
+    ds = hls.days(hl, lang)
+    last = ds[0]
+    cur = ' aria-current="page"' if day == last else ""
+    rows = (f'  <a class="gm-row" href="/{lang}/{last}/{hl}/"{cur}><span>Latest reading<small class="gm-d">'
+            f'{dt.date.fromisoformat(last).strftime("%b %-d")}, {html.escape(title(lang, last))}</small></span>{gnb.ICON_RIGHT}</a>\n')
+    cur = "" if day else ' aria-current="page"'
+    rows += (f'  <a class="gm-row" href="/{lang}/archive/{hl}/"{cur}><span>Past readings<small class="gm-d">'
+             f'All {len(ds)} readings with English notes</small></span>{gnb.ICON_RIGHT}</a>\n')
     sheet = ""
     for code in langs.LANGS:
         ds = hls.days(hl, code)
@@ -776,7 +782,7 @@ def hl_header(lang, day, hl="en"):
                   f'<span class="gs-ds">{html.escape(langs.LANGS[code]["level"])}, today: {html.escape(title(code, ds[0]))}</span></span></a></div>\n')
     return ("<!-- gnb -->\n"
             '<header class="gnb"><div class="gnb-in">'
-            '<a class="gnb-brand" href="/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
+            f'<a class="gnb-brand" href="/{lang}/archive/{hl}/"><img src="/assets/brand/duck-lying-64.png" alt="" width="40" height="26"><span>독해한입</span></a>'
             '<button class="gnb-tap gnb-chip" id="gnb-chip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-sheet"'
             f' aria-label="Choose a language, now {LANG_EN[lang]}"><span class="gnb-pill">{LANG_EN[lang]}{gnb.ICON_DOWN}</span></button>'
             '<button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu"'
@@ -791,10 +797,100 @@ def hl_header(lang, day, hl="en"):
             "</div>\n"
             f'<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="{hls.HLS[hl]["html_lang"]}">\n'
             f'  <div class="gm-head"><p id="gnb-menu-h">Menu</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="Close menu">{gnb.ICON_X}</button></div>\n'
-            + pick +
-            f'  <p class="gm-sec">{LANG_EN[lang]} with English notes</p>\n' + rows +
+            + f'  <p class="gm-sec">{LANG_EN[lang]} with English notes</p>\n' + rows + pick +
+            '  <p class="gm-foot"><a href="/about/">About</a><a href="/privacy/">Privacy policy</a><a href="/contact/">Contact</a>'
+            '<small style="flex-basis: 100%; padding: 0 12px; font-size: 12px; color: #6b7684;">These pages are in Korean.</small></p>\n'
             "</div>\n<!-- /gnb -->\n")
 
+
+
+def rebuild_hl_list(lang, hl="en"):
+    """해설 언어 목록 페이지 /<lang>/archive/<hl>/ (시안 design/gnb-mobile G26). 영어 해설 페이지 로고가 여기로 온다.
+    한국어 지난 지문 페이지와 같은 틀(돌아가기 줄, 제목, 언어 탭, 월별 목록)에서 검색, 분야 칩, 메일 구독은 뺀다."""
+    ds = hls.days(hl, lang)
+    if not ds:
+        return
+    L = langs.get(lang)
+
+    def title(code, d):
+        return json.loads(hls.overlay(hl, code, d).read_text(encoding="utf-8"))["title_ko"]
+    tabs = "".join(f'<a href="/{c}/archive/{hl}/"' + (' class="on" aria-current="page"' if c == lang else "") + f'>{LANG_EN[c]}</a>'
+                   for c in langs.LANGS if hls.days(hl, c))
+    groups, month = [], None
+    for d in ds:
+        day = dt.date.fromisoformat(d)
+        if day.strftime("%B %Y") != month:
+            if month is not None:
+                groups.append("    </div>\n  </section>")
+            month = day.strftime("%B %Y")
+            groups.append(f'  <section class="month">\n    <h2>{month}</h2>\n    <div class="card">')
+        pic = next((f for f in ("thumb-sq.jpg", "photo.jpg") if (ROOT / lang / d / f).exists()), None)
+        img = (f'<img class="ph" src="/{lang}/{d}/{pic}" width="56" height="56" alt="" loading="lazy">' if pic
+               else f'<img src="/{lang}/{d}/thumb.png" width="56" height="56" alt="" loading="lazy">')
+        first = " first" if groups[-1].endswith('class="card">') else ""
+        groups.append(f'      <a class="item{first}" href="/{lang}/{d}/{hl}/">{img}<span><span class="d">{day.strftime("%b %-d")}</span>'
+                      f'<span class="t">{html.escape(title(lang, d))}</span></span></a>')
+    groups.append("    </div>\n  </section>")
+    name = f"{LANG_EN[lang]} with English notes"
+    desc = f"{LANG_EN[lang]} readings ({L['level']}) with English translations, word meanings and audio. {len(ds)} readings so far."
+    url = f"{SITE}/{lang}/archive/{hl}/"
+    page = (HL_LIST.replace("__NAME__", name).replace("__BRAND__", langs.BRAND).replace("__DESC__", html.escape(desc, quote=True))
+            .replace("__URL__", url).replace("__OG_IMAGE__", f"{SITE}/{lang}/{ds[0]}/thumb.png").replace("__HL__", hls.HLS[hl]["html_lang"])
+            .replace("__GNB_CSS__", gnb.css_block()).replace("__FOOTER_CSS__", "  " + FOOTER_CSS)
+            .replace("__GNB__", hl_header(lang, None, hl)).replace("__LATEST__", f"/{lang}/{ds[0]}/{hl}/")
+            .replace("__TABS__", tabs).replace("__INTRO__", html.escape(desc)).replace("__GROUPS__", "\n".join(groups))
+            .replace("__KO__", f"{SITE}/{lang}/archive/").replace("__GNB_JS__", HL_MENU_JS))
+    out = ROOT / lang / "archive" / hl
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(late3p.apply(hls.translate(page, hl)), encoding="utf-8")  # 위 메뉴 CSS 에 남은 한국어 문구까지
+
+
+HL_LIST = r"""<!doctype html>
+<html lang="__HL__"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only"><title>__NAME__ | __BRAND__</title>
+<meta name="description" content="__DESC__">
+<meta property="og:type" content="website"><meta property="og:site_name" content="__BRAND__">
+<meta property="og:title" content="__NAME__ | __BRAND__"><meta property="og:description" content="__DESC__">
+<meta property="og:url" content="__URL__"><meta property="og:image" content="__OG_IMAGE__">
+<link rel="canonical" href="__URL__">
+<link rel="alternate" hreflang="ko" href="__KO__"><link rel="alternate" hreflang="en" href="__URL__">
+<link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-icon.png">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/static/pretendard.min.css">
+<script id="hl-auto">try{document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-hl]');if(a)try{localStorage.setItem('hl',a.getAttribute('data-hl'))}catch(x){}})}catch(e){}</script>
+<style>
+  :root { --bg: #f2f4f6; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; }
+  body { margin: 0; background: #f2f4f6; color: #191f28; font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif; letter-spacing: -0.01em; }
+  main { max-width: 560px; margin: 0 auto; padding: 20px 12px 40px; }
+  h1 { font-size: 26px; font-weight: 800; margin: 0 8px 16px; letter-spacing: -0.03em; }
+__GNB_CSS__  .ltabs { display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; border-radius: 14px; background: #e8ebef; }
+  .ltabs a { flex: 1; text-align: center; font-size: 15px; font-weight: 700; color: var(--sub); padding: 10px 0; border-radius: 10px; text-decoration: none; }
+  .ltabs a.on { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(16,24,40,.08); }
+  .back { display: inline-block; padding: 14px 0; margin: -14px 8px -2px; font-size: 14px; font-weight: 600; color: #2a52d4; text-decoration: none; }
+  .intro { margin: -8px 8px 14px; font-size: 14px; line-height: 1.6; color: var(--sub); }
+  .month h2 { font-size: 15px; font-weight: 700; color: #4e5968; margin: 20px 8px 8px; }
+  .card { background: #fff; border-radius: 20px; padding: 4px 20px; box-shadow: 0 4px 18px rgba(16,24,40,.07); }
+  .item { display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #f2f4f6; color: inherit; text-decoration: none; }
+  .item.first { border-top: 0; }
+  .item img { flex: none; width: 56px; height: 56px; object-fit: cover; object-position: 100% 50%; }
+  .item img.ph { object-position: 50% 50%; border-radius: 14px; }
+  .d { display: block; font-size: 14px; color: #6b7684; font-weight: 600; }
+  .t { display: block; font-size: 17px; font-weight: 700; color: #191f28; margin-top: 2px; }
+__FOOTER_CSS__</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-43L9WRDB2N',{anonymize_ip:true});</script>
+</head>
+<body>
+__GNB__<main>
+  <a class="back" href="__LATEST__">Read the latest →</a>
+  <h1>__NAME__</h1>
+  <nav class="ltabs" aria-label="Language">__TABS__</nav>
+  <p class="intro">__INTRO__</p>
+__GROUPS__
+</main>
+<footer class="site-footer"><a href="/about/">About</a><a href="/privacy/">Privacy policy</a><a href="/contact/">Contact</a></footer>
+__GNB_JS__</body></html>
+"""
 
 # 해설 언어 페이지 위 메뉴 열고 닫기: 언어 시트(칩)와 메뉴(☰). 동작은 gnb.SCRIPT 와 같고 한국어 문구가 없는 짧은 판이다
 HL_MENU_JS = r"""<script id="hl-menu">(function(){var r=document.documentElement,s=document.getElementById('gnb-scrim'),cur=null,btn=null;
@@ -831,6 +927,7 @@ def publish_hl_all():
             for day in hls.days(hl, lang):
                 publish_hl(lang, day, hl)
                 patch_page(lang, day)  # 한국어 페이지의 영어 해설 링크
+            rebuild_hl_list(lang, hl)
 
 
 def redirect(to, title):
@@ -899,6 +996,12 @@ def rebuild_lists(lang):
             page = page.replace('<link rel="stylesheet"', '<meta name="robots" content="noindex">\n<link rel="stylesheet"', 1)
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(late3p.apply(page), encoding="utf-8")
+    for hl in hls.HLS:
+        if hl != "ko":
+            try:
+                rebuild_hl_list(lang, hl)
+            except Exception as e:  # noqa: BLE001  영어판 목록이 무슨 이유로 실패해도 한국어 목록과 발행은 이어 간다
+                print(f"::warning::영어판 목록 {lang}/archive/{hl}/ 를 만들지 못했어요: {type(e).__name__} {e}", file=sys.stderr)
 
 
 LIST_LD_SIZE = 30

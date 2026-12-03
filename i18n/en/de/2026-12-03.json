@@ -1,0 +1,388 @@
+{
+ "title_ko": "How public transport works in German cities",
+ "topic": "Public transport",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "1 B2 sentence",
+  "About 4 min"
+ ],
+ "words": [
+  [
+   "Nahverkehrsnetz",
+   "local public transport network (neuter das, plural Nahverkehrsnetze)"
+  ],
+  [
+   "Fahrgast",
+   "passenger (masculine der, plural Fahrgäste)"
+  ],
+  [
+   "Verspätung",
+   "delay (feminine die, plural Verspätungen)"
+  ],
+  [
+   "Pendler",
+   "commuter (masculine der, plural Pendler)"
+  ],
+  [
+   "Monatskarte",
+   "monthly pass (feminine die, plural Monatskarten)"
+  ],
+  [
+   "Tarifzone",
+   "fare zone (feminine die, plural Tarifzonen)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Partizipialattribute: participle phrases before a noun",
+   "body": "In `das von Millionen täglich genutzte Verkehrsnetz`, a participle phrase sits in front of the noun as one long modifier. `genutzte` is the past participle of `nutzen`, and the adverbial phrase `von Millionen täglich` comes before it. English would say 'the network used by millions every day'."
+  },
+  {
+   "title": "umsteigen: a separable verb",
+   "body": "`umsteigen` (to change, to switch) is a separable verb. In a main clause it splits into `steigen ... um`; at the end of a clause it stays together, as in `auf öffentliche Verkehrsmittel umsteigen`."
+  }
+ ],
+ "answers": [
+  "German cities have a well-developed public transport network of subways, trams and buses that carries millions of people every day.",
+  "Passengers can use every kind of transport within a fare zone with a single ticket, without having to pay again each time.",
+  "People who ride public transport regularly not only save money compared with a car but also protect the environment.",
+  "The Deutschlandticket was introduced so that more people switch to public transport and drive their own cars less.",
+  "Although there are delays now and then, Germany's public transport network, used by millions every day, is considered reliable overall.",
+  "For commuters who travel long distances every day, a monthly pass is often the cheapest and most convenient option for getting to work."
+ ],
+ "advanced": [
+  {
+   "word": "zuverlässig",
+   "meaning": "reliable, dependable",
+   "confuse": null,
+   "example": "Der **zuverlässige** Bahnbetrieb ist wichtig für die Berufspendler.",
+   "example_ko": "Reliable train service is important for commuters."
+  },
+  {
+   "word": "gelegentlich",
+   "meaning": "occasionally, now and then",
+   "confuse": "gelegentlich vs. manchmal: both mean 'sometimes', but `gelegentlich` is more formal.",
+   "example": "Es kommt **gelegentlich** zu Verspätungen im Nahverkehr.",
+   "example_ko": "There are occasional delays in local transport."
+  },
+  {
+   "word": "zurücklegen",
+   "meaning": "to cover (a distance)",
+   "confuse": "zurücklegen vs. fahren: `zurücklegen` stresses the distance or route covered, while `fahren` just means to travel.",
+   "example": "Die Pendler **legen** täglich viele Kilometer **zurück**.",
+   "example_ko": "Commuters cover many kilometers every day."
+  },
+  {
+   "word": "umsteigen",
+   "meaning": "to change (trains or buses), to switch",
+   "confuse": null,
+   "example": "Am Hauptbahnhof müssen viele Fahrgäste **umsteigen**.",
+   "example_ko": "Many passengers have to change at the main station."
+  },
+  {
+   "word": "befördern",
+   "meaning": "to carry, to transport",
+   "confuse": "befördern vs. transportieren: both mean 'to transport', but `befördern` is mostly used for passengers and `transportieren` for goods.",
+   "example": "Die U-Bahn **befördert** täglich Tausende von Fahrgästen.",
+   "example_ko": "The subway carries thousands of passengers every day."
+  },
+  {
+   "word": "einführen",
+   "meaning": "to introduce",
+   "confuse": null,
+   "example": "Die Regierung hat das neue Ticket **eingeführt**.",
+   "example_ko": "The government has introduced the new ticket."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In deutschen Städten gibt es ein gut ausgebautes **Nahverkehrsnetz** aus U-Bahnen, Straßenbahnen und Bussen, das täglich Millionen von Menschen befördert.",
+   "b2": false,
+   "chunks": [
+    [
+     "In deutschen Städten",
+     "in German cities"
+    ],
+    [
+     "gibt es",
+     "there is"
+    ],
+    [
+     "ein gut ausgebautes **Nahverkehrsnetz**",
+     "a well-developed local transport network"
+    ],
+    [
+     "aus U-Bahnen, Straßenbahnen und Bussen,",
+     "of subways, trams and buses,"
+    ],
+    [
+     "das täglich",
+     "that every day"
+    ],
+    [
+     "Millionen von Menschen befördert.",
+     "carries millions of people."
+    ]
+   ]
+  },
+  {
+   "en": "**Fahrgäste** können mit einem einzigen Ticket alle Verkehrsmittel innerhalb einer Tarifzone nutzen, ohne jedes Mal neu zahlen zu müssen.",
+   "b2": false,
+   "chunks": [
+    [
+     "**Fahrgäste**",
+     "Passengers"
+    ],
+    [
+     "können mit einem einzigen Ticket",
+     "can, with a single ticket,"
+    ],
+    [
+     "alle Verkehrsmittel",
+     "use every kind of transport"
+    ],
+    [
+     "innerhalb einer Tarifzone nutzen,",
+     "within one fare zone,"
+    ],
+    [
+     "ohne jedes Mal neu zahlen zu müssen.",
+     "without having to pay again each time."
+    ]
+   ]
+  },
+  {
+   "en": "Wer regelmäßig mit den **Öffentlichen** fährt, spart im Vergleich zum Auto nicht nur Geld, sondern schützt auch die Umwelt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wer regelmäßig",
+     "Whoever regularly"
+    ],
+    [
+     "mit den **Öffentlichen** fährt,",
+     "rides public transport"
+    ],
+    [
+     "spart im Vergleich zum Auto",
+     "saves, compared with a car,"
+    ],
+    [
+     "nicht nur Geld,",
+     "not only money,"
+    ],
+    [
+     "sondern schützt auch die Umwelt.",
+     "but also protects the environment."
+    ]
+   ]
+  },
+  {
+   "en": "Das **Deutschlandticket** wurde eingeführt, damit mehr Menschen auf öffentliche Verkehrsmittel umsteigen und weniger mit dem eigenen Auto fahren.",
+   "b2": false,
+   "chunks": [
+    [
+     "Das **Deutschlandticket**",
+     "The Deutschlandticket"
+    ],
+    [
+     "wurde eingeführt,",
+     "was introduced"
+    ],
+    [
+     "damit mehr Menschen",
+     "so that more people"
+    ],
+    [
+     "auf öffentliche Verkehrsmittel umsteigen",
+     "switch to public transport"
+    ],
+    [
+     "und weniger mit dem eigenen Auto fahren.",
+     "and drive their own cars less."
+    ]
+   ]
+  },
+  {
+   "en": "Obwohl es gelegentlich zu **Verspätungen** kommt, gilt das von Millionen täglich genutzte öffentliche Verkehrsnetz in Deutschland insgesamt als zuverlässig.",
+   "b2": true,
+   "chunks": [
+    [
+     "Obwohl es gelegentlich",
+     "Although now and then"
+    ],
+    [
+     "zu **Verspätungen** kommt,",
+     "delays happen,"
+    ],
+    [
+     "gilt das von Millionen täglich genutzte",
+     "the network used by millions every day,"
+    ],
+    [
+     "öffentliche Verkehrsnetz in Deutschland",
+     "Germany's public transport network,"
+    ],
+    [
+     "insgesamt als zuverlässig.",
+     "is considered reliable overall."
+    ]
+   ]
+  },
+  {
+   "en": "Für **Pendler**, die täglich lange Strecken zurücklegen, ist eine Monatskarte oft die günstigste und bequemste Option für den Arbeitsweg.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für **Pendler**,",
+     "For commuters,"
+    ],
+    [
+     "die täglich lange Strecken zurücklegen,",
+     "who travel long distances every day,"
+    ],
+    [
+     "ist eine Monatskarte",
+     "a monthly pass is"
+    ],
+    [
+     "oft die günstigste und bequemste Option",
+     "often the cheapest and most convenient option"
+    ],
+    [
+     "für den Arbeitsweg.",
+     "for the way to work."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "German cities have a good public transport network of buses and subways.",
+    "Passengers can use many kinds of transport in one fare zone with one ticket.",
+    "People who ride public transport regularly save money compared with a car.",
+    "The Deutschlandticket makes taking the bus and the train cheaper.",
+    "There are delays sometimes, but local transport is mostly reliable.",
+    "For commuters, a monthly pass is often the cheapest way to get to work."
+   ],
+   "sentences": [
+    {
+     "en": "In deutschen Städten gibt es ein gutes **Nahverkehrsnetz** aus Bussen und U-Bahnen.",
+     "chunks": [
+      [
+       "In deutschen Städten",
+       "in German cities"
+      ],
+      [
+       "gibt es",
+       "there is"
+      ],
+      [
+       "ein gutes **Nahverkehrsnetz**",
+       "a good local transport network"
+      ],
+      [
+       "aus Bussen und U-Bahnen.",
+       "of buses and subways."
+      ]
+     ]
+    },
+    {
+     "en": "**Fahrgäste** können mit einem Ticket viele Verkehrsmittel in einer Tarifzone nutzen.",
+     "chunks": [
+      [
+       "**Fahrgäste**",
+       "Passengers"
+      ],
+      [
+       "können mit einem Ticket",
+       "can, with one ticket,"
+      ],
+      [
+       "viele Verkehrsmittel",
+       "many kinds of transport"
+      ],
+      [
+       "in einer Tarifzone nutzen.",
+       "use in one fare zone."
+      ]
+     ]
+    },
+    {
+     "en": "Wer regelmäßig mit den **Öffentlichen** fährt, spart im Vergleich zum Auto Geld.",
+     "chunks": [
+      [
+       "Wer regelmäßig",
+       "Whoever regularly"
+      ],
+      [
+       "mit den **Öffentlichen** fährt,",
+       "rides public transport"
+      ],
+      [
+       "spart im Vergleich zum Auto Geld.",
+       "saves money compared with a car."
+      ]
+     ]
+    },
+    {
+     "en": "Das **Deutschlandticket** macht das Busfahren und Bahnfahren günstiger.",
+     "chunks": [
+      [
+       "Das **Deutschlandticket**",
+       "The Deutschlandticket"
+      ],
+      [
+       "macht das Busfahren",
+       "makes taking the bus"
+      ],
+      [
+       "und Bahnfahren günstiger.",
+       "and the train cheaper."
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt manchmal **Verspätungen**, aber der Nahverkehr ist meistens zuverlässig.",
+     "chunks": [
+      [
+       "Es gibt manchmal **Verspätungen**,",
+       "There are sometimes delays,"
+      ],
+      [
+       "aber der Nahverkehr",
+       "but local transport"
+      ],
+      [
+       "ist meistens zuverlässig.",
+       "is mostly reliable."
+      ]
+     ]
+    },
+    {
+     "en": "Für **Pendler** ist eine Monatskarte oft die günstigste Lösung für den Arbeitsweg.",
+     "chunks": [
+      [
+       "Für **Pendler**",
+       "For commuters"
+      ],
+      [
+       "ist eine Monatskarte",
+       "a monthly pass is"
+      ],
+      [
+       "oft die günstigste Lösung",
+       "often the cheapest way"
+      ],
+      [
+       "für den Arbeitsweg.",
+       "to get to work."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

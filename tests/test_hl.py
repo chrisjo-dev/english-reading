@@ -104,9 +104,11 @@ class TestPages(unittest.TestCase):
                 self.assertIn(f'<a data-hl="{hl}" lang="{hl}" href="/{lang}/{day}/{hl}/" aria-current="true">', page)
                 self.assertIn('id="gnb-burger"', page)  # 한국어 페이지와 같은 ☰(시안 G17, G18)
                 self.assertIn('<script id="hl-menu">', page)
-                if day in built(hl, lang)[:8]:  # 매일 발행은 최근 8일치만 다시 만든다(publish.py 하루 발행). 그보다 앞 페이지 목록은 그때 것
-                    for d in built(hl, lang)[:7]:
-                        self.assertIn(f'href="/{lang}/{d}/{hl}/"', page)  # 영어 해설이 있는 날 목록
+                # 로고는 그 언어의 해설 목록으로(시안 G24). / 는 영어 사용자를 최신 영어판으로 다시 보내 제자리로 돌아왔다
+                self.assertIn(f'<a class="gnb-brand" href="/{lang}/archive/{hl}/">', page)
+                self.assertIn(f'<a class="gm-row" href="/{lang}/archive/{hl}/">', page)  # ☰ Past readings(시안 G25)
+                if day in built(hl, lang)[:8]:  # 매일 발행은 최근 8일치만 다시 만든다(publish.py 하루 발행). 그보다 앞 페이지 메뉴는 그때 것
+                    self.assertIn(f'<a class="gm-row" href="/{lang}/{built(hl, lang)[0]}/{hl}/"', page)  # ☰ Latest reading
                 # 위 메뉴는 한국어 페이지와 같은 틀(로고, 언어 칩, ☰, 시안 G19, G20). 메일로 받기만 없다
                 self.assertIn('id="gnb-chip"', page)
                 sheet = page[page.index('id="gnb-sheet"'):page.index('id="gnb-menu"')]
@@ -119,6 +121,40 @@ class TestPages(unittest.TestCase):
                     rest = rest.replace(k, "")
                 left = sorted(set(m.group(0) for m in re.finditer(r"[^\n<>]{0,20}[가-힣]+[^\n<>]{0,20}", rest)))
                 self.assertEqual(left, [], "tools/strings/%s.json 에 없는 문구" % hl)
+
+    def test_hl_list_page(self):
+        """해설 목록 /<lang>/archive/<hl>/ (시안 G26): 영어판이 있는 날을 새 날부터, 한글은 브랜드와 '한국어'만."""
+        for hl in [h for h in hls.HLS if h != "ko"]:
+            for lang in ("ja", "de"):
+                if not built(hl, lang):
+                    continue
+                with self.subTest(f"{lang}/archive/{hl}"):
+                    page = (ROOT / lang / "archive" / hl / "index.html").read_text(encoding="utf-8")
+                    self.assertIn(f'<html lang="{hls.HLS[hl]["html_lang"]}">', page)
+                    self.assertIn(f'<link rel="canonical" href="https://dokhaehanip.com/{lang}/archive/{hl}/">', page)
+                    self.assertIn(f'<a class="gnb-brand" href="/{lang}/archive/{hl}/">', page)
+                    self.assertIn(f'<a data-hl="ko" lang="ko" href="/{lang}/archive/">', page)
+                    self.assertIn('<script id="hl-menu">', page)
+                    items = re.findall(rf'<a class="item[^"]*" href="/{lang}/(\d{{4}}-\d\d-\d\d)/{hl}/">', page)
+                    self.assertEqual(items, hls.days(hl, lang))
+                    rest = visible(page)
+                    for k in KEEP:
+                        rest = rest.replace(k, "")
+                    self.assertEqual(re.findall(r"[가-힣]+", rest), [])
+
+    def test_missing_lists_days_without_overlay(self):
+        with tempfile.TemporaryDirectory() as t:
+            old = hls.ROOT
+            hls.ROOT = Path(t)
+            try:
+                (Path(t) / "content" / "ja").mkdir(parents=True)
+                (Path(t) / "i18n" / "en" / "ja").mkdir(parents=True)
+                for d in ("2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"):
+                    (Path(t) / "content" / "ja" / f"{d}.json").write_text("{}")
+                (Path(t) / "i18n" / "en" / "ja" / "2026-12-02.json").write_text("{}")
+                self.assertEqual(hls.missing("en", "ja"), ["2026-12-03", "2026-12-01"])  # 최근 3개만, 11-30 은 보지 않는다
+            finally:
+                hls.ROOT = old
 
     @unittest.skipUnless(shutil.which("node"), "node 없음")
     def test_scripts_still_parse(self):
