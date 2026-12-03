@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import LoginSection from "@/components/LoginSection";
 import Motion from "@/components/Motion";
 import Nav from "@/components/Nav";
+import OpenChat from "@/components/OpenChat";
 import SubFormsList from "@/components/SubFormsList";
 import Week, { WeekMeta } from "@/components/Week";
 import { LatestProvider } from "@/components/ref/latest";
@@ -130,6 +131,7 @@ export default function Home() {
         </section>
       </main>
       <Footer />
+      <OpenChat />
       <Motion />
     </LatestProvider>
   );
