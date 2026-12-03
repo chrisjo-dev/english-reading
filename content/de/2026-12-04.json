@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-04",
+  "category": "science",
+  "topic": "곰벌레 화성 실험",
+  "title_ko": "화성 흙 위에서 버틴 곰벌레",
+  "headline": "Bärtierchen auf dem Mars",
+  "chips": [
+    "9문장",
+    "B1 위주",
+    "B2 4문장",
+    "약 6분"
+  ],
+  "fit": "news",
+  "grammar": {
+    "b": [
+      "b-plusquamperfekt"
+    ],
+    "a": [
+      "a-perfekt-haben"
+    ]
+  },
+  "keywords": [
+    "곰벌레",
+    "화성",
+    "방사선",
+    "과학 소식"
+  ],
+  "summary_ko": "바싹 마른 곰벌레를 화성과 비슷한 환경에 둔 실험을 다룬 B1~B2 독일어 지문이에요. 화성 공기는 거의 해가 없었지만 방사선이 강할수록 다시 움직인 곰벌레가 줄었고, 연구팀은 자외선을 막으면 천 년 넘게 버틸 수 있다고 추정했어요.",
+  "photo_scene": "Extreme macro close-up of a plump translucent eight-legged tardigrade standing on coarse reddish-orange sand grains, soft warm side light, shallow depth of field, dark blurred background.",
+  "source": {
+    "title": "Bärtierchen können über 1.000 Jahre auf dem Mars überleben (scinexx.de)",
+    "url": "https://www.scinexx.de/news/kosmos/baertierchen-koennen-ueber-1-000-jahre-auf-dem-mars-ueberleben/"
+  },
+  "sentences": [
+    {
+      "en": "**Bärtierchen** sind winzige Tiere mit acht Beinen, die sehr lange Trockenheit **überleben**, weil sie dabei in eine Art Starre fallen.",
+      "b2": false,
+      "chunks": [
+        [
+          "**Bärtierchen** sind winzige Tiere",
+          "곰벌레는 아주 작은 동물이다"
+        ],
+        [
+          "mit acht Beinen,",
+          "다리가 여덟 개인"
+        ],
+        [
+          "die sehr lange Trockenheit **überleben**,",
+          "아주 오랜 건조함을 견뎌 내는"
+        ],
+        [
+          "weil sie dabei",
+          "왜냐하면 그때"
+        ],
+        [
+          "in eine Art Starre fallen.",
+          "일종의 굳은 상태에 빠지기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Ein internationales Team um das Deutsche Zentrum für Luft- und Raumfahrt wollte wissen, wie gut sie die Bedingungen auf dem Mars aushalten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ein internationales Team",
+          "한 국제 연구팀이"
+        ],
+        [
+          "um das Deutsche Zentrum für Luft- und Raumfahrt",
+          "독일 항공우주센터를 중심으로 한"
+        ],
+        [
+          "wollte wissen,",
+          "알고 싶어 했다"
+        ],
+        [
+          "wie gut sie",
+          "그것들이 얼마나 잘"
+        ],
+        [
+          "die Bedingungen auf dem Mars aushalten.",
+          "화성의 환경을 견디는지"
+        ]
+      ]
+    },
+    {
+      "en": "Dafür legten die Forschenden knapp 6.000 **ausgetrocknete** Tiere auf einen **künstlichen** Boden, der dem echten Marsboden ähneln soll.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dafür legten die Forschenden",
+          "그래서 연구자들은 놓았다"
+        ],
+        [
+          "knapp 6.000 **ausgetrocknete** Tiere",
+          "6,000마리 가까운 바싹 마른 동물을"
+        ],
+        [
+          "auf einen **künstlichen** Boden,",
+          "인공 흙 위에"
+        ],
+        [
+          "der dem echten Marsboden",
+          "진짜 화성 흙과"
+        ],
+        [
+          "ähneln soll.",
+          "비슷하게 만든"
+        ]
+      ]
+    },
+    {
+      "en": "Bis zu 28 Tage lang lagen sie in einer nachgebildeten Marsluft, außerdem wurden sie mit unterschiedlich starken Röntgenstrahlen **bestrahlt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Bis zu 28 Tage lang",
+          "최대 28일 동안"
+        ],
+        [
+          "lagen sie",
+          "그것들은 놓여 있었다"
+        ],
+        [
+          "in einer nachgebildeten Marsluft,",
+          "흉내 내어 만든 화성 공기 속에"
+        ],
+        [
+          "außerdem wurden sie",
+          "게다가 그것들은"
+        ],
+        [
+          "mit unterschiedlich starken Röntgenstrahlen **bestrahlt**.",
+          "세기가 다른 엑스선을 쬐었다"
+        ]
+      ]
+    },
+    {
+      "en": "Nachdem die Tiere 24 Stunden lang Wasser **aufgenommen** hatten, zählte das Team, wie viele von ihnen wieder aktiv geworden waren.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nachdem die Tiere",
+          "동물들이 ~한 뒤에"
+        ],
+        [
+          "24 Stunden lang",
+          "24시간 동안"
+        ],
+        [
+          "Wasser **aufgenommen** hatten,",
+          "물을 빨아들인"
+        ],
+        [
+          "zählte das Team,",
+          "연구팀은 세었다"
+        ],
+        [
+          "wie viele von ihnen",
+          "그중 몇 마리가"
+        ],
+        [
+          "wieder aktiv geworden waren.",
+          "다시 움직이게 되었는지"
+        ]
+      ]
+    },
+    {
+      "en": "Die dünne Marsluft allein schadete den Tieren kaum, doch je stärker die **Strahlung** war, desto weniger Tiere wurden wieder aktiv.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die dünne Marsluft allein",
+          "옅은 화성 공기만으로는"
+        ],
+        [
+          "schadete den Tieren kaum,",
+          "동물들이 거의 해를 입지 않았다"
+        ],
+        [
+          "doch je stärker",
+          "하지만 더 강할수록"
+        ],
+        [
+          "die **Strahlung** war,",
+          "방사선이"
+        ],
+        [
+          "desto weniger Tiere",
+          "더 적은 동물이"
+        ],
+        [
+          "wurden wieder aktiv.",
+          "다시 움직였다"
+        ]
+      ]
+    },
+    {
+      "en": "Auf dem unbehandelten Marsboden reagierten die Tiere viel **empfindlicher** auf Strahlung als auf dem mit Wasser ausgewaschenen Boden.",
+      "b2": true,
+      "chunks": [
+        [
+          "Auf dem unbehandelten Marsboden",
+          "처리하지 않은 화성 흙 위에서"
+        ],
+        [
+          "reagierten die Tiere",
+          "동물들은 반응했다"
+        ],
+        [
+          "viel **empfindlicher** auf Strahlung",
+          "방사선에 훨씬 더 민감하게"
+        ],
+        [
+          "als auf dem",
+          "~위에서보다"
+        ],
+        [
+          "mit Wasser ausgewaschenen Boden.",
+          "물로 씻어 낸 흙"
+        ]
+      ]
+    },
+    {
+      "en": "Mit ausreichendem **Schutz** vor UV-Licht könnten ausgetrocknete Bärtierchen nach Schätzung des Teams mehr als tausend Jahre auf dem Mars überdauern.",
+      "b2": true,
+      "chunks": [
+        [
+          "Mit ausreichendem **Schutz**",
+          "충분히 막아 주면"
+        ],
+        [
+          "vor UV-Licht",
+          "자외선을"
+        ],
+        [
+          "könnten ausgetrocknete Bärtierchen",
+          "바싹 마른 곰벌레는 ~할 수도 있을 것이다"
+        ],
+        [
+          "nach Schätzung des Teams",
+          "연구팀의 추정으로는"
+        ],
+        [
+          "mehr als tausend Jahre",
+          "천 년 넘게"
+        ],
+        [
+          "auf dem Mars überdauern.",
+          "화성에서 버티는 것을"
+        ]
+      ]
+    },
+    {
+      "en": "Allerdings handelt es sich nur um eine **Schätzung**, denn kosmische Strahlung wirkt möglicherweise anders als die im **Labor** verwendeten Röntgenstrahlen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Allerdings handelt es sich",
+          "다만 그것은 ~이다"
+        ],
+        [
+          "nur um eine **Schätzung**,",
+          "추정일 뿐이다"
+        ],
+        [
+          "denn kosmische Strahlung",
+          "왜냐하면 우주 방사선은"
+        ],
+        [
+          "wirkt möglicherweise anders",
+          "어쩌면 다르게 작용할 수 있기 때문이다"
+        ],
+        [
+          "als die im **Labor** verwendeten Röntgenstrahlen.",
+          "실험실에서 쓴 엑스선과는"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Bärtierchen",
+      "곰벌레, 완보동물 (중성 das, 복수 Bärtierchen)"
+    ],
+    [
+      "überleben",
+      "살아남다, 견뎌 내다"
+    ],
+    [
+      "austrocknen",
+      "바싹 마르다, 건조되다"
+    ],
+    [
+      "künstlich",
+      "인공의, 인조의"
+    ],
+    [
+      "bestrahlen",
+      "방사선을 쬐다, 조사하다"
+    ],
+    [
+      "aufnehmen",
+      "흡수하다, 받아들이다"
+    ],
+    [
+      "Strahlung",
+      "방사선, 복사 (여성 die, 복수 Strahlungen)"
+    ],
+    [
+      "empfindlich",
+      "민감한, 예민한"
+    ],
+    [
+      "Schutz",
+      "보호, 방어 (남성 der)"
+    ],
+    [
+      "Schätzung",
+      "추정, 어림 (여성 die, 복수 Schätzungen)"
+    ],
+    [
+      "Labor",
+      "실험실 (중성 das, 복수 Labore)"
+    ]
+  ],
+  "forms": {
+    "austrocknen": [
+      "ausgetrocknete"
+    ],
+    "bestrahlen": [
+      "bestrahlt"
+    ],
+    "aufnehmen": [
+      "aufgenommen"
+    ],
+    "künstlich": [
+      "künstlichen"
+    ],
+    "empfindlich": [
+      "empfindlicher"
+    ]
+  },
+  "syn": {
+    "überleben": [
+      "aushalten",
+      "überdauern"
+    ],
+    "austrocknen": [
+      "vertrocknen"
+    ],
+    "künstlich": [
+      "nachgebildet"
+    ],
+    "aufnehmen": [
+      "aufsaugen"
+    ],
+    "empfindlich": [
+      "sensibel",
+      "anfällig"
+    ],
+    "Schätzung": [
+      "Annahme",
+      "Prognose"
+    ]
+  },
+  "points": [
+    {
+      "title": "Plusquamperfekt — Nachdem ... aufgenommen hatten",
+      "body": "`Nachdem die Tiere 24 Stunden lang Wasser aufgenommen hatten, zählte das Team`에서 물을 빨아들인 일이 센 일보다 먼저 일어났어요. 과거(`zählte`)보다 더 앞선 일은 `hatte/war` + 과거분사(Plusquamperfekt)로 씁니다. `nachdem` 부문장이라 `hatten`이 문장 끝에 오고, 뒤 주문장은 동사 `zählte`로 바로 시작해요. 같은 문장의 `wie viele ... aktiv geworden waren`도 `werden`은 상태가 바뀌는 동사라서 `sein`을 써서 `geworden waren`이 됐어요."
+    },
+    {
+      "title": "je + 비교급 ..., desto + 비교급 — 할수록 더",
+      "body": "`je stärker die Strahlung war, desto weniger Tiere wurden wieder aktiv`는 '방사선이 강할수록 다시 움직인 동물은 더 적었다'라는 뜻이에요. `je` 쪽은 부문장이라 동사 `war`가 끝으로 가고, `desto` 쪽은 `desto weniger Tiere` 다음에 동사 `wurden`이 바로 옵니다. 두 쪽 모두 비교급(`stärker`, `weniger`)을 써요."
+    }
+  ],
+  "answers": [
+    "곰벌레는 다리가 여덟 개인 아주 작은 동물로, 몸이 마를 때 일종의 굳은 상태에 빠지기 때문에 아주 오랜 건조함을 견뎌 냅니다.",
+    "독일 항공우주센터를 중심으로 한 국제 연구팀은 곰벌레가 화성의 환경을 얼마나 잘 견디는지 알고 싶었습니다.",
+    "그래서 연구자들은 6,000마리 가까운 바싹 마른 곰벌레를 진짜 화성 흙과 비슷하게 만든 인공 흙 위에 놓았습니다.",
+    "곰벌레들은 최대 28일 동안 흉내 내어 만든 화성 공기 속에 있었고, 세기가 서로 다른 엑스선도 쬐었습니다.",
+    "곰벌레들이 24시간 동안 물을 빨아들인 뒤, 연구팀은 그중 몇 마리가 다시 움직이게 되었는지 세었습니다.",
+    "옅은 화성 공기만으로는 곰벌레가 거의 해를 입지 않았지만, 방사선이 강할수록 다시 움직인 곰벌레는 더 적었습니다.",
+    "처리하지 않은 화성 흙 위에서는 물로 씻어 낸 흙 위에서보다 곰벌레가 방사선에 훨씬 더 민감하게 반응했습니다.",
+    "연구팀의 추정으로는 자외선을 충분히 막아 주면 바싹 마른 곰벌레가 화성에서 천 년 넘게 버틸 수도 있습니다.",
+    "다만 이것은 추정일 뿐인데, 우주 방사선은 실험실에서 쓴 엑스선과 다르게 작용할 수 있기 때문입니다."
+  ],
+  "advanced": [
+    {
+      "word": "widerstandsfähig",
+      "meaning": "저항력 있는, 강인한",
+      "confuse": "`Widerstand`(저항)는 명사",
+      "example": "Bärtierchen gelten als besonders **widerstandsfähig**.",
+      "example_ko": "곰벌레는 특히 강인한 동물로 여겨집니다."
+    },
+    {
+      "word": "überdauern",
+      "meaning": "견디다, 존속하다",
+      "confuse": "`dauern`(시간이 걸리다)과 달리 목적어를 가질 수 있다",
+      "example": "Die Samen können den Winter im Boden **überdauern**.",
+      "example_ko": "씨앗은 땅속에서 겨울을 견딜 수 있습니다."
+    },
+    {
+      "word": "Nachweis",
+      "meaning": "증명, 입증 (남성 der, 복수 Nachweise)",
+      "confuse": "`Hinweis`는 '힌트, 단서'",
+      "example": "Für diese Idee gibt es noch keinen **Nachweis**.",
+      "example_ko": "이 생각에는 아직 증거가 없습니다."
+    },
+    {
+      "word": "Raumfahrt",
+      "meaning": "우주 비행, 우주 항공 (여성 die)",
+      "confuse": null,
+      "example": "Sie möchte später in der **Raumfahrt** arbeiten.",
+      "example_ko": "그녀는 나중에 우주 항공 분야에서 일하고 싶어 합니다."
+    },
+    {
+      "word": "Dosis",
+      "meaning": "(약, 방사선의) 양, 선량 (여성 die, 복수 Dosen)",
+      "confuse": "복수 `Dosen`은 '캔'(Dose)의 복수와 모양이 같다",
+      "example": "Der Arzt hat die **Dosis** etwas erhöht.",
+      "example_ko": "의사가 복용량을 조금 늘렸습니다."
+    },
+    {
+      "word": "nachbilden",
+      "meaning": "본떠 만들다, 재현하다",
+      "confuse": null,
+      "example": "Im Museum hat man eine alte Werkstatt **nachgebildet**.",
+      "example_ko": "박물관에는 옛 작업장을 재현해 놓았습니다."
+    },
+    {
+      "word": "Bedingung",
+      "meaning": "조건, 환경 (여성 die, 복수 Bedingungen)",
+      "confuse": "복수형 `Bedingungen`은 '환경, 여건'의 뜻으로 자주 쓴다",
+      "example": "Unter diesen **Bedingungen** wächst keine Pflanze.",
+      "example_ko": "이런 환경에서는 어떤 식물도 자라지 않습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "곰벌레를 화성에 실제로 보낸 우주 비행",
+        "곰벌레가 화성과 비슷한 환경을 얼마나 견디는지 알아본 실험",
+        "화성 흙을 물로 씻는 새 기술"
+      ],
+      "answer": 1,
+      "ref": [
+        2,
+        3
+      ],
+      "why": "연구팀은 곰벌레를 인공 화성 흙과 화성 공기 속에 두고 방사선을 쬐어 얼마나 견디는지 시험했어요. 실제로 화성에 보낸 것은 아니에요."
+    },
+    {
+      "q": "곰벌레가 흉내 낸 화성 공기 속에 있었던 기간은 최대 얼마인가요?",
+      "options": [
+        "24시간",
+        "28일",
+        "천 년"
+      ],
+      "answer": 1,
+      "ref": [
+        4
+      ],
+      "why": "곰벌레는 최대 28일 동안 화성 공기 속에 있었어요. 24시간은 물을 빨아들인 시간이고, 천 년은 연구팀의 추정이에요."
+    },
+    {
+      "q": "9번 문장에서 알 수 있는 것은?",
+      "options": [
+        "실험 결과가 실제 화성에서도 똑같이 나온다고 확인됐다",
+        "곰벌레는 우주 방사선에 전혀 해를 입지 않는다",
+        "천 년이라는 숫자는 확인된 사실이 아니라 추정이다"
+      ],
+      "answer": 2,
+      "ref": [
+        9
+      ],
+      "why": "9번 문장은 천 년이 추정일 뿐이고, 우주 방사선이 실험실의 엑스선과 다르게 작용할 수 있다고 말해요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "**Bärtierchen** sind sehr kleine Tiere und können lange Trockenheit **überleben**.",
+          "chunks": [
+            [
+              "**Bärtierchen** sind",
+              "곰벌레는 ~입니다"
+            ],
+            [
+              "sehr kleine Tiere",
+              "아주 작은 동물"
+            ],
+            [
+              "und können lange Trockenheit",
+              "그리고 오랜 건조함을"
+            ],
+            [
+              "**überleben**.",
+              "견뎌 낼 수 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Ein internationales Team hat die Tiere für den Mars getestet.",
+          "chunks": [
+            [
+              "Ein internationales Team",
+              "한 국제 연구팀이"
+            ],
+            [
+              "hat die Tiere",
+              "그 동물들을"
+            ],
+            [
+              "für den Mars getestet.",
+              "화성에 맞춰 시험했습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Das Team hat fast 6.000 **ausgetrocknete** Tiere auf **künstlichen** Marsboden gelegt.",
+          "chunks": [
+            [
+              "Das Team hat",
+              "연구팀은"
+            ],
+            [
+              "fast 6.000 **ausgetrocknete** Tiere",
+              "6,000마리 가까운 바싹 마른 동물을"
+            ],
+            [
+              "auf **künstlichen** Marsboden gelegt.",
+              "인공 화성 흙 위에 놓았습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Die Tiere lagen bis zu 28 Tage in Marsluft und wurden **bestrahlt**.",
+          "chunks": [
+            [
+              "Die Tiere lagen",
+              "동물들은 놓여 있었습니다"
+            ],
+            [
+              "bis zu 28 Tage",
+              "최대 28일 동안"
+            ],
+            [
+              "in Marsluft",
+              "화성 공기 속에"
+            ],
+            [
+              "und wurden **bestrahlt**.",
+              "그리고 방사선을 쬐었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Danach haben die Tiere einen Tag lang Wasser **aufgenommen**.",
+          "chunks": [
+            [
+              "Danach haben die Tiere",
+              "그다음 동물들은"
+            ],
+            [
+              "einen Tag lang",
+              "하루 동안"
+            ],
+            [
+              "Wasser **aufgenommen**.",
+              "물을 빨아들였습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Die Marsluft war kein Problem, aber starke **Strahlung** war gefährlich.",
+          "chunks": [
+            [
+              "Die Marsluft war",
+              "화성 공기는"
+            ],
+            [
+              "kein Problem,",
+              "문제가 아니었습니다"
+            ],
+            [
+              "aber starke **Strahlung**",
+              "하지만 강한 방사선은"
+            ],
+            [
+              "war gefährlich.",
+              "위험했습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Auf ungewaschenem Marsboden waren die Tiere viel **empfindlicher**.",
+          "chunks": [
+            [
+              "Auf ungewaschenem Marsboden",
+              "씻지 않은 화성 흙 위에서"
+            ],
+            [
+              "waren die Tiere",
+              "동물들은"
+            ],
+            [
+              "viel **empfindlicher**.",
+              "훨씬 더 민감했습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Mit gutem **Schutz** vor UV-Licht können sie vielleicht über tausend Jahre überleben.",
+          "chunks": [
+            [
+              "Mit gutem **Schutz** vor UV-Licht",
+              "자외선을 잘 막으면"
+            ],
+            [
+              "können sie vielleicht",
+              "그것들은 어쩌면"
+            ],
+            [
+              "über tausend Jahre überleben.",
+              "천 년 넘게 살아남을 수 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Aber das ist nur eine **Schätzung** aus dem **Labor**.",
+          "chunks": [
+            [
+              "Aber das ist",
+              "하지만 그것은"
+            ],
+            [
+              "nur eine **Schätzung**",
+              "추정일 뿐입니다"
+            ],
+            [
+              "aus dem **Labor**.",
+              "실험실에서 나온"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "곰벌레는 아주 작은 동물이고, 오랜 건조함을 견뎌 낼 수 있습니다.",
+        "한 국제 연구팀이 화성에 맞춰 곰벌레를 시험했습니다.",
+        "연구팀은 6,000마리 가까운 바싹 마른 곰벌레를 인공 화성 흙 위에 놓았습니다.",
+        "곰벌레들은 최대 28일 동안 화성 공기 속에 있었고, 방사선을 쬐었습니다.",
+        "그다음 곰벌레들은 하루 동안 물을 빨아들였습니다.",
+        "화성 공기는 문제가 아니었지만, 강한 방사선은 위험했습니다.",
+        "씻지 않은 화성 흙 위에서 곰벌레들은 훨씬 더 민감했습니다.",
+        "자외선을 잘 막으면 곰벌레는 어쩌면 천 년 넘게 살아남을 수 있습니다.",
+        "하지만 그것은 실험실에서 나온 추정일 뿐입니다."
+      ]
+    }
+  }
+}

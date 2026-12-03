@@ -1,0 +1,565 @@
+{
+  "title_ko": "Tardigrades that held out on Mars soil",
+  "summary_ko": "This B1–B2 German text is about an experiment that put dried-out tardigrades in Mars-like conditions. The thin Mars air barely harmed them, but the stronger the radiation, the fewer became active again, and the team estimates they could last over a thousand years with UV protection.",
+  "topic": "Tardigrades on Mars",
+  "chips": [
+    "9 sentences",
+    "Mostly B1",
+    "4 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "tardigrades",
+    "Mars",
+    "radiation",
+    "science news"
+  ],
+  "words": [
+    [
+      "Bärtierchen",
+      "tardigrade, water bear (neuter das, plural Bärtierchen)"
+    ],
+    [
+      "überleben",
+      "to survive"
+    ],
+    [
+      "austrocknen",
+      "to dry out"
+    ],
+    [
+      "künstlich",
+      "artificial, man-made"
+    ],
+    [
+      "bestrahlen",
+      "to irradiate"
+    ],
+    [
+      "aufnehmen",
+      "to absorb, to take in"
+    ],
+    [
+      "Strahlung",
+      "radiation (feminine die, plural Strahlungen)"
+    ],
+    [
+      "empfindlich",
+      "sensitive"
+    ],
+    [
+      "Schutz",
+      "protection (masculine der)"
+    ],
+    [
+      "Schätzung",
+      "estimate (feminine die, plural Schätzungen)"
+    ],
+    [
+      "Labor",
+      "laboratory, lab (neuter das, plural Labore)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Plusquamperfekt — Nachdem ... aufgenommen hatten",
+      "body": "In `Nachdem die Tiere 24 Stunden lang Wasser aufgenommen hatten, zählte das Team`, taking in water happened before the counting. An event earlier than another past event uses `hatte/war` + past participle (Plusquamperfekt), like the English past perfect. Because `nachdem` starts a subordinate clause, `hatten` goes to the end, and the main clause then begins directly with the verb `zählte`. In the same sentence, `wie viele ... aktiv geworden waren` uses `sein` because `werden` describes a change of state."
+    },
+    {
+      "title": "je + comparative ..., desto + comparative — the more ..., the more",
+      "body": "`je stärker die Strahlung war, desto weniger Tiere wurden wieder aktiv` means 'the stronger the radiation was, the fewer animals became active again'. The `je` part is a subordinate clause, so the verb `war` goes to the end; in the `desto` part the verb `wurden` comes right after `desto weniger Tiere`. Both parts use a comparative (`stärker`, `weniger`)."
+    }
+  ],
+  "answers": [
+    "Tardigrades are tiny eight-legged animals that survive very long dry periods because they fall into a kind of rigid state.",
+    "An international team led by the German Aerospace Center wanted to know how well they can withstand the conditions on Mars.",
+    "To find out, the researchers placed almost 6,000 dried-out animals on artificial soil meant to resemble real Martian soil.",
+    "For up to 28 days they lay in simulated Martian air, and they were also exposed to X-rays of different strengths.",
+    "After the animals had taken in water for 24 hours, the team counted how many of them had become active again.",
+    "The thin Martian air alone hardly harmed the animals, but the stronger the radiation, the fewer animals became active again.",
+    "On untreated Martian soil, the animals reacted much more sensitively to radiation than on soil that had been washed with water.",
+    "According to the team's estimate, dried-out tardigrades could last more than a thousand years on Mars with enough protection from UV light.",
+    "However, this is only an estimate, because cosmic radiation may act differently from the X-rays used in the lab."
+  ],
+  "advanced": [
+    {
+      "word": "widerstandsfähig",
+      "meaning": "resistant, tough",
+      "confuse": "the noun is `Widerstand` (resistance)",
+      "example": "Bärtierchen gelten als besonders **widerstandsfähig**.",
+      "example_ko": "Tardigrades are considered especially tough."
+    },
+    {
+      "word": "überdauern",
+      "meaning": "to outlast, to survive (a period)",
+      "confuse": "unlike `dauern` (to take time), it can take a direct object",
+      "example": "Die Samen können den Winter im Boden **überdauern**.",
+      "example_ko": "The seeds can survive the winter in the soil."
+    },
+    {
+      "word": "Nachweis",
+      "meaning": "proof, evidence (masculine der, plural Nachweise)",
+      "confuse": "`Hinweis` means 'hint, clue'",
+      "example": "Für diese Idee gibt es noch keinen **Nachweis**.",
+      "example_ko": "There is no proof for this idea yet."
+    },
+    {
+      "word": "Raumfahrt",
+      "meaning": "space travel, aerospace (feminine die)",
+      "confuse": null,
+      "example": "Sie möchte später in der **Raumfahrt** arbeiten.",
+      "example_ko": "She wants to work in aerospace later."
+    },
+    {
+      "word": "Dosis",
+      "meaning": "dose (feminine die, plural Dosen)",
+      "confuse": "the plural `Dosen` looks the same as the plural of `Dose` (can)",
+      "example": "Der Arzt hat die **Dosis** etwas erhöht.",
+      "example_ko": "The doctor increased the dose a little."
+    },
+    {
+      "word": "nachbilden",
+      "meaning": "to recreate, to replicate",
+      "confuse": null,
+      "example": "Im Museum hat man eine alte Werkstatt **nachgebildet**.",
+      "example_ko": "The museum has recreated an old workshop."
+    },
+    {
+      "word": "Bedingung",
+      "meaning": "condition (feminine die, plural Bedingungen)",
+      "confuse": "the plural `Bedingungen` often means 'conditions, circumstances'",
+      "example": "Unter diesen **Bedingungen** wächst keine Pflanze.",
+      "example_ko": "No plant grows under these conditions."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "**Bärtierchen** sind winzige Tiere mit acht Beinen, die sehr lange Trockenheit **überleben**, weil sie dabei in eine Art Starre fallen.",
+      "b2": false,
+      "chunks": [
+        [
+          "**Bärtierchen** sind winzige Tiere",
+          "Tardigrades are tiny animals"
+        ],
+        [
+          "mit acht Beinen,",
+          "with eight legs"
+        ],
+        [
+          "die sehr lange Trockenheit **überleben**,",
+          "that survive very long dryness"
+        ],
+        [
+          "weil sie dabei",
+          "because then"
+        ],
+        [
+          "in eine Art Starre fallen.",
+          "they fall into a kind of rigid state"
+        ]
+      ]
+    },
+    {
+      "en": "Ein internationales Team um das Deutsche Zentrum für Luft- und Raumfahrt wollte wissen, wie gut sie die Bedingungen auf dem Mars aushalten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ein internationales Team",
+          "An international team"
+        ],
+        [
+          "um das Deutsche Zentrum für Luft- und Raumfahrt",
+          "around the German Aerospace Center"
+        ],
+        [
+          "wollte wissen,",
+          "wanted to know"
+        ],
+        [
+          "wie gut sie",
+          "how well they"
+        ],
+        [
+          "die Bedingungen auf dem Mars aushalten.",
+          "withstand the conditions on Mars"
+        ]
+      ]
+    },
+    {
+      "en": "Dafür legten die Forschenden knapp 6.000 **ausgetrocknete** Tiere auf einen **künstlichen** Boden, der dem echten Marsboden ähneln soll.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dafür legten die Forschenden",
+          "For this the researchers placed"
+        ],
+        [
+          "knapp 6.000 **ausgetrocknete** Tiere",
+          "almost 6,000 dried-out animals"
+        ],
+        [
+          "auf einen **künstlichen** Boden,",
+          "on artificial soil"
+        ],
+        [
+          "der dem echten Marsboden",
+          "that real Martian soil"
+        ],
+        [
+          "ähneln soll.",
+          "is meant to resemble"
+        ]
+      ]
+    },
+    {
+      "en": "Bis zu 28 Tage lang lagen sie in einer nachgebildeten Marsluft, außerdem wurden sie mit unterschiedlich starken Röntgenstrahlen **bestrahlt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Bis zu 28 Tage lang",
+          "For up to 28 days"
+        ],
+        [
+          "lagen sie",
+          "they lay"
+        ],
+        [
+          "in einer nachgebildeten Marsluft,",
+          "in simulated Martian air"
+        ],
+        [
+          "außerdem wurden sie",
+          "in addition they were"
+        ],
+        [
+          "mit unterschiedlich starken Röntgenstrahlen **bestrahlt**.",
+          "irradiated with X-rays of different strengths"
+        ]
+      ]
+    },
+    {
+      "en": "Nachdem die Tiere 24 Stunden lang Wasser **aufgenommen** hatten, zählte das Team, wie viele von ihnen wieder aktiv geworden waren.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nachdem die Tiere",
+          "After the animals"
+        ],
+        [
+          "24 Stunden lang",
+          "for 24 hours"
+        ],
+        [
+          "Wasser **aufgenommen** hatten,",
+          "had taken in water"
+        ],
+        [
+          "zählte das Team,",
+          "the team counted"
+        ],
+        [
+          "wie viele von ihnen",
+          "how many of them"
+        ],
+        [
+          "wieder aktiv geworden waren.",
+          "had become active again"
+        ]
+      ]
+    },
+    {
+      "en": "Die dünne Marsluft allein schadete den Tieren kaum, doch je stärker die **Strahlung** war, desto weniger Tiere wurden wieder aktiv.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die dünne Marsluft allein",
+          "The thin Martian air alone"
+        ],
+        [
+          "schadete den Tieren kaum,",
+          "hardly harmed the animals"
+        ],
+        [
+          "doch je stärker",
+          "but the stronger"
+        ],
+        [
+          "die **Strahlung** war,",
+          "the radiation was"
+        ],
+        [
+          "desto weniger Tiere",
+          "the fewer animals"
+        ],
+        [
+          "wurden wieder aktiv.",
+          "became active again"
+        ]
+      ]
+    },
+    {
+      "en": "Auf dem unbehandelten Marsboden reagierten die Tiere viel **empfindlicher** auf Strahlung als auf dem mit Wasser ausgewaschenen Boden.",
+      "b2": true,
+      "chunks": [
+        [
+          "Auf dem unbehandelten Marsboden",
+          "On the untreated Martian soil"
+        ],
+        [
+          "reagierten die Tiere",
+          "the animals reacted"
+        ],
+        [
+          "viel **empfindlicher** auf Strahlung",
+          "much more sensitively to radiation"
+        ],
+        [
+          "als auf dem",
+          "than on the"
+        ],
+        [
+          "mit Wasser ausgewaschenen Boden.",
+          "soil washed with water"
+        ]
+      ]
+    },
+    {
+      "en": "Mit ausreichendem **Schutz** vor UV-Licht könnten ausgetrocknete Bärtierchen nach Schätzung des Teams mehr als tausend Jahre auf dem Mars überdauern.",
+      "b2": true,
+      "chunks": [
+        [
+          "Mit ausreichendem **Schutz**",
+          "With enough protection"
+        ],
+        [
+          "vor UV-Licht",
+          "from UV light"
+        ],
+        [
+          "könnten ausgetrocknete Bärtierchen",
+          "dried-out tardigrades could"
+        ],
+        [
+          "nach Schätzung des Teams",
+          "according to the team's estimate"
+        ],
+        [
+          "mehr als tausend Jahre",
+          "more than a thousand years"
+        ],
+        [
+          "auf dem Mars überdauern.",
+          "last on Mars"
+        ]
+      ]
+    },
+    {
+      "en": "Allerdings handelt es sich nur um eine **Schätzung**, denn kosmische Strahlung wirkt möglicherweise anders als die im **Labor** verwendeten Röntgenstrahlen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Allerdings handelt es sich",
+          "However, it is"
+        ],
+        [
+          "nur um eine **Schätzung**,",
+          "only an estimate"
+        ],
+        [
+          "denn kosmische Strahlung",
+          "because cosmic radiation"
+        ],
+        [
+          "wirkt möglicherweise anders",
+          "may act differently"
+        ],
+        [
+          "als die im **Labor** verwendeten Röntgenstrahlen.",
+          "than the X-rays used in the lab"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "Tardigrades are very small animals and can survive long dry periods.",
+        "An international team tested the animals for Mars.",
+        "The team placed almost 6,000 dried-out animals on artificial Martian soil.",
+        "The animals lay in Martian air for up to 28 days and were irradiated.",
+        "After that, the animals took in water for a day.",
+        "The Martian air was not a problem, but strong radiation was dangerous.",
+        "On unwashed Martian soil, the animals were much more sensitive.",
+        "With good protection from UV light, they could perhaps survive over a thousand years.",
+        "But that is only an estimate from the lab."
+      ],
+      "sentences": [
+        {
+          "en": "**Bärtierchen** sind sehr kleine Tiere und können lange Trockenheit **überleben**.",
+          "chunks": [
+            [
+              "**Bärtierchen** sind",
+              "Tardigrades are"
+            ],
+            [
+              "sehr kleine Tiere",
+              "very small animals"
+            ],
+            [
+              "und können lange Trockenheit",
+              "and can long dryness"
+            ],
+            [
+              "**überleben**.",
+              "survive"
+            ]
+          ]
+        },
+        {
+          "en": "Ein internationales Team hat die Tiere für den Mars getestet.",
+          "chunks": [
+            [
+              "Ein internationales Team",
+              "An international team"
+            ],
+            [
+              "hat die Tiere",
+              "has the animals"
+            ],
+            [
+              "für den Mars getestet.",
+              "tested for Mars"
+            ]
+          ]
+        },
+        {
+          "en": "Das Team hat fast 6.000 **ausgetrocknete** Tiere auf **künstlichen** Marsboden gelegt.",
+          "chunks": [
+            [
+              "Das Team hat",
+              "The team has"
+            ],
+            [
+              "fast 6.000 **ausgetrocknete** Tiere",
+              "almost 6,000 dried-out animals"
+            ],
+            [
+              "auf **künstlichen** Marsboden gelegt.",
+              "placed on artificial Martian soil"
+            ]
+          ]
+        },
+        {
+          "en": "Die Tiere lagen bis zu 28 Tage in Marsluft und wurden **bestrahlt**.",
+          "chunks": [
+            [
+              "Die Tiere lagen",
+              "The animals lay"
+            ],
+            [
+              "bis zu 28 Tage",
+              "for up to 28 days"
+            ],
+            [
+              "in Marsluft",
+              "in Martian air"
+            ],
+            [
+              "und wurden **bestrahlt**.",
+              "and were irradiated"
+            ]
+          ]
+        },
+        {
+          "en": "Danach haben die Tiere einen Tag lang Wasser **aufgenommen**.",
+          "chunks": [
+            [
+              "Danach haben die Tiere",
+              "Then the animals have"
+            ],
+            [
+              "einen Tag lang",
+              "for one day"
+            ],
+            [
+              "Wasser **aufgenommen**.",
+              "taken in water"
+            ]
+          ]
+        },
+        {
+          "en": "Die Marsluft war kein Problem, aber starke **Strahlung** war gefährlich.",
+          "chunks": [
+            [
+              "Die Marsluft war",
+              "The Martian air was"
+            ],
+            [
+              "kein Problem,",
+              "no problem"
+            ],
+            [
+              "aber starke **Strahlung**",
+              "but strong radiation"
+            ],
+            [
+              "war gefährlich.",
+              "was dangerous"
+            ]
+          ]
+        },
+        {
+          "en": "Auf ungewaschenem Marsboden waren die Tiere viel **empfindlicher**.",
+          "chunks": [
+            [
+              "Auf ungewaschenem Marsboden",
+              "On unwashed Martian soil"
+            ],
+            [
+              "waren die Tiere",
+              "the animals were"
+            ],
+            [
+              "viel **empfindlicher**.",
+              "much more sensitive"
+            ]
+          ]
+        },
+        {
+          "en": "Mit gutem **Schutz** vor UV-Licht können sie vielleicht über tausend Jahre überleben.",
+          "chunks": [
+            [
+              "Mit gutem **Schutz** vor UV-Licht",
+              "With good protection from UV light"
+            ],
+            [
+              "können sie vielleicht",
+              "they can perhaps"
+            ],
+            [
+              "über tausend Jahre überleben.",
+              "survive over a thousand years"
+            ]
+          ]
+        },
+        {
+          "en": "Aber das ist nur eine **Schätzung** aus dem **Labor**.",
+          "chunks": [
+            [
+              "Aber das ist",
+              "But that is"
+            ],
+            [
+              "nur eine **Schätzung**",
+              "only an estimate"
+            ],
+            [
+              "aus dem **Labor**.",
+              "from the lab"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
