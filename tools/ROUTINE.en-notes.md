@@ -10,6 +10,11 @@
 
 영어판을 끝내 못 만들었으면 지문만 올린다(한국어 페이지는 그대로 나가고 그날 영어판만 없다). 마지막 답변에 이유를 한 줄 적는다.
 
+## 빠진 날 채우기
+비축분 발행(`tools/fallback.py`)은 지문만 올려서 그날 영어판이 빠진다. 예약 작업이 `python3 tools/hls.py missing <lang>`(최근 3개 지문 중 원본과 맞는 영어판이 없는 날)으로 그 날짜를 찾아 위 1~3을 그 날짜로 똑같이 한다. 그 날짜의 영어판 파일이 이미 있어도(발행 직전 원본이 비축분으로 바뀐 날) 밑그림부터 새로 쓴다. 원본 `content/` 파일은 고치지 않는다(바꾸면 발행이 다시 돌고 메일이 나간다).
+- 오늘 지문과 같이 쓸 때: 오늘 push에 `i18n/en/<lang>/<빠진 날>.json`을 함께 `git add`한다. 발행이 그날 영어판 페이지와 한국어 페이지의 영어 해설 줄까지 만든다.
+- 오늘 지문이 이미 있어 영어판만 쓸 때: `git add i18n/en/<lang>/<빠진 날>.json && git -c user.name="chrisjo" -c user.email="wonsang.dev@gmail.com" commit -m "영어판 채우기: <lang> <빠진 날>" && git push origin HEAD:main`. 페이지는 다음 발행 때 생긴다.
+
 ## 바꾸는 곳 (한국어 → 영어)
 - `title_ko`, `summary_ko`, `topic`, `chips`, `keywords`: 제목, 요약, 칩(`"6 sentences"`, `"Mostly N3"`, `"1 B2 sentence"`, `"About 4 min"`처럼), 키워드.
 - `words`의 뜻(둘째 칸). 독일어 성별과 복수는 `"Christmas market (masculine der, plural Weihnachtsmärkte)"`처럼 `masculine/feminine/neuter` + 관사, `plural` + 원문 복수형.
