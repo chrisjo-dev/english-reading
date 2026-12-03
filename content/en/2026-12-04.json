@@ -1,5 +1,5 @@
 {
-  "date": "",
+  "date": "2026-12-04",
   "category": "science",
   "topic": "문어의 몸",
   "title_ko": "심장이 셋인 문어의 몸",
@@ -383,5 +383,6 @@
       ]
     }
   },
-  "photo_scene": "A large brownish-red octopus clinging to a rocky seabed with its sucker-covered arms spread wide, soft diffused light filtering down from above, close-up underwater shot."
+  "photo_scene": "A large brownish-red octopus clinging to a rocky seabed with its sucker-covered arms spread wide, soft diffused light filtering down from above, close-up underwater shot.",
+  "from_pool": "003-octopus.json"
 }
