@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 63편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 61편
+- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 62편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 38편
 
 ## 최근 지문
@@ -20,13 +20,13 @@
 - [영어, 2026-11-30, 은하 망원경이 찾아낸 새 혜성](https://dokhaehanip.com/en/2026-11-30/): 출처 A space telescope hunting for dark matter just discovered something unexpected (ScienceDaily/ESA, 2026-11-25)
 - [영어, 2026-11-29, 팀장님과의 첫 일대일 면담](https://dokhaehanip.com/en/2026-11-29/)
 - [영어, 2026-11-28, 유기견 보호소에서 보낸 첫 토요일](https://dokhaehanip.com/en/2026-11-28/)
+- [일본어, 2026-12-04, 일본의 도시락](https://dokhaehanip.com/ja/2026-12-04/)
 - [일본어, 2026-12-03, 벚꽃 아래 꽃구경](https://dokhaehanip.com/ja/2026-12-03/)
 - [일본어, 2026-12-02, 무형문화유산이 된 일본의 서도](https://dokhaehanip.com/ja/2026-12-02/): 출처 日本の「書道」 無形文化遺産に登録決定 ユネスコ (NHKニュース, 2026-12-01)
 - [일본어, 2026-12-01, 동지에 먹는 호박과 팥](https://dokhaehanip.com/ja/2026-12-01/): 출처 かぼちゃを冬至に食べるワケは？ 行事食に込められた先人の知恵 (農林水産省)
 - [일본어, 2026-11-30, 1만 그루 은행나무의 노란 축제](https://dokhaehanip.com/ja/2026-11-30/): 출처 Sobue Ginkgo Yellow Leaf Festival Returns to Inazawa, Aichi, November 21 to 29 with About 10,000 Golden Ginkgo Trees (Holiday Travel, 2026-11-06)
 - [일본어, 2026-11-29, 문구점에서 고른 내년 수첩](https://dokhaehanip.com/ja/2026-11-29/)
 - [일본어, 2026-11-28, 강변에서 본 겨울 일루미네이션](https://dokhaehanip.com/ja/2026-11-28/)
-- [일본어, 2026-11-27, 눈을 감는 복어의 비밀](https://dokhaehanip.com/ja/2026-11-27/): 출처 Kaikyokan finds pufferfish wink evolved from muscles used to inflate the body (Science Japan, 2026-11-24)
 - [독일어, 2026-12-04, 화성 흙 위에서 버틴 곰벌레](https://dokhaehanip.com/de/2026-12-04/): 출처 Bärtierchen können über 1.000 Jahre auf dem Mars überleben (scinexx.de)
 - [독일어, 2026-12-03, 독일 도시의 대중교통 이용법](https://dokhaehanip.com/de/2026-12-03/)
 - [독일어, 2026-12-02, 오스트리아가 고르는 올해의 단어](https://dokhaehanip.com/de/2026-12-02/): 출처 Von Hitzesommer bis Hydration-break: Die Kandidaten für das Wort des Jahres stehen fest (Tiroler Tageszeitung)
