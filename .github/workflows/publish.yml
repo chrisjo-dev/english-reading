@@ -14,11 +14,14 @@ on:
     inputs:
       lang:
         description: "언어 코드 (en, ja, de)"
-        required: true
+        required: false
         default: en
       day:
-        description: "YYYY-MM-DD"
-        required: true
+        description: "YYYY-MM-DD (pairs 를 쓰면 비워도 된다)"
+        required: false
+      pairs:
+        description: "여러 언어를 한 실행으로: 'en:YYYY-MM-DD ja:YYYY-MM-DD'. 실행을 따로 여럿 보내면 기다리던 실행이 취소된다"
+        required: false
       send:
         description: "오늘 날짜가 아니어도 메일 발송"
         type: boolean
@@ -62,8 +65,15 @@ jobs:
 
       - name: Pick language and day
         id: pick
+        env:
+          IN_PAIRS: ${{ inputs.pairs }}
         run: |
-          if [ -n "${{ inputs.day }}" ]; then
+          if [ -n "$IN_PAIRS" ]; then
+            pairs="$IN_PAIRS"
+            for p in $pairs; do
+              [[ "$p" =~ ^[a-z]{2}:[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::pairs 형식이 아님: $p"; exit 1; }
+            done
+          elif [ -n "${{ inputs.day }}" ]; then
             pairs="${{ inputs.lang }}:${{ inputs.day }}"
           else
             # 한 번에 여러 커밋이 push돼도 놓치지 않도록 push 직전 커밋과 비교한다.

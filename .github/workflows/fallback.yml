@@ -89,6 +89,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           USED_PAIRS: ${{ steps.fallback.outputs.used_pairs }}
         run: |
+          # publish 는 동시 실행 묶음이 하나라 실행을 따로 여럿 보내면 기다리던 실행이 뒤 실행에 밀려 취소된다
+          # (2026-12-04 ja). de 가 아닌 언어는 실행 하나(pairs)로 묶어 보낸다.
+          rest=""
           for pair in $USED_PAIRS; do
             lang="${pair%%:*}"; day="${pair#*:}"
             if [ "$lang" = "de" ]; then
@@ -97,9 +100,43 @@ jobs:
               echo "de 오디오+publish 트리거: de-audio.yml day=$day"
               gh workflow run de-audio.yml -f day="$day"
             else
-              echo "publish 트리거: $lang $day"
-              gh workflow run publish.yml -f lang="$lang" -f day="$day"
+              rest="$rest $pair"
             fi
+          done
+          rest="${rest# }"
+          if [ -n "$rest" ]; then
+            echo "publish 트리거: $rest"
+            gh workflow run publish.yml -f pairs="$rest"
+          fi
+
+      - name: Re-publish missing pages
+        # 원본은 있는데 페이지가 없는 날(발행 실행이 취소되거나 실패한 날)을 다시 발행한다.
+        # 이 실행이 방금 발행을 보냈거나 발행 묶음 실행이 돌고 있으면 건너뛴다: 새로 보내면 기다리던 실행을 밀어낸다.
+        # 다음 예비 슬롯이 다시 본다. 이 경우 메일은 catchup(08:00 KST)이 본 메일로 보낸다.
+        if: steps.fallback.outputs.used_pairs == '' && steps.fallback.outputs.exit_code == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FALLBACK_DAY: ${{ inputs.day }}
+        run: |
+          git fetch -q origin main
+          todo=$(python tools/missing_pages.py $FALLBACK_DAY)
+          [ -n "$todo" ] || { echo "빠진 페이지 없음"; exit 0; }
+          echo "$todo"
+          busy=$(gh run list --limit 40 --json workflowName,status \
+            --jq '[.[] | select(.status != "completed" and (.workflowName | IN("publish","de-audio","weekly","backfill-word-audio")))] | length')
+          if [ "$busy" -gt 0 ]; then
+            echo "::warning::발행 묶음 실행 ${busy}개가 돌고 있어 이번에는 건너뜁니다: $(echo $todo)"
+            exit 0
+          fi
+          pairs=$(echo "$todo" | sed -n 's/^PUBLISH //p' | tr '\n' ' ')
+          pairs="${pairs% }"
+          if [ -n "$pairs" ]; then
+            echo "::warning::빠진 페이지 다시 발행: $pairs"
+            gh workflow run publish.yml -f pairs="$pairs"
+          fi
+          for day in $(echo "$todo" | sed -n 's/^DEAUDIO //p'); do
+            echo "::warning::빠진 페이지 다시 발행(de 음성부터): de:$day"
+            gh workflow run de-audio.yml -f day="$day"
           done
 
       - name: Open issues for used langs
