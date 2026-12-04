@@ -1,0 +1,152 @@
+{
+ "title_ko": "Snow-covered rime-ice trees by ropeway",
+ "summary_ko": "This JLPT N3 Japanese passage describes a two-day trip two friends take to a snowy mountain town. It is a made-up story for learners about a day when they rode a ropeway to the summit and saw juhyo, trees covered in snow and ice.",
+ "topic": "Rime-ice hike",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "4 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "rime ice",
+  "ropeway",
+  "mountain town",
+  "snow scenery"
+ ],
+ "words": [
+  [
+   "{出|で}かける",
+   "to go out"
+  ],
+  [
+   "ロープウェー",
+   "ropeway, cable car"
+  ],
+  [
+   "{乗|の}り{場|ば}",
+   "boarding area, platform"
+  ],
+  [
+   "{宿|やど}",
+   "inn, lodging"
+  ],
+  [
+   "{頂上|ちょうじょう}",
+   "summit, top"
+  ],
+  [
+   "{真|ま}っ{白|しろ}",
+   "pure white"
+  ],
+  [
+   "{震|ふる}える",
+   "to shiver, to tremble"
+  ],
+  [
+   "{氷|こおり}",
+   "ice"
+  ],
+  [
+   "{樹氷|じゅひょう}",
+   "rime ice (snow-and-ice-covered trees)"
+  ],
+  [
+   "{転|ころ}ぶ",
+   "to fall down, to trip"
+  ],
+  [
+   "{温|あたた}まる",
+   "to warm up"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～とおり (just as)",
+   "body": "`{言|い}ったとおり` means \"just as (they) said.\" Put `とおり` after the た-form of a verb to show that what actually happened matched what you heard or expected. After a noun it becomes `どおり`, as in `{予定|よてい}どおり` (as planned)."
+  },
+  {
+   "title": "～させる (causative)",
+   "body": "`{友|とも}だちを{笑|わら}わせました` means \"I made my friend laugh.\" Verbs ending in う like `{笑|わら}う` take `わせる`, and verbs like `{食|た}べる` take `させる`. You can use it even when you didn't mean to: your action caused someone else to do something."
+  }
+ ],
+ "answers": [
+  "My friend and I set off on a two-day, one-night trip to a mountain town with lots of snow.",
+  "On the morning of the second day, we rode a bus for about 40 minutes and arrived at the boarding area for the ropeway that goes up the mountain.",
+  "Before we left, someone at the inn told us, \"It's about minus 10 degrees at the summit,\" so I put on two pairs of gloves.",
+  "When I looked down from the ropeway window, the forest and the roofs were all pure white, and the view looked like a painting.",
+  "Just as the person at the inn had said, the wind at the summit was strong, and it was so cold that my body shivered.",
+  "In front of us stood trees turned white by snow and ice, and they looked like big animals.",
+  "According to the guide, these trees are called \"juhyo\" (rime ice), and they form on cold mountains with strong winds.",
+  "While we were walking near the rime ice, I slipped and fell in the snow and made my friend laugh.",
+  "After we came down the mountain, we drank hot cocoa at a small shop in town, and our bodies slowly warmed up.",
+  "On the bus home, the two of us talked about our next plan and decided to come back once more next February."
+ ],
+ "advanced": [
+  {
+   "word": "{山頂|さんちょう}",
+   "meaning": "mountain summit",
+   "confuse": "{頂上|ちょうじょう} can also mean the top of a building or the peak of something, but {山頂|さんちょう} is only used for the top of a mountain.",
+   "example": "ロープウェーを{降|お}りると、すぐ**{山頂|さんちょう}**の{駅|えき}でした。",
+   "example_ko": "When we got off the ropeway, we were right at the summit station."
+  },
+  {
+   "word": "{氷点下|ひょうてんか}",
+   "meaning": "below freezing",
+   "confuse": "In everyday speech people often say マイナス, while {氷点下|ひょうてんか} is common in weather forecasts and writing.",
+   "example": "{頂上|ちょうじょう}は**{氷点下|ひょうてんか}**10{度|ど}ぐらいでした。",
+   "example_ko": "It was about 10 degrees below freezing at the summit."
+  },
+  {
+   "word": "{凍|こお}りつく",
+   "meaning": "to freeze onto",
+   "confuse": null,
+   "example": "{雪|ゆき}が{木|き}の{枝|えだ}に**{凍|こお}りついて**いました。",
+   "example_ko": "The snow had frozen onto the tree branches."
+  },
+  {
+   "word": "{絶景|ぜっけい}",
+   "meaning": "breathtaking view",
+   "confuse": "{景色|けしき} means any view or scenery, while {絶景|ぜっけい} is only for an exceptionally beautiful view.",
+   "example": "ロープウェーの{窓|まど}から、**{絶景|ぜっけい}**が{見|み}えました。",
+   "example_ko": "A breathtaking view could be seen from the ropeway window."
+  },
+  {
+   "word": "{滑|すべ}る",
+   "meaning": "to slip",
+   "confuse": "{転|ころ}ぶ means to fall down, and {滑|すべ}る means your feet or something slides. They are often used together, as in {滑|すべ}って{転|ころ}ぶ.",
+   "example": "{凍|こお}った{雪|ゆき}の{上|うえ}で**{滑|すべ}って**、{転|ころ}んでしまいました。",
+   "example_ko": "I slipped on the frozen snow and fell down."
+  },
+  {
+   "word": "{防寒|ぼうかん}",
+   "meaning": "protection against the cold",
+   "confuse": null,
+   "example": "**{防寒|ぼうかん}**のために、{手袋|てぶくろ}を2{枚|まい}はめました。",
+   "example_ko": "To protect myself from the cold, I put on two pairs of gloves."
+  },
+  {
+   "word": "{麓|ふもと}",
+   "meaning": "foot of a mountain",
+   "confuse": null,
+   "example": "{山|やま}の**{麓|ふもと}**の{店|みせ}で、{熱|あつ}いココアを{飲|の}みました。",
+   "example_ko": "We drank hot cocoa at a shop at the foot of the mountain."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "My friend and I went out to a snowy town.",
+    "In the morning, we rode a bus for 40 minutes and went to the ropeway boarding area.",
+    "The person at the inn said, \"It's minus 10 degrees at the summit.\"",
+    "Outside the window, the forest and the roofs were pure white.",
+    "The wind at the summit was strong, and my body shivered.",
+    "The trees had turned white with snow and ice.",
+    "The name of these trees is \"juhyo\" (rime ice).",
+    "I fell down in the snow, and my friend laughed.",
+    "We drank hot cocoa at a shop in town, and our bodies warmed up.",
+    "\"Let's come again in February,\" the two of us said."
+   ]
+  }
+ }
+}
