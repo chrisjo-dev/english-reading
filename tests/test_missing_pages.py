@@ -25,10 +25,10 @@ def test_nothing_when_all_published_or_no_content():
 
 
 def test_fallback_sends_one_publish_run_for_non_de_languages():
-    import yaml
+    # CI 에는 PyYAML 이 없어 글자로 본다
     wf = mp.ROOT / ".github/workflows"
-    assert "pairs" in yaml.safe_load((wf / "publish.yml").read_text())[True]["workflow_dispatch"]["inputs"]
-    steps = yaml.safe_load((wf / "fallback.yml").read_text())["jobs"]["fallback"]["steps"]
-    trig = next(s["run"] for s in steps if s.get("name") == "Trigger publish")
+    assert "      pairs:\n" in (wf / "publish.yml").read_text()
+    fb = (wf / "fallback.yml").read_text()
+    trig = fb[fb.index("- name: Trigger publish"):fb.index("- name: Re-publish missing pages")]
     assert "gh workflow run publish.yml -f pairs=" in trig and "-f lang=" not in trig
-    assert any(s.get("name") == "Re-publish missing pages" for s in steps)
+    assert "python tools/missing_pages.py" in fb
