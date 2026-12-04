@@ -15,6 +15,7 @@
     --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); --bar-sh: 0 2px 10px rgba(16,24,40,.06); }
   .dr .card, .dr-pick { background: var(--card); border-radius: var(--card-r); padding: 22px 20px; box-shadow: var(--card-sh); }
   .dr-pick { margin: 12px 0 4px; }
+  .dr, .dr *, .dr-pick, .dr-pick * { box-sizing: border-box; }  /* 지문 페이지의 * { box-sizing } 이 주간 페이지에는 없다 */
   .dr .step, .dr-pick .step { font-size: 13px; font-weight: 700; color: var(--blue); }
   .dr h2, .dr-pick h2 { font-size: 20px; font-weight: 700; margin: 2px 0 16px; letter-spacing: -0.02em; }
   .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6; margin: -8px 0 16px; }

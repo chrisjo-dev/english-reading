@@ -555,6 +555,7 @@
   if (pick) {
     var pq = pick.querySelector('.dr-qts');
     if (pq) pq.classList.toggle('locked', locked());
+    if (locked()) gateShown('pick');
     pick.addEventListener('click', function (e) {
       var b = e.target.closest('[data-pick-mode]'); if (!b) return;
       var m = b.getAttribute('data-pick-mode');
