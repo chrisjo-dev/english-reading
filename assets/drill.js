@@ -26,7 +26,8 @@
     ga('word_gate_shown', { lang: LANG, day: DAY, from: from });
     if (AUTH.logEvent) AUTH.logEvent('gate_shown', LANG);
   }
-  CARDS.forEach(function (c) { c.l = LANG; c.d = DAY; c.k = LANG + '|' + DAY + '|' + c.w; });
+  // 주간 복습 페이지의 카드는 지문 날짜(d)를 갖고 온다(이슈 #77). 지문 페이지는 그 날짜
+  CARDS.forEach(function (c) { c.l = LANG; c.d = c.d || DAY; c.k = LANG + '|' + c.d + '|' + c.w; });
 
   function load() { try { var v = JSON.parse(localStorage.getItem(KEY)); if (v && v.items) return v; } catch (e) {} return { items: {} }; }
   function store(db) { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {} }
@@ -49,7 +50,10 @@
   }
   function showDue() {
     var el = document.getElementById('dr-due'); if (!el) return;
-    var due = dueCards(); el.hidden = !due.length; if (!due.length) return;
+    var due = dueCards(), pk = document.getElementById('dr-pick');
+    el.hidden = !due.length;
+    if (pk && pk.getAttribute('data-for') === 'due') { pk.hidden = !due.length; var pn = document.getElementById('dr-pick-n'); if (pn) pn.textContent = due.length; }
+    if (!due.length) return;
     var days = {}, nd = 0, wrong = 0;
     due.forEach(function (c) { if (!days[c.d]) { days[c.d] = 1; nd++; } if (c.x > 0) wrong++; });
     var one = Object.keys(days)[0];
@@ -477,7 +481,7 @@
       if (!rec) { rec = {}; rec.s = 0; rec.due = add(t, 1); }
       else if (it.wrong > 0) { rec.s = 0; rec.due = add(t, 1); }
       else if (rec.due && rec.due <= t) { rec.s = (rec.s || 0) + 1; rec.due = rec.s >= INT.length ? null : add(t, INT[rec.s]); }
-      ['k', 'l', 'd', 'w', 'r', 'm', 'mh', 'ex', 'sh', 'ek', 'au', 'sa', 'alts', 'sy'].forEach(function (f) { if (c[f] != null) rec[f] = c[f]; });
+      ['k', 'l', 'd', 'w', 'r', 'm', 'mh', 'ex', 'sh', 'ek', 'au', 'sa', 'alts', 'sy', 'cz', 'ca', 'ar'].forEach(function (f) { if (c[f] != null) rec[f] = c[f]; });
       rec.x = it.wrong; rec.t = now;
       db.items[c.k] = rec;
     });
@@ -543,6 +547,24 @@
         return '<button class="dr-ntype' + (done ? ' done' : i === 0 ? ' first' : '') + '" type="button" data-act="again" data-qt="' + q[0] + '"><span class="tx"><b>' + q[1] +
           (done ? '<i class="badge">방금 풀었어요</i>' : '') + '</b><span>' + q[2] + '</span></span><span class="go">' + (done ? '한 번 더' : '시작') + '</span></button>';
       }).join('') + '</div></section>';
+  }
+
+  // 복습 방식 고르기(이슈 #77): 오늘 복습(data-for=due)은 복습할 단어로, 주간 복습(data-for=week)은 그 주 카드 자료로 시작한다.
+  // 로그인 전에는 문제 방식에 자물쇠를 보이고 누르면 로그인으로 보낸다(지문 페이지 문제 풀기와 같은 규칙)
+  var pick = document.getElementById('dr-pick');
+  if (pick) {
+    var pq = pick.querySelector('.dr-qts');
+    if (pq) pq.classList.toggle('locked', locked());
+    if (locked()) gateShown('pick');
+    pick.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-pick-mode]'); if (!b) return;
+      var m = b.getAttribute('data-pick-mode');
+      if (m !== 'card' && locked()) { toJoin('pick'); location.href = joinHref('pick'); return; }
+      var list = pick.getAttribute('data-for') === 'week' ? CARDS : dueCards();
+      if (!list.length) return showDue();
+      ga(pick.getAttribute('data-for') === 'week' ? 'word_week_start' : 'word_review_start', { lang: LANG, mode: m, n: list.length });
+      start(list, m, 'review');
+    });
   }
 
   // 진입 카드

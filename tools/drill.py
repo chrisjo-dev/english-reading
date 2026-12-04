@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "22"  # 22: 설명 문장과 단어 칩을 뺐다(STEP 2 주요 단어와 같아서, design/page-declutter D02)
+VERSION = "23"  # 23: 복습 방식 고르기(카드, 문제 3종), 기록에 빈칸 예문과 관사 저장(이슈 #77). 22: 22: 설명 문장과 단어 칩을 뺐다(STEP 2 주요 단어와 같아서, design/page-declutter D02)
 SPEECH = {"en": "en-US", "ja": "ja-JP", "de": "de-DE"}
 DAYS = "월화수목금토일"
 
@@ -529,6 +529,7 @@ CSS = """  .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6
   .dr-dot.next span { color: rgba(255,255,255,.85); }
   .dr-gap { margin-top: 16px; }
   /* 문제 풀기 잠금과 기록 저장(시안 design/kakao-login K05, K07, K08) */
+  .dr-q4 { grid-template-columns: repeat(2, 1fr); margin: 0; }
   .dr-lk { display: none; font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 3px; }
   .dr-qts.locked .dr-lk { display: block; }
   .dr-qts.locked .dr-qt, .dr-qts.locked .dr-qt[aria-pressed=true] { border-color: #e2e6ea; background: #fff; color: var(--sub); }
@@ -551,6 +552,22 @@ CSS = """  .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6
 # 로그인 버튼 아이콘(카카오 말풍선, Google 컬러 G). 가입 화면(publish.account_pages)도 같은 것을 쓴다
 KAKAO_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.5 2 10.8c0 2.78 1.87 5.22 4.68 6.6l-.95 3.48c-.08.3.26.55.52.38l4.15-2.74c.52.06 1.06.1 1.6.1 5.52 0 10-3.5 10-7.82S17.52 3 12 3z"/></svg>'
 GOOGLE_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>'
+
+def pick_html(for_):
+    """복습 방식 고르기 카드(이슈 #77). for_: due(오늘 복습, 복습할 단어 수를 drill.js 가 채움) 또는 week(주간 복습)."""
+    title = '오늘 복습 <span id="dr-pick-n"></span>개' if for_ == "due" else "이번 주 단어로 문제 풀기"
+    desc = "카드나 문제로 골라서 복습해요." if for_ == "due" else "한 주 동안 나온 단어를 카드나 문제로 복습해요."
+    lk = '<span class="dr-lk">🔒 로그인</span>'
+    btns = ('<button class="dr-qt" type="button" data-pick-mode="card">카드로 외우기<small>단어 보고 뜻 떠올리기</small></button>'
+            f'<button class="dr-qt" type="button" data-pick-mode="quiz">뜻 고르기<small>4개 중 하나</small>{lk}</button>'
+            f'<button class="dr-qt" type="button" data-pick-mode="write">단어 쓰기<small>뜻 보고 입력</small>{lk}</button>'
+            f'<button class="dr-qt" type="button" data-pick-mode="cloze">빈칸 채우기<small>예문 보고 입력</small>{lk}</button>')
+    return ("<!-- drill-pick -->\n"
+            f'  <section class="card dr-card dr-pick" id="dr-pick" data-for="{for_}"{" hidden" if for_ == "due" else ""}>'
+            f'<div class="step">복습</div><h2>{title}</h2><p class="desc">{desc}</p>'
+            f'<div class="dr-qts"><div class="dr-qtypes dr-q4">{btns}</div></div></section>\n'
+            "<!-- /drill-pick -->\n")
+
 
 DUE_HTML = (
     "<!-- drill-due -->\n"
@@ -606,7 +623,7 @@ def apply(page, lang, day):
     # 날짜 지문 페이지에만 넣는다(아카이브, 복습 페이지 등은 그대로).
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day or "") or "</header>\n" not in page or "  .gnb {" not in page:
         return page
-    for a, b in (("<!-- drill-due -->", "<!-- /drill-due -->"), ("<!-- drill-card -->", "<!-- /drill-card -->")):
+    for a, b in (("<!-- drill-due -->", "<!-- /drill-due -->"), ("<!-- drill-pick -->", "<!-- /drill-pick -->"), ("<!-- drill-card -->", "<!-- /drill-card -->")):
         page = re.sub(re.escape(a) + r".*?" + re.escape(b) + r"\n\n?", "", page, count=1, flags=re.S)
     page = re.sub(r'<script type="application/json" id="drill-data">.*?</script>\n', "", page, count=1, flags=re.S)
     page = re.sub(r'<script id="drill-js"[^>]*>.*?</script>\n', "", page, count=1, flags=re.S)
@@ -621,7 +638,7 @@ def apply(page, lang, day):
         page = page.replace("  .gnb {", "  /* drill-css */\n" + CSS + "  /* /drill-css */\n  .gnb {", 1)
     # 복습 띠는 본문 맨 위에. 위 메뉴가 본문(main) 밖으로 나간 뒤(이슈 #20)에는 <main> 바로 다음이 그 자리다
     at = "<main>\n" if "<main>\n" in page and page.index("</header>\n") < page.index("<main>\n") else "</header>\n"
-    page = page.replace(at, at + DUE_HTML, 1)
+    page = page.replace(at, at + DUE_HTML + pick_html("due"), 1)
     if items:
         card = card_html(lang, day, items, _next_step(page))
         for anchor in ('  <section class="card vote"', '  <details class="card">', '  <section class="card sub"', "</main>"):

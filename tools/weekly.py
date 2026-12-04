@@ -20,10 +20,22 @@ import feedback  # noqa: E402
 import late3p  # noqa: E402
 import linewrite  # noqa: E402
 import migrate  # noqa: E402
+import drill  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = langs.SITE
 DAYS = "월화수목금토일"
+
+
+# 주간 페이지에는 지문 페이지의 색 변수와 기본 카드 규칙이 없어 단어 연습 창(.dr)과 고르기 카드(.dr-pick) 범위로 넣는다
+WEEK_DRILL_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; --blue-soft: #eff3fd;
+    --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); --bar-sh: 0 2px 10px rgba(16,24,40,.06); }
+  .dr .card, .dr-pick { background: var(--card); border-radius: var(--card-r); padding: 22px 20px; box-shadow: var(--card-sh); }
+  .dr-pick { margin: 12px 0 4px; }
+  .dr, .dr *, .dr-pick, .dr-pick * { box-sizing: border-box; }  /* 지문 페이지의 * { box-sizing } 이 주간 페이지에는 없다 */
+  .dr .step, .dr-pick .step { font-size: 13px; font-weight: 700; color: var(--blue); }
+  .dr h2, .dr-pick h2 { font-size: 20px; font-weight: 700; margin: 2px 0 16px; letter-spacing: -0.02em; }
+"""
 
 
 def collect(lang, end):
@@ -103,11 +115,18 @@ def build_page(lang, end):
     page = PAGE.replace("__SITE__", L["site"]).replace("__HEAD_EXTRA__", L["head_extra"]).replace("__SPAN__", span(end)).replace("__TOTAL__", str(total)).replace("__COUNT__", str(len(days))).replace("__LANG_NAME__", L["name"])
     desc = describe(lang, end, days)
     page = page.replace("__DESC__", html.escape(desc, quote=True)).replace("__LD__", review_ld(lang, end, days, desc))
-    page = page.replace("__GROUPS__", "\n".join(groups)).replace("__URL__", f"{SITE}/{lang}/review/{end}/")
+    # 이번 주 단어로 문제 풀기(이슈 #77): 그 주 지문들의 단어 카드 자료(날짜 d 포함)와 단어 연습 스타일, 스크립트를 넣는다
+    items = [dict(c, d=x["day"]) for x in days for c in drill.cards(lang, x["day"])]
+    pick = drill.pick_html("week") if items else ""
+    page = page.replace("__GROUPS__", pick + "\n".join(groups)).replace("__URL__", f"{SITE}/{lang}/review/{end}/")
     page = page.replace("__FOOTER_CSS__", "  " + FOOTER_CSS).replace("__FOOTER__", FOOTER_HTML)
     page = page.replace("__OG_IMAGE__", f"{SITE}/{lang}/{days[-1]['day']}/thumb.png")
     # 위 메뉴(시안 A, 이슈 #20). 복습 페이지에는 구독 칸이 없어 그 언어 첫 화면의 구독 칸으로 보낸다
     page = page.replace("__GNB_CSS__", gnb.css_block()).replace("__GNB_JS__", gnb.SCRIPT).replace("__GNB__", gnb.header_html(lang, f"/{lang}/#subscribe"))
+    if items:
+        page = page.replace("</style>", WEEK_DRILL_CSS + drill.CSS + "</style>", 1)
+        data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
+        page = page.replace("</body>", f'<script type="application/json" id="drill-data">{data}</script>\n' + drill.SCRIPT.replace("__V__", drill.VERSION) + "</body>", 1)
     page = feedback.apply(page, lang, f"{SITE}/{lang}/review/{end}/")
     page = migrate.apply(page)  # 예전 주소의 학습 기록 받기
     page = linewrite.weekly(page, lang, end)

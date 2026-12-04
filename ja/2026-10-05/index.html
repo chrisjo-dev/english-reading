@@ -408,6 +408,7 @@
   .dr-dot.next span { color: rgba(255,255,255,.85); }
   .dr-gap { margin-top: 16px; }
   /* 문제 풀기 잠금과 기록 저장(시안 design/kakao-login K05, K07, K08) */
+  .dr-q4 { grid-template-columns: repeat(2, 1fr); margin: 0; }
   .dr-lk { display: none; font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 3px; }
   .dr-qts.locked .dr-lk { display: block; }
   .dr-qts.locked .dr-qt, .dr-qts.locked .dr-qt[aria-pressed=true] { border-color: #e2e6ea; background: #fff; color: var(--sub); }
@@ -741,6 +742,9 @@
 <!-- drill-due -->
   <div class="dr-due" id="dr-due" hidden><span class="ic" id="dr-due-n"></span><div class="tx"><b id="dr-due-t"></b><span id="dr-due-s"></span></div><button class="go" type="button" id="dr-due-go">복습하기</button></div>
 <!-- /drill-due -->
+<!-- drill-pick -->
+  <section class="card dr-card dr-pick" id="dr-pick" data-for="due" hidden><div class="step">복습</div><h2>오늘 복습 <span id="dr-pick-n"></span>개</h2><p class="desc">카드나 문제로 골라서 복습해요.</p><div class="dr-qts"><div class="dr-qtypes dr-q4"><button class="dr-qt" type="button" data-pick-mode="card">카드로 외우기<small>단어 보고 뜻 떠올리기</small></button><button class="dr-qt" type="button" data-pick-mode="quiz">뜻 고르기<small>4개 중 하나</small><span class="dr-lk">🔒 로그인</span></button><button class="dr-qt" type="button" data-pick-mode="write">단어 쓰기<small>뜻 보고 입력</small><span class="dr-lk">🔒 로그인</span></button><button class="dr-qt" type="button" data-pick-mode="cloze">빈칸 채우기<small>예문 보고 입력</small><span class="dr-lk">🔒 로그인</span></button></div></div></section>
+<!-- /drill-pick -->
   <div class="top">
     <div class="hero"><img src="photo.jpg" width="1200" height="630" alt="" fetchpriority="high"></div>
     <time class="date" datetime="2026-10-05">2026년 10월 5일 월요일 <span class="cat cat-culture">일상과 문화</span></time>
@@ -805,7 +809,7 @@
 
 
 <!-- drill-card -->
-  <section class="card dr-card" id="drill" data-v="22">
+  <section class="card dr-card" id="drill" data-v="23">
     <div class="step">STEP 4</div>
     <h2>오늘 단어 외우기</h2>
     <div class="dr-modes">
@@ -1362,7 +1366,7 @@
 </script>
 <script type="application/json" id="drill-data">[{"w": "運動会", "m": "운동회", "r": "うんどうかい", "cz": "<ruby>来週<rt>らいしゅう<\/rt><\/ruby>の<ruby>土曜日<rt>どようび<\/rt><\/ruby>に、<ruby>学校<rt>がっこう<\/rt><\/ruby>で<span class=\"dr-blank\"><\/span>があります。", "ca": "運動会", "ex": "<ruby>来週<rt>らいしゅう<\/rt><\/ruby>の<ruby>土曜日<rt>どようび<\/rt><\/ruby>に、<ruby>学校<rt>がっこう<\/rt><\/ruby>で<b><ruby>運動会<rt>うんどうかい<\/rt><\/ruby><\/b>があります。", "sh": "<ruby>来週<rt>らいしゅう<\/rt><\/ruby>の<ruby>土曜日<rt>どようび<\/rt><\/ruby>に、<ruby>学校<rt>がっこう<\/rt><\/ruby>で<b><ruby>運動会<rt>うんどうかい<\/rt><\/ruby><\/b>があります。", "ek": "다음 주 토요일에 학교에서 운동회가 있습니다.", "sa": "/ja/2026-10-05/audio/s1.mp3", "au": "/ja/2026-10-05/audio/w1.mp3", "alts": ["방과 후", "선수", "선발되다", "지치다, 피곤하다", "전력, 온 힘"]}, {"w": "放課後", "m": "방과 후", "sy": ["じゅぎょうご", "授業後"], "r": "ほうかご", "cz": "<ruby>今日<rt>きょう<\/rt><\/ruby>は<span class=\"dr-blank\"><\/span>に<ruby>友<rt>とも<\/rt><\/ruby>だちと<ruby>一緒<rt>いっしょ<\/rt><\/ruby>に<ruby>走<rt>はし<\/rt><\/ruby>る<ruby>練習<rt>れんしゅう<\/rt><\/ruby>をしました。", "ca": "放課後", "ex": "<ruby>今日<rt>きょう<\/rt><\/ruby>は<b><ruby>放課後<rt>ほうかご<\/rt><\/ruby><\/b>に<ruby>友<rt>とも<\/rt><\/ruby>だちと<ruby>一緒<rt>いっしょ<\/rt><\/ruby>に<ruby>走<rt>はし<\/rt><\/ruby>る<ruby>練習<rt>れんしゅう<\/rt><\/ruby>をしました。", "sh": "<ruby>今日<rt>きょう<\/rt><\/ruby>は<b><ruby>放課後<rt>ほうかご<\/rt><\/ruby><\/b>に<ruby>友<rt>とも<\/rt><\/ruby>だちと<ruby>一緒<rt>いっしょ<\/rt><\/ruby>に<ruby>走<rt>はし<\/rt><\/ruby>る<ruby>練習<rt>れんしゅう<\/rt><\/ruby>をしました。", "ek": "오늘은 방과 후에 친구들과 함께 달리기 연습을 했습니다.", "sa": "/ja/2026-10-05/audio/s2.mp3", "au": "/ja/2026-10-05/audio/w2.mp3", "alts": ["운동회", "선수", "선발되다", "지치다, 피곤하다", "전력, 온 힘"]}, {"w": "選手", "m": "선수", "r": "せんしゅ", "cz": "わたしはリレーの<span class=\"dr-blank\"><\/span>に<ruby>選<rt>えら<\/rt><\/ruby>ばれました。", "ca": "選手", "ex": "わたしはリレーの<b><ruby>選手<rt>せんしゅ<\/rt><\/ruby><\/b>に<ruby>選<rt>えら<\/rt><\/ruby>ばれました。", "sh": "わたしはリレーの<b><ruby>選手<rt>せんしゅ<\/rt><\/ruby><\/b>に<ruby>選<rt>えら<\/rt><\/ruby>ばれました。", "ek": "저는 릴레이 선수로 선발됐습니다.", "sa": "/ja/2026-10-05/audio/s3.mp3", "au": "/ja/2026-10-05/audio/w3.mp3", "alts": ["운동회", "방과 후", "선발되다", "지치다, 피곤하다", "전력, 온 힘"]}, {"w": "選ばれる", "m": "선발되다", "r": "えらばれる", "cz": "わたしはリレーの<ruby>選手<rt>せんしゅ<\/rt><\/ruby>に<span class=\"dr-blank\"><\/span>。", "ca": "選ばれました", "ex": "わたしはリレーの<ruby>選手<rt>せんしゅ<\/rt><\/ruby>に<b><ruby>選<rt>えら<\/rt><\/ruby>ばれました<\/b>。", "sh": "わたしはリレーの<ruby>選手<rt>せんしゅ<\/rt><\/ruby>に<b><ruby>選<rt>えら<\/rt><\/ruby>ばれました<\/b>。", "ek": "저는 릴레이 선수로 선발됐습니다.", "sa": "/ja/2026-10-05/audio/s3.mp3", "au": "/ja/2026-10-05/audio/w4.mp3", "alts": ["운동회", "방과 후", "선수", "지치다, 피곤하다", "전력, 온 힘"]}, {"w": "疲れる", "m": "지치다, 피곤하다", "sy": ["くたびれる"], "r": "つかれる", "cz": "1<ruby>時間<rt>じかん<\/rt><\/ruby><ruby>半<rt>はん<\/rt><\/ruby>ぐらい<ruby>練習<rt>れんしゅう<\/rt><\/ruby>したので、とても<span class=\"dr-blank\"><\/span>。", "ca": "疲れました", "ex": "1<ruby>時間<rt>じかん<\/rt><\/ruby><ruby>半<rt>はん<\/rt><\/ruby>ぐらい<ruby>練習<rt>れんしゅう<\/rt><\/ruby>したので、とても<b><ruby>疲<rt>つか<\/rt><\/ruby>れました<\/b>。", "sh": "1<ruby>時間<rt>じかん<\/rt><\/ruby><ruby>半<rt>はん<\/rt><\/ruby>ぐらい<ruby>練習<rt>れんしゅう<\/rt><\/ruby>したので、とても<b><ruby>疲<rt>つか<\/rt><\/ruby>れました<\/b>。", "ek": "1시간 반 정도 연습해서 매우 피곤했습니다.", "sa": "/ja/2026-10-05/audio/s4.mp3", "au": "/ja/2026-10-05/audio/w5.mp3", "alts": ["운동회", "방과 후", "선수", "선발되다", "전력, 온 힘"]}, {"w": "全力", "m": "전력, 온 힘", "sy": ["ほんき", "本気"], "r": "ぜんりょく", "cz": "<ruby>明日<rt>あした<\/rt><\/ruby>も<span class=\"dr-blank\"><\/span>で<ruby>頑張<rt>がんば<\/rt><\/ruby>るつもりです。", "ca": "全力", "ex": "<ruby>明日<rt>あした<\/rt><\/ruby>も<b><ruby>全力<rt>ぜんりょく<\/rt><\/ruby><\/b>で<ruby>頑張<rt>がんば<\/rt><\/ruby>るつもりです。", "sh": "<ruby>明日<rt>あした<\/rt><\/ruby>も<b><ruby>全力<rt>ぜんりょく<\/rt><\/ruby><\/b>で<ruby>頑張<rt>がんば<\/rt><\/ruby>るつもりです。", "ek": "내일도 전력으로 열심히 할 생각입니다.", "sa": "/ja/2026-10-05/audio/s5.mp3", "au": "/ja/2026-10-05/audio/w6.mp3", "alts": ["운동회", "방과 후", "선수", "선발되다", "지치다, 피곤하다"]}]</script>
 <script id="auth-js" src="/assets/auth.js?v=3" defer></script>
-<script id="drill-js" data-v="22" src="/assets/drill.js?v=22" defer></script>
+<script id="drill-js" data-v="23" src="/assets/drill.js?v=23" defer></script>
 <script id="vote-js">
 window.dkhEvent=window.dkhEvent||function(o){try{var k='dkh-vid',v=localStorage.getItem(k);if(!/^[a-f0-9]{32}$/.test(v||'')){v=[].map.call(crypto.getRandomValues(new Uint8Array(16)),function(b){return('0'+b.toString(16)).slice(-2);}).join('');localStorage.setItem(k,v);}o.vid=v;navigator.sendBeacon('https://api.dokhaehanip.com/events',JSON.stringify(o));}catch(e){}};
 (function () {
