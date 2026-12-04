@@ -110,7 +110,7 @@ def draft(key):
     if e and e["status"] != "draft":
         print(f"이미 처리한 안내 메일이 있어 건너뜀: {e['id']} ({e['status']})")
         return None
-    body = {**mail, "template": "naked"}  # filters 를 주지 않으면 구독자 전원
+    body = {**mail, "template": send_email.TEMPLATE}  # filters 를 주지 않으면 구독자 전원
     if e:
         return send_email.call("PATCH", f"/emails/{e['id']}", body)
     return send_email.call("POST", "/emails", {**body, "status": "draft", "metadata": {"announce": key}})

@@ -24,6 +24,9 @@ import build_email  # noqa: E402
 import langs  # noqa: E402
 
 API = "https://api.buttondown.com/v1"
+# 메일 HTML 은 build_email 이 다 그린다. naked(틀 없이 그대로)는 유료 기능이라 2026-12-02 무렵부터 무료 계정에서 거절돼
+# 머리말을 붙이지 않는 classic 을 쓴다. 맨 아래에 Buttondown 꼬리말(구독, 수신거부, Powered by)이 붙는다.
+TEMPLATE = "classic"
 
 
 def call(method, path, body=None):
@@ -153,7 +156,7 @@ def send(mail, lang, key, value, level="b", extra_meta=None):
             continue
         if e["status"] == "draft":
             # 지난 실행이 초안만 만들고 실패한 경우: 그 초안을 최신 내용으로 고쳐 다시 보낸다.
-            draft = call("PATCH", f"/emails/{e['id']}", {**mail, "template": "naked", "filters": audience(lang, level)})
+            draft = call("PATCH", f"/emails/{e['id']}", {**mail, "template": TEMPLATE, "filters": audience(lang, level)})
             break
         if e["status"] in ("errored", "throttled"):
             # 일부 구독자에게 나갔을 수 있으므로 자동으로 다시 보내지 않고 실패로 드러낸다.
@@ -167,7 +170,7 @@ def send(mail, lang, key, value, level="b", extra_meta=None):
     if extra_meta:
         metadata.update(extra_meta)
     if draft is None:
-        draft = call("POST", "/emails", {**mail, "status": "draft", "template": "naked",
+        draft = call("POST", "/emails", {**mail, "status": "draft", "template": TEMPLATE,
                                           "filters": audience(lang, level), "metadata": metadata})
     release(draft["id"], mail["body"])
     wait_sent(draft["id"])
@@ -332,7 +335,7 @@ def catchup(lang, day, level="b"):
         note = ('<p style="max-width:560px;margin:0 auto 8px;font-size:13px;color:#6b7684;text-align:center;">'
                 '아침에 받지 못하신 분께 다시 보내 드려요.</p>\n')
         mail["body"] = mail["body"].replace('<table role="presentation"', note + '<table role="presentation"', 1)
-        draft = call("POST", "/emails", {**mail, "status": "draft", "template": "naked",
+        draft = call("POST", "/emails", {**mail, "status": "draft", "template": TEMPLATE,
                                           "filters": {"predicate": "and", "groups": [], "filters": [
                                               {"field": "subscriber.metadata.catchup", "operator": "equals", "value": tag}]},
                                           "metadata": {"lang": lang, "level": meta_level(effective_level), "catchup_of": catchup_tag_prefix}})
