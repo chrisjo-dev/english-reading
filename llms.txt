@@ -8,18 +8,18 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 63편
+- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 64편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 63편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 39편
 
 ## 최근 지문
+- [영어, 2026-12-05, 동생에게 배운 첫 스케이트](https://dokhaehanip.com/en/2026-12-05/)
 - [영어, 2026-12-04, 심장이 셋인 문어의 몸](https://dokhaehanip.com/en/2026-12-04/): 출처 Octopus (PBS Nature)
 - [영어, 2026-12-03, 하늘이 파란 이유](https://dokhaehanip.com/en/2026-12-03/)
 - [영어, 2026-12-02, 쇼핑 다음 날의 나눔 축제](https://dokhaehanip.com/en/2026-12-02/): 출처 GivingTuesday 2025 Results (GivingTuesday, 2025-12-03)
 - [영어, 2026-12-01, 시계로 위치를 찾는 GPS](https://dokhaehanip.com/en/2026-12-01/): 출처 How Does GPS Work? (Britannica)
 - [영어, 2026-11-30, 은하 망원경이 찾아낸 새 혜성](https://dokhaehanip.com/en/2026-11-30/): 출처 A space telescope hunting for dark matter just discovered something unexpected (ScienceDaily/ESA, 2026-11-25)
 - [영어, 2026-11-29, 팀장님과의 첫 일대일 면담](https://dokhaehanip.com/en/2026-11-29/)
-- [영어, 2026-11-28, 유기견 보호소에서 보낸 첫 토요일](https://dokhaehanip.com/en/2026-11-28/)
 - [일본어, 2026-12-05, 로프웨이로 만난 눈 덮인 수빙](https://dokhaehanip.com/ja/2026-12-05/)
 - [일본어, 2026-12-04, 일본의 도시락](https://dokhaehanip.com/ja/2026-12-04/)
 - [일본어, 2026-12-03, 벚꽃 아래 꽃구경](https://dokhaehanip.com/ja/2026-12-03/)

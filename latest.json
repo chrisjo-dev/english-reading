@@ -1,52 +1,72 @@
 {
  "date": "2026-12-05",
- "words_total": 1351,
+ "words_total": 1363,
  "langs": {
   "en": {
-   "count": 63,
-   "latest": "2026-12-04",
-   "topic": "문어의 몸",
+   "count": 64,
+   "latest": "2026-12-05",
+   "topic": "첫 스케이트",
    "sentences": [
-    "An octopus may look strange from the outside, but its body is even stranger on the inside.",
-    "It has three hearts: two pump blood through the **gills**, where the blood picks up oxygen, and the third sends that blood around the rest of the body.",
-    "Its blood is blue, not red, because it uses a protein with **copper** to carry oxygen **instead of** the iron in our blood.",
-    "About **two-thirds** of its nerve cells are not in its head but in its eight arms, which helps it move them with great skill."
+    "On Saturday afternoon, Jiwoo finally agreed to go ice skating with her younger sister, Yerin, at an outdoor **rink** downtown.",
+    "Yerin used to take skating lessons every winter when she was a child, but Jiwoo had never even tried on a pair of **skates**.",
+    "As soon as she stepped onto the ice, her legs began to **shake**, and she **grabbed** the wall with both hands.",
+    "Yerin stayed calm and told her to bend her knees a little, **lean** forward, and stop looking down at her feet."
    ],
    "chips": [
-    "6문장",
+    "10문장",
     "B1 위주",
-    "B2 1문장",
-    "약 3분"
+    "B2 2문장",
+    "약 5분"
    ],
-   "answer": "문어는 겉에서 보기에도 이상해 보일 수 있지만, 몸 안은 훨씬 더 이상하다.",
+   "answer": "토요일 오후, 지우는 마침내 여동생 예린과 함께 시내의 야외 스케이트장에 아이스 스케이트를 타러 가기로 했다.",
    "words": [
     [
-     "gill",
-     "아가미"
+     "rink",
+     "스케이트장, 링크"
     ],
     [
-     "copper",
-     "구리"
+     "skate",
+     "스케이트 (신발)"
     ],
     [
-     "instead of",
-     "~대신에"
+     "shake",
+     "떨리다, 흔들리다"
     ],
     [
-     "two-thirds",
-     "3분의 2"
+     "grab",
+     "붙잡다, 움켜쥐다"
     ],
     [
-     "nerve cell",
-     "신경 세포"
+     "lean",
+     "기울이다, 기대다"
     ],
     [
-     "blend in",
-     "(주변과) 섞여 눈에 띄지 않다"
+     "glide",
+     "미끄러지다"
     ],
     [
-     "reminder",
-     "다시 일깨워 주는 것"
+     "balance",
+     "균형"
+    ],
+    [
+     "pride",
+     "자존심, 자부심"
+    ],
+    [
+     "rhythm",
+     "리듬, 박자"
+    ],
+    [
+     "on one's own",
+     "혼자서, 스스로"
+    ],
+    [
+     "stand",
+     "가판대, 노점"
+    ],
+    [
+     "sore",
+     "아픈, 쑤시는"
     ]
    ],
    "review": {
@@ -196,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-05",
+   "topic": "첫 스케이트"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-05",
    "topic": "수빙 산행"
@@ -294,11 +319,6 @@
    "lang": "de",
    "day": "2026-11-29",
    "topic": "비밀 선물 교환"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-28",
-   "topic": "보호소 봉사"
   }
  ],
  "hl": {
