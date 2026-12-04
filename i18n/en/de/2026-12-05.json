@@ -1,0 +1,617 @@
+{
+  "title_ko": "Bern's arcades on a rainy day",
+  "summary_ko": "A B1–B2 German reading, written as a made-up story about a traveler who left their umbrella on the train and explored Bern's old town under its covered arcades on a rainy day. Along the way they find shops behind cellar doors in the pavement, moving figures on a clock tower, and bears in their winter rest.",
+  "topic": "Bern's arcades",
+  "chips": [
+    "9 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 5 min"
+  ],
+  "keywords": [
+    "arcades",
+    "cellar doors",
+    "clock tower",
+    "a day without an umbrella"
+  ],
+  "words": [
+    [
+      "Regenschirm",
+      "umbrella (masculine der, plural Regenschirme)"
+    ],
+    [
+      "Laube",
+      "arcade, covered walkway (feminine die, plural Lauben)"
+    ],
+    [
+      "überdacht",
+      "covered, roofed"
+    ],
+    [
+      "Schaufenster",
+      "shop window (neuter das, plural Schaufenster)"
+    ],
+    [
+      "heftig",
+      "heavy, intense"
+    ],
+    [
+      "Kellertür",
+      "cellar door (feminine die, plural Kellertüren)"
+    ],
+    [
+      "beschließen",
+      "to decide, to resolve"
+    ],
+    [
+      "Figur",
+      "figure (feminine die, plural Figuren)"
+    ],
+    [
+      "Gehege",
+      "enclosure (neuter das, plural Gehege)"
+    ],
+    [
+      "Winterruhe",
+      "winter rest, winter dormancy (feminine die)"
+    ],
+    [
+      "bummeln",
+      "to stroll, to wander"
+    ]
+  ],
+  "points": [
+    {
+      "title": "damit and zu + infinitive — purpose and decision",
+      "body": "`Ich beschloss, ... einen heißen Tee zu trinken, damit mir wieder warm wurde` combines two structures. After verbs like `beschließen`, `versuchen` or `vorhaben`, a comma follows and then `zu` + infinitive, with `zu trinken` at the very end. `damit` means \"so that\" and starts a subordinate clause, so its verbs `wurde` and `konnte` go to the end. If both parts had the same subject you could use `um ... zu`, but here the subject changes (`mir` getting warm, `meine Jacke` drying), so `damit` is needed."
+    },
+    {
+      "title": "sein + past participle — the state passive",
+      "body": "`die Gassen ... sind von langen Lauben gesäumt` means \"the lanes are lined with long arcades\" and describes a present state. `werden` + participle (`werden gesäumt`) focuses on an action happening, while `sein` + participle describes the resulting state. The agent or means is added with `von` + dative (`von langen Lauben`)."
+    }
+  ],
+  "answers": [
+    "When I arrived in Bern on a rainy December morning, I realized that my umbrella was still travelling on the train.",
+    "Luckily, the lanes of the old town are lined with long arcades, that is, covered walkways under which you can shop and stay dry.",
+    "An older woman who was standing next to me in front of a shop window explained that the arcades are several kilometers long in total.",
+    "Without these walkways I would have been soaked within a few minutes, because by then the rain was falling harder and harder.",
+    "A real surprise were the slanted cellar doors in the pavement, behind which small shops, bars and even theaters are hidden.",
+    "I decided to drink a hot tea in one of these cellars so that I would warm up again and my jacket could dry.",
+    "At noon I stood in front of the famous clock tower, where small figures move shortly before every full hour.",
+    "Then I looked for the bears by the river, but they were in their winter rest in their enclosure built on the steep riverbank.",
+    "If I came back in spring, I would see the bears awake, but even in sunshine I would rather stroll under the arcades."
+  ],
+  "advanced": [
+    {
+      "word": "Sehenswürdigkeit",
+      "meaning": "sight, tourist attraction (feminine die, plural Sehenswürdigkeiten)",
+      "confuse": null,
+      "example": "Der Turm ist die bekannteste **Sehenswürdigkeit** der Stadt.",
+      "example_ko": "The tower is the city's best-known sight."
+    },
+    {
+      "word": "Wahrzeichen",
+      "meaning": "landmark, emblem (neuter das, plural Wahrzeichen)",
+      "confuse": "`Zeichen` means \"sign, signal\"",
+      "example": "Der Bär ist das **Wahrzeichen** von Bern.",
+      "example_ko": "The bear is the emblem of Bern."
+    },
+    {
+      "word": "verbergen",
+      "meaning": "to hide, to conceal",
+      "confuse": "Similar to `verstecken`, but more formal",
+      "example": "Hinter der alten Tür **verbirgt** sich ein kleiner Garten.",
+      "example_ko": "Behind the old door a small garden is hidden."
+    },
+    {
+      "word": "durchnässt",
+      "meaning": "soaked, drenched",
+      "confuse": "Stronger than `nass`",
+      "example": "Nach dem Spaziergang war ich völlig **durchnässt**.",
+      "example_ko": "After the walk I was completely soaked."
+    },
+    {
+      "word": "Unterschlupf",
+      "meaning": "shelter (masculine der)",
+      "confuse": null,
+      "example": "Wir suchten unter einer Brücke **Unterschlupf**.",
+      "example_ko": "We looked for shelter under a bridge."
+    },
+    {
+      "word": "Gewölbe",
+      "meaning": "vault, vaulted cellar (neuter das, plural Gewölbe)",
+      "confuse": null,
+      "example": "Das Café liegt in einem alten **Gewölbe** unter der Erde.",
+      "example_ko": "The café is in an old underground vault."
+    },
+    {
+      "word": "schlendern",
+      "meaning": "to stroll leisurely",
+      "confuse": "Spelled similarly to `schleudern` (to hurl)",
+      "example": "Am Abend **schlenderten** wir durch die Altstadt.",
+      "example_ko": "In the evening we strolled through the old town."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Als ich an einem regnerischen Dezembermorgen in Bern ankam, merkte ich, dass mein **Regenschirm** noch im Zug unterwegs war.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich",
+          "when I"
+        ],
+        [
+          "an einem regnerischen Dezembermorgen",
+          "on a rainy December morning"
+        ],
+        [
+          "in Bern ankam,",
+          "arrived in Bern,"
+        ],
+        [
+          "merkte ich,",
+          "I noticed"
+        ],
+        [
+          "dass mein **Regenschirm**",
+          "that my umbrella"
+        ],
+        [
+          "noch im Zug",
+          "still on the train"
+        ],
+        [
+          "unterwegs war.",
+          "was travelling."
+        ]
+      ]
+    },
+    {
+      "en": "Zum Glück sind die Gassen der Altstadt von langen **Lauben** gesäumt, also **überdachten** Gängen, unter denen man trocken einkaufen kann.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zum Glück",
+          "luckily"
+        ],
+        [
+          "sind die Gassen der Altstadt",
+          "the lanes of the old town are"
+        ],
+        [
+          "von langen **Lauben** gesäumt,",
+          "lined with long arcades,"
+        ],
+        [
+          "also **überdachten** Gängen,",
+          "that is, covered walkways"
+        ],
+        [
+          "unter denen man",
+          "under which you"
+        ],
+        [
+          "trocken einkaufen kann.",
+          "can shop and stay dry."
+        ]
+      ]
+    },
+    {
+      "en": "Eine ältere Frau, die neben mir vor einem **Schaufenster** stand, erklärte mir, dass die Lauben insgesamt mehrere Kilometer lang sind.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine ältere Frau,",
+          "an older woman"
+        ],
+        [
+          "die neben mir",
+          "who next to me"
+        ],
+        [
+          "vor einem **Schaufenster** stand,",
+          "stood in front of a shop window,"
+        ],
+        [
+          "erklärte mir,",
+          "explained to me"
+        ],
+        [
+          "dass die Lauben",
+          "that the arcades"
+        ],
+        [
+          "insgesamt mehrere Kilometer lang sind.",
+          "are several kilometers long in total."
+        ]
+      ]
+    },
+    {
+      "en": "Ohne diese Gänge wäre ich schon nach wenigen Minuten völlig nass gewesen, denn der Regen fiel inzwischen immer **heftiger**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Ohne diese Gänge",
+          "without these walkways"
+        ],
+        [
+          "wäre ich",
+          "I would have been"
+        ],
+        [
+          "schon nach wenigen Minuten",
+          "within just a few minutes"
+        ],
+        [
+          "völlig nass gewesen,",
+          "completely wet,"
+        ],
+        [
+          "denn der Regen",
+          "because the rain"
+        ],
+        [
+          "fiel inzwischen",
+          "was by then falling"
+        ],
+        [
+          "immer **heftiger**.",
+          "harder and harder."
+        ]
+      ]
+    },
+    {
+      "en": "Eine echte Überraschung waren die schrägen **Kellertüren** im Boden, hinter denen sich kleine Läden, Bars und sogar Theater verstecken.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine echte Überraschung",
+          "a real surprise"
+        ],
+        [
+          "waren die schrägen **Kellertüren**",
+          "were the slanted cellar doors"
+        ],
+        [
+          "im Boden,",
+          "in the ground,"
+        ],
+        [
+          "hinter denen sich",
+          "behind which"
+        ],
+        [
+          "kleine Läden, Bars und sogar Theater",
+          "small shops, bars and even theaters"
+        ],
+        [
+          "verstecken.",
+          "are hidden."
+        ]
+      ]
+    },
+    {
+      "en": "Ich **beschloss**, in einem dieser Keller einen heißen Tee zu trinken, damit mir wieder warm wurde und meine Jacke trocknen konnte.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich **beschloss**,",
+          "I decided"
+        ],
+        [
+          "in einem dieser Keller",
+          "in one of these cellars"
+        ],
+        [
+          "einen heißen Tee zu trinken,",
+          "to drink a hot tea,"
+        ],
+        [
+          "damit mir wieder warm wurde",
+          "so that I got warm again"
+        ],
+        [
+          "und meine Jacke trocknen konnte.",
+          "and my jacket could dry."
+        ]
+      ]
+    },
+    {
+      "en": "Am Mittag stand ich vor dem berühmten Zeitglockenturm, an dem sich kurz vor jeder vollen Stunde kleine **Figuren** bewegen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Mittag",
+          "at noon"
+        ],
+        [
+          "stand ich",
+          "I stood"
+        ],
+        [
+          "vor dem berühmten Zeitglockenturm,",
+          "in front of the famous clock tower,"
+        ],
+        [
+          "an dem sich",
+          "on which"
+        ],
+        [
+          "kurz vor jeder vollen Stunde",
+          "shortly before every full hour"
+        ],
+        [
+          "kleine **Figuren** bewegen.",
+          "small figures move."
+        ]
+      ]
+    },
+    {
+      "en": "Danach suchte ich am Fluss die Bären, die in ihrem am steilen Ufer angelegten **Gehege** gerade **Winterruhe** hielten.",
+      "b2": true,
+      "chunks": [
+        [
+          "Danach",
+          "then"
+        ],
+        [
+          "suchte ich",
+          "I looked for"
+        ],
+        [
+          "am Fluss die Bären,",
+          "the bears by the river,"
+        ],
+        [
+          "die in ihrem",
+          "which in their"
+        ],
+        [
+          "am steilen Ufer angelegten **Gehege**",
+          "enclosure built on the steep bank"
+        ],
+        [
+          "gerade **Winterruhe** hielten.",
+          "were just in winter rest."
+        ]
+      ]
+    },
+    {
+      "en": "Wenn ich im Frühling wiederkäme, würde ich die Bären wach erleben, doch auch bei Sonne würde ich lieber unter den Lauben **bummeln**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wenn ich",
+          "if I"
+        ],
+        [
+          "im Frühling wiederkäme,",
+          "came back in spring,"
+        ],
+        [
+          "würde ich die Bären",
+          "I would the bears"
+        ],
+        [
+          "wach erleben,",
+          "see awake,"
+        ],
+        [
+          "doch auch bei Sonne",
+          "but even in sunshine"
+        ],
+        [
+          "würde ich lieber",
+          "I would rather"
+        ],
+        [
+          "unter den Lauben **bummeln**.",
+          "stroll under the arcades."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "On a rainy day I arrive in Bern, but my umbrella is still on the train.",
+        "Luckily, the old town has long arcades, that is, covered walkways for pedestrians.",
+        "A woman who is standing in front of a shop window tells me: the arcades are very long.",
+        "The rain gets heavier and heavier, but under the arcades I stay dry.",
+        "Behind the slanted cellar doors in the ground there are shops, bars and theaters.",
+        "I decide to drink a hot tea there, because I am cold.",
+        "At noon I see the small figures that move on the old clock tower.",
+        "The bears by the river are in their winter rest in their enclosure right now.",
+        "In spring I'll come back, see the bears and stroll under the arcades."
+      ],
+      "sentences": [
+        {
+          "en": "An einem Regentag komme ich nach Bern, aber mein **Regenschirm** ist noch im Zug.",
+          "chunks": [
+            [
+              "An einem Regentag",
+              "on a rainy day"
+            ],
+            [
+              "komme ich nach Bern,",
+              "I come to Bern,"
+            ],
+            [
+              "aber mein **Regenschirm**",
+              "but my umbrella"
+            ],
+            [
+              "ist noch im Zug.",
+              "is still on the train."
+            ]
+          ]
+        },
+        {
+          "en": "Zum Glück hat die Altstadt lange **Lauben**, also **überdachte** Gänge für Fußgänger.",
+          "chunks": [
+            [
+              "Zum Glück",
+              "luckily"
+            ],
+            [
+              "hat die Altstadt",
+              "the old town has"
+            ],
+            [
+              "lange **Lauben**,",
+              "long arcades,"
+            ],
+            [
+              "also **überdachte** Gänge",
+              "that is, covered walkways"
+            ],
+            [
+              "für Fußgänger.",
+              "for pedestrians."
+            ]
+          ]
+        },
+        {
+          "en": "Eine Frau, die vor einem **Schaufenster** steht, sagt mir: Die Lauben sind sehr lang.",
+          "chunks": [
+            [
+              "Eine Frau,",
+              "a woman"
+            ],
+            [
+              "die vor einem **Schaufenster** steht,",
+              "who is standing in front of a shop window,"
+            ],
+            [
+              "sagt mir:",
+              "tells me:"
+            ],
+            [
+              "Die Lauben sind sehr lang.",
+              "the arcades are very long."
+            ]
+          ]
+        },
+        {
+          "en": "Der Regen wird immer **heftiger**, aber unter den Lauben bleibe ich trocken.",
+          "chunks": [
+            [
+              "Der Regen",
+              "the rain"
+            ],
+            [
+              "wird immer **heftiger**,",
+              "gets heavier and heavier,"
+            ],
+            [
+              "aber unter den Lauben",
+              "but under the arcades"
+            ],
+            [
+              "bleibe ich trocken.",
+              "I stay dry."
+            ]
+          ]
+        },
+        {
+          "en": "Hinter den schrägen **Kellertüren** im Boden gibt es Läden, Bars und Theater.",
+          "chunks": [
+            [
+              "Hinter den schrägen **Kellertüren**",
+              "behind the slanted cellar doors"
+            ],
+            [
+              "im Boden",
+              "in the ground"
+            ],
+            [
+              "gibt es",
+              "there are"
+            ],
+            [
+              "Läden, Bars und Theater.",
+              "shops, bars and theaters."
+            ]
+          ]
+        },
+        {
+          "en": "Ich **beschließe**, dort einen heißen Tee zu trinken, denn mir ist kalt.",
+          "chunks": [
+            [
+              "Ich **beschließe**,",
+              "I decide"
+            ],
+            [
+              "dort einen heißen Tee zu trinken,",
+              "to drink a hot tea there,"
+            ],
+            [
+              "denn mir ist kalt.",
+              "because I am cold."
+            ]
+          ]
+        },
+        {
+          "en": "Am Mittag sehe ich die kleinen **Figuren**, die sich am alten Uhrturm bewegen.",
+          "chunks": [
+            [
+              "Am Mittag",
+              "at noon"
+            ],
+            [
+              "sehe ich",
+              "I see"
+            ],
+            [
+              "die kleinen **Figuren**,",
+              "the small figures"
+            ],
+            [
+              "die sich am alten Uhrturm bewegen.",
+              "that move on the old clock tower."
+            ]
+          ]
+        },
+        {
+          "en": "Die Bären am Fluss halten in ihrem **Gehege** gerade **Winterruhe**.",
+          "chunks": [
+            [
+              "Die Bären am Fluss",
+              "the bears by the river"
+            ],
+            [
+              "halten in ihrem **Gehege**",
+              "are in their enclosure"
+            ],
+            [
+              "gerade **Winterruhe**.",
+              "in winter rest right now."
+            ]
+          ]
+        },
+        {
+          "en": "Im Frühling komme ich wieder, sehe die Bären und **bummle** unter den Lauben.",
+          "chunks": [
+            [
+              "Im Frühling",
+              "in spring"
+            ],
+            [
+              "komme ich wieder,",
+              "I come back,"
+            ],
+            [
+              "sehe die Bären",
+              "see the bears"
+            ],
+            [
+              "und **bummle** unter den Lauben.",
+              "and stroll under the arcades."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

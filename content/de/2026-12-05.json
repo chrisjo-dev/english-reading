@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-05",
+  "category": "culture",
+  "topic": "베른 아케이드",
+  "title_ko": "비 오는 날 걸은 베른의 아케이드",
+  "headline": "Ein Regentag unter den Berner Lauben",
+  "chips": [
+    "9문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-damit",
+      "b-infinitiv-zu"
+    ],
+    "a": [
+      "a-relativ"
+    ]
+  },
+  "keywords": [
+    "아케이드",
+    "지하실 문",
+    "시계탑",
+    "우산 없는 하루"
+  ],
+  "summary_ko": "우산을 기차에 두고 내린 여행자가 비 오는 베른 구시가지를 아케이드 아래로 걸어 다닌 하루를 지어낸 이야기로 쓴 B1~B2 독일어 지문이에요. 바닥의 지하실 문 뒤에 숨은 가게와 시계탑 인형, 겨울잠 자는 곰을 만나는 하루를 그려요.",
+  "photo_scene": "Close-up on a rainy grey December morning of a long stone arcade walkway in an old Swiss town, wet cobblestones outside the arches, a traveler in a dark rain jacket walking dry under the vaulted ceiling, warm shop light glowing.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Als ich an einem regnerischen Dezembermorgen in Bern ankam, merkte ich, dass mein **Regenschirm** noch im Zug unterwegs war.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich",
+          "내가 ~했을 때"
+        ],
+        [
+          "an einem regnerischen Dezembermorgen",
+          "비 오는 12월의 어느 아침에"
+        ],
+        [
+          "in Bern ankam,",
+          "베른에 도착했을"
+        ],
+        [
+          "merkte ich,",
+          "나는 알아차렸습니다"
+        ],
+        [
+          "dass mein **Regenschirm**",
+          "내 우산이"
+        ],
+        [
+          "noch im Zug",
+          "아직 기차 안에서"
+        ],
+        [
+          "unterwegs war.",
+          "가고 있다는 것을"
+        ]
+      ]
+    },
+    {
+      "en": "Zum Glück sind die Gassen der Altstadt von langen **Lauben** gesäumt, also **überdachten** Gängen, unter denen man trocken einkaufen kann.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zum Glück",
+          "다행히"
+        ],
+        [
+          "sind die Gassen der Altstadt",
+          "구시가지의 골목들은"
+        ],
+        [
+          "von langen **Lauben** gesäumt,",
+          "긴 아케이드로 둘러싸여 있습니다"
+        ],
+        [
+          "also **überdachten** Gängen,",
+          "즉 지붕이 있는 통로들로"
+        ],
+        [
+          "unter denen man",
+          "그 아래에서 사람들은"
+        ],
+        [
+          "trocken einkaufen kann.",
+          "젖지 않고 장을 볼 수 있습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Eine ältere Frau, die neben mir vor einem **Schaufenster** stand, erklärte mir, dass die Lauben insgesamt mehrere Kilometer lang sind.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine ältere Frau,",
+          "한 나이 든 여성이"
+        ],
+        [
+          "die neben mir",
+          "내 옆에서"
+        ],
+        [
+          "vor einem **Schaufenster** stand,",
+          "진열창 앞에 서 있던"
+        ],
+        [
+          "erklärte mir,",
+          "나에게 설명해 주었습니다"
+        ],
+        [
+          "dass die Lauben",
+          "아케이드가"
+        ],
+        [
+          "insgesamt mehrere Kilometer lang sind.",
+          "모두 합쳐 몇 킬로미터나 된다고"
+        ]
+      ]
+    },
+    {
+      "en": "Ohne diese Gänge wäre ich schon nach wenigen Minuten völlig nass gewesen, denn der Regen fiel inzwischen immer **heftiger**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Ohne diese Gänge",
+          "이 통로들이 없었다면"
+        ],
+        [
+          "wäre ich",
+          "나는 ~했을 것입니다"
+        ],
+        [
+          "schon nach wenigen Minuten",
+          "몇 분 만에 벌써"
+        ],
+        [
+          "völlig nass gewesen,",
+          "흠뻑 젖었을"
+        ],
+        [
+          "denn der Regen",
+          "왜냐하면 비가"
+        ],
+        [
+          "fiel inzwischen",
+          "그사이 내리고 있었으니까"
+        ],
+        [
+          "immer **heftiger**.",
+          "점점 더 세차게"
+        ]
+      ]
+    },
+    {
+      "en": "Eine echte Überraschung waren die schrägen **Kellertüren** im Boden, hinter denen sich kleine Läden, Bars und sogar Theater verstecken.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine echte Überraschung",
+          "정말 뜻밖이었던 것은"
+        ],
+        [
+          "waren die schrägen **Kellertüren**",
+          "비스듬한 지하실 문들이었습니다"
+        ],
+        [
+          "im Boden,",
+          "바닥에 있는"
+        ],
+        [
+          "hinter denen sich",
+          "그 뒤에 숨어 있습니다"
+        ],
+        [
+          "kleine Läden, Bars und sogar Theater",
+          "작은 가게, 바, 심지어 극장까지"
+        ],
+        [
+          "verstecken.",
+          "숨어 있는"
+        ]
+      ]
+    },
+    {
+      "en": "Ich **beschloss**, in einem dieser Keller einen heißen Tee zu trinken, damit mir wieder warm wurde und meine Jacke trocknen konnte.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich **beschloss**,",
+          "나는 결심했습니다"
+        ],
+        [
+          "in einem dieser Keller",
+          "이 지하 공간 중 한 곳에서"
+        ],
+        [
+          "einen heißen Tee zu trinken,",
+          "뜨거운 차를 마시기로"
+        ],
+        [
+          "damit mir wieder warm wurde",
+          "몸이 다시 따뜻해지도록"
+        ],
+        [
+          "und meine Jacke trocknen konnte.",
+          "그리고 재킷이 마를 수 있도록"
+        ]
+      ]
+    },
+    {
+      "en": "Am Mittag stand ich vor dem berühmten Zeitglockenturm, an dem sich kurz vor jeder vollen Stunde kleine **Figuren** bewegen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Mittag",
+          "정오에"
+        ],
+        [
+          "stand ich",
+          "나는 서 있었습니다"
+        ],
+        [
+          "vor dem berühmten Zeitglockenturm,",
+          "유명한 시계탑 앞에"
+        ],
+        [
+          "an dem sich",
+          "거기서는"
+        ],
+        [
+          "kurz vor jeder vollen Stunde",
+          "매시 정각 직전에"
+        ],
+        [
+          "kleine **Figuren** bewegen.",
+          "작은 인형들이 움직입니다"
+        ]
+      ]
+    },
+    {
+      "en": "Danach suchte ich am Fluss die Bären, die in ihrem am steilen Ufer angelegten **Gehege** gerade **Winterruhe** hielten.",
+      "b2": true,
+      "chunks": [
+        [
+          "Danach",
+          "그다음"
+        ],
+        [
+          "suchte ich",
+          "나는 찾았습니다"
+        ],
+        [
+          "am Fluss die Bären,",
+          "강가에서 곰들을"
+        ],
+        [
+          "die in ihrem",
+          "그런데 곰들은 자기들의"
+        ],
+        [
+          "am steilen Ufer angelegten **Gehege**",
+          "가파른 강기슭에 만든 우리에서"
+        ],
+        [
+          "gerade **Winterruhe** hielten.",
+          "마침 겨울잠을 자고 있었습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Wenn ich im Frühling wiederkäme, würde ich die Bären wach erleben, doch auch bei Sonne würde ich lieber unter den Lauben **bummeln**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wenn ich",
+          "만약 내가"
+        ],
+        [
+          "im Frühling wiederkäme,",
+          "봄에 다시 온다면"
+        ],
+        [
+          "würde ich die Bären",
+          "나는 곰들을 ~할 것입니다"
+        ],
+        [
+          "wach erleben,",
+          "깨어 있는 모습으로 보게"
+        ],
+        [
+          "doch auch bei Sonne",
+          "하지만 해가 나도"
+        ],
+        [
+          "würde ich lieber",
+          "나는 차라리 ~하겠습니다"
+        ],
+        [
+          "unter den Lauben **bummeln**.",
+          "아케이드 아래를 거닐기를"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Regenschirm",
+      "우산 (남성 der, 복수 Regenschirme)"
+    ],
+    [
+      "Laube",
+      "아케이드, 회랑 (여성 die, 복수 Lauben)"
+    ],
+    [
+      "überdacht",
+      "지붕이 있는, 지붕을 덮은"
+    ],
+    [
+      "Schaufenster",
+      "진열창, 쇼윈도 (중성 das, 복수 Schaufenster)"
+    ],
+    [
+      "heftig",
+      "세찬, 격렬한"
+    ],
+    [
+      "Kellertür",
+      "지하실 문 (여성 die, 복수 Kellertüren)"
+    ],
+    [
+      "beschließen",
+      "결심하다, 결정하다"
+    ],
+    [
+      "Figur",
+      "인형, 형상 (여성 die, 복수 Figuren)"
+    ],
+    [
+      "Gehege",
+      "우리, 사육장 (중성 das, 복수 Gehege)"
+    ],
+    [
+      "Winterruhe",
+      "겨울잠, 겨울 휴식 (여성 die)"
+    ],
+    [
+      "bummeln",
+      "거닐다, 어슬렁거리다"
+    ]
+  ],
+  "forms": {
+    "Laube": [
+      "Lauben"
+    ],
+    "überdacht": [
+      "überdachten",
+      "überdachte"
+    ],
+    "heftig": [
+      "heftiger"
+    ],
+    "Kellertür": [
+      "Kellertüren"
+    ],
+    "beschließen": [
+      "beschloss",
+      "beschließe"
+    ],
+    "Figur": [
+      "Figuren"
+    ],
+    "bummeln": [
+      "bummle"
+    ]
+  },
+  "syn": {
+    "Regenschirm": [
+      "Schirm"
+    ],
+    "Laube": [
+      "Arkade"
+    ],
+    "heftig": [
+      "stark"
+    ],
+    "beschließen": [
+      "entscheiden"
+    ],
+    "Gehege": [
+      "Käfig"
+    ],
+    "bummeln": [
+      "schlendern",
+      "spazieren"
+    ]
+  },
+  "points": [
+    {
+      "title": "damit과 zu 부정사 — 목적과 결심",
+      "body": "`Ich beschloss, ... einen heißen Tee zu trinken, damit mir wieder warm wurde`에는 두 구조가 함께 있어요. `beschließen`, `versuchen`, `vorhaben` 같은 동사 뒤에는 쉼표 다음 `zu` + 동사원형이 오고, `zu trinken`처럼 맨 끝에 놓입니다. `damit`은 '~하도록'이라는 목적을 나타내는 부문장이라 동사 `wurde`, `konnte`가 끝으로 가요. 주어가 같으면 `um ... zu`도 되지만, 여기서는 주어가 `mir`(몸이 따뜻해짐)와 `meine Jacke`로 바뀌어서 `damit`을 씁니다."
+    },
+    {
+      "title": "sein + 과거분사 — 상태를 나타내는 수동",
+      "body": "`die Gassen ... sind von langen Lauben gesäumt`는 '골목들이 긴 아케이드로 둘러싸여 있다'는 지금의 상태를 말해요. `werden` + 과거분사(`werden gesäumt`)는 둘러싸는 동작이 진행되는 느낌이고, `sein` + 과거분사는 그 결과로 남은 상태를 나타냅니다. 행위자나 수단은 `von` + 3격(`von langen Lauben`)으로 붙여요."
+    }
+  ],
+  "answers": [
+    "비 오는 12월의 어느 아침 베른에 도착했을 때, 저는 우산이 아직 기차를 타고 가고 있다는 걸 알아차렸습니다.",
+    "다행히 구시가지의 골목들은 긴 아케이드, 즉 지붕이 있는 통로로 둘러싸여 있어서 그 아래에서 젖지 않고 장을 볼 수 있습니다.",
+    "제 옆 진열창 앞에 서 있던 나이 든 여성이 아케이드가 모두 합쳐 몇 킬로미터나 된다고 설명해 주었습니다.",
+    "이 통로들이 없었다면 저는 몇 분 만에 흠뻑 젖었을 거예요. 그사이 비가 점점 더 세차게 내렸거든요.",
+    "정말 뜻밖이었던 것은 바닥에 비스듬히 난 지하실 문들이었는데, 그 뒤에는 작은 가게와 바, 심지어 극장까지 숨어 있습니다.",
+    "저는 몸이 다시 따뜻해지고 재킷도 마를 수 있도록 이런 지하 공간 한 곳에서 뜨거운 차를 마시기로 했습니다.",
+    "정오에는 매시 정각 직전에 작은 인형들이 움직이는 유명한 시계탑 앞에 서 있었습니다.",
+    "그다음 강가에서 곰을 찾아보았지만, 곰들은 가파른 강기슭에 만든 우리에서 마침 겨울잠을 자고 있었습니다.",
+    "봄에 다시 온다면 곰들이 깨어 있는 모습을 볼 수 있겠지만, 해가 나도 저는 아케이드 아래를 거니는 쪽을 고를 것 같습니다."
+  ],
+  "advanced": [
+    {
+      "word": "Sehenswürdigkeit",
+      "meaning": "명소, 볼거리 (여성 die, 복수 Sehenswürdigkeiten)",
+      "confuse": null,
+      "example": "Der Turm ist die bekannteste **Sehenswürdigkeit** der Stadt.",
+      "example_ko": "그 탑은 도시에서 가장 유명한 명소입니다."
+    },
+    {
+      "word": "Wahrzeichen",
+      "meaning": "상징물, 랜드마크 (중성 das, 복수 Wahrzeichen)",
+      "confuse": "`Zeichen`은 '표시, 신호'",
+      "example": "Der Bär ist das **Wahrzeichen** von Bern.",
+      "example_ko": "곰은 베른의 상징입니다."
+    },
+    {
+      "word": "verbergen",
+      "meaning": "숨기다, 감추다",
+      "confuse": "`verstecken`과 뜻이 비슷하지만 더 격식 있는 말",
+      "example": "Hinter der alten Tür **verbirgt** sich ein kleiner Garten.",
+      "example_ko": "오래된 문 뒤에 작은 정원이 숨어 있습니다."
+    },
+    {
+      "word": "durchnässt",
+      "meaning": "흠뻑 젖은",
+      "confuse": "`nass`보다 정도가 강하다",
+      "example": "Nach dem Spaziergang war ich völlig **durchnässt**.",
+      "example_ko": "산책을 마치고 나니 저는 완전히 흠뻑 젖어 있었습니다."
+    },
+    {
+      "word": "Unterschlupf",
+      "meaning": "피신처, 비 피할 곳 (남성 der)",
+      "confuse": null,
+      "example": "Wir suchten unter einer Brücke **Unterschlupf**.",
+      "example_ko": "우리는 다리 밑에서 비 피할 곳을 찾았습니다."
+    },
+    {
+      "word": "Gewölbe",
+      "meaning": "둥근 천장, 아치형 천장 (중성 das, 복수 Gewölbe)",
+      "confuse": null,
+      "example": "Das Café liegt in einem alten **Gewölbe** unter der Erde.",
+      "example_ko": "그 카페는 땅 밑의 오래된 아치형 지하 공간에 있습니다."
+    },
+    {
+      "word": "schlendern",
+      "meaning": "한가로이 거닐다",
+      "confuse": "`schleudern`(내던지다)과 철자가 비슷하다",
+      "example": "Am Abend **schlenderten** wir durch die Altstadt.",
+      "example_ko": "저녁에 우리는 구시가지를 한가로이 거닐었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "베른 곰 우리를 새로 짓는 계획",
+        "시계탑 인형을 고치는 장인의 하루",
+        "비 오는 날 아케이드 아래로 베른 구시가지를 구경한 여행"
+      ],
+      "answer": 2,
+      "ref": [
+        2,
+        4
+      ],
+      "why": "우산 없이 도착한 여행자가 지붕이 있는 아케이드 덕분에 젖지 않고 구시가지를 둘러본 이야기예요."
+    },
+    {
+      "q": "바닥의 비스듬한 지하실 문 뒤에는 무엇이 있나요?",
+      "options": [
+        "작은 가게, 바, 극장",
+        "곰이 겨울을 나는 굴",
+        "시계탑으로 올라가는 계단"
+      ],
+      "answer": 0,
+      "ref": [
+        5
+      ],
+      "why": "5번 문장에서 지하실 문 뒤에 작은 가게와 바, 심지어 극장까지 숨어 있다고 해요."
+    },
+    {
+      "q": "8번 문장에서 알 수 있는 것은?",
+      "options": [
+        "곰들이 다른 도시로 옮겨 갔다",
+        "글쓴이는 곰들이 깨어 움직이는 모습을 보지 못했다",
+        "곰 우리는 강에서 멀리 떨어져 있다"
+      ],
+      "answer": 1,
+      "ref": [
+        8
+      ],
+      "why": "곰들이 마침 겨울잠을 자고 있었다고 하니 깨어 있는 모습은 보지 못했어요. 그래서 9번 문장에서 봄에 다시 오면 깨어 있는 곰을 볼 거라고 말해요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "An einem Regentag komme ich nach Bern, aber mein **Regenschirm** ist noch im Zug.",
+          "chunks": [
+            [
+              "An einem Regentag",
+              "어느 비 오는 날"
+            ],
+            [
+              "komme ich nach Bern,",
+              "나는 베른에 옵니다"
+            ],
+            [
+              "aber mein **Regenschirm**",
+              "하지만 내 우산은"
+            ],
+            [
+              "ist noch im Zug.",
+              "아직 기차 안에 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Zum Glück hat die Altstadt lange **Lauben**, also **überdachte** Gänge für Fußgänger.",
+          "chunks": [
+            [
+              "Zum Glück",
+              "다행히"
+            ],
+            [
+              "hat die Altstadt",
+              "구시가지에는 있습니다"
+            ],
+            [
+              "lange **Lauben**,",
+              "긴 아케이드가"
+            ],
+            [
+              "also **überdachte** Gänge",
+              "즉 지붕이 있는 통로가"
+            ],
+            [
+              "für Fußgänger.",
+              "보행자를 위한"
+            ]
+          ]
+        },
+        {
+          "en": "Eine Frau, die vor einem **Schaufenster** steht, sagt mir: Die Lauben sind sehr lang.",
+          "chunks": [
+            [
+              "Eine Frau,",
+              "한 여성이"
+            ],
+            [
+              "die vor einem **Schaufenster** steht,",
+              "진열창 앞에 서 있는"
+            ],
+            [
+              "sagt mir:",
+              "나에게 말합니다"
+            ],
+            [
+              "Die Lauben sind sehr lang.",
+              "아케이드는 아주 길어요"
+            ]
+          ]
+        },
+        {
+          "en": "Der Regen wird immer **heftiger**, aber unter den Lauben bleibe ich trocken.",
+          "chunks": [
+            [
+              "Der Regen",
+              "비가"
+            ],
+            [
+              "wird immer **heftiger**,",
+              "점점 더 세차집니다"
+            ],
+            [
+              "aber unter den Lauben",
+              "하지만 아케이드 아래에서"
+            ],
+            [
+              "bleibe ich trocken.",
+              "나는 젖지 않습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Hinter den schrägen **Kellertüren** im Boden gibt es Läden, Bars und Theater.",
+          "chunks": [
+            [
+              "Hinter den schrägen **Kellertüren**",
+              "비스듬한 지하실 문 뒤에"
+            ],
+            [
+              "im Boden",
+              "바닥의"
+            ],
+            [
+              "gibt es",
+              "있습니다"
+            ],
+            [
+              "Läden, Bars und Theater.",
+              "가게, 바, 극장이"
+            ]
+          ]
+        },
+        {
+          "en": "Ich **beschließe**, dort einen heißen Tee zu trinken, denn mir ist kalt.",
+          "chunks": [
+            [
+              "Ich **beschließe**,",
+              "나는 결심합니다"
+            ],
+            [
+              "dort einen heißen Tee zu trinken,",
+              "거기서 뜨거운 차를 마시기로"
+            ],
+            [
+              "denn mir ist kalt.",
+              "왜냐하면 춥기 때문에"
+            ]
+          ]
+        },
+        {
+          "en": "Am Mittag sehe ich die kleinen **Figuren**, die sich am alten Uhrturm bewegen.",
+          "chunks": [
+            [
+              "Am Mittag",
+              "정오에"
+            ],
+            [
+              "sehe ich",
+              "나는 봅니다"
+            ],
+            [
+              "die kleinen **Figuren**,",
+              "작은 인형들을"
+            ],
+            [
+              "die sich am alten Uhrturm bewegen.",
+              "오래된 시계탑에서 움직이는"
+            ]
+          ]
+        },
+        {
+          "en": "Die Bären am Fluss halten in ihrem **Gehege** gerade **Winterruhe**.",
+          "chunks": [
+            [
+              "Die Bären am Fluss",
+              "강가의 곰들은"
+            ],
+            [
+              "halten in ihrem **Gehege**",
+              "자기 우리에서 하고 있습니다"
+            ],
+            [
+              "gerade **Winterruhe**.",
+              "마침 겨울잠을"
+            ]
+          ]
+        },
+        {
+          "en": "Im Frühling komme ich wieder, sehe die Bären und **bummle** unter den Lauben.",
+          "chunks": [
+            [
+              "Im Frühling",
+              "봄에"
+            ],
+            [
+              "komme ich wieder,",
+              "나는 다시 옵니다"
+            ],
+            [
+              "sehe die Bären",
+              "곰들을 보고"
+            ],
+            [
+              "und **bummle** unter den Lauben.",
+              "아케이드 아래를 거닙니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "어느 비 오는 날 저는 베른에 오는데, 우산은 아직 기차 안에 있습니다.",
+        "다행히 구시가지에는 긴 아케이드, 즉 보행자를 위한 지붕 있는 통로가 있습니다.",
+        "진열창 앞에 서 있는 한 여성이 저에게 아케이드가 아주 길다고 말합니다.",
+        "비가 점점 더 세차지지만, 아케이드 아래에서는 젖지 않습니다.",
+        "바닥의 비스듬한 지하실 문 뒤에는 가게와 바, 극장이 있습니다.",
+        "추워서 저는 거기서 뜨거운 차를 마시기로 합니다.",
+        "정오에 저는 오래된 시계탑에서 움직이는 작은 인형들을 봅니다.",
+        "강가의 곰들은 마침 자기 우리에서 겨울잠을 자고 있습니다.",
+        "봄에 저는 다시 와서 곰들을 보고 아케이드 아래를 거닐 거예요."
+      ]
+    }
+  }
+}
