@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "words_total": 1329,
+ "date": "2026-12-05",
+ "words_total": 1340,
  "langs": {
   "en": {
    "count": 63,
@@ -105,66 +105,66 @@
    }
   },
   "de": {
-   "count": 38,
-   "latest": "2026-12-04",
-   "topic": "곰벌레 화성 실험",
+   "count": 39,
+   "latest": "2026-12-05",
+   "topic": "베른 아케이드",
    "sentences": [
-    "**Bärtierchen** sind winzige Tiere mit acht Beinen, die sehr lange Trockenheit **überleben**, weil sie dabei in eine Art Starre fallen.",
-    "Ein internationales Team um das Deutsche Zentrum für Luft- und Raumfahrt wollte wissen, wie gut sie die Bedingungen auf dem Mars aushalten.",
-    "Dafür legten die Forschenden knapp 6.000 **ausgetrocknete** Tiere auf einen **künstlichen** Boden, der dem echten Marsboden ähneln soll.",
-    "Bis zu 28 Tage lang lagen sie in einer nachgebildeten Marsluft, außerdem wurden sie mit unterschiedlich starken Röntgenstrahlen **bestrahlt**."
+    "Als ich an einem regnerischen Dezembermorgen in Bern ankam, merkte ich, dass mein **Regenschirm** noch im Zug unterwegs war.",
+    "Zum Glück sind die Gassen der Altstadt von langen **Lauben** gesäumt, also **überdachten** Gängen, unter denen man trocken einkaufen kann.",
+    "Eine ältere Frau, die neben mir vor einem **Schaufenster** stand, erklärte mir, dass die Lauben insgesamt mehrere Kilometer lang sind.",
+    "Ohne diese Gänge wäre ich schon nach wenigen Minuten völlig nass gewesen, denn der Regen fiel inzwischen immer **heftiger**."
    ],
    "chips": [
     "9문장",
     "B1 위주",
-    "B2 4문장",
-    "약 6분"
+    "B2 3문장",
+    "약 5분"
    ],
-   "answer": "곰벌레는 다리가 여덟 개인 아주 작은 동물로, 몸이 마를 때 일종의 굳은 상태에 빠지기 때문에 아주 오랜 건조함을 견뎌 냅니다.",
+   "answer": "비 오는 12월의 어느 아침 베른에 도착했을 때, 저는 우산이 아직 기차를 타고 가고 있다는 걸 알아차렸습니다.",
    "words": [
     [
-     "Bärtierchen",
-     "곰벌레, 완보동물 (중성 das, 복수 Bärtierchen)"
+     "Regenschirm",
+     "우산 (남성 der, 복수 Regenschirme)"
     ],
     [
-     "überleben",
-     "살아남다, 견뎌 내다"
+     "Laube",
+     "아케이드, 회랑 (여성 die, 복수 Lauben)"
     ],
     [
-     "austrocknen",
-     "바싹 마르다, 건조되다"
+     "überdacht",
+     "지붕이 있는, 지붕을 덮은"
     ],
     [
-     "künstlich",
-     "인공의, 인조의"
+     "Schaufenster",
+     "진열창, 쇼윈도 (중성 das, 복수 Schaufenster)"
     ],
     [
-     "bestrahlen",
-     "방사선을 쬐다, 조사하다"
+     "heftig",
+     "세찬, 격렬한"
     ],
     [
-     "aufnehmen",
-     "흡수하다, 받아들이다"
+     "Kellertür",
+     "지하실 문 (여성 die, 복수 Kellertüren)"
     ],
     [
-     "Strahlung",
-     "방사선, 복사 (여성 die, 복수 Strahlungen)"
+     "beschließen",
+     "결심하다, 결정하다"
     ],
     [
-     "empfindlich",
-     "민감한, 예민한"
+     "Figur",
+     "인형, 형상 (여성 die, 복수 Figuren)"
     ],
     [
-     "Schutz",
-     "보호, 방어 (남성 der)"
+     "Gehege",
+     "우리, 사육장 (중성 das, 복수 Gehege)"
     ],
     [
-     "Schätzung",
-     "추정, 어림 (여성 die, 복수 Schätzungen)"
+     "Winterruhe",
+     "겨울잠, 겨울 휴식 (여성 die)"
     ],
     [
-     "Labor",
-     "실험실 (중성 das, 복수 Labore)"
+     "bummeln",
+     "거닐다, 어슬렁거리다"
     ]
    ],
    "review": {
@@ -175,6 +175,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-05",
+   "topic": "베른 아케이드"
+  },
   {
    "lang": "en",
    "day": "2026-12-04",
@@ -274,14 +279,9 @@
    "lang": "ja",
    "day": "2026-11-28",
    "topic": "겨울 일루미네이션"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-28",
-   "topic": "프라이부르크 물길"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-04/en/"
+  "en": "/de/2026-12-05/en/"
  }
 }
