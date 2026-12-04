@@ -56,6 +56,8 @@ def esc(s):
 
 def messages(log, name, title, url, trigger):
     by, rest = split(error_lines(log))
+    if not by and rest and name == "de-audio":  # 독일어 음성 워크플로는 오류 줄에 언어가 없다
+        by, rest = {"de": rest}, []
     link = f"<{url}|실행 기록 보기>"
     if not by:
         body = "".join(f"\n• {esc(x)}" for x in rest[:5])

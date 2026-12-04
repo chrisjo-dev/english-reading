@@ -44,6 +44,11 @@ def test_no_language_keeps_old_single_message():
     assert ns.messages("", "ci", "t", "u", "push")[0]["text"] == "🔴 ci 실패(push): t\n<u|실행 기록 보기>"
 
 
+def test_de_audio_errors_go_to_german():
+    t = ns.messages("x\ty\t2026-12-03T00:00:00Z ##[error]push 3회 모두 실패\n", "de-audio", "t", "u", "push")
+    assert len(t) == 1 and t[0]["text"].startswith("🔴 독일어 지문: de-audio 실패(push)")
+
+
 def test_words_ending_in_lang_code_are_not_languages():
     assert ns.lang_of("token:") == [] and ns.lang_of("Open:") == [] and ns.lang_of("https://dokhaehanip.com/ja/") == []
     assert ns.lang_of("b:de:2026-12-04") == ["de"] and ns.lang_of("ja:2026-12-04") == ["ja"]

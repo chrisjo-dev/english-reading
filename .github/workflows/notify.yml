@@ -19,6 +19,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        continue-on-error: true   # 못 받아도 아래에서 예전 글 하나로 보낸다
         with:
           sparse-checkout: tools/notify_split.py
           sparse-checkout-cone-mode: false
@@ -36,7 +37,15 @@ jobs:
           # 오류 줄에 언어(en:, ja:, de:)가 있으면 언어마다 한 글로 나눠 보낸다. 로그를 못 읽으면 예전처럼 글 하나.
           # Slack 글에서 &, <, > 는 바꿔 쓴다(제목은 커밋 메시지라 그대로 넣지 않는다): tools/notify_split.py
           gh run view "$RUN_ID" -R "$GITHUB_REPOSITORY" --log-failed > failed.log 2>/dev/null || : > failed.log
-          python3 tools/notify_split.py < failed.log > msgs.jsonl
+          python3 tools/notify_split.py < failed.log > msgs.jsonl 2>/dev/null || : > msgs.jsonl
+          # 나누기가 안 되면 예전 글 하나
+          [ -s msgs.jsonl ] || jq -nc --arg n "$NAME" --arg t "$TITLE" --arg u "$RUN_URL" --arg e "$TRIGGER" '
+            def esc: gsub("&"; "&amp;") | gsub("<"; "&lt;") | gsub(">"; "&gt;");
+            {text: ("🔴 \($n) 실패(\($e)): \($t | esc)\n<\($u)|실행 기록 보기>")}' > msgs.jsonl
+          # 한 글이 실패해도 나머지 언어 글은 보내고 끝에 실패로 남긴다. Slack 웹훅은 초당 1건 정도라 사이를 둔다
+          rc=0
           while IFS= read -r m; do
-            printf '%s' "$m" | curl -sS -f -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL"
+            printf '%s' "$m" | curl -sS -f -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL" || rc=1
+            sleep 1
           done < msgs.jsonl
+          exit $rc
