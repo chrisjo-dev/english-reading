@@ -1,0 +1,145 @@
+{
+ "title_ko": "An early start on year-end cleaning",
+ "summary_ko": "This JLPT N3 Japanese passage describes a family's Sunday spent starting their big year-end cleaning a little early. It is a made-up story for learners about tidying a shared room with a younger brother, finding old photos, and deciding to clean one spot every weekend.",
+ "topic": "Early big cleaning",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "4 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "big cleaning",
+  "old photos",
+  "tidying up",
+  "housework"
+ ],
+ "words": [
+  [
+   "{大掃除|おおそうじ}",
+   "big cleaning (year-end)"
+  ],
+  [
+   "{担当|たんとう}",
+   "being in charge"
+  ],
+  [
+   "たまる",
+   "to pile up, to collect"
+  ],
+  [
+   "ほこり",
+   "dust"
+  ],
+  [
+   "{片方|かたほう}",
+   "one of a pair, one side"
+  ],
+  [
+   "{経|た}つ",
+   "(time) to pass"
+  ],
+  [
+   "リサイクル",
+   "recycling"
+  ],
+  [
+   "{運|はこ}ぶ",
+   "to carry"
+  ],
+  [
+   "{片付|かたづ}く",
+   "to get tidied up"
+  ],
+  [
+   "{汚|よご}れ",
+   "dirt, stain"
+  ],
+  [
+   "{玄関|げんかん}",
+   "entrance, front door"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～おかげで (thanks to)",
+   "body": "`{運|はこ}んでくれたおかげで` means \"thanks to (him) carrying them.\" Use `おかげで` for the cause of a good result, and `せいで` for the cause of a bad one. It comes after the plain form of a verb or after `noun + の`."
+  },
+  {
+   "title": "～ことになる vs. ～ことにする",
+   "body": "`{担当|たんとう}することになりました` means it \"was decided\" (here, by Mom) that we would be in charge, while `{持|も}っていくことにしました` means \"we decided\" to take them ourselves. Choose `なる` when someone else or circumstances decided, and `する` when you decided."
+  }
+ ],
+ "answers": [
+  "On the first Sunday of December, Mom said, \"This year, let's start the big cleaning a little early.\"",
+  "My younger brother and I were put in charge of cleaning the room the two of us share.",
+  "First we opened the window and wiped off the dust that had piled up on the desk and shelves, working in order from the top.",
+  "From under the bed came one of the gloves I lost last year and some photos from when we were little.",
+  "While my brother and I looked at the photos and talked about the old days, a full 30 minutes had passed before we knew it.",
+  "For clothes we no longer wear, we decided to pick out only the ones that are still clean and take them to a recycling shop.",
+  "Thanks to my brother carrying the heavy books again and again, the room was tidied up before lunch.",
+  "In the afternoon we washed the kitchen stove, but the grease stains were hard to remove, so it took longer than we expected.",
+  "In the evening, the whole family was surprised to see as many as five garbage bags lined up in the entrance.",
+  "From now on, if we clean one spot every weekend, we should be able to relax at home at the end of the year."
+ ],
+ "advanced": [
+  {
+   "word": "{整理整頓|せいりせいとん}",
+   "meaning": "tidying and organizing",
+   "confuse": null,
+   "example": "{弟|おとうと}と{二人|ふたり}で、{部屋|へや}を**{整理整頓|せいりせいとん}**しました。",
+   "example_ko": "My brother and I tidied up the room together."
+  },
+  {
+   "word": "{処分|しょぶん}",
+   "meaning": "disposal, getting rid of",
+   "confuse": "{捨|す}てる just means to throw away, while {処分|しょぶん}する covers any way of getting rid of something: throwing it away, selling it, or giving it away.",
+   "example": "{着|き}なくなった{服|ふく}を**{処分|しょぶん}**することにしました。",
+   "example_ko": "We decided to get rid of the clothes we no longer wear."
+  },
+  {
+   "word": "{収納|しゅうのう}",
+   "meaning": "storage",
+   "confuse": null,
+   "example": "{棚|たな}の**{収納|しゅうのう}**が{足|た}りなくて、{本|ほん}を{箱|はこ}に{入|い}れました。",
+   "example_ko": "There wasn't enough storage on the shelves, so I put the books in a box."
+  },
+  {
+   "word": "{磨|みが}く",
+   "meaning": "to polish, to scrub",
+   "confuse": "{拭|ふ}く means to wipe off dust or water with a cloth, while {磨|みが}く means to rub something until it shines.",
+   "example": "コンロを**{磨|みが}いたら**、{新|あたら}しいように{光|ひか}りました。",
+   "example_ko": "When I scrubbed the stove, it shone like new."
+  },
+  {
+   "word": "{手間|てま}",
+   "meaning": "time and effort, trouble",
+   "confuse": null,
+   "example": "{油|あぶら}の{汚|よご}れを{落|お}とすのは、とても**{手間|てま}**がかかりました。",
+   "example_ko": "Removing the grease stains took a lot of effort."
+  },
+  {
+   "word": "{寄付|きふ}",
+   "meaning": "donation",
+   "confuse": null,
+   "example": "まだきれいな{服|ふく}は、{町|まち}の{施設|しせつ}に**{寄付|きふ}**しました。",
+   "example_ko": "We donated the clothes that were still clean to a facility in town."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On a Sunday in December, our family started the big cleaning.",
+    "Mom said, \"Please take charge of your room, you two.\"",
+    "I opened the window and wiped off the dust that had piled up.",
+    "One of my gloves and some photos came out from under the bed.",
+    "While I was looking at the photos, 30 minutes passed.",
+    "We will take the clothes we don't wear to a recycling shop.",
+    "My brother carried the books, and the room got tidied up.",
+    "The grease stains in the kitchen just wouldn't come off.",
+    "In the evening, there were five garbage bags in the entrance.",
+    "If we clean a little every weekend, the end of the year will be easy."
+   ]
+  }
+ }
+}
