@@ -1,0 +1,378 @@
+{
+  "date": "",
+  "category": "science",
+  "topic": "양파와 눈물",
+  "title_ko": "양파를 썰면 눈물이 나는 이유",
+  "headline": "Why Onions Make Us Cry",
+  "summary_ko": "양파를 썰 때 눈물이 나는 까닭을 다룬 B1 영어 지문이에요. 세포가 깨지면 효소가 황이 든 기체를 만들고, 그 기체가 눈을 자극해 눈물이 나요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 3분"
+  ],
+  "sentences": [
+    {
+      "en": "Almost everyone who cooks has had the same experience: you start chopping an onion, and soon your eyes begin to **sting** and fill with tears.",
+      "b2": false,
+      "chunks": [
+        [
+          "Almost everyone who cooks",
+          "요리하는 거의 모든 사람이"
+        ],
+        [
+          "has had the same experience:",
+          "같은 경험을 해 봤다"
+        ],
+        [
+          "you start chopping an onion,",
+          "양파를 썰기 시작하면"
+        ],
+        [
+          "and soon your eyes begin to **sting**",
+          "곧 눈이 따갑기 시작하고"
+        ],
+        [
+          "and fill with tears.",
+          "눈물이 가득 고인다"
+        ]
+      ]
+    },
+    {
+      "en": "The reason is that an onion keeps a **defense** system hidden inside its cells, waiting for something to damage them.",
+      "b2": false,
+      "chunks": [
+        [
+          "The reason is that",
+          "그 이유는"
+        ],
+        [
+          "an onion keeps a **defense** system",
+          "양파가 방어 체계를 갖고 있기 때문이다"
+        ],
+        [
+          "hidden inside its cells,",
+          "세포 안에 숨겨 둔"
+        ],
+        [
+          "waiting for something",
+          "무언가를 기다리면서"
+        ],
+        [
+          "to damage them.",
+          "세포를 망가뜨리기를"
+        ]
+      ]
+    },
+    {
+      "en": "When a knife breaks the cells open, chemicals that were kept apart suddenly mix, and an **enzyme** turns them into a gas containing sulfur.",
+      "b2": true,
+      "chunks": [
+        [
+          "When a knife breaks the cells open,",
+          "칼이 세포를 깨뜨려 열면"
+        ],
+        [
+          "chemicals that were kept apart",
+          "따로 떨어져 있던 화학 물질들이"
+        ],
+        [
+          "suddenly mix,",
+          "갑자기 섞이고"
+        ],
+        [
+          "and an **enzyme** turns them",
+          "효소가 그것들을 바꾼다"
+        ],
+        [
+          "into a gas containing sulfur.",
+          "황이 들어 있는 기체로"
+        ]
+      ]
+    },
+    {
+      "en": "Scientists once thought a different enzyme was responsible, but a Japanese study in 2002 found the real **cause**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Scientists once thought",
+          "과학자들은 한때 생각했다"
+        ],
+        [
+          "a different enzyme was responsible,",
+          "다른 효소가 원인이라고"
+        ],
+        [
+          "but a Japanese study in 2002",
+          "하지만 2002년 일본의 한 연구가"
+        ],
+        [
+          "found the real **cause**.",
+          "진짜 원인을 찾아냈다"
+        ]
+      ]
+    },
+    {
+      "en": "The gas floats up into the air, and when it reaches your eyes, it **irritates** them.",
+      "b2": false,
+      "chunks": [
+        [
+          "The gas floats up into the air,",
+          "그 기체는 공기 중으로 떠오르고"
+        ],
+        [
+          "and when it reaches your eyes,",
+          "눈에 닿으면"
+        ],
+        [
+          "it **irritates** them.",
+          "눈을 자극한다"
+        ]
+      ]
+    },
+    {
+      "en": "Your eyes then **produce** tears to wash the gas away, which is simply your body trying to **protect** itself.",
+      "b2": false,
+      "chunks": [
+        [
+          "Your eyes then **produce** tears",
+          "그러면 눈은 눈물을 만들어 낸다"
+        ],
+        [
+          "to wash the gas away,",
+          "기체를 씻어 내려고"
+        ],
+        [
+          "which is simply your body",
+          "그것은 그저 몸이"
+        ],
+        [
+          "trying to **protect** itself.",
+          "스스로를 지키려는 것이다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "sting",
+      "따끔거리다, 쓰리다 (과거 stung)"
+    ],
+    [
+      "defense",
+      "방어"
+    ],
+    [
+      "enzyme",
+      "효소"
+    ],
+    [
+      "cause",
+      "원인"
+    ],
+    [
+      "irritate",
+      "자극하다"
+    ],
+    [
+      "produce",
+      "만들어 내다, 생산하다"
+    ],
+    [
+      "protect",
+      "보호하다, 지키다"
+    ]
+  ],
+  "syn": {
+    "cause": [
+      "reason",
+      "source"
+    ],
+    "protect": [
+      "guard",
+      "defend"
+    ],
+    "produce": [
+      "make",
+      "create"
+    ]
+  },
+  "points": [
+    {
+      "title": "수동태 관계절 that were kept apart",
+      "body": "`chemicals that were kept apart`는 '따로 떨어져 보관되어 있던 화학 물질들'이에요. that 뒤에 수동태(were kept)가 와서 앞의 명사가 어떤 상태였는지 설명해요."
+    },
+    {
+      "title": "앞 절 전체를 받는 , which",
+      "body": "`..., which is simply your body trying to protect itself`에서 which는 앞의 '눈이 눈물을 만든다'는 내용 전체를 받아요. '그런데 그것은 ~이다'로 이어서 읽으면 돼요."
+    }
+  ],
+  "answers": [
+    "요리하는 사람이라면 거의 누구나 같은 경험을 해 봤다. 양파를 썰기 시작하면 곧 눈이 따끔거리고 눈물이 가득 고인다.",
+    "그 이유는 양파가 세포 안에 방어 체계를 숨겨 두고, 무언가가 세포를 망가뜨리기를 기다리고 있기 때문이다.",
+    "칼이 세포를 깨뜨리면 따로 떨어져 있던 화학 물질들이 갑자기 섞이고, 효소가 이를 황이 들어 있는 기체로 바꾼다.",
+    "과학자들은 한때 다른 효소가 원인이라고 생각했지만, 2002년 일본의 한 연구가 진짜 원인을 찾아냈다.",
+    "그 기체는 공기 중으로 떠오르고, 눈에 닿으면 눈을 자극한다.",
+    "그러면 눈은 기체를 씻어 내려고 눈물을 만들어 내는데, 이는 그저 몸이 스스로를 보호하려는 것이다."
+  ],
+  "advanced": [
+    {
+      "word": "release",
+      "meaning": "방출하다, 내보내다",
+      "confuse": "relieve(덜어 주다)와 혼동 주의",
+      "example": "Cutting an onion **releases** an enzyme into the air.",
+      "example_ko": "양파를 자르면 효소가 공기 중으로 방출됩니다."
+    },
+    {
+      "word": "compound",
+      "meaning": "화합물",
+      "confuse": null,
+      "example": "The gas is a sulfur **compound** that stings the eyes.",
+      "example_ko": "그 기체는 눈을 따갑게 하는 황 화합물입니다."
+    },
+    {
+      "word": "trigger",
+      "meaning": "유발하다, 일으키다",
+      "confuse": null,
+      "example": "The gas **triggers** a flow of tears.",
+      "example_ko": "그 기체가 눈물이 흐르게 만듭니다."
+    },
+    {
+      "word": "airborne",
+      "meaning": "공기 중에 떠다니는",
+      "confuse": null,
+      "example": "Once it becomes **airborne**, the irritant drifts toward your face.",
+      "example_ko": "공기 중으로 퍼지면 그 자극 물질은 얼굴 쪽으로 떠갑니다."
+    },
+    {
+      "word": "rupture",
+      "meaning": "파열시키다, 터뜨리다",
+      "confuse": "rapture(황홀)와 혼동 주의",
+      "example": "A sharp knife **ruptures** the onion's cells.",
+      "example_ko": "날카로운 칼이 양파의 세포를 터뜨립니다."
+    },
+    {
+      "word": "shed",
+      "meaning": "(눈물을) 흘리다 (과거 shed)",
+      "confuse": "shade(그늘)와 혼동 주의",
+      "example": "Your eyes **shed** tears to flush the gas away.",
+      "example_ko": "눈은 기체를 씻어 내려고 눈물을 흘립니다."
+    },
+    {
+      "word": "defensive",
+      "meaning": "방어적인, 방어용의",
+      "confuse": null,
+      "example": "The tear gas is part of the onion's **defensive** chemistry.",
+      "example_ko": "그 최루 기체는 양파가 지닌 방어용 화학 작용의 일부입니다."
+    }
+  ],
+  "source": {
+    "title": "Why does chopping an onion make you cry? (Library of Congress, Everyday Mysteries)",
+    "url": "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+  },
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "When you cut an onion, your eyes start to **sting** and fill with tears.",
+          "chunks": [
+            [
+              "When you cut an onion,",
+              "양파를 썰면"
+            ],
+            [
+              "your eyes start to **sting**",
+              "눈이 따갑기 시작하고"
+            ],
+            [
+              "and fill with tears.",
+              "눈물이 고인다"
+            ]
+          ]
+        },
+        {
+          "en": "An onion has a **defense** system inside its cells.",
+          "chunks": [
+            [
+              "An onion has a **defense** system",
+              "양파에는 방어 체계가 있다"
+            ],
+            [
+              "inside its cells.",
+              "세포 안에"
+            ]
+          ]
+        },
+        {
+          "en": "A knife breaks the cells, and an **enzyme** makes a gas with sulfur in it.",
+          "chunks": [
+            [
+              "A knife breaks the cells,",
+              "칼이 세포를 깨뜨리면"
+            ],
+            [
+              "and an **enzyme** makes a gas",
+              "효소가 기체를 만든다"
+            ],
+            [
+              "with sulfur in it.",
+              "황이 든"
+            ]
+          ]
+        },
+        {
+          "en": "A Japanese study in 2002 found the real **cause**.",
+          "chunks": [
+            [
+              "A Japanese study in 2002",
+              "2002년 일본의 한 연구가"
+            ],
+            [
+              "found the real **cause**.",
+              "진짜 원인을 찾았다"
+            ]
+          ]
+        },
+        {
+          "en": "The gas goes up into the air and **irritates** your eyes.",
+          "chunks": [
+            [
+              "The gas goes up into the air",
+              "기체는 공기 중으로 올라가"
+            ],
+            [
+              "and **irritates** your eyes.",
+              "눈을 자극한다"
+            ]
+          ]
+        },
+        {
+          "en": "Your eyes **produce** tears to **protect** themselves from the gas.",
+          "chunks": [
+            [
+              "Your eyes **produce** tears",
+              "눈은 눈물을 만든다"
+            ],
+            [
+              "to **protect** themselves",
+              "스스로를 지키려고"
+            ],
+            [
+              "from the gas.",
+              "기체로부터"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "양파를 썰면 눈이 따갑기 시작하고 눈물이 고인다.",
+        "양파의 세포 안에는 방어 체계가 있다.",
+        "칼이 세포를 깨뜨리면 효소가 황이 든 기체를 만든다.",
+        "2002년 일본의 한 연구가 진짜 원인을 찾았다.",
+        "기체는 공기 중으로 올라가 눈을 자극한다.",
+        "눈은 기체로부터 스스로를 지키려고 눈물을 만든다."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of a halved white onion and neat slices on a wooden cutting board beside a kitchen knife, soft morning daylight from a window, shallow depth of field."
+}

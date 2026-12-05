@@ -1,0 +1,358 @@
+{
+  "date": "",
+  "category": "science",
+  "topic": "딸꾹질",
+  "title_ko": "딸꾹질이 생기는 원리",
+  "headline": "What Happens When You Hiccup",
+  "summary_ko": "딸꾹질이 어떻게 생기는지 다룬 B1 영어 지문이에요. 횡격막이 갑자기 경련하고 성대가 탁 닫히면서 '딸꾹' 소리가 나요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 3분"
+  ],
+  "sentences": [
+    {
+      "en": "A **hiccup** often starts at the worst moment, such as during a quiet class or in the middle of a phone call.",
+      "b2": false,
+      "chunks": [
+        [
+          "A **hiccup** often starts",
+          "딸꾹질은 흔히 시작된다"
+        ],
+        [
+          "at the worst moment,",
+          "가장 곤란한 순간에"
+        ],
+        [
+          "such as during a quiet class",
+          "조용한 수업 중이나"
+        ],
+        [
+          "or in the middle of a phone call.",
+          "통화 도중처럼"
+        ]
+      ]
+    },
+    {
+      "en": "It begins with the **diaphragm**, a large muscle under your lungs that helps you breathe.",
+      "b2": false,
+      "chunks": [
+        [
+          "It begins with the **diaphragm**,",
+          "그것은 횡격막에서 시작된다"
+        ],
+        [
+          "a large muscle under your lungs",
+          "폐 아래에 있는 큰 근육으로"
+        ],
+        [
+          "that helps you breathe.",
+          "숨 쉬는 것을 돕는"
+        ]
+      ]
+    },
+    {
+      "en": "Sometimes this muscle has a sudden **spasm**, pulling air into your chest very quickly.",
+      "b2": false,
+      "chunks": [
+        [
+          "Sometimes this muscle",
+          "가끔 이 근육에"
+        ],
+        [
+          "has a sudden **spasm**,",
+          "갑작스러운 경련이 일어나"
+        ],
+        [
+          "pulling air into your chest",
+          "공기를 가슴 속으로 끌어들인다"
+        ],
+        [
+          "very quickly.",
+          "아주 빠르게"
+        ]
+      ]
+    },
+    {
+      "en": "Right after that, your **vocal cords** snap shut for a moment, and this sudden closing is what makes the familiar \"hic\" sound.",
+      "b2": true,
+      "chunks": [
+        [
+          "Right after that,",
+          "그 직후"
+        ],
+        [
+          "your **vocal cords** snap shut",
+          "성대가 탁 닫힌다"
+        ],
+        [
+          "for a moment,",
+          "잠깐"
+        ],
+        [
+          "and this sudden closing",
+          "그리고 이 갑작스러운 닫힘이"
+        ],
+        [
+          "is what makes the familiar \"hic\" sound.",
+          "익숙한 '딸꾹' 소리를 내는 것이다"
+        ]
+      ]
+    },
+    {
+      "en": "Common **triggers** include eating too much, drinking fizzy drinks, swallowing air, and feeling excited or nervous.",
+      "b2": false,
+      "chunks": [
+        [
+          "Common **triggers** include",
+          "흔한 계기로는 ~이 있다"
+        ],
+        [
+          "eating too much,",
+          "과식"
+        ],
+        [
+          "drinking fizzy drinks,",
+          "탄산음료 마시기"
+        ],
+        [
+          "swallowing air,",
+          "공기 삼키기"
+        ],
+        [
+          "and feeling excited or nervous.",
+          "그리고 흥분하거나 긴장하는 것"
+        ]
+      ]
+    },
+    {
+      "en": "Most hiccups **disappear** within a few minutes, but if they last more than 48 hours, it is a good idea to see a doctor.",
+      "b2": false,
+      "chunks": [
+        [
+          "Most hiccups **disappear**",
+          "대부분의 딸꾹질은 사라진다"
+        ],
+        [
+          "within a few minutes,",
+          "몇 분 안에"
+        ],
+        [
+          "but if they last",
+          "하지만 계속되면"
+        ],
+        [
+          "more than 48 hours,",
+          "48시간 넘게"
+        ],
+        [
+          "it is a good idea",
+          "좋다"
+        ],
+        [
+          "to see a doctor.",
+          "의사를 찾아가는 것이"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "hiccup",
+      "딸꾹질"
+    ],
+    [
+      "diaphragm",
+      "횡격막"
+    ],
+    [
+      "spasm",
+      "경련"
+    ],
+    [
+      "vocal cords",
+      "성대"
+    ],
+    [
+      "trigger",
+      "계기, 유발 요인"
+    ],
+    [
+      "disappear",
+      "사라지다"
+    ]
+  ],
+  "syn": {
+    "disappear": [
+      "vanish",
+      "go away"
+    ],
+    "trigger": [
+      "cause"
+    ]
+  },
+  "points": [
+    {
+      "title": "is what makes ~",
+      "body": "`this sudden closing is what makes the familiar \"hic\" sound`는 '이 갑작스러운 닫힘이 바로 그 소리를 내는 것'이에요. what은 '~하는 것'이라는 뜻으로, 원인을 콕 집어 강조해요."
+    },
+    {
+      "title": "가주어 it is a good idea to ~",
+      "body": "`it is a good idea to see a doctor`에서 it은 뒤의 `to see a doctor`를 대신해요. '의사를 찾아가는 것이 좋다'로 읽으면 돼요."
+    }
+  ],
+  "answers": [
+    "딸꾹질은 조용한 수업 중이나 통화 도중처럼 가장 곤란한 순간에 시작되는 경우가 많다.",
+    "딸꾹질은 폐 아래에 있으면서 숨 쉬는 것을 돕는 큰 근육인 횡격막에서 시작된다.",
+    "가끔 이 근육에 갑작스러운 경련이 일어나 공기를 아주 빠르게 가슴 속으로 끌어들인다.",
+    "그 직후 성대가 잠깐 탁 닫히는데, 이 갑작스러운 닫힘이 바로 익숙한 '딸꾹' 소리를 낸다.",
+    "흔한 계기로는 과식, 탄산음료 마시기, 공기 삼키기, 그리고 흥분하거나 긴장하는 것이 있다.",
+    "대부분의 딸꾹질은 몇 분 안에 사라지지만, 48시간 넘게 계속되면 의사를 찾아가는 것이 좋다."
+  ],
+  "advanced": [
+    {
+      "word": "involuntary",
+      "meaning": "무의식적인, 저절로 일어나는",
+      "confuse": "voluntary(자발적인)와 혼동 주의",
+      "example": "A hiccup is an **involuntary** movement of the diaphragm.",
+      "example_ko": "딸꾹질은 횡격막이 저절로 움직이는 현상입니다."
+    },
+    {
+      "word": "contract",
+      "meaning": "수축하다",
+      "confuse": "contact(접촉하다)와 혼동 주의",
+      "example": "The diaphragm suddenly **contracts** and pulls in air.",
+      "example_ko": "횡격막이 갑자기 수축하며 공기를 끌어들입니다."
+    },
+    {
+      "word": "abruptly",
+      "meaning": "갑자기, 불쑥",
+      "confuse": null,
+      "example": "The vocal cords close **abruptly** after each spasm.",
+      "example_ko": "경련이 일어날 때마다 성대가 갑자기 닫힙니다."
+    },
+    {
+      "word": "carbonated",
+      "meaning": "탄산이 든",
+      "confuse": null,
+      "example": "**Carbonated** drinks can set off a bout of hiccups.",
+      "example_ko": "탄산음료는 딸꾹질을 일으킬 수 있습니다."
+    },
+    {
+      "word": "persist",
+      "meaning": "지속되다, 계속되다",
+      "confuse": "insist(주장하다)와 혼동 주의",
+      "example": "See a doctor if your hiccups **persist** for two days.",
+      "example_ko": "딸꾹질이 이틀 동안 계속되면 의사를 찾아가세요."
+    },
+    {
+      "word": "inhale",
+      "meaning": "들이마시다",
+      "confuse": "inhabit(거주하다)와 혼동 주의",
+      "example": "During a spasm, you **inhale** air very quickly.",
+      "example_ko": "경련이 일어나는 동안 공기를 아주 빠르게 들이마십니다."
+    }
+  ],
+  "source": {
+    "title": "Hiccups - Symptoms and causes (Mayo Clinic)",
+    "url": "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613"
+  },
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "A **hiccup** often comes at a bad time, like in a quiet class.",
+          "chunks": [
+            [
+              "A **hiccup** often comes",
+              "딸꾹질은 자주 찾아온다"
+            ],
+            [
+              "at a bad time,",
+              "곤란한 때에"
+            ],
+            [
+              "like in a quiet class.",
+              "조용한 수업 중처럼"
+            ]
+          ]
+        },
+        {
+          "en": "It starts with the **diaphragm**, a big muscle under your lungs.",
+          "chunks": [
+            [
+              "It starts with the **diaphragm**,",
+              "그것은 횡격막에서 시작된다"
+            ],
+            [
+              "a big muscle under your lungs.",
+              "폐 아래의 큰 근육"
+            ]
+          ]
+        },
+        {
+          "en": "This muscle has a sudden **spasm** and pulls in air fast.",
+          "chunks": [
+            [
+              "This muscle has a sudden **spasm**",
+              "이 근육에 갑자기 경련이 일어나"
+            ],
+            [
+              "and pulls in air fast.",
+              "공기를 빠르게 들이마신다"
+            ]
+          ]
+        },
+        {
+          "en": "Then your **vocal cords** close quickly and make a \"hic\" sound.",
+          "chunks": [
+            [
+              "Then your **vocal cords** close quickly",
+              "그러면 성대가 빨리 닫히고"
+            ],
+            [
+              "and make a \"hic\" sound.",
+              "'딸꾹' 소리를 낸다"
+            ]
+          ]
+        },
+        {
+          "en": "Eating too much or drinking fizzy drinks can be **triggers**.",
+          "chunks": [
+            [
+              "Eating too much or drinking fizzy drinks",
+              "과식이나 탄산음료 마시기는"
+            ],
+            [
+              "can be **triggers**.",
+              "계기가 될 수 있다"
+            ]
+          ]
+        },
+        {
+          "en": "Most hiccups **disappear** in a few minutes, but see a doctor after 48 hours.",
+          "chunks": [
+            [
+              "Most hiccups **disappear** in a few minutes,",
+              "대부분의 딸꾹질은 몇 분 안에 사라지지만"
+            ],
+            [
+              "but see a doctor after 48 hours.",
+              "48시간이 지나면 의사를 찾아가라"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "딸꾹질은 조용한 수업 중처럼 곤란한 때에 자주 찾아온다.",
+        "딸꾹질은 폐 아래의 큰 근육인 횡격막에서 시작된다.",
+        "이 근육에 갑자기 경련이 일어나 공기를 빠르게 들이마신다.",
+        "그러면 성대가 빨리 닫히면서 '딸꾹' 소리를 낸다.",
+        "과식이나 탄산음료 마시기가 계기가 될 수 있다.",
+        "대부분의 딸꾹질은 몇 분 안에 사라지지만, 48시간이 지나도 계속되면 의사를 찾아가라."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of a young man at a kitchen table holding a glass of water to his lips with a surprised expression, soft afternoon daylight, plain background."
+}

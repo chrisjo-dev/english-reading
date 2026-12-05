@@ -1,0 +1,354 @@
+{
+  "date": "",
+  "category": "culture",
+  "topic": "일요일 휴식",
+  "title_ko": "가게가 문을 닫는 독일의 일요일",
+  "headline": "Der ruhige Sonntag",
+  "summary_ko": "독일의 조용한 일요일을 다룬 B1 독일어 지문이에요. 대부분의 가게가 문을 닫아 장은 토요일에 보고, 집에서도 시끄러운 일을 삼가요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "sentences": [
+    {
+      "en": "In Deutschland ist der **Sonntag** für viele Menschen ein besonderer Tag, an dem das Leben deutlich ruhiger wird als unter der Woche.",
+      "b2": false,
+      "chunks": [
+        [
+          "In Deutschland ist der **Sonntag**",
+          "독일에서 일요일은"
+        ],
+        [
+          "für viele Menschen ein besonderer Tag,",
+          "많은 사람에게 특별한 날입니다"
+        ],
+        [
+          "an dem das Leben deutlich ruhiger wird",
+          "삶이 눈에 띄게 조용해지는"
+        ],
+        [
+          "als unter der Woche.",
+          "평일보다"
+        ]
+      ]
+    },
+    {
+      "en": "Die meisten **Geschäfte** und Supermärkte bleiben geschlossen, deshalb erledigen viele Familien ihren **Einkauf** schon am Samstag.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die meisten **Geschäfte** und Supermärkte",
+          "대부분의 가게와 슈퍼마켓은"
+        ],
+        [
+          "bleiben geschlossen,",
+          "문을 닫은 채로 있어서"
+        ],
+        [
+          "deshalb erledigen viele Familien",
+          "그래서 많은 가족이 해치웁니다"
+        ],
+        [
+          "ihren **Einkauf** schon am Samstag.",
+          "장보기를 미리 토요일에"
+        ]
+      ]
+    },
+    {
+      "en": "Geöffnet sind meist nur **Tankstellen**, Läden in großen Bahnhöfen und manche Bäckereien für ein paar Stunden am Morgen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Geöffnet sind meist nur **Tankstellen**,",
+          "보통 문을 여는 곳은 주유소"
+        ],
+        [
+          "Läden in großen Bahnhöfen",
+          "큰 역 안의 가게"
+        ],
+        [
+          "und manche Bäckereien",
+          "그리고 몇몇 빵집뿐입니다"
+        ],
+        [
+          "für ein paar Stunden am Morgen.",
+          "아침에 몇 시간 동안"
+        ]
+      ]
+    },
+    {
+      "en": "Auch zu Hause gilt eine gewisse **Ruhe**: Laute Arbeiten wie Rasenmähen oder Bohren sind in vielen Wohnhäusern am Sonntag nicht gern gesehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Auch zu Hause gilt",
+          "집에서도 지켜집니다"
+        ],
+        [
+          "eine gewisse **Ruhe**:",
+          "어느 정도의 정숙이"
+        ],
+        [
+          "Laute Arbeiten wie Rasenmähen oder Bohren",
+          "잔디 깎기나 드릴질 같은 시끄러운 일은"
+        ],
+        [
+          "sind in vielen Wohnhäusern am Sonntag",
+          "많은 주택에서 일요일에"
+        ],
+        [
+          "nicht gern gesehen.",
+          "환영받지 못합니다"
+        ]
+      ]
+    },
+    {
+      "en": "Wer aus einem anderen Land kommt, würde sich anfangs vielleicht über die leeren Straßen **wundern**, gewöhnt sich aber meist schnell daran.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wer aus einem anderen Land kommt,",
+          "다른 나라에서 온 사람은"
+        ],
+        [
+          "würde sich anfangs vielleicht",
+          "처음에는 아마"
+        ],
+        [
+          "über die leeren Straßen **wundern**,",
+          "텅 빈 거리에 놀랄지도 모르지만"
+        ],
+        [
+          "gewöhnt sich aber meist schnell daran.",
+          "대개 금방 익숙해집니다"
+        ]
+      ]
+    },
+    {
+      "en": "Viele nutzen den freien Tag für einen **Spaziergang**, ein langes Frühstück oder Besuche bei der Familie und genießen die Pause vom Alltag.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele nutzen den freien Tag",
+          "많은 사람이 쉬는 날을 씁니다"
+        ],
+        [
+          "für einen **Spaziergang**,",
+          "산책"
+        ],
+        [
+          "ein langes Frühstück oder Besuche bei der Familie",
+          "느긋한 아침 식사나 가족 방문에"
+        ],
+        [
+          "und genießen die Pause vom Alltag.",
+          "그리고 일상에서 벗어난 쉼을 즐깁니다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Sonntag",
+      "일요일 (남성 der)"
+    ],
+    [
+      "Geschäft",
+      "가게, 상점 (중성 das)"
+    ],
+    [
+      "Einkauf",
+      "장보기, 구매 (남성 der)"
+    ],
+    [
+      "Tankstelle",
+      "주유소 (여성 die)"
+    ],
+    [
+      "Ruhe",
+      "고요, 정숙 (여성 die)"
+    ],
+    [
+      "wundern",
+      "놀라다, 의아해하다"
+    ],
+    [
+      "Spaziergang",
+      "산책 (남성 der)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Konjunktiv II: würde ... wundern",
+      "body": "`würde sich anfangs vielleicht ... wundern`은 '처음에는 아마 놀랄지도 모른다'는 가정의 말투예요. 실제로 일어난 일이 아니라 그럴 수 있다는 추측이라 `würde`+동사 원형을 써요."
+    },
+    {
+      "title": "전치사 + 관계대명사: an dem",
+      "body": "`ein besonderer Tag, an dem das Leben ... ruhiger wird`에서 `an dem`은 '그날에'라는 뜻으로 앞의 `Tag`를 받아요. 관계문 안에서 동사 `wird`가 맨 뒤로 가는 것에도 주의하세요."
+    }
+  ],
+  "answers": [
+    "독일에서 일요일은 많은 사람에게 평일보다 삶이 눈에 띄게 조용해지는 특별한 날입니다.",
+    "대부분의 가게와 슈퍼마켓이 문을 닫기 때문에 많은 가족이 장보기를 미리 토요일에 끝냅니다.",
+    "보통 문을 여는 곳은 주유소, 큰 역 안의 가게, 그리고 아침에 몇 시간 여는 몇몇 빵집뿐입니다.",
+    "집에서도 어느 정도의 정숙이 지켜집니다. 많은 주택에서 일요일에 잔디 깎기나 드릴질 같은 시끄러운 일은 환영받지 못합니다.",
+    "다른 나라에서 온 사람은 처음에 텅 빈 거리에 놀랄지도 모르지만, 대개 금방 익숙해집니다.",
+    "많은 사람이 쉬는 날을 산책, 느긋한 아침 식사, 가족 방문에 쓰며 일상에서 벗어난 쉼을 즐깁니다."
+  ],
+  "advanced": [
+    {
+      "word": "Ruhetag",
+      "meaning": "휴무일 (남성 der)",
+      "confuse": null,
+      "example": "Für viele Läden ist der Sonntag ein fester **Ruhetag**.",
+      "example_ko": "많은 가게에게 일요일은 정해진 휴무일입니다."
+    },
+    {
+      "word": "Feiertag",
+      "meaning": "공휴일 (남성 der)",
+      "confuse": "Feierabend(퇴근 후 시간)와 혼동 주의",
+      "example": "An einem **Feiertag** bleiben die Geschäfte ebenfalls geschlossen.",
+      "example_ko": "공휴일에도 가게들은 마찬가지로 문을 닫습니다."
+    },
+    {
+      "word": "erledigen",
+      "meaning": "처리하다, 끝내다",
+      "confuse": null,
+      "example": "Wir **erledigen** alle Einkäufe am Samstag.",
+      "example_ko": "우리는 장보기를 모두 토요일에 끝냅니다."
+    },
+    {
+      "word": "Lärm",
+      "meaning": "소음 (남성 der)",
+      "confuse": "Alarm(경보)와 혼동 주의",
+      "example": "Am Sonntag sollte man **Lärm** im Haus vermeiden.",
+      "example_ko": "일요일에는 집 안에서 소음을 피하는 것이 좋습니다."
+    },
+    {
+      "word": "sich gewöhnen an",
+      "meaning": "~에 익숙해지다",
+      "confuse": null,
+      "example": "Man **gewöhnt** sich schnell an die stillen Sonntage.",
+      "example_ko": "조용한 일요일에는 금방 익숙해집니다."
+    },
+    {
+      "word": "Erholung",
+      "meaning": "휴식, 회복 (여성 die)",
+      "confuse": null,
+      "example": "Der Sonntag dient vor allem der **Erholung**.",
+      "example_ko": "일요일은 무엇보다 휴식을 위한 날입니다."
+    }
+  ],
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "In Deutschland ist der **Sonntag** ein sehr ruhiger Tag.",
+          "chunks": [
+            [
+              "In Deutschland ist der **Sonntag**",
+              "독일에서 일요일은"
+            ],
+            [
+              "ein sehr ruhiger Tag.",
+              "아주 조용한 날입니다"
+            ]
+          ]
+        },
+        {
+          "en": "Die meisten **Geschäfte** sind zu, also macht man den **Einkauf** am Samstag.",
+          "chunks": [
+            [
+              "Die meisten **Geschäfte** sind zu,",
+              "대부분의 가게가 닫혀 있어서"
+            ],
+            [
+              "also macht man den **Einkauf**",
+              "사람들은 장을 봅니다"
+            ],
+            [
+              "am Samstag.",
+              "토요일에"
+            ]
+          ]
+        },
+        {
+          "en": "Nur **Tankstellen**, Läden in Bahnhöfen und manche Bäckereien sind offen.",
+          "chunks": [
+            [
+              "Nur **Tankstellen**,",
+              "주유소"
+            ],
+            [
+              "Läden in Bahnhöfen",
+              "역 안의 가게"
+            ],
+            [
+              "und manche Bäckereien sind offen.",
+              "그리고 몇몇 빵집만 문을 엽니다"
+            ]
+          ]
+        },
+        {
+          "en": "Auch zu Hause ist **Ruhe** wichtig, man mäht zum Beispiel keinen Rasen.",
+          "chunks": [
+            [
+              "Auch zu Hause ist **Ruhe** wichtig,",
+              "집에서도 조용함이 중요해서"
+            ],
+            [
+              "man mäht zum Beispiel",
+              "예를 들어 깎지 않습니다"
+            ],
+            [
+              "keinen Rasen.",
+              "잔디를"
+            ]
+          ]
+        },
+        {
+          "en": "Neue Leute **wundern** sich oft über die leeren Straßen.",
+          "chunks": [
+            [
+              "Neue Leute **wundern** sich oft",
+              "새로 온 사람들은 자주 놀랍니다"
+            ],
+            [
+              "über die leeren Straßen.",
+              "텅 빈 거리에"
+            ]
+          ]
+        },
+        {
+          "en": "Viele machen am Sonntag einen **Spaziergang** oder besuchen ihre Familie.",
+          "chunks": [
+            [
+              "Viele machen am Sonntag",
+              "많은 사람이 일요일에 합니다"
+            ],
+            [
+              "einen **Spaziergang**",
+              "산책을"
+            ],
+            [
+              "oder besuchen ihre Familie.",
+              "또는 가족을 방문합니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "독일에서 일요일은 아주 조용한 날입니다.",
+        "대부분의 가게가 닫혀 있어서 사람들은 토요일에 장을 봅니다.",
+        "주유소, 역 안의 가게, 그리고 몇몇 빵집만 문을 엽니다.",
+        "집에서도 조용함이 중요해서, 예를 들어 잔디를 깎지 않습니다.",
+        "새로 온 사람들은 텅 빈 거리에 자주 놀랍니다.",
+        "많은 사람이 일요일에 산책을 하거나 가족을 방문합니다."
+      ]
+    }
+  },
+  "photo_scene": "A quiet cobblestone street in a small German town on a Sunday morning, closed shop fronts with shutters down and no people, soft early sunlight, wide shot."
+}
