@@ -1,72 +1,72 @@
 {
  "date": "2026-12-06",
- "words_total": 1385,
+ "words_total": 1397,
  "langs": {
   "en": {
-   "count": 64,
-   "latest": "2026-12-05",
-   "topic": "첫 스케이트",
+   "count": 65,
+   "latest": "2026-12-06",
+   "topic": "송별 카드",
    "sentences": [
-    "On Saturday afternoon, Jiwoo finally agreed to go ice skating with her younger sister, Yerin, at an outdoor **rink** downtown.",
-    "Yerin used to take skating lessons every winter when she was a child, but Jiwoo had never even tried on a pair of **skates**.",
-    "As soon as she stepped onto the ice, her legs began to **shake**, and she **grabbed** the wall with both hands.",
-    "Yerin stayed calm and told her to bend her knees a little, **lean** forward, and stop looking down at her feet."
+    "On Friday, our team said goodbye to Ms. Han, an accountant who is **retiring** after thirty-one years at the same company.",
+    "A week earlier, my manager asked me to collect messages from everyone in the department on a large **farewell** card.",
+    "The hardest part was keeping it a secret, so I carried the card from desk to desk in a plain brown **envelope** so that Ms. Han would not notice.",
+    "Some **colleagues** wrote just one line, but others filled half a page with stories about how she had helped them whenever they got stuck."
    ],
    "chips": [
     "10문장",
     "B1 위주",
-    "B2 2문장",
+    "B2 3문장",
     "약 5분"
    ],
-   "answer": "토요일 오후, 지우는 마침내 여동생 예린과 함께 시내의 야외 스케이트장에 아이스 스케이트를 타러 가기로 했다.",
+   "answer": "금요일에 우리 팀은 같은 회사에서 31년을 일하고 은퇴하는 회계 담당 한 선생님에게 작별 인사를 했다.",
    "words": [
     [
-     "rink",
-     "스케이트장, 링크"
+     "retire",
+     "은퇴하다"
     ],
     [
-     "skate",
-     "스케이트 (신발)"
+     "farewell",
+     "작별, 송별"
     ],
     [
-     "shake",
-     "떨리다, 흔들리다"
+     "envelope",
+     "봉투"
     ],
     [
-     "grab",
-     "붙잡다, 움켜쥐다"
+     "colleague",
+     "동료"
     ],
     [
-     "lean",
-     "기울이다, 기대다"
+     "stare",
+     "빤히 보다, 응시하다"
     ],
     [
-     "glide",
-     "미끄러지다"
+     "formal",
+     "격식을 차린, 딱딱한"
     ],
     [
-     "balance",
-     "균형"
+     "mess up",
+     "망치다, 엉망으로 만들다"
     ],
     [
-     "pride",
-     "자존심, 자부심"
+     "complaint",
+     "불평, 불만"
     ],
     [
-     "rhythm",
-     "리듬, 박자"
+     "patience",
+     "인내심, 참을성"
     ],
     [
-     "on one's own",
-     "혼자서, 스스로"
+     "out loud",
+     "소리 내어"
     ],
     [
-     "stand",
-     "가판대, 노점"
+     "wipe",
+     "닦다"
     ],
     [
-     "sore",
-     "아픈, 쑤시는"
+     "touched",
+     "감동한"
     ]
    ],
    "review": {
@@ -216,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-06",
+   "topic": "송별 카드"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-06",
    "topic": "미리 대청소"
@@ -314,11 +319,6 @@
    "lang": "de",
    "day": "2026-11-30",
    "topic": "열차 시간표"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-29",
-   "topic": "첫 면담"
   }
  ],
  "hl": {
