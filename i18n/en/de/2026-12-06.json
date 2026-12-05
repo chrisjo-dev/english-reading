@@ -1,0 +1,581 @@
+{
+ "title_ko": "Shiny boots waiting for St. Nicholas",
+ "summary_ko": "A B1~B2 German everyday-life story about a little brother who polishes his boots and puts them outside the front door before St. Nicholas Day on December 6. It is a made-up story for learning: he adds a letter apologizing for a quarrel, and the next morning the boots hold tangerines, walnuts and chocolate.",
+ "topic": "St. Nicholas Day",
+ "chips": [
+  "9 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 5 min"
+ ],
+ "keywords": [
+  "St. Nicholas Day",
+  "boots",
+  "tangerines and walnuts",
+  "sibling story"
+ ],
+ "words": [
+  [
+   "Stiefel",
+   "boot (masculine der, plural Stiefel)"
+  ],
+  [
+   "putzen",
+   "to clean, to polish"
+  ],
+  [
+   "glänzen",
+   "to shine, to gleam"
+  ],
+  [
+   "Süßigkeit",
+   "sweet, candy (feminine die, plural Süßigkeiten)"
+  ],
+  [
+   "Schuhcreme",
+   "shoe polish (feminine die)"
+  ],
+  [
+   "streiten",
+   "to quarrel, to argue"
+  ],
+  [
+   "entschuldigen",
+   "(sich) to apologize"
+  ],
+  [
+   "Wohnungstür",
+   "front door of a flat (feminine die, plural Wohnungstüren)"
+  ],
+  [
+   "Mandarine",
+   "tangerine, mandarin (feminine die, plural Mandarinen)"
+  ],
+  [
+   "Walnuss",
+   "walnut (feminine die, plural Walnüsse)"
+  ],
+  [
+   "Rute",
+   "switch, birch rod (feminine die, plural Ruten)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "werden + wohl: guessing about the present",
+   "body": "`Der Nikolaus wird wohl schon unterwegs sein` is not about the future; it means 'St. Nicholas is probably on his way already'. `werden` + infinitive (`sein`) with `wohl` (probably) expresses a guess about now. `werden` takes second position and the infinitive `sein` goes to the very end. Without `wohl`, `Er ist schon unterwegs` sounds like a known fact."
+  },
+  {
+   "title": "Nur wer ..., bekommt: 'only whoever ...'",
+   "body": "In `Nur wer seine Schuhe gründlich putzt, bekommt ... etwas`, `wer` means 'whoever, the person who' and has no noun before it. It starts a subordinate clause, so the verb `putzt` goes to the end. After the comma the main clause begins directly with the verb `bekommt`, because the whole `wer` clause fills the first position as the subject."
+  }
+ ],
+ "answers": [
+  "On the evening before St. Nicholas Day, my little brother Paul fetched his boots from the hallway and proudly put them on the kitchen table.",
+  "Our family has an old rule: only those who clean their shoes thoroughly get something from St. Nicholas the next morning.",
+  "Paul was convinced that the brighter the boots shine, the more sweets St. Nicholas puts into them during the night.",
+  "So he polished them for half an hour with an old rag and lots of shoe polish, until even his fingers were black.",
+  "Then he asked me seriously whether St. Nicholas also notices that he sometimes quarreled with me in the autumn.",
+  "I answered that in his place I would simply write a short letter and honestly apologize in it.",
+  "Before going to bed, Paul put the boots with the letter outside the front door and whispered, \"St. Nicholas is probably already on his way.\"",
+  "The next morning he found two tangerines, a few walnuts and a small chocolate St. Nicholas in each boot.",
+  "Paul beamed all over his face and believed that without the letter he would surely have got only a switch."
+ ],
+ "advanced": [
+  {
+   "word": "Brauch",
+   "meaning": "custom, tradition (masculine der, plural Bräuche)",
+   "confuse": "looks like `brauchen` (to need)",
+   "example": "Am 6. Dezember stellen Kinder nach altem **Brauch** ihre Schuhe vor die Tür.",
+   "example_ko": "On December 6, following an old custom, children put their shoes outside the door."
+  },
+  {
+   "word": "heimlich",
+   "meaning": "secretly",
+   "confuse": "different from `heimisch` (native, local)",
+   "example": "Die Eltern füllen die Stiefel **heimlich** in der Nacht.",
+   "example_ko": "The parents secretly fill the boots at night."
+  },
+  {
+   "word": "artig",
+   "meaning": "well-behaved, good",
+   "confuse": "words ending in `-artig` (`großartig`) mean '-like'",
+   "example": "Nur **artige** Kinder bekommen Süßigkeiten.",
+   "example_ko": "Only well-behaved children get sweets."
+  },
+  {
+   "word": "frech",
+   "meaning": "cheeky, rude",
+   "confuse": null,
+   "example": "Er war heute ziemlich **frech** zu seiner Lehrerin.",
+   "example_ko": "He was quite cheeky to his teacher today."
+  },
+  {
+   "word": "sich versöhnen",
+   "meaning": "to make up, to reconcile",
+   "confuse": "`sich entschuldigen` means 'to apologize', done by one side",
+   "example": "Nach dem Streit haben sich die Geschwister schnell **versöhnt**.",
+   "example_ko": "After the quarrel, the siblings quickly made up."
+  },
+  {
+   "word": "Vorfreude",
+   "meaning": "anticipation, excitement (feminine die)",
+   "confuse": null,
+   "example": "Die **Vorfreude** auf den Morgen war riesig.",
+   "example_ko": "The excitement about the morning was huge."
+  },
+  {
+   "word": "Geschwister",
+   "meaning": "siblings (plural die)",
+   "confuse": "`Schwester` is a single sister",
+   "example": "Meine **Geschwister** wohnen alle in Hamburg.",
+   "example_ko": "My siblings all live in Hamburg."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Am Abend vor dem Nikolaustag holte mein kleiner Bruder Paul seine **Stiefel** aus dem Flur und stellte sie stolz auf den Küchentisch.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Abend vor dem Nikolaustag",
+     "the evening before St. Nicholas Day"
+    ],
+    [
+     "holte mein kleiner Bruder Paul",
+     "my little brother Paul fetched"
+    ],
+    [
+     "seine **Stiefel**",
+     "his boots"
+    ],
+    [
+     "aus dem Flur",
+     "from the hallway"
+    ],
+    [
+     "und stellte sie stolz",
+     "and proudly put them"
+    ],
+    [
+     "auf den Küchentisch.",
+     "on the kitchen table"
+    ]
+   ]
+  },
+  {
+   "en": "In unserer Familie gibt es eine alte Regel: Nur wer seine Schuhe gründlich **putzt**, bekommt am nächsten Morgen etwas vom Nikolaus.",
+   "b2": false,
+   "chunks": [
+    [
+     "In unserer Familie",
+     "in our family"
+    ],
+    [
+     "gibt es eine alte Regel:",
+     "there is an old rule"
+    ],
+    [
+     "Nur wer seine Schuhe",
+     "only whoever ... their shoes"
+    ],
+    [
+     "gründlich **putzt**,",
+     "cleans thoroughly"
+    ],
+    [
+     "bekommt am nächsten Morgen",
+     "gets the next morning"
+    ],
+    [
+     "etwas vom Nikolaus.",
+     "something from St. Nicholas"
+    ]
+   ]
+  },
+  {
+   "en": "Paul war überzeugt: Je heller die Stiefel **glänzen**, desto mehr **Süßigkeiten** legt der Nikolaus in der Nacht hinein.",
+   "b2": true,
+   "chunks": [
+    [
+     "Paul war überzeugt:",
+     "Paul was convinced"
+    ],
+    [
+     "Je heller die Stiefel **glänzen**,",
+     "the brighter the boots shine"
+    ],
+    [
+     "desto mehr **Süßigkeiten**",
+     "the more sweets"
+    ],
+    [
+     "legt der Nikolaus",
+     "St. Nicholas puts"
+    ],
+    [
+     "in der Nacht hinein.",
+     "into them during the night"
+    ]
+   ]
+  },
+  {
+   "en": "Also polierte er sie eine halbe Stunde lang mit einem alten Lappen und viel **Schuhcreme**, bis sogar seine Finger schwarz waren.",
+   "b2": false,
+   "chunks": [
+    [
+     "Also polierte er sie",
+     "so he polished them"
+    ],
+    [
+     "eine halbe Stunde lang",
+     "for half an hour"
+    ],
+    [
+     "mit einem alten Lappen",
+     "with an old rag"
+    ],
+    [
+     "und viel **Schuhcreme**,",
+     "and lots of shoe polish"
+    ],
+    [
+     "bis sogar seine Finger",
+     "until even his fingers"
+    ],
+    [
+     "schwarz waren.",
+     "were black"
+    ]
+   ]
+  },
+  {
+   "en": "Dann fragte er mich ernst, ob der Nikolaus auch merkt, dass er im Herbst manchmal mit mir **gestritten** hat.",
+   "b2": false,
+   "chunks": [
+    [
+     "Dann fragte er mich ernst,",
+     "then he asked me seriously"
+    ],
+    [
+     "ob der Nikolaus auch merkt,",
+     "whether St. Nicholas also notices"
+    ],
+    [
+     "dass er im Herbst manchmal",
+     "that he sometimes in autumn"
+    ],
+    [
+     "mit mir **gestritten** hat.",
+     "quarreled with me"
+    ]
+   ]
+  },
+  {
+   "en": "Ich antwortete, an seiner Stelle würde ich einfach einen kleinen Brief schreiben und mich darin ehrlich **entschuldigen**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Ich antwortete,",
+     "I answered"
+    ],
+    [
+     "an seiner Stelle",
+     "in his place"
+    ],
+    [
+     "würde ich einfach",
+     "I would simply"
+    ],
+    [
+     "einen kleinen Brief schreiben",
+     "write a short letter"
+    ],
+    [
+     "und mich darin ehrlich **entschuldigen**.",
+     "and honestly apologize in it"
+    ]
+   ]
+  },
+  {
+   "en": "Vor dem Schlafengehen stellte Paul die Stiefel mit dem Brief vor die **Wohnungstür** und flüsterte: „Der Nikolaus wird wohl schon unterwegs sein.“",
+   "b2": false,
+   "chunks": [
+    [
+     "Vor dem Schlafengehen",
+     "before going to bed"
+    ],
+    [
+     "stellte Paul die Stiefel",
+     "Paul put the boots"
+    ],
+    [
+     "mit dem Brief",
+     "with the letter"
+    ],
+    [
+     "vor die **Wohnungstür**",
+     "outside the front door"
+    ],
+    [
+     "und flüsterte:",
+     "and whispered"
+    ],
+    [
+     "„Der Nikolaus wird wohl",
+     "\"St. Nicholas will probably"
+    ],
+    [
+     "schon unterwegs sein.“",
+     "already be on his way\""
+    ]
+   ]
+  },
+  {
+   "en": "Am nächsten Morgen fand er in jedem Stiefel zwei **Mandarinen**, ein paar **Walnüsse** und einen kleinen Nikolaus aus Schokolade.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am nächsten Morgen",
+     "the next morning"
+    ],
+    [
+     "fand er in jedem Stiefel",
+     "he found in each boot"
+    ],
+    [
+     "zwei **Mandarinen**,",
+     "two tangerines"
+    ],
+    [
+     "ein paar **Walnüsse**",
+     "a few walnuts"
+    ],
+    [
+     "und einen kleinen Nikolaus",
+     "and a small St. Nicholas"
+    ],
+    [
+     "aus Schokolade.",
+     "made of chocolate"
+    ]
+   ]
+  },
+  {
+   "en": "Paul strahlte über das ganze Gesicht und glaubte, ohne den Brief hätte er bestimmt nur eine **Rute** bekommen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Paul strahlte",
+     "Paul beamed"
+    ],
+    [
+     "über das ganze Gesicht",
+     "all over his face"
+    ],
+    [
+     "und glaubte,",
+     "and believed"
+    ],
+    [
+     "ohne den Brief",
+     "without the letter"
+    ],
+    [
+     "hätte er bestimmt",
+     "he would surely"
+    ],
+    [
+     "nur eine **Rute** bekommen.",
+     "have got only a switch"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the evening before St. Nicholas Day, my brother Paul fetched his boots.",
+    "Our family has one rule: you have to clean your shoes.",
+    "Paul believed: the boots must shine, then there will be more sweets.",
+    "He cleaned them for half an hour with lots of shoe polish.",
+    "Then he asked: \"Does St. Nicholas know that we often quarreled?\"",
+    "I said: \"Please write a short letter and apologize!\"",
+    "In the evening, Paul put the boots and the letter outside the front door.",
+    "In the morning there were two tangerines, walnuts and chocolate in each boot.",
+    "Paul was very happy, because without a letter you only get a switch."
+   ],
+   "sentences": [
+    {
+     "en": "Am Abend vor dem Nikolaustag hat mein Bruder Paul seine **Stiefel** geholt.",
+     "chunks": [
+      [
+       "Am Abend vor dem Nikolaustag",
+       "the evening before St. Nicholas Day"
+      ],
+      [
+       "hat mein Bruder Paul",
+       "my brother Paul"
+      ],
+      [
+       "seine **Stiefel** geholt.",
+       "fetched his boots"
+      ]
+     ]
+    },
+    {
+     "en": "In unserer Familie gibt es eine Regel: Man muss die Schuhe **putzen**.",
+     "chunks": [
+      [
+       "In unserer Familie",
+       "in our family"
+      ],
+      [
+       "gibt es eine Regel:",
+       "there is a rule"
+      ],
+      [
+       "Man muss",
+       "you have to"
+      ],
+      [
+       "die Schuhe **putzen**.",
+       "clean your shoes"
+      ]
+     ]
+    },
+    {
+     "en": "Paul glaubte: Die Stiefel müssen **glänzen**, dann gibt es mehr **Süßigkeiten**.",
+     "chunks": [
+      [
+       "Paul glaubte:",
+       "Paul believed"
+      ],
+      [
+       "Die Stiefel müssen **glänzen**,",
+       "the boots must shine"
+      ],
+      [
+       "dann gibt es",
+       "then there are"
+      ],
+      [
+       "mehr **Süßigkeiten**.",
+       "more sweets"
+      ]
+     ]
+    },
+    {
+     "en": "Er putzte sie eine halbe Stunde lang mit viel **Schuhcreme**.",
+     "chunks": [
+      [
+       "Er putzte sie",
+       "he cleaned them"
+      ],
+      [
+       "eine halbe Stunde lang",
+       "for half an hour"
+      ],
+      [
+       "mit viel **Schuhcreme**.",
+       "with lots of shoe polish"
+      ]
+     ]
+    },
+    {
+     "en": "Dann fragte er: Weiß der Nikolaus, dass wir oft **gestritten** haben?",
+     "chunks": [
+      [
+       "Dann fragte er:",
+       "then he asked"
+      ],
+      [
+       "Weiß der Nikolaus,",
+       "does St. Nicholas know"
+      ],
+      [
+       "dass wir oft **gestritten** haben?",
+       "that we often quarreled?"
+      ]
+     ]
+    },
+    {
+     "en": "Ich sagte: Schreib bitte einen kleinen Brief und **entschuldige** dich!",
+     "chunks": [
+      [
+       "Ich sagte:",
+       "I said"
+      ],
+      [
+       "Schreib bitte",
+       "please write"
+      ],
+      [
+       "einen kleinen Brief",
+       "a short letter"
+      ],
+      [
+       "und **entschuldige** dich!",
+       "and apologize!"
+      ]
+     ]
+    },
+    {
+     "en": "Am Abend stellte Paul die Stiefel und den Brief vor die **Wohnungstür**.",
+     "chunks": [
+      [
+       "Am Abend",
+       "in the evening"
+      ],
+      [
+       "stellte Paul",
+       "Paul put"
+      ],
+      [
+       "die Stiefel und den Brief",
+       "the boots and the letter"
+      ],
+      [
+       "vor die **Wohnungstür**.",
+       "outside the front door"
+      ]
+     ]
+    },
+    {
+     "en": "Am Morgen lagen zwei **Mandarinen**, **Walnüsse** und Schokolade in jedem Stiefel.",
+     "chunks": [
+      [
+       "Am Morgen",
+       "in the morning"
+      ],
+      [
+       "lagen zwei **Mandarinen**, **Walnüsse** und Schokolade",
+       "there were two tangerines, walnuts and chocolate"
+      ],
+      [
+       "in jedem Stiefel.",
+       "in each boot"
+      ]
+     ]
+    },
+    {
+     "en": "Paul war sehr froh, denn ohne Brief gibt es nur eine **Rute**.",
+     "chunks": [
+      [
+       "Paul war sehr froh,",
+       "Paul was very happy"
+      ],
+      [
+       "denn ohne Brief",
+       "because without a letter"
+      ],
+      [
+       "gibt es nur eine **Rute**.",
+       "you only get a switch"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
