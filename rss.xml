@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 05 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>니콜라우스를 기다리는 반짝이는 장화: 독일어 독해 B1~B2, 2026년 12월 6일</title>
+    <link>https://dokhaehanip.com/de/2026-12-06/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-06/</guid>
+    <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 니콜라우스를 기다리는 반짝이는 장화. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>동생에게 배운 첫 스케이트: 영어 독해 B1~B2, 2026년 12월 5일</title>
     <link>https://dokhaehanip.com/en/2026-12-05/</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 26 Nov 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 1월의 대학 입시 공통테스트. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>초등학생 종일 돌봄 권리: 독일어 독해 B1~B2, 2026년 11월 26일</title>
-    <link>https://dokhaehanip.com/de/2026-11-26/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-11-26/</guid>
-    <pubDate>Thu, 26 Nov 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 초등학생 종일 돌봄 권리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>

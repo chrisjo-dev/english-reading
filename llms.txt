@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-05
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-06
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 64편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 63편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 39편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 40편
 
 ## 최근 지문
 - [영어, 2026-12-05, 동생에게 배운 첫 스케이트](https://dokhaehanip.com/en/2026-12-05/)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-01, 동지에 먹는 호박과 팥](https://dokhaehanip.com/ja/2026-12-01/): 출처 かぼちゃを冬至に食べるワケは？ 行事食に込められた先人の知恵 (農林水産省)
 - [일본어, 2026-11-30, 1만 그루 은행나무의 노란 축제](https://dokhaehanip.com/ja/2026-11-30/): 출처 Sobue Ginkgo Yellow Leaf Festival Returns to Inazawa, Aichi, November 21 to 29 with About 10,000 Golden Ginkgo Trees (Holiday Travel, 2026-11-06)
 - [일본어, 2026-11-29, 문구점에서 고른 내년 수첩](https://dokhaehanip.com/ja/2026-11-29/)
+- [독일어, 2026-12-06, 니콜라우스를 기다리는 반짝이는 장화](https://dokhaehanip.com/de/2026-12-06/)
 - [독일어, 2026-12-05, 비 오는 날 걸은 베른의 아케이드](https://dokhaehanip.com/de/2026-12-05/)
 - [독일어, 2026-12-04, 화성 흙 위에서 버틴 곰벌레](https://dokhaehanip.com/de/2026-12-04/): 출처 Bärtierchen können über 1.000 Jahre auf dem Mars überleben (scinexx.de)
 - [독일어, 2026-12-03, 독일 도시의 대중교통 이용법](https://dokhaehanip.com/de/2026-12-03/)
 - [독일어, 2026-12-02, 오스트리아가 고르는 올해의 단어](https://dokhaehanip.com/de/2026-12-02/): 출처 Von Hitzesommer bis Hydration-break: Die Kandidaten für das Wort des Jahres stehen fest (Tiroler Tageszeitung)
 - [독일어, 2026-12-01, 문 뒤에 숨은 대림절 달력의 역사](https://dokhaehanip.com/de/2026-12-01/): 출처 Die Kunst des Wartens: Fünf Fakten über Adventskalender (evangelisch.de)
 - [독일어, 2026-11-30, 더 빨라지는 독일 겨울 열차 시간표](https://dokhaehanip.com/de/2026-11-30/): 출처 Neuer Bahn-Fahrplan: Schnellere Züge und mehr Reisen in EU-Städte (ZDFheute)
-- [독일어, 2026-11-29, 모자 속 쪽지로 정한 비밀 선물](https://dokhaehanip.com/de/2026-11-29/)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-11-29](https://dokhaehanip.com/en/review/2026-11-29/): 그 주 지문의 주요 단어 81개

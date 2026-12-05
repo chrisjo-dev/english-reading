@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "words_total": 1363,
+ "date": "2026-12-06",
+ "words_total": 1374,
  "langs": {
   "en": {
    "count": 64,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 39,
-   "latest": "2026-12-05",
-   "topic": "베른 아케이드",
+   "count": 40,
+   "latest": "2026-12-06",
+   "topic": "니콜라우스 날",
    "sentences": [
-    "Als ich an einem regnerischen Dezembermorgen in Bern ankam, merkte ich, dass mein **Regenschirm** noch im Zug unterwegs war.",
-    "Zum Glück sind die Gassen der Altstadt von langen **Lauben** gesäumt, also **überdachten** Gängen, unter denen man trocken einkaufen kann.",
-    "Eine ältere Frau, die neben mir vor einem **Schaufenster** stand, erklärte mir, dass die Lauben insgesamt mehrere Kilometer lang sind.",
-    "Ohne diese Gänge wäre ich schon nach wenigen Minuten völlig nass gewesen, denn der Regen fiel inzwischen immer **heftiger**."
+    "Am Abend vor dem Nikolaustag holte mein kleiner Bruder Paul seine **Stiefel** aus dem Flur und stellte sie stolz auf den Küchentisch.",
+    "In unserer Familie gibt es eine alte Regel: Nur wer seine Schuhe gründlich **putzt**, bekommt am nächsten Morgen etwas vom Nikolaus.",
+    "Paul war überzeugt: Je heller die Stiefel **glänzen**, desto mehr **Süßigkeiten** legt der Nikolaus in der Nacht hinein.",
+    "Also polierte er sie eine halbe Stunde lang mit einem alten Lappen und viel **Schuhcreme**, bis sogar seine Finger schwarz waren."
    ],
    "chips": [
     "9문장",
@@ -160,51 +160,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "비 오는 12월의 어느 아침 베른에 도착했을 때, 저는 우산이 아직 기차를 타고 가고 있다는 걸 알아차렸습니다.",
+   "answer": "니콜라우스 날 전날 저녁, 남동생 파울이 복도에서 장화를 가져와 자랑스럽게 부엌 식탁 위에 올려놓았습니다.",
    "words": [
     [
-     "Regenschirm",
-     "우산 (남성 der, 복수 Regenschirme)"
+     "Stiefel",
+     "장화, 부츠 (남성 der, 복수 Stiefel)"
     ],
     [
-     "Laube",
-     "아케이드, 회랑 (여성 die, 복수 Lauben)"
+     "putzen",
+     "닦다, 청소하다"
     ],
     [
-     "überdacht",
-     "지붕이 있는, 지붕을 덮은"
+     "glänzen",
+     "반짝이다, 윤이 나다"
     ],
     [
-     "Schaufenster",
-     "진열창, 쇼윈도 (중성 das, 복수 Schaufenster)"
+     "Süßigkeit",
+     "단것, 사탕류 (여성 die, 복수 Süßigkeiten)"
     ],
     [
-     "heftig",
-     "세찬, 격렬한"
+     "Schuhcreme",
+     "구두약 (여성 die)"
     ],
     [
-     "Kellertür",
-     "지하실 문 (여성 die, 복수 Kellertüren)"
+     "streiten",
+     "다투다, 싸우다"
     ],
     [
-     "beschließen",
-     "결심하다, 결정하다"
+     "entschuldigen",
+     "(sich) 사과하다"
     ],
     [
-     "Figur",
-     "인형, 형상 (여성 die, 복수 Figuren)"
+     "Wohnungstür",
+     "현관문 (여성 die, 복수 Wohnungstüren)"
     ],
     [
-     "Gehege",
-     "우리, 사육장 (중성 das, 복수 Gehege)"
+     "Mandarine",
+     "귤 (여성 die, 복수 Mandarinen)"
     ],
     [
-     "Winterruhe",
-     "겨울잠, 겨울 휴식 (여성 die)"
+     "Walnuss",
+     "호두 (여성 die, 복수 Walnüsse)"
     ],
     [
-     "bummeln",
-     "거닐다, 어슬렁거리다"
+     "Rute",
+     "회초리 (여성 die, 복수 Ruten)"
     ]
    ],
    "review": {
@@ -215,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-06",
+   "topic": "니콜라우스 날"
+  },
   {
    "lang": "en",
    "day": "2026-12-05",
@@ -314,14 +319,9 @@
    "lang": "ja",
    "day": "2026-11-29",
    "topic": "내년 수첩"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-29",
-   "topic": "비밀 선물 교환"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-05/en/"
+  "en": "/de/2026-12-06/en/"
  }
 }
