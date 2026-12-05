@@ -1,0 +1,713 @@
+{
+ "date": "2026-12-06",
+ "category": "society",
+ "topic": "송별 카드",
+ "title_ko": "은퇴하는 선배에게 쓴 송별 카드",
+ "summary_ko": "은퇴하는 회사 선배에게 몰래 송별 카드를 돌린 신입 사원의 경험을 담은 B1~B2 영어 지문이에요. 학습용으로 지어낸 이야기로, 무엇을 쓸지 고민하던 나는 선배가 늦게까지 남아 실수를 함께 고쳐 준 밤을 떠올려 고마움을 적어요.",
+ "headline": "A Farewell Card for Ms. Han",
+ "fit": "life",
+ "grammar": {
+  "b": [
+   "b-so-that",
+   "b-future-continuous"
+  ],
+  "a": [
+   "a-relative-who"
+  ]
+ },
+ "keywords": [
+  "송별 카드",
+  "은퇴",
+  "회사 선배",
+  "동료와의 작별"
+ ],
+ "example": true,
+ "chips": [
+  "10문장",
+  "B1 위주",
+  "B2 3문장",
+  "약 5분"
+ ],
+ "sentences": [
+  {
+   "en": "On Friday, our team said goodbye to Ms. Han, an accountant who is **retiring** after thirty-one years at the same company.",
+   "b2": false,
+   "chunks": [
+    [
+     "On Friday,",
+     "금요일에"
+    ],
+    [
+     "our team said goodbye",
+     "우리 팀은 작별 인사를 했다"
+    ],
+    [
+     "to Ms. Han,",
+     "한 선생님에게"
+    ],
+    [
+     "an accountant",
+     "회계 담당자인"
+    ],
+    [
+     "who is **retiring**",
+     "은퇴하는"
+    ],
+    [
+     "after thirty-one years",
+     "31년 만에"
+    ],
+    [
+     "at the same company.",
+     "같은 회사에서"
+    ]
+   ]
+  },
+  {
+   "en": "A week earlier, my manager asked me to collect messages from everyone in the department on a large **farewell** card.",
+   "b2": false,
+   "chunks": [
+    [
+     "A week earlier,",
+     "일주일 전에"
+    ],
+    [
+     "my manager asked me",
+     "팀장님이 나에게 부탁했다"
+    ],
+    [
+     "to collect messages",
+     "메시지를 모아 달라고"
+    ],
+    [
+     "from everyone in the department",
+     "부서의 모든 사람에게서"
+    ],
+    [
+     "on a large **farewell** card.",
+     "커다란 송별 카드에"
+    ]
+   ]
+  },
+  {
+   "en": "The hardest part was keeping it a secret, so I carried the card from desk to desk in a plain brown **envelope** so that Ms. Han would not notice.",
+   "b2": true,
+   "chunks": [
+    [
+     "The hardest part",
+     "가장 어려운 부분은"
+    ],
+    [
+     "was keeping it a secret,",
+     "그것을 비밀로 하는 것이었다"
+    ],
+    [
+     "so I carried the card",
+     "그래서 나는 카드를 들고 다녔다"
+    ],
+    [
+     "from desk to desk",
+     "이 자리에서 저 자리로"
+    ],
+    [
+     "in a plain brown **envelope**",
+     "평범한 갈색 봉투에 넣어"
+    ],
+    [
+     "so that Ms. Han would not notice.",
+     "한 선생님이 눈치채지 못하도록"
+    ]
+   ]
+  },
+  {
+   "en": "Some **colleagues** wrote just one line, but others filled half a page with stories about how she had helped them whenever they got stuck.",
+   "b2": false,
+   "chunks": [
+    [
+     "Some **colleagues** wrote",
+     "몇몇 동료는 썼다"
+    ],
+    [
+     "just one line,",
+     "딱 한 줄만"
+    ],
+    [
+     "but others filled half a page",
+     "하지만 다른 사람들은 반 페이지를 채웠다"
+    ],
+    [
+     "with stories",
+     "이야기로"
+    ],
+    [
+     "about how she had helped them",
+     "그녀가 어떻게 자신들을 도와주었는지에 대한"
+    ],
+    [
+     "whenever they got stuck.",
+     "막힐 때마다"
+    ]
+   ]
+  },
+  {
+   "en": "I did not know her well, so I **stared** at the empty space for a long time and worried that my message would sound too **formal**.",
+   "b2": false,
+   "chunks": [
+    [
+     "I did not know her well,",
+     "나는 그녀를 잘 알지 못했다"
+    ],
+    [
+     "so I **stared** at the empty space",
+     "그래서 나는 빈칸을 빤히 바라보았다"
+    ],
+    [
+     "for a long time",
+     "오랫동안"
+    ],
+    [
+     "and worried that my message",
+     "그리고 내 메시지가 ~할까 걱정했다"
+    ],
+    [
+     "would sound too **formal**.",
+     "너무 딱딱하게 들릴까"
+    ]
+   ]
+  },
+  {
+   "en": "Then I remembered my second week, when I had **messed up** a big spreadsheet and she had stayed late to fix it with me without a single **complaint**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Then I remembered my second week,",
+     "그때 나는 입사 둘째 주가 떠올랐다"
+    ],
+    [
+     "when I had **messed up**",
+     "내가 망쳐 놓았던"
+    ],
+    [
+     "a big spreadsheet",
+     "큰 스프레드시트를"
+    ],
+    [
+     "and she had stayed late",
+     "그리고 그녀가 늦게까지 남아"
+    ],
+    [
+     "to fix it with me",
+     "나와 함께 그것을 고쳐 주었던"
+    ],
+    [
+     "without a single **complaint**.",
+     "불평 한마디 없이"
+    ]
+   ]
+  },
+  {
+   "en": "So I simply wrote about that evening and thanked her for her **patience**, which had made a nervous new employee feel welcome.",
+   "b2": true,
+   "chunks": [
+    [
+     "So I simply wrote",
+     "그래서 나는 그저 썼다"
+    ],
+    [
+     "about that evening",
+     "그날 저녁에 대해"
+    ],
+    [
+     "and thanked her for her **patience**,",
+     "그리고 그녀의 인내심에 고맙다고 했다"
+    ],
+    [
+     "which had made",
+     "그 인내심이 만들어 주었다"
+    ],
+    [
+     "a nervous new employee",
+     "긴장한 신입 사원을"
+    ],
+    [
+     "feel welcome.",
+     "환영받는다고 느끼게"
+    ]
+   ]
+  },
+  {
+   "en": "At the small party on Friday afternoon, she opened the card in front of everyone and read every message **out loud**, laughing and **wiping** her eyes.",
+   "b2": false,
+   "chunks": [
+    [
+     "At the small party",
+     "작은 파티에서"
+    ],
+    [
+     "on Friday afternoon,",
+     "금요일 오후의"
+    ],
+    [
+     "she opened the card",
+     "그녀는 카드를 펼쳤다"
+    ],
+    [
+     "in front of everyone",
+     "모두가 보는 앞에서"
+    ],
+    [
+     "and read every message **out loud**,",
+     "그리고 모든 메시지를 소리 내어 읽었다"
+    ],
+    [
+     "laughing and **wiping** her eyes.",
+     "웃으며 눈가를 닦으면서"
+    ]
+   ]
+  },
+  {
+   "en": "When she got to my message, she looked up and smiled, saying she had almost forgotten that night but was **touched** that I still remembered it.",
+   "b2": false,
+   "chunks": [
+    [
+     "When she got to my message,",
+     "내 메시지에 이르자"
+    ],
+    [
+     "she looked up and smiled,",
+     "그녀는 고개를 들고 미소 지었다"
+    ],
+    [
+     "saying she had almost forgotten",
+     "거의 잊고 있었다고 말하면서"
+    ],
+    [
+     "that night",
+     "그날 밤을"
+    ],
+    [
+     "but was **touched**",
+     "하지만 감동했다고"
+    ],
+    [
+     "that I still remembered it.",
+     "내가 아직 그것을 기억하고 있어서"
+    ]
+   ]
+  },
+  {
+   "en": "Next month she will be traveling around Jeju Island, and I will be sitting at her desk, trying to be as patient as she was.",
+   "b2": false,
+   "chunks": [
+    [
+     "Next month",
+     "다음 달에"
+    ],
+    [
+     "she will be traveling",
+     "그녀는 여행하고 있을 것이다"
+    ],
+    [
+     "around Jeju Island,",
+     "제주도 곳곳을"
+    ],
+    [
+     "and I will be sitting",
+     "그리고 나는 앉아 있을 것이다"
+    ],
+    [
+     "at her desk,",
+     "그녀의 자리에"
+    ],
+    [
+     "trying to be as patient",
+     "그만큼 참을성 있으려고 애쓰면서"
+    ],
+    [
+     "as she was.",
+     "그녀가 그랬던 것만큼"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "retire",
+   "은퇴하다"
+  ],
+  [
+   "farewell",
+   "작별, 송별"
+  ],
+  [
+   "envelope",
+   "봉투"
+  ],
+  [
+   "colleague",
+   "동료"
+  ],
+  [
+   "stare",
+   "빤히 보다, 응시하다"
+  ],
+  [
+   "formal",
+   "격식을 차린, 딱딱한"
+  ],
+  [
+   "mess up",
+   "망치다, 엉망으로 만들다"
+  ],
+  [
+   "complaint",
+   "불평, 불만"
+  ],
+  [
+   "patience",
+   "인내심, 참을성"
+  ],
+  [
+   "out loud",
+   "소리 내어"
+  ],
+  [
+   "wipe",
+   "닦다"
+  ],
+  [
+   "touched",
+   "감동한"
+  ]
+ ],
+ "syn": {
+  "colleague": [
+   "coworker"
+  ],
+  "stare": [
+   "gaze"
+  ],
+  "mess up": [
+   "ruin"
+  ],
+  "out loud": [
+   "aloud"
+  ],
+  "touched": [
+   "moved"
+  ],
+  "farewell": [
+   "goodbye"
+  ]
+ },
+ "points": [
+  {
+   "title": "so that + 주어 + would: ~하도록, ~하지 않게",
+   "body": "3번 문장 `so that Ms. Han would not notice`는 '한 선생님이 눈치채지 못하도록'이라는 목적을 나타내요. 같은 문장 앞쪽의 `so I carried the card`는 '그래서'(결과)이고, 뒤의 `so that`은 '~하도록'(목적)이라 뜻이 달라요. 과거 이야기에서는 `so that` 뒤에 `will` 대신 `would`, `can` 대신 `could`를 써요."
+  },
+  {
+   "title": "will be -ing: 미래의 어느 때 하고 있을 일",
+   "body": "10번 문장 `she will be traveling around Jeju Island`와 `I will be sitting at her desk`는 '다음 달 그 무렵에는 여행하고 있을 것이다, 앉아 있을 것이다'처럼 미래의 한 장면을 그려 보여요. `will travel`이 앞으로 할 일을 말한다면, `will be traveling`은 그때 진행 중일 모습에 초점이 있어요. 끝의 `as patient as she was`는 '그녀가 그랬던 것만큼 참을성 있게'라는 비교예요."
+  }
+ ],
+ "answers": [
+  "금요일에 우리 팀은 같은 회사에서 31년을 일하고 은퇴하는 회계 담당 한 선생님에게 작별 인사를 했다.",
+  "일주일 전, 팀장님은 부서 사람 모두에게 커다란 송별 카드에 쓸 메시지를 받아 달라고 나에게 부탁했다.",
+  "가장 어려운 것은 비밀을 지키는 일이어서, 나는 한 선생님이 눈치채지 못하도록 카드를 평범한 갈색 봉투에 넣어 이 자리 저 자리로 들고 다녔다.",
+  "몇몇 동료는 딱 한 줄만 썼지만, 다른 사람들은 일이 막힐 때마다 그녀가 어떻게 도와주었는지에 대한 이야기로 반 페이지를 채웠다.",
+  "나는 그녀를 잘 알지 못해서 오랫동안 빈칸을 바라보며 내 메시지가 너무 딱딱하게 들리지 않을까 걱정했다.",
+  "그러다 입사 둘째 주가 떠올랐다. 내가 큰 스프레드시트를 엉망으로 만들었을 때, 그녀가 불평 한마디 없이 늦게까지 남아 나와 함께 고쳐 주었던 일이다.",
+  "그래서 나는 그저 그날 저녁 이야기를 쓰고, 긴장한 신입 사원이 환영받는다고 느끼게 해 준 그녀의 인내심에 고맙다고 적었다.",
+  "금요일 오후의 작은 파티에서 그녀는 모두가 보는 앞에서 카드를 펼쳐 메시지를 하나하나 소리 내어 읽으며 웃기도 하고 눈가를 닦기도 했다.",
+  "내 메시지에 이르자 그녀는 고개를 들고 미소 지으며, 그날 밤을 거의 잊고 있었는데 내가 아직 기억하고 있어서 감동했다고 말했다.",
+  "다음 달이면 그녀는 제주도 곳곳을 여행하고 있을 것이고, 나는 그녀의 자리에 앉아 그녀가 그랬던 것만큼 참을성 있게 지내려고 애쓰고 있을 것이다."
+ ],
+ "advanced": [
+  {
+   "word": "discreetly",
+   "meaning": "눈에 띄지 않게, 조심스럽게",
+   "confuse": "discrete(별개의)와 혼동 주의",
+   "example": "I passed the card around **discreetly**.",
+   "example_ko": "나는 눈에 띄지 않게 카드를 돌렸습니다."
+  },
+  {
+   "word": "heartfelt",
+   "meaning": "진심 어린",
+   "confuse": null,
+   "example": "Some colleagues wrote long, **heartfelt** messages.",
+   "example_ko": "몇몇 동료들은 길고 진심 어린 메시지를 썼습니다."
+  },
+  {
+   "word": "stiff",
+   "meaning": "딱딱한, 어색한",
+   "confuse": null,
+   "example": "I was afraid my message would sound **stiff**.",
+   "example_ko": "나는 내 메시지가 딱딱하게 들릴까 봐 걱정했습니다."
+  },
+  {
+   "word": "recall",
+   "meaning": "떠올리다, 기억해 내다",
+   "confuse": null,
+   "example": "I **recalled** the night she helped me fix the spreadsheet.",
+   "example_ko": "나는 그녀가 스프레드시트 고치는 것을 도와준 밤을 떠올렸습니다."
+  },
+  {
+   "word": "grateful",
+   "meaning": "고마워하는",
+   "confuse": "great(큰, 훌륭한)와 혼동 주의",
+   "example": "I told her I was **grateful** for her patience.",
+   "example_ko": "나는 그녀의 인내심에 고맙다고 말했습니다."
+  },
+  {
+   "word": "emotional",
+   "meaning": "감정이 북받친",
+   "confuse": "emotion(감정)은 명사",
+   "example": "She became **emotional** while reading the card.",
+   "example_ko": "그녀는 카드를 읽으며 감정이 북받쳤습니다."
+  },
+  {
+   "word": "successor",
+   "meaning": "후임자",
+   "confuse": "success(성공)와 혼동 주의",
+   "example": "I hope to be as patient as she was with my own **successor**.",
+   "example_ko": "나도 내 후임자에게 그녀만큼 참을성 있게 대하고 싶습니다."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "이 글의 중심 내용으로 알맞은 것은?",
+   "options": [
+    "은퇴하는 선배에게 송별 카드를 쓰며 고마웠던 일을 떠올린 이야기",
+    "신입 사원이 큰 실수를 해서 팀장님께 혼난 이야기",
+    "팀원들이 함께 제주도로 송별 여행을 떠난 이야기"
+   ],
+   "answer": 0,
+   "ref": [
+    2,
+    6,
+    7
+   ],
+   "why": "나는 송별 카드에 무엇을 쓸지 고민하다가, 한 선생님이 실수를 함께 고쳐 준 밤을 떠올려 고마움을 적었어요. 제주도는 한 선생님이 은퇴 뒤에 여행할 곳이에요."
+  },
+  {
+   "q": "한 선생님은 이 회사에서 몇 년 동안 일했나요?",
+   "options": [
+    "21년",
+    "31년",
+    "13년"
+   ],
+   "answer": 1,
+   "ref": [
+    1
+   ],
+   "why": "1번 문장에 `after thirty-one years at the same company`, 즉 같은 회사에서 31년 만에 은퇴한다고 나와요."
+  },
+  {
+   "q": "3번 문장을 읽고 알 수 있는 것은?",
+   "options": [
+    "한 선생님은 카드를 미리 보고 모른 척했다",
+    "나는 카드를 봉투에 넣어 한 선생님 자리에 두었다",
+    "나는 한 선생님이 카드를 미리 알지 못하게 하려고 했다"
+   ],
+   "answer": 2,
+   "ref": [
+    3
+   ],
+   "why": "`so that Ms. Han would not notice`는 '한 선생님이 눈치채지 못하도록'이라는 뜻이에요. 그래서 카드를 평범한 봉투에 넣어 돌렸어요."
+  }
+ ],
+ "source": null,
+ "photo_scene": "Close-up on an office desk in soft afternoon light, two hands holding open a large handwritten farewell card beside a plain brown envelope and a small bouquet of flowers.",
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "On Friday, we said goodbye to Ms. Han, a woman who is going to **retire** after thirty-one years.",
+     "chunks": [
+      [
+       "On Friday,",
+       "금요일에"
+      ],
+      [
+       "we said goodbye to Ms. Han,",
+       "우리는 한 선생님에게 작별 인사를 했다"
+      ],
+      [
+       "a woman who is going to **retire**",
+       "은퇴할 분인"
+      ],
+      [
+       "after thirty-one years.",
+       "31년 만에"
+      ]
+     ]
+    },
+    {
+     "en": "My manager asked me to collect messages on a big **farewell** card.",
+     "chunks": [
+      [
+       "My manager asked me",
+       "팀장님이 나에게 부탁했다"
+      ],
+      [
+       "to collect messages",
+       "메시지를 모아 달라고"
+      ],
+      [
+       "on a big **farewell** card.",
+       "커다란 송별 카드에"
+      ]
+     ]
+    },
+    {
+     "en": "I kept the card in a brown **envelope**, so Ms. Han did not see it.",
+     "chunks": [
+      [
+       "I kept the card",
+       "나는 카드를 넣어 두었다"
+      ],
+      [
+       "in a brown **envelope**,",
+       "갈색 봉투에"
+      ],
+      [
+       "so Ms. Han did not see it.",
+       "그래서 한 선생님은 그것을 보지 못했다"
+      ]
+     ]
+    },
+    {
+     "en": "Some **colleagues** wrote one line, but others wrote long stories.",
+     "chunks": [
+      [
+       "Some **colleagues** wrote one line,",
+       "몇몇 동료는 한 줄을 썼다"
+      ],
+      [
+       "but others wrote long stories.",
+       "하지만 다른 사람들은 긴 이야기를 썼다"
+      ]
+     ]
+    },
+    {
+     "en": "I **stared** at the card and worried that my message was too **formal**.",
+     "chunks": [
+      [
+       "I **stared** at the card",
+       "나는 카드를 빤히 보았다"
+      ],
+      [
+       "and worried that my message",
+       "그리고 내 메시지가 ~할까 걱정했다"
+      ],
+      [
+       "was too **formal**.",
+       "너무 딱딱할까"
+      ]
+     ]
+    },
+    {
+     "en": "Then I remembered a night when I **messed up** a spreadsheet and she helped me without a **complaint**.",
+     "chunks": [
+      [
+       "Then I remembered a night",
+       "그때 어느 밤이 떠올랐다"
+      ],
+      [
+       "when I **messed up** a spreadsheet",
+       "내가 스프레드시트를 망쳤던"
+      ],
+      [
+       "and she helped me",
+       "그리고 그녀가 나를 도와주었던"
+      ],
+      [
+       "without a **complaint**.",
+       "불평 없이"
+      ]
+     ]
+    },
+    {
+     "en": "So I wrote about that night and thanked her for her **patience**.",
+     "chunks": [
+      [
+       "So I wrote about that night",
+       "그래서 나는 그날 밤에 대해 썼다"
+      ],
+      [
+       "and thanked her",
+       "그리고 그녀에게 고맙다고 했다"
+      ],
+      [
+       "for her **patience**.",
+       "그녀의 인내심에"
+      ]
+     ]
+    },
+    {
+     "en": "At the party, she read every message **out loud** and **wiped** her eyes.",
+     "chunks": [
+      [
+       "At the party,",
+       "파티에서"
+      ],
+      [
+       "she read every message **out loud**",
+       "그녀는 모든 메시지를 소리 내어 읽었다"
+      ],
+      [
+       "and **wiped** her eyes.",
+       "그리고 눈가를 닦았다"
+      ]
+     ]
+    },
+    {
+     "en": "She smiled at my message and was **touched** that I remembered that night.",
+     "chunks": [
+      [
+       "She smiled at my message",
+       "그녀는 내 메시지를 보고 미소 지었다"
+      ],
+      [
+       "and was **touched**",
+       "그리고 감동했다"
+      ],
+      [
+       "that I remembered that night.",
+       "내가 그날 밤을 기억해서"
+      ]
+     ]
+    },
+    {
+     "en": "Next month, she is going to travel around Jeju Island, and I will sit at her desk.",
+     "chunks": [
+      [
+       "Next month,",
+       "다음 달에"
+      ],
+      [
+       "she is going to travel around Jeju Island,",
+       "그녀는 제주도를 여행할 것이다"
+      ],
+      [
+       "and I will sit at her desk.",
+       "그리고 나는 그녀의 자리에 앉을 것이다"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "금요일에 우리는 31년 만에 은퇴하는 한 선생님에게 작별 인사를 했다.",
+    "팀장님은 나에게 커다란 송별 카드에 메시지를 모아 달라고 부탁했다.",
+    "나는 카드를 갈색 봉투에 넣어 두었고, 그래서 한 선생님은 그것을 보지 못했다.",
+    "몇몇 동료는 한 줄을 썼지만, 다른 사람들은 긴 이야기를 썼다.",
+    "나는 카드를 빤히 보며 내 메시지가 너무 딱딱할까 걱정했다.",
+    "그때 내가 스프레드시트를 망쳤고, 그녀가 불평 없이 도와주었던 밤이 떠올랐다.",
+    "그래서 나는 그날 밤에 대해 쓰고 그녀의 인내심에 고맙다고 했다.",
+    "파티에서 그녀는 모든 메시지를 소리 내어 읽고 눈가를 닦았다.",
+    "그녀는 내 메시지를 보고 미소 지었고, 내가 그날 밤을 기억해서 감동했다.",
+    "다음 달에 그녀는 제주도를 여행할 것이고, 나는 그녀의 자리에 앉을 것이다."
+   ]
+  }
+ }
+}
