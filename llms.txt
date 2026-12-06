@@ -10,7 +10,7 @@
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 65편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 65편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 40편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 41편
 
 ## 최근 지문
 - [영어, 2026-12-06, 은퇴하는 선배에게 쓴 송별 카드](https://dokhaehanip.com/en/2026-12-06/)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-03, 벚꽃 아래 꽃구경](https://dokhaehanip.com/ja/2026-12-03/)
 - [일본어, 2026-12-02, 무형문화유산이 된 일본의 서도](https://dokhaehanip.com/ja/2026-12-02/): 출처 日本の「書道」 無形文化遺産に登録決定 ユネスコ (NHKニュース, 2026-12-01)
 - [일본어, 2026-12-01, 동지에 먹는 호박과 팥](https://dokhaehanip.com/ja/2026-12-01/): 출처 かぼちゃを冬至に食べるワケは？ 行事食に込められた先人の知恵 (農林水産省)
+- [독일어, 2026-12-07, 디지털로 바뀐 오스트리아 통행권](https://dokhaehanip.com/de/2026-12-07/): 출처 Maut wird digital: Österreich sagt der Klebevignette endgültig Servus (ADAC)
 - [독일어, 2026-12-06, 니콜라우스를 기다리는 반짝이는 장화](https://dokhaehanip.com/de/2026-12-06/)
 - [독일어, 2026-12-05, 비 오는 날 걸은 베른의 아케이드](https://dokhaehanip.com/de/2026-12-05/)
 - [독일어, 2026-12-04, 화성 흙 위에서 버틴 곰벌레](https://dokhaehanip.com/de/2026-12-04/): 출처 Bärtierchen können über 1.000 Jahre auf dem Mars überleben (scinexx.de)
 - [독일어, 2026-12-03, 독일 도시의 대중교통 이용법](https://dokhaehanip.com/de/2026-12-03/)
 - [독일어, 2026-12-02, 오스트리아가 고르는 올해의 단어](https://dokhaehanip.com/de/2026-12-02/): 출처 Von Hitzesommer bis Hydration-break: Die Kandidaten für das Wort des Jahres stehen fest (Tiroler Tageszeitung)
 - [독일어, 2026-12-01, 문 뒤에 숨은 대림절 달력의 역사](https://dokhaehanip.com/de/2026-12-01/): 출처 Die Kunst des Wartens: Fünf Fakten über Adventskalender (evangelisch.de)
-- [독일어, 2026-11-30, 더 빨라지는 독일 겨울 열차 시간표](https://dokhaehanip.com/de/2026-11-30/): 출처 Neuer Bahn-Fahrplan: Schnellere Züge und mehr Reisen in EU-Städte (ZDFheute)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-06](https://dokhaehanip.com/en/review/2026-12-06/): 그 주 지문의 주요 단어 72개

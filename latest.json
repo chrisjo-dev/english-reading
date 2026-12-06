@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "words_total": 1408,
+ "words_total": 1419,
  "langs": {
   "en": {
    "count": 65,
@@ -145,66 +145,66 @@
    }
   },
   "de": {
-   "count": 40,
-   "latest": "2026-12-06",
-   "topic": "니콜라우스 날",
+   "count": 41,
+   "latest": "2026-12-07",
+   "topic": "디지털 통행권",
    "sentences": [
-    "Am Abend vor dem Nikolaustag holte mein kleiner Bruder Paul seine **Stiefel** aus dem Flur und stellte sie stolz auf den Küchentisch.",
-    "In unserer Familie gibt es eine alte Regel: Nur wer seine Schuhe gründlich **putzt**, bekommt am nächsten Morgen etwas vom Nikolaus.",
-    "Paul war überzeugt: Je heller die Stiefel **glänzen**, desto mehr **Süßigkeiten** legt der Nikolaus in der Nacht hinein.",
-    "Also polierte er sie eine halbe Stunde lang mit einem alten Lappen und viel **Schuhcreme**, bis sogar seine Finger schwarz waren."
+    "Seit dem 1. Dezember verkauft Österreich die **Vignette** für seine **Autobahnen** nur noch in digitaler Form, das Pickerl gibt es nicht mehr.",
+    "Fast 30 Jahre lang haben Autofahrer den kleinen **Aufkleber** an die **Windschutzscheibe** geklebt, seit 2017 gab es daneben auch eine digitale Version.",
+    "Das alte Pickerl für 2026 bleibt noch bis Ende Januar 2027 **gültig**, danach braucht man auf jeden Fall die digitale Version.",
+    "Die digitale Vignette ist an das **Kennzeichen** des Autos gebunden, deshalb klebt man nichts mehr an die Scheibe."
    ],
    "chips": [
     "9문장",
     "B1 위주",
     "B2 3문장",
-    "약 5분"
+    "약 6분"
    ],
-   "answer": "니콜라우스 날 전날 저녁, 남동생 파울이 복도에서 장화를 가져와 자랑스럽게 부엌 식탁 위에 올려놓았습니다.",
+   "answer": "12월 1일부터 오스트리아는 고속도로 통행권을 디지털 형태로만 팔고, 이제 스티커(Pickerl)는 없습니다.",
    "words": [
     [
-     "Stiefel",
-     "장화, 부츠 (남성 der, 복수 Stiefel)"
+     "Vignette",
+     "(고속도로) 통행권 (여성 die, 복수 Vignetten)"
     ],
     [
-     "putzen",
-     "닦다, 청소하다"
+     "Autobahn",
+     "고속도로 (여성 die, 복수 Autobahnen)"
     ],
     [
-     "glänzen",
-     "반짝이다, 윤이 나다"
+     "Aufkleber",
+     "스티커 (남성 der, 복수 Aufkleber)"
     ],
     [
-     "Süßigkeit",
-     "단것, 사탕류 (여성 die, 복수 Süßigkeiten)"
+     "Windschutzscheibe",
+     "(자동차) 앞유리 (여성 die, 복수 Windschutzscheiben)"
     ],
     [
-     "Schuhcreme",
-     "구두약 (여성 die)"
+     "gültig",
+     "유효한"
     ],
     [
-     "streiten",
-     "다투다, 싸우다"
+     "Kennzeichen",
+     "번호판 (중성 das, 복수 Kennzeichen)"
     ],
     [
-     "entschuldigen",
-     "(sich) 사과하다"
+     "zurücktreten",
+     "철회하다, 물러나다"
     ],
     [
-     "Wohnungstür",
-     "현관문 (여성 die, 복수 Wohnungstüren)"
+     "Verkaufsstelle",
+     "판매처 (여성 die, 복수 Verkaufsstellen)"
     ],
     [
-     "Mandarine",
-     "귤 (여성 die, 복수 Mandarinen)"
+     "steigen",
+     "오르다"
     ],
     [
-     "Walnuss",
-     "호두 (여성 die, 복수 Walnüsse)"
+     "Pass",
+     "고갯길 (남성 der, 복수 Pässe)"
     ],
     [
-     "Rute",
-     "회초리 (여성 die, 복수 Ruten)"
+     "Streckenmaut",
+     "구간 통행료 (여성 die)"
     ]
    ],
    "review": {
@@ -219,6 +219,11 @@
    "lang": "ja",
    "day": "2026-12-07",
    "topic": "한겨울 더위 마라톤"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-07",
+   "topic": "디지털 통행권"
   },
   {
    "lang": "en",
@@ -314,11 +319,6 @@
    "lang": "en",
    "day": "2026-11-30",
    "topic": "유클리드 혜성"
-  },
-  {
-   "lang": "de",
-   "day": "2026-11-30",
-   "topic": "열차 시간표"
   }
  ],
  "hl": {
