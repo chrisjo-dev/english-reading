@@ -1,16 +1,16 @@
 {
  "date": "2026-12-07",
- "words_total": 1419,
+ "words_total": 1430,
  "langs": {
   "en": {
-   "count": 65,
-   "latest": "2026-12-06",
-   "topic": "송별 카드",
+   "count": 66,
+   "latest": "2026-12-07",
+   "topic": "물곰",
    "sentences": [
-    "On Friday, our team said goodbye to Ms. Han, an accountant who is **retiring** after thirty-one years at the same company.",
-    "A week earlier, my manager asked me to collect messages from everyone in the department on a large **farewell** card.",
-    "The hardest part was keeping it a secret, so I carried the card from desk to desk in a plain brown **envelope** so that Ms. Han would not notice.",
-    "Some **colleagues** wrote just one line, but others filled half a page with stories about how she had helped them whenever they got stuck."
+    "Tardigrades, also called water bears, are tiny animals that are famous for surviving in very **harsh** places.",
+    "A new study says that these little animals might last for over a thousand years on Mars if they are kept out of strong sunlight.",
+    "When their home starts to **dry up**, they **curl** into little balls and their bodies nearly shut down, a state that scientists call a tun.",
+    "To test how long they could stay this way, a team at Penn State Altoona put 6,000 dried tardigrades into boxes copying the **conditions** on Earth and on Mars."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "금요일에 우리 팀은 같은 회사에서 31년을 일하고 은퇴하는 회계 담당 한 선생님에게 작별 인사를 했다.",
+   "answer": "물곰이라고도 불리는 완보동물은 아주 혹독한 곳에서도 살아남는 것으로 유명한 아주 작은 동물이다.",
    "words": [
     [
-     "retire",
-     "은퇴하다"
+     "harsh",
+     "혹독한, 가혹한"
     ],
     [
-     "farewell",
-     "작별, 송별"
+     "dry up",
+     "바싹 마르다"
     ],
     [
-     "envelope",
-     "봉투"
+     "curl",
+     "웅크리다, 몸을 말다"
     ],
     [
-     "colleague",
-     "동료"
+     "condition",
+     "조건, 환경"
     ],
     [
-     "stare",
-     "빤히 보다, 응시하다"
+     "harm",
+     "해, 피해"
     ],
     [
-     "formal",
-     "격식을 차린, 딱딱한"
+     "radiation",
+     "방사선"
     ],
     [
-     "mess up",
-     "망치다, 엉망으로 만들다"
+     "dose",
+     "(방사선, 약의) 양"
     ],
     [
-     "complaint",
-     "불평, 불만"
+     "soil",
+     "흙, 토양"
     ],
     [
-     "patience",
-     "인내심, 참을성"
+     "unless",
+     "~하지 않는 한"
     ],
     [
-     "out loud",
-     "소리 내어"
+     "estimate",
+     "추정하다"
     ],
     [
-     "wipe",
-     "닦다"
-    ],
-    [
-     "touched",
-     "감동한"
+     "tough",
+     "강인한, 튼튼한"
     ]
    ],
    "review": {
@@ -216,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-07",
+   "topic": "물곰"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-07",
    "topic": "한겨울 더위 마라톤"
@@ -314,11 +315,6 @@
    "lang": "de",
    "day": "2026-12-01",
    "topic": "대림절 달력"
-  },
-  {
-   "lang": "en",
-   "day": "2026-11-30",
-   "topic": "유클리드 혜성"
   }
  ],
  "hl": {
