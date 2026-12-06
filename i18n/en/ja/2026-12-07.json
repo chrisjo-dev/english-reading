@@ -1,0 +1,143 @@
+{
+ "title_ko": "An Okinawa marathon stopped by December heat",
+ "summary_ko": "This JLPT N3 Japanese reading covers the NAHA Marathon in Okinawa, which was stopped partway because the temperature went above 27 degrees even in December. It was the first time in the race's history that heat ended the race early.",
+ "topic": "Winter heat marathon",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "marathon",
+  "heat",
+  "Okinawa",
+  "sports news"
+ ],
+ "words": [
+  [
+   "{市民|しみん}",
+   "citizen, local resident"
+  ],
+  [
+   "{大会|たいかい}",
+   "tournament, competition"
+  ],
+  [
+   "{応援|おうえん}する",
+   "to cheer for, to support"
+  ],
+  [
+   "{気温|きおん}",
+   "air temperature"
+  ],
+  [
+   "{超|こ}える",
+   "to exceed, to go over"
+  ],
+  [
+   "{暑|あつ}さ",
+   "heat"
+  ],
+  [
+   "{熱中症|ねっちゅうしょう}",
+   "heatstroke, heat illness"
+  ],
+  [
+   "{打|う}ち{切|き}る",
+   "to stop partway, to call off"
+  ],
+  [
+   "{半分|はんぶん}",
+   "half"
+  ],
+  [
+   "メダル",
+   "medal"
+  ],
+  [
+   "{初|はじ}めて",
+   "for the first time"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Contrast ～のに (even though it's December)",
+   "body": "`12{月|がつ}なのに` means 'even though it is December'. `のに` is used when the result is different from what you would expect, and it carries surprise or disappointment. After nouns and na-adjectives, add `な`, as in `12{月|がつ}なのに`. It sounds more emotional than a simple `～が` (but)."
+  },
+  {
+   "title": "Reading times: 午後0時30分",
+   "body": "`{午後|ごご}0{時|じ}30{分|ぷん}` is read 'ごご れいじ さんじゅっぷん' and means 12:30 in the afternoon. 0 o'clock is `れいじ`, 9 o'clock is `くじ`, and 30 minutes is `さんじゅっぷん` (`さんじっぷん` is also used). `{分|ふん}` changes between `ふん` and `ぷん` depending on the number before it, so learn them together."
+  }
+ ],
+ "answers": [
+  "On December 6, a citizens' marathon called the \"NAHA Marathon\" was held in Okinawa Prefecture.",
+  "According to the news, this year was the 40th, a commemorative event, and more than 28,000 people took part.",
+  "At the 9 a.m. start, many people on both sides of the road were cheering for the runners.",
+  "However, even though it was December, the temperature went above 27 degrees around noon, reaching 27.8 degrees in Naha City.",
+  "At this event, they decide whether to continue the race while watching a number that shows how hot it is.",
+  "That number went past the dangerous level, and on top of that, many people felt sick from heatstroke.",
+  "Because there seemed likely to be too few medical staff, it was decided to stop the race at 12:30 p.m.",
+  "However, people who had already passed the halfway point of the course at that time are counted as finishers and can get a medal.",
+  "It is said that this is the first time in the event's history that the race ended partway because of heat."
+ ],
+ "advanced": [
+  {
+   "word": "{完走|かんそう}する",
+   "meaning": "to finish a race, to run the full distance",
+   "confuse": null,
+   "example": "{中間|ちゅうかん}{地点|ちてん}を{過|す}ぎた{人|ひと}は、**{完走|かんそう}した**ことになりました。",
+   "example_ko": "People who had passed the halfway point were counted as having finished."
+  },
+  {
+   "word": "{沿道|えんどう}",
+   "meaning": "roadside, along the route",
+   "confuse": null,
+   "example": "**{沿道|えんどう}**から{大勢|おおぜい}の{人|ひと}がランナーに{声|こえ}をかけました。",
+   "example_ko": "Many people along the road called out to the runners."
+  },
+  {
+   "word": "{観測|かんそく}する",
+   "meaning": "to observe, to record (weather data)",
+   "confuse": null,
+   "example": "{那覇市|なはし}では、{昼|ひる}すぎに27.8{度|ど}を**{観測|かんそく}しました**。",
+   "example_ko": "In Naha City, 27.8 degrees was recorded just after noon."
+  },
+  {
+   "word": "{出場|しゅつじょう}する",
+   "meaning": "to take part (as a competitor)",
+   "confuse": "{参加|さんか}する is used widely for events and gatherings, while {出場|しゅつじょう}する is used for entering a match or competition as a player.",
+   "example": "{今年|ことし}の{大会|たいかい}には、2{万|まん}8{千|せん}{人|にん}{以上|いじょう}が**{出場|しゅつじょう}しました**。",
+   "example_ko": "More than 28,000 people took part in this year's event."
+  },
+  {
+   "word": "{判断|はんだん}する",
+   "meaning": "to judge, to decide",
+   "confuse": "{決|き}める is a general everyday word, while {判断|はんだん}する means reaching a conclusion after weighing the evidence.",
+   "example": "{大会|たいかい}は、{暑|あつ}さの{数字|すうじ}を{見|み}てレースを{止|と}めると**{判断|はんだん}しました**。",
+   "example_ko": "The organizers judged that the race should be stopped after looking at the heat number."
+  },
+  {
+   "word": "{異例|いれい}",
+   "meaning": "unusual, exceptional",
+   "confuse": null,
+   "example": "12{月|がつ}にレースが{途中|とちゅう}で{終|お}わるのは**{異例|いれい}**のことです。",
+   "example_ko": "It is unusual for a race to end partway in December."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On December 6, there was a citizens' marathon in Okinawa.",
+    "More than 28,000 people ran.",
+    "Many people cheered on the road.",
+    "It was December, but the temperature went over 27 degrees.",
+    "The race staff were watching the heat number.",
+    "Many people also got heatstroke.",
+    "Because it was dangerous, they stopped the race at 12:30 p.m.",
+    "People who ran half of the course can get a medal.",
+    "This is the first time this has happened at this event."
+   ]
+  }
+ }
+}
