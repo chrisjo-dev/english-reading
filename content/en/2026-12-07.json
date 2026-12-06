@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-07",
+  "category": "space",
+  "topic": "물곰",
+  "title_ko": "화성에서 천 년 버티는 물곰",
+  "headline": "Water Bears on Mars",
+  "summary_ko": "말린 물곰이 화성 환경에서 얼마나 버틸 수 있는지 시험한 연구 소식을 다룬 B1~B2 영어 지문이에요. 연구팀은 해로운 햇빛만 막아 주면 웅크린 물곰이 화성에서 천 년 넘게 버틸 수 있다고 추정했어요.",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "fit": "news",
+  "grammar": {
+    "b": [
+      "b-reduced-relative"
+    ],
+    "a": [
+      "a-might"
+    ]
+  },
+  "keywords": [
+    "물곰",
+    "화성",
+    "방사선",
+    "연구 소식"
+  ],
+  "sentences": [
+    {
+      "en": "Tardigrades, also called water bears, are tiny animals that are famous for surviving in very **harsh** places.",
+      "b2": false,
+      "chunks": [
+        [
+          "Tardigrades, also called water bears,",
+          "물곰이라고도 불리는 완보동물은"
+        ],
+        [
+          "are tiny animals",
+          "아주 작은 동물이다"
+        ],
+        [
+          "that are famous for surviving",
+          "살아남는 것으로 유명한"
+        ],
+        [
+          "in very **harsh** places.",
+          "아주 혹독한 곳에서"
+        ]
+      ]
+    },
+    {
+      "en": "A new study says that these little animals might last for over a thousand years on Mars if they are kept out of strong sunlight.",
+      "b2": false,
+      "chunks": [
+        [
+          "A new study says",
+          "새 연구에 따르면"
+        ],
+        [
+          "that these little animals might last",
+          "이 작은 동물들은 버틸 수도 있다"
+        ],
+        [
+          "for over a thousand years on Mars",
+          "화성에서 천 년 넘게"
+        ],
+        [
+          "if they are kept out of strong sunlight.",
+          "강한 햇빛을 피해 있다면"
+        ]
+      ]
+    },
+    {
+      "en": "When their home starts to **dry up**, they **curl** into little balls and their bodies nearly shut down, a state that scientists call a tun.",
+      "b2": false,
+      "chunks": [
+        [
+          "When their home starts to **dry up**,",
+          "사는 곳이 말라 가기 시작하면"
+        ],
+        [
+          "they **curl** into little balls",
+          "그들은 작은 공 모양으로 웅크리고"
+        ],
+        [
+          "and their bodies nearly shut down,",
+          "몸은 거의 멈춘다"
+        ],
+        [
+          "a state that scientists call a tun.",
+          "과학자들이 툰이라고 부르는 상태다"
+        ]
+      ]
+    },
+    {
+      "en": "To test how long they could stay this way, a team at Penn State Altoona put 6,000 dried tardigrades into boxes copying the **conditions** on Earth and on Mars.",
+      "b2": true,
+      "chunks": [
+        [
+          "To test how long",
+          "얼마나 오래"
+        ],
+        [
+          "they could stay this way,",
+          "이 상태로 버틸 수 있는지 시험하려고"
+        ],
+        [
+          "a team at Penn State Altoona",
+          "펜실베이니아 주립대 앨투나 캠퍼스의 연구팀이"
+        ],
+        [
+          "put 6,000 dried tardigrades into boxes",
+          "말린 물곰 6,000마리를 상자에 넣었다"
+        ],
+        [
+          "copying the **conditions**",
+          "환경을 그대로 따라 한"
+        ],
+        [
+          "on Earth and on Mars.",
+          "지구와 화성의"
+        ]
+      ]
+    },
+    {
+      "en": "The animals stayed in the Mars boxes for 28 days, and then the team added water for 24 hours to see how many would wake up.",
+      "b2": false,
+      "chunks": [
+        [
+          "The animals stayed in the Mars boxes",
+          "그 동물들은 화성 상자 안에 머물렀다"
+        ],
+        [
+          "for 28 days,",
+          "28일 동안"
+        ],
+        [
+          "and then the team added water",
+          "그런 다음 연구팀은 물을 주었다"
+        ],
+        [
+          "for 24 hours",
+          "24시간 동안"
+        ],
+        [
+          "to see how many would wake up.",
+          "몇 마리가 깨어나는지 보려고"
+        ]
+      ]
+    },
+    {
+      "en": "The thin Martian air caused little **harm**, and the oxygen in it probably helped them stay safely curled up.",
+      "b2": false,
+      "chunks": [
+        [
+          "The thin Martian air",
+          "화성의 옅은 공기는"
+        ],
+        [
+          "caused little **harm**,",
+          "해를 거의 끼치지 않았고"
+        ],
+        [
+          "and the oxygen in it",
+          "그 속의 산소는"
+        ],
+        [
+          "probably helped them",
+          "아마 그들을 도왔을 것이다"
+        ],
+        [
+          "stay safely curled up.",
+          "안전하게 웅크린 채 있도록"
+        ]
+      ]
+    },
+    {
+      "en": "The **radiation** test was tougher, with a **dose** about twice what the Martian surface would collect in 39,000 years, and only the hardiest animals lived.",
+      "b2": true,
+      "chunks": [
+        [
+          "The **radiation** test was tougher,",
+          "방사선 시험은 더 힘들었다"
+        ],
+        [
+          "with a **dose**",
+          "선량은"
+        ],
+        [
+          "about twice what the Martian surface",
+          "화성 표면이 받는 양의 약 두 배였다"
+        ],
+        [
+          "would collect in 39,000 years,",
+          "39,000년 동안 쌓일"
+        ],
+        [
+          "and only the hardiest animals lived.",
+          "그리고 가장 강한 동물들만 살아남았다"
+        ]
+      ]
+    },
+    {
+      "en": "Lab-made Martian **soil** was the biggest problem: few tardigrades kept in it survived **unless** the soil had been washed first.",
+      "b2": false,
+      "chunks": [
+        [
+          "Lab-made Martian **soil**",
+          "실험실에서 만든 화성 흙이"
+        ],
+        [
+          "was the biggest problem:",
+          "가장 큰 문제였다"
+        ],
+        [
+          "few tardigrades kept in it survived",
+          "그 속에 둔 물곰은 거의 살아남지 못했다"
+        ],
+        [
+          "**unless** the soil",
+          "흙이 ~하지 않았다면"
+        ],
+        [
+          "had been washed first.",
+          "먼저 씻겨 있지"
+        ]
+      ]
+    },
+    {
+      "en": "Using these results, the researchers built a computer model and **estimated** that dried tardigrades could last over a thousand years if something blocked the sun's harmful rays.",
+      "b2": true,
+      "chunks": [
+        [
+          "Using these results,",
+          "이 결과를 바탕으로"
+        ],
+        [
+          "the researchers built a computer model",
+          "연구자들은 컴퓨터 모델을 만들었고"
+        ],
+        [
+          "and **estimated**",
+          "추정했다"
+        ],
+        [
+          "that dried tardigrades could last",
+          "말린 물곰이 버틸 수 있다고"
+        ],
+        [
+          "over a thousand years",
+          "천 년 넘게"
+        ],
+        [
+          "if something blocked the sun's harmful rays.",
+          "무언가가 해로운 햇빛을 막아 준다면"
+        ]
+      ]
+    },
+    {
+      "en": "The lead researcher, Corien Bakermans, says that studying such **tough** animals helps us understand how weaker living things, including humans, might or might not survive there.",
+      "b2": false,
+      "chunks": [
+        [
+          "The lead researcher, Corien Bakermans,",
+          "연구 책임자 코리엔 베이커먼스는"
+        ],
+        [
+          "says that studying such **tough** animals",
+          "이렇게 강한 동물을 연구하는 것이 말한다"
+        ],
+        [
+          "helps us understand",
+          "우리가 이해하도록 돕는다고"
+        ],
+        [
+          "how weaker living things, including humans,",
+          "인간을 포함해 더 약한 생물이"
+        ],
+        [
+          "might or might not survive there.",
+          "그곳에서 살아남을 수 있을지 없을지를"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "harsh",
+      "혹독한, 가혹한"
+    ],
+    [
+      "dry up",
+      "바싹 마르다"
+    ],
+    [
+      "curl",
+      "웅크리다, 몸을 말다"
+    ],
+    [
+      "condition",
+      "조건, 환경"
+    ],
+    [
+      "harm",
+      "해, 피해"
+    ],
+    [
+      "radiation",
+      "방사선"
+    ],
+    [
+      "dose",
+      "(방사선, 약의) 양"
+    ],
+    [
+      "soil",
+      "흙, 토양"
+    ],
+    [
+      "unless",
+      "~하지 않는 한"
+    ],
+    [
+      "estimate",
+      "추정하다"
+    ],
+    [
+      "tough",
+      "강인한, 튼튼한"
+    ]
+  ],
+  "syn": {
+    "harsh": [
+      "severe"
+    ],
+    "harm": [
+      "damage"
+    ],
+    "soil": [
+      "earth",
+      "dirt"
+    ],
+    "tough": [
+      "hardy",
+      "strong"
+    ]
+  },
+  "points": [
+    {
+      "title": "명사 뒤에서 꾸미는 분사구",
+      "body": "`boxes copying the conditions`는 '환경을 따라 한 상자들', `tardigrades kept in it`은 '그 속에 둔 물곰'이에요. 명사 바로 뒤의 -ing(능동)와 과거분사(수동)가 앞 명사를 꾸며요. 1번 문장의 `also called water bears`도 같은 구조로, '물곰이라고도 불리는'이라는 뜻이에요."
+    },
+    {
+      "title": "twice what ~: ~의 두 배",
+      "body": "`about twice what the Martian surface would collect in 39,000 years`는 '화성 표면이 39,000년 동안 받을 양의 약 두 배'예요. twice 뒤에 바로 what절이 와서 비교 대상을 통째로 나타내요. 39,000년은 실험 기간이 아니라 선량의 크기를 설명하는 숫자예요."
+    }
+  ],
+  "answers": [
+    "물곰이라고도 불리는 완보동물은 아주 혹독한 곳에서도 살아남는 것으로 유명한 아주 작은 동물이다.",
+    "새 연구에 따르면 이 작은 동물들은 강한 햇빛을 피해 있기만 하면 화성에서 천 년 넘게 버틸 수도 있다.",
+    "사는 곳이 말라 가기 시작하면 물곰은 작은 공 모양으로 웅크리고 몸의 활동을 거의 멈추는데, 과학자들은 이 상태를 툰이라고 부른다.",
+    "이 상태로 얼마나 오래 버틸 수 있는지 시험하려고, 펜실베이니아 주립대 앨투나 캠퍼스의 연구팀은 말린 물곰 6,000마리를 지구와 화성의 환경을 그대로 따라 한 상자들에 넣었다.",
+    "물곰들은 화성 상자 안에서 28일을 보냈고, 연구팀은 그 뒤 몇 마리가 깨어나는지 보려고 24시간 동안 물을 주었다.",
+    "화성의 옅은 공기는 해를 거의 끼치지 않았고, 그 속의 산소가 오히려 물곰이 안전하게 웅크린 상태로 있도록 도왔을 것이다.",
+    "방사선 시험은 더 힘들었는데, 화성 표면에 39,000년 동안 쌓일 양의 약 두 배나 되는 선량을 썼고 가장 강한 개체들만 살아남았다.",
+    "실험실에서 만든 화성 흙이 가장 큰 문제였다. 흙을 먼저 씻어 두지 않으면 그 속에 둔 물곰은 거의 살아남지 못했다.",
+    "연구자들은 이 결과로 컴퓨터 모델을 만들었고, 무언가가 해로운 햇빛을 막아 준다면 말린 물곰이 천 년 넘게 버틸 수 있다고 추정했다.",
+    "연구 책임자 코리엔 베이커먼스는 이렇게 강한 동물을 연구하면 인간을 포함한 더 약한 생물이 그곳에서 살아남을 수 있을지 없을지 이해하는 데 도움이 된다고 말한다."
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "물곰이 화성 환경에서 얼마나 버틸 수 있는지 시험한 연구",
+        "화성에서 처음으로 물곰을 발견한 탐사",
+        "물곰을 이용해 화성 흙을 깨끗하게 만드는 기술"
+      ],
+      "answer": 0,
+      "ref": [
+        2,
+        4,
+        9
+      ],
+      "why": "연구팀은 지구에서 화성 환경을 흉내 낸 상자로 물곰을 시험했어요. 화성에서 물곰을 발견한 것이 아니에요."
+    },
+    {
+      "q": "물곰을 화성 환경 상자에 넣어 둔 기간은?",
+      "options": [
+        "24시간",
+        "28일",
+        "39,000년"
+      ],
+      "answer": 1,
+      "ref": [
+        5
+      ],
+      "why": "상자 안에 28일 동안 두었어요. 24시간은 물을 준 시간이고, 39,000년은 방사선 양을 설명하는 숫자예요."
+    },
+    {
+      "q": "8번 문장에서 알 수 있는 것은?",
+      "options": [
+        "물곰은 흙 속에 있을 때 가장 잘 살아남았다",
+        "화성의 옅은 공기가 물곰에게 가장 큰 문제였다",
+        "씻지 않은 화성 흙 속에 물곰에게 해로운 무언가가 있을 수 있다"
+      ],
+      "answer": 2,
+      "ref": [
+        8
+      ],
+      "why": "흙을 먼저 씻었을 때만 물곰이 살아남았으니, 씻기 전 흙 속의 무언가가 해로웠다고 볼 수 있어요. 옅은 공기는 해가 거의 없었어요(6번 문장)."
+    }
+  ],
+  "advanced": [
+    {
+      "word": "dormant",
+      "meaning": "휴면 상태의",
+      "confuse": "dominant(지배적인)와 혼동 주의",
+      "example": "In the tun state, tardigrades stay **dormant** for a long time.",
+      "example_ko": "툰 상태에서 물곰은 오랫동안 휴면 상태로 있습니다."
+    },
+    {
+      "word": "dehydrated",
+      "meaning": "탈수된, 건조된",
+      "confuse": null,
+      "example": "The team placed 6,000 **dehydrated** tardigrades in the boxes.",
+      "example_ko": "연구팀은 건조된 물곰 6,000마리를 상자에 넣었습니다."
+    },
+    {
+      "word": "simulate",
+      "meaning": "모의 실험하다, 흉내 내다",
+      "confuse": "stimulate(자극하다)와 혼동 주의",
+      "example": "Each box **simulated** the conditions on Earth or Mars.",
+      "example_ko": "상자마다 지구나 화성의 환경을 흉내 냈습니다."
+    },
+    {
+      "word": "withstand",
+      "meaning": "견디다, 버티다",
+      "confuse": null,
+      "example": "Only the hardiest animals could **withstand** the radiation.",
+      "example_ko": "가장 강한 동물들만 그 방사선을 견딜 수 있었습니다."
+    },
+    {
+      "word": "lethal",
+      "meaning": "치명적인",
+      "confuse": null,
+      "example": "The dose was the highest **lethal** dose known for dormant tardigrades.",
+      "example_ko": "그 선량은 휴면 중인 물곰에게 알려진 가장 높은 치명적 선량이었습니다."
+    },
+    {
+      "word": "shield",
+      "meaning": "막다, 보호하다",
+      "confuse": null,
+      "example": "Tardigrades could last on Mars if they were **shielded** from the sun's rays.",
+      "example_ko": "햇빛으로부터 보호받는다면 물곰은 화성에서 버틸 수 있습니다."
+    },
+    {
+      "word": "resilient",
+      "meaning": "회복력 있는, 강인한",
+      "confuse": null,
+      "example": "Tardigrades are among the most **resilient** animals on Earth.",
+      "example_ko": "물곰은 지구에서 가장 강인한 동물 가운데 하나입니다."
+    }
+  ],
+  "source": {
+    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say (Space.com, 2026-12-03)",
+    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+  },
+  "photo_scene": "Extreme close-up of a tiny translucent tardigrade with chubby clawed legs crawling on a bright green moss leaf, soft natural morning daylight, shallow depth of field.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Tardigrades are also called water bears, and they can survive in very **harsh** places.",
+          "chunks": [
+            [
+              "Tardigrades are also called water bears,",
+              "완보동물은 물곰이라고도 불리고"
+            ],
+            [
+              "and they can survive",
+              "살아남을 수 있다"
+            ],
+            [
+              "in very **harsh** places.",
+              "아주 혹독한 곳에서"
+            ]
+          ]
+        },
+        {
+          "en": "A new study says they might live on Mars for over a thousand years.",
+          "chunks": [
+            [
+              "A new study says",
+              "새 연구에 따르면"
+            ],
+            [
+              "they might live on Mars",
+              "그들은 화성에서 살 수도 있다"
+            ],
+            [
+              "for over a thousand years.",
+              "천 년 넘게"
+            ]
+          ]
+        },
+        {
+          "en": "When their home starts to **dry up**, they **curl** into small balls.",
+          "chunks": [
+            [
+              "When their home starts to **dry up**,",
+              "사는 곳이 말라 가기 시작하면"
+            ],
+            [
+              "they **curl** into small balls.",
+              "그들은 작은 공 모양으로 웅크린다"
+            ]
+          ]
+        },
+        {
+          "en": "A team at Penn State Altoona tested 6,000 dry tardigrades in Mars **conditions**.",
+          "chunks": [
+            [
+              "A team at Penn State Altoona",
+              "펜실베이니아 주립대 앨투나 캠퍼스의 연구팀이"
+            ],
+            [
+              "tested 6,000 dry tardigrades",
+              "말린 물곰 6,000마리를 시험했다"
+            ],
+            [
+              "in Mars **conditions**.",
+              "화성 환경에서"
+            ]
+          ]
+        },
+        {
+          "en": "After 28 days, the team gave them water to see which ones woke up.",
+          "chunks": [
+            [
+              "After 28 days,",
+              "28일 뒤"
+            ],
+            [
+              "the team gave them water",
+              "연구팀은 그들에게 물을 주었다"
+            ],
+            [
+              "to see which ones woke up.",
+              "어느 것이 깨어나는지 보려고"
+            ]
+          ]
+        },
+        {
+          "en": "The thin air on Mars did not do much **harm** to them.",
+          "chunks": [
+            [
+              "The thin air on Mars",
+              "화성의 옅은 공기는"
+            ],
+            [
+              "did not do much **harm** to them.",
+              "그들에게 큰 해를 주지 않았다"
+            ]
+          ]
+        },
+        {
+          "en": "Strong **radiation** was harder, and only the strongest animals lived.",
+          "chunks": [
+            [
+              "Strong **radiation** was harder,",
+              "강한 방사선은 더 힘들었고"
+            ],
+            [
+              "and only the strongest animals lived.",
+              "가장 강한 동물들만 살아남았다"
+            ]
+          ]
+        },
+        {
+          "en": "Mars-like **soil** was the biggest problem **unless** it was washed first.",
+          "chunks": [
+            [
+              "Mars-like **soil** was the biggest problem",
+              "화성 같은 흙이 가장 큰 문제였다"
+            ],
+            [
+              "**unless** it was washed first.",
+              "먼저 씻지 않았다면"
+            ]
+          ]
+        },
+        {
+          "en": "The team **estimates** they could last over 1,000 years if the sunlight is blocked.",
+          "chunks": [
+            [
+              "The team **estimates**",
+              "연구팀은 추정한다"
+            ],
+            [
+              "they could last over 1,000 years",
+              "그들이 1,000년 넘게 버틸 수 있다고"
+            ],
+            [
+              "if the sunlight is blocked.",
+              "햇빛이 막힌다면"
+            ]
+          ]
+        },
+        {
+          "en": "Corien Bakermans says **tough** animals help us learn how humans might survive there.",
+          "chunks": [
+            [
+              "Corien Bakermans says",
+              "코리엔 베이커먼스는 말한다"
+            ],
+            [
+              "**tough** animals help us learn",
+              "강한 동물이 우리가 배우도록 돕는다고"
+            ],
+            [
+              "how humans might survive there.",
+              "인간이 그곳에서 어떻게 살아남을지를"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "완보동물은 물곰이라고도 불리며, 아주 혹독한 곳에서도 살아남을 수 있다.",
+        "새 연구에 따르면 물곰은 화성에서 천 년 넘게 살 수도 있다.",
+        "사는 곳이 말라 가기 시작하면 물곰은 작은 공 모양으로 웅크린다.",
+        "펜실베이니아 주립대 앨투나 캠퍼스의 연구팀이 말린 물곰 6,000마리를 화성 환경에서 시험했다.",
+        "28일 뒤 연구팀은 어느 물곰이 깨어나는지 보려고 물을 주었다.",
+        "화성의 옅은 공기는 물곰에게 큰 해를 주지 않았다.",
+        "강한 방사선은 더 견디기 힘들었고, 가장 강한 동물들만 살아남았다.",
+        "화성 같은 흙은 먼저 씻지 않으면 가장 큰 문제였다.",
+        "연구팀은 햇빛만 막히면 물곰이 1,000년 넘게 버틸 수 있다고 추정한다.",
+        "코리엔 베이커먼스는 강한 동물이 인간이 그곳에서 어떻게 살아남을 수 있을지 배우는 데 도움이 된다고 말한다."
+      ]
+    }
+  }
+}
