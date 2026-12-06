@@ -1,0 +1,537 @@
+{
+  "title_ko": "Austria's motorway vignette goes digital",
+  "summary_ko": "A B1-B2 German news text about Austria selling its motorway vignette only in digital form. Since 1 December the sticker is gone, the new vignette is linked to the licence plate, and an annual vignette bought online only becomes valid after 18 days.",
+  "topic": "Digital vignette",
+  "chips": [
+    "9 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "motorway vignette",
+    "sticker",
+    "licence plate",
+    "everyday news"
+  ],
+  "words": [
+    [
+      "Vignette",
+      "(motorway) vignette, toll sticker (feminine die, plural Vignetten)"
+    ],
+    [
+      "Autobahn",
+      "motorway (feminine die, plural Autobahnen)"
+    ],
+    [
+      "Aufkleber",
+      "sticker (masculine der, plural Aufkleber)"
+    ],
+    [
+      "Windschutzscheibe",
+      "windscreen, windshield (feminine die, plural Windschutzscheiben)"
+    ],
+    [
+      "gültig",
+      "valid"
+    ],
+    [
+      "Kennzeichen",
+      "licence plate (neuter das, plural Kennzeichen)"
+    ],
+    [
+      "zurücktreten",
+      "to withdraw, to step back"
+    ],
+    [
+      "Verkaufsstelle",
+      "point of sale, sales outlet (feminine die, plural Verkaufsstellen)"
+    ],
+    [
+      "steigen",
+      "to rise"
+    ],
+    [
+      "Pass",
+      "mountain pass (masculine der, plural Pässe)"
+    ],
+    [
+      "Streckenmaut",
+      "section toll (feminine die)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Perfekt — haben ... geklebt",
+      "body": "`Fast 30 Jahre lang haben Autofahrer den kleinen Aufkleber an die Windschutzscheibe geklebt` uses the Perfekt for a long habit that has now ended. `haben` sits in second position and the past participle `geklebt` goes to the very end, framing the sentence (Verbklammer). `kleben` takes a direct object (`den Aufkleber`), so it uses `haben`, not `sein`. The `gab es` later in the same sentence is Präteritum: in writing, `es gibt` is usually put in the past this way."
+    },
+    {
+      "title": "Participle as adjective — Eine im Internet gekaufte Jahresvignette",
+      "body": "`Eine im Internet gekaufte Jahresvignette` means 'an annual vignette bought online'. The phrase `im Internet gekaufte` sits between the article `Eine` and the noun, as a short form of the relative clause `eine Jahresvignette, die im Internet gekauft wurde`. Notice that the participle `gekauft` takes the adjective ending `-e`. Tip: after the article, read on to the noun, then come back to the words in between."
+    }
+  ],
+  "answers": [
+    "Since 1 December, Austria has sold its motorway vignette only in digital form; the sticker (Pickerl) no longer exists.",
+    "For almost 30 years, drivers stuck the small sticker on the windscreen, and since 2017 there has also been a digital version alongside it.",
+    "The old 2026 sticker stays valid until the end of January 2027; after that you definitely need the digital version.",
+    "The digital vignette is linked to the car's licence plate, so nothing is stuck on the glass any more.",
+    "You can buy it for one day, ten days, two months or a whole year, depending on how long you are travelling.",
+    "However, an annual vignette bought online only becomes valid 18 days after purchase, because customers may withdraw from online purchases.",
+    "So anyone who wants to drive off right away should buy the vignette at a point of sale, where it can be used immediately.",
+    "Anyone who buys the annual vignette in December still pays 106.80 euros for a car; from January the price rises to 108.90 euros.",
+    "Some tunnels and mountain passes also require a section toll, which can be paid either on site or online."
+  ],
+  "advanced": [
+    {
+      "word": "Gültigkeit",
+      "meaning": "validity (feminine die)",
+      "confuse": "the adjective is `gültig` (valid)",
+      "example": "Die **Gültigkeit** der Karte endet am Monatsende.",
+      "example_ko": "The card is valid until the end of the month."
+    },
+    {
+      "word": "Rücktrittsrecht",
+      "meaning": "right of withdrawal (neuter das)",
+      "confuse": "`Rücktritt` on its own can also mean 'resignation'",
+      "example": "Bei Online-Käufen haben Kunden ein **Rücktrittsrecht**.",
+      "example_ko": "Customers have a right of withdrawal for online purchases."
+    },
+    {
+      "word": "Umstellung",
+      "meaning": "switch, changeover (feminine die, plural Umstellungen)",
+      "confuse": "`Einstellung` means 'attitude' or 'setting'",
+      "example": "Die **Umstellung** auf das neue System dauert einige Wochen.",
+      "example_ko": "The switch to the new system takes a few weeks."
+    },
+    {
+      "word": "Frist",
+      "meaning": "deadline (feminine die, plural Fristen)",
+      "confuse": null,
+      "example": "Die **Frist** für die Anmeldung endet am Freitag.",
+      "example_ko": "The deadline for registration ends on Friday."
+    },
+    {
+      "word": "abschaffen",
+      "meaning": "to abolish",
+      "confuse": "has nothing to do with `schaffen` (to manage, to create)",
+      "example": "Die Stadt hat die Parkgebühr am Sonntag **abgeschafft**.",
+      "example_ko": "The city has abolished the Sunday parking fee."
+    },
+    {
+      "word": "erwerben",
+      "meaning": "to acquire, to purchase",
+      "confuse": "`werben` means 'to advertise, to recruit'",
+      "example": "Tickets können auch am Automaten **erworben** werden.",
+      "example_ko": "Tickets can also be bought at the machine."
+    },
+    {
+      "word": "Gebühr",
+      "meaning": "fee, charge (feminine die, plural Gebühren)",
+      "confuse": "`Preis` is the price of goods; `Gebühr` is paid for a service or for using something",
+      "example": "Für die Brücke zahlt man eine kleine **Gebühr**.",
+      "example_ko": "You pay a small toll to cross the bridge."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Seit dem 1. Dezember verkauft Österreich die **Vignette** für seine **Autobahnen** nur noch in digitaler Form, das Pickerl gibt es nicht mehr.",
+      "b2": false,
+      "chunks": [
+        [
+          "Seit dem 1. Dezember",
+          "from 1 December"
+        ],
+        [
+          "verkauft Österreich",
+          "Austria sells"
+        ],
+        [
+          "die **Vignette** für seine **Autobahnen**",
+          "the vignette for its motorways"
+        ],
+        [
+          "nur noch in digitaler Form,",
+          "now only in digital form,"
+        ],
+        [
+          "das Pickerl gibt es nicht mehr.",
+          "the sticker no longer exists."
+        ]
+      ]
+    },
+    {
+      "en": "Fast 30 Jahre lang haben Autofahrer den kleinen **Aufkleber** an die **Windschutzscheibe** geklebt, seit 2017 gab es daneben auch eine digitale Version.",
+      "b2": false,
+      "chunks": [
+        [
+          "Fast 30 Jahre lang",
+          "for almost 30 years"
+        ],
+        [
+          "haben Autofahrer",
+          "drivers have"
+        ],
+        [
+          "den kleinen **Aufkleber**",
+          "the small sticker"
+        ],
+        [
+          "an die **Windschutzscheibe** geklebt,",
+          "stuck on the windscreen,"
+        ],
+        [
+          "seit 2017 gab es",
+          "since 2017 there was"
+        ],
+        [
+          "daneben auch eine digitale Version.",
+          "also a digital version alongside."
+        ]
+      ]
+    },
+    {
+      "en": "Das alte Pickerl für 2026 bleibt noch bis Ende Januar 2027 **gültig**, danach braucht man auf jeden Fall die digitale Version.",
+      "b2": false,
+      "chunks": [
+        [
+          "Das alte Pickerl für 2026",
+          "the old sticker for 2026"
+        ],
+        [
+          "bleibt noch",
+          "stays"
+        ],
+        [
+          "bis Ende Januar 2027 **gültig**,",
+          "valid until the end of January 2027,"
+        ],
+        [
+          "danach braucht man",
+          "after that you need"
+        ],
+        [
+          "auf jeden Fall",
+          "definitely"
+        ],
+        [
+          "die digitale Version.",
+          "the digital version."
+        ]
+      ]
+    },
+    {
+      "en": "Die digitale Vignette ist an das **Kennzeichen** des Autos gebunden, deshalb klebt man nichts mehr an die Scheibe.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die digitale Vignette",
+          "the digital vignette"
+        ],
+        [
+          "ist an das **Kennzeichen** des Autos gebunden,",
+          "is linked to the car's licence plate,"
+        ],
+        [
+          "deshalb klebt man",
+          "so you no longer stick"
+        ],
+        [
+          "nichts mehr an die Scheibe.",
+          "anything on the glass."
+        ]
+      ]
+    },
+    {
+      "en": "Man kann sie für einen Tag, zehn Tage, zwei Monate oder ein ganzes Jahr kaufen, je nachdem, wie lange man unterwegs ist.",
+      "b2": false,
+      "chunks": [
+        [
+          "Man kann sie",
+          "you can ... it"
+        ],
+        [
+          "für einen Tag, zehn Tage,",
+          "for one day, ten days,"
+        ],
+        [
+          "zwei Monate oder ein ganzes Jahr kaufen,",
+          "buy for two months or a whole year,"
+        ],
+        [
+          "je nachdem,",
+          "depending on"
+        ],
+        [
+          "wie lange man unterwegs ist.",
+          "how long you are travelling."
+        ]
+      ]
+    },
+    {
+      "en": "Eine im Internet gekaufte Jahresvignette gilt allerdings erst 18 Tage nach dem Kauf, weil Kunden bei Online-Käufen vom Vertrag **zurücktreten** dürfen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Eine im Internet gekaufte Jahresvignette",
+          "an annual vignette bought online"
+        ],
+        [
+          "gilt allerdings erst",
+          "is however only valid"
+        ],
+        [
+          "18 Tage nach dem Kauf,",
+          "18 days after purchase,"
+        ],
+        [
+          "weil Kunden bei Online-Käufen",
+          "because customers, for online purchases,"
+        ],
+        [
+          "vom Vertrag **zurücktreten** dürfen.",
+          "may withdraw from the contract."
+        ]
+      ]
+    },
+    {
+      "en": "Wer sofort losfahren möchte, sollte die Vignette deshalb an einer **Verkaufsstelle** kaufen, wo sie gleich genutzt werden kann.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wer sofort losfahren möchte,",
+          "whoever wants to drive off right away"
+        ],
+        [
+          "sollte die Vignette deshalb",
+          "should therefore ... the vignette"
+        ],
+        [
+          "an einer **Verkaufsstelle** kaufen,",
+          "buy at a point of sale,"
+        ],
+        [
+          "wo sie gleich genutzt werden kann.",
+          "where it can be used immediately."
+        ]
+      ]
+    },
+    {
+      "en": "Wer die Jahresvignette im Dezember kauft, zahlt für ein Auto noch 106,80 Euro, ab Januar **steigt** der Preis auf 108,90 Euro.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer die Jahresvignette im Dezember kauft,",
+          "whoever buys the annual vignette in December"
+        ],
+        [
+          "zahlt für ein Auto noch 106,80 Euro,",
+          "still pays 106.80 euros for a car,"
+        ],
+        [
+          "ab Januar **steigt** der Preis",
+          "from January the price rises"
+        ],
+        [
+          "auf 108,90 Euro.",
+          "to 108.90 euros."
+        ]
+      ]
+    },
+    {
+      "en": "Für einige Tunnel und **Pässe** braucht man zusätzlich eine **Streckenmaut**, die sowohl vor Ort als auch online bezahlt werden kann.",
+      "b2": true,
+      "chunks": [
+        [
+          "Für einige Tunnel und **Pässe**",
+          "for some tunnels and passes"
+        ],
+        [
+          "braucht man zusätzlich",
+          "you additionally need"
+        ],
+        [
+          "eine **Streckenmaut**,",
+          "a section toll,"
+        ],
+        [
+          "die sowohl vor Ort",
+          "which both on site"
+        ],
+        [
+          "als auch online bezahlt werden kann.",
+          "and online can be paid."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "Austria now sells the motorway vignette only digitally.",
+        "For almost 30 years, the sticker was on the windscreen.",
+        "The old sticker is still valid until the end of January 2027.",
+        "The digital vignette is linked to the car's licence plate.",
+        "It is available for one day, ten days, two months or one year.",
+        "An annual vignette bought online is only valid after 18 days, because customers may withdraw from the purchase.",
+        "If you want to drive right away, it is better to buy it at a point of sale.",
+        "In December the annual vignette costs 106.80 euros; after that the price will rise.",
+        "Some tunnels and mountain passes cost an extra section toll."
+      ],
+      "sentences": [
+        {
+          "en": "Österreich verkauft die **Vignette** für **Autobahnen** jetzt nur noch digital.",
+          "chunks": [
+            [
+              "Österreich verkauft",
+              "Austria sells"
+            ],
+            [
+              "die **Vignette** für **Autobahnen**",
+              "the motorway vignette"
+            ],
+            [
+              "jetzt nur noch digital.",
+              "now only digitally."
+            ]
+          ]
+        },
+        {
+          "en": "Fast 30 Jahre lang war der **Aufkleber** an der **Windschutzscheibe**.",
+          "chunks": [
+            [
+              "Fast 30 Jahre lang",
+              "for almost 30 years"
+            ],
+            [
+              "war der **Aufkleber**",
+              "the sticker was"
+            ],
+            [
+              "an der **Windschutzscheibe**.",
+              "on the windscreen."
+            ]
+          ]
+        },
+        {
+          "en": "Das alte Pickerl ist bis Ende Januar 2027 noch **gültig**.",
+          "chunks": [
+            [
+              "Das alte Pickerl",
+              "the old sticker"
+            ],
+            [
+              "ist bis Ende Januar 2027",
+              "is until the end of January 2027"
+            ],
+            [
+              "noch **gültig**.",
+              "still valid."
+            ]
+          ]
+        },
+        {
+          "en": "Die digitale Vignette gehört zum **Kennzeichen** des Autos.",
+          "chunks": [
+            [
+              "Die digitale Vignette",
+              "the digital vignette"
+            ],
+            [
+              "gehört",
+              "belongs"
+            ],
+            [
+              "zum **Kennzeichen** des Autos.",
+              "to the car's licence plate."
+            ]
+          ]
+        },
+        {
+          "en": "Es gibt sie für einen Tag, zehn Tage, zwei Monate oder ein Jahr.",
+          "chunks": [
+            [
+              "Es gibt sie",
+              "it is available"
+            ],
+            [
+              "für einen Tag, zehn Tage,",
+              "for one day, ten days,"
+            ],
+            [
+              "zwei Monate oder ein Jahr.",
+              "two months or one year."
+            ]
+          ]
+        },
+        {
+          "en": "Die Online-Jahresvignette gilt erst nach 18 Tagen, denn Kunden dürfen **zurücktreten**.",
+          "chunks": [
+            [
+              "Die Online-Jahresvignette",
+              "the online annual vignette"
+            ],
+            [
+              "gilt erst nach 18 Tagen,",
+              "is only valid after 18 days,"
+            ],
+            [
+              "denn Kunden dürfen **zurücktreten**.",
+              "because customers may withdraw."
+            ]
+          ]
+        },
+        {
+          "en": "Wer sofort fahren will, kauft sie besser an einer **Verkaufsstelle**.",
+          "chunks": [
+            [
+              "Wer sofort fahren will,",
+              "whoever wants to drive right away,"
+            ],
+            [
+              "kauft sie besser",
+              "had better buy it"
+            ],
+            [
+              "an einer **Verkaufsstelle**.",
+              "at a point of sale."
+            ]
+          ]
+        },
+        {
+          "en": "Im Dezember kostet die Jahresvignette 106,80 Euro, danach wird der Preis **steigen**.",
+          "chunks": [
+            [
+              "Im Dezember kostet",
+              "in December ... costs"
+            ],
+            [
+              "die Jahresvignette 106,80 Euro,",
+              "the annual vignette 106.80 euros,"
+            ],
+            [
+              "danach wird der Preis **steigen**.",
+              "after that the price will rise."
+            ]
+          ]
+        },
+        {
+          "en": "Für einige Tunnel und **Pässe** zahlt man extra eine **Streckenmaut**.",
+          "chunks": [
+            [
+              "Für einige Tunnel und **Pässe**",
+              "for some tunnels and passes"
+            ],
+            [
+              "zahlt man extra",
+              "you pay extra"
+            ],
+            [
+              "eine **Streckenmaut**.",
+              "a section toll."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
