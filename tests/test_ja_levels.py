@@ -277,6 +277,8 @@ class PatchOldJaPageTest(unittest.TestCase):
             p = re.sub(r'(<script id="drill-js") data-v="[^"]*"', r'\1 data-v=""', p)
             # 위 메뉴의 '이번 주 단어 복습' 줄은 gnb.apply 가 매주 최신 복습 날짜로 다시 쓴다
             p = re.sub(r'<a class="gs-review".*?</a>', "", p, flags=re.S)
+            # 메뉴의 '이번 주 단어 모아 보기'(gnb-review)도 최신 복습 날짜를 따른다. 일요일에 새 복습이 생기면 바뀐다(2026-12-06)
+            p = re.sub(r'<a class="gm-row" id="gnb-review".*?</a>', "", p, flags=re.S)
             # 구조화 데이터(JSON-LD)는 patch_page 가 content JSON 으로 매번 다시 쓴다
             p = re.sub(r'<script type="application/ld\+json" id="ld">.*?</script>\n', "", p, flags=re.S)
             # 다른 날 지문 카드(design/seo-ui S10)는 그 폴더에 있는 이웃 날짜로 다시 만든다
