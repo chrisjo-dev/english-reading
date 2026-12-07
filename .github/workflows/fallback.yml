@@ -41,6 +41,8 @@ jobs:
           args=""
           [ -n "$FALLBACK_LANG" ] && args="$args --lang $FALLBACK_LANG"
           [ -n "$FALLBACK_DAY" ] && args="$args --day $FALLBACK_DAY"
+          # 날짜를 주지 않은 자동 실행은 07~10시(KST) 안에서만 비축분을 꺼낸다(늦게 돈 예약 실행이 루틴보다 먼저 올린 일, 2026-12-03, 12-04)
+          [ -z "$FALLBACK_DAY" ] && args="$args --window"
 
           # 결과를 파일로 받아서 파싱한다
           python tools/fallback.py $args | tee /tmp/fallback_out.txt

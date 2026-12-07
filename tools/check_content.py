@@ -342,6 +342,33 @@ def topic_repeats(lang, day, c, root=ROOT):
     return out
 
 
+CROSS_DAYS = 14  # 다른 언어와 같은 소식을 다루지 않게 보는 기간(2026-12-07 물곰: de 12-04 와 en 12-07 이 같은 화성 곰벌레 기사)
+
+
+CROSS_MIN = 2  # 낱말 하나(여행, 할머니)는 흔히 겹친다. 둘 이상 겹칠 때만 같은 소식으로 본다(2026-11~12 지문으로 맞춤)
+
+
+def _subject_terms(c):
+    """소재 낱말만: keywords 마지막 칸은 장면 유형(과학 소식, 제도 설명)이라 뺀다."""
+    kw = list(c.get("keywords") or [])
+    return _topic_terms(dict(c, keywords=kw[:-1] if len(kw) > 1 else kw))
+
+
+def cross_repeats(lang, day, c, root=ROOT, days=CROSS_DAYS):
+    """다른 언어의 최근 days 일 지문과 소재 낱말이 둘 이상 겹치면 경고를 만든다. 같은 날짜 지문도 본다."""
+    mine = _subject_terms(c)
+    day = day if isinstance(day, dt.date) else dt.date.fromisoformat(day)
+    nxt = (day + dt.timedelta(days=1)).isoformat()
+    out = []
+    for other in sorted(p.name for p in (root / "content").iterdir() if p.is_dir() and p.name != lang):
+        for d, old in topic_list(other, nxt, days=days + 1, root=root):
+            same = sorted(mine & _subject_terms(old))
+            if len(same) >= CROSS_MIN:
+                out.append(f"다른 언어 소재 반복: {other} {d} '{old.get('topic')}' 와 '{', '.join(same)}' 이 겹쳐요. "
+                           "같은 소식이면 다른 소재로 바꾸세요(ROUTINE.common.md 5절).")
+    return out
+
+
 def check_plan(c, path, plan_from=None):
     """공통 주간 구조 경고. 발행을 막지 않고, 비축분에는 적용하지 않는다."""
     if path.parent.parent.name == "pool":
@@ -371,6 +398,7 @@ def check_plan(c, path, plan_from=None):
             if not EN_WORDS[0] <= count <= top:
                 warnings.append(f"sentences {n}번이 {count}단어예요. 중급은 {EN_WORDS[0]}~{EN_WORDS[1]}단어, b2 문장만 {EN_B2_MAX}단어까지입니다.")
     warnings += topic_repeats(lang, day, c, root=path.parent.parent.parent)
+    warnings += cross_repeats(lang, day, c, root=path.parent.parent.parent)
     return warnings
 
 
@@ -830,9 +858,14 @@ def main_overlap(lang, day):
 
 
 def main_topics(lang, day):
-    """지문을 쓰기 전에 볼 최근 90일 소재 목록."""
+    """지문을 쓰기 전에 볼 최근 90일 소재 목록과, 같은 소식을 피하려고 보는 다른 언어 최근 14일 목록."""
     for d, c in topic_list(lang, day):
         print(f"{d} | {c.get('topic')} | {c.get('title_ko')} | {', '.join(c.get('keywords') or [])}")
+    nxt = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).isoformat()
+    for other in sorted(p.name for p in (ROOT / "content").iterdir() if p.is_dir() and p.name != lang):
+        print(f"--- 다른 언어 {other} 최근 {CROSS_DAYS}일(같은 소식은 피한다) ---")
+        for d, c in topic_list(other, nxt, days=CROSS_DAYS + 1):
+            print(f"{d} | {c.get('topic')} | {c.get('title_ko')} | {', '.join(c.get('keywords') or [])}")
 
 
 def main_repeat(lang, day):
