@@ -30,7 +30,7 @@ CONTENT_DIR = ROOT / "content"
 TOPIC_EXCLUDE_DAYS = 60
 # 비축분은 이 시간(KST) 안에 돈 실행만 꺼낸다. GitHub 예약 실행이 몇 시간씩 늦게 돌아, 루틴이 쓰기 전(02:25, 06:30)에
 # 비축분을 올린 일이 있었다(2026-12-03, 12-04). 루틴은 05:51~06:51 에 돈다
-WINDOW_KST = (7, 10)  # 07:00 이상 10:00 미만
+WINDOW_KST = (7, 12)  # 07:00 이상 12:00 미만. 예약 실행에만 건다(사람이 직접 돌리는 실행은 언제든)
 
 
 def kst_today():
@@ -73,8 +73,25 @@ def fits(lang: str, day: str, c: dict) -> bool:
     return not check_content.topic_repeats(lang, day, c) and not check_content.cross_repeats(lang, day, c)
 
 
+def strong_overlap(lang: str, day: str, c: dict):
+    """확실히 빼야 할 이유: 계절(months) 밖, 같은 언어 최근 지문과 같은 topic 이거나 소재 낱말 둘 이상, 다른 언어 같은 소식.
+    낱말 하나만 겹치면(우주, 여행) 없음을 돌려준다(꺼낼 때는 뒤로 미루지만 지울 만큼은 아니다)."""
+    months = c.get("months")
+    if months and int(day[5:7]) not in months:
+        return "계절(months) 밖"
+    mine = check_content._topic_terms(c)
+    for d, old in check_content.topic_list(lang, day):
+        same = mine & check_content._topic_terms(old)
+        roots = {t for t in same if not any(o != t and t.startswith(o) for o in same)}  # '문어'와 '문어의'는 한 낱말
+        if old.get("topic") == c.get("topic") or len(roots) >= 2:
+            return f"{d} '{old.get('topic')}' 와 소재 겹침({', '.join(sorted(roots))})"
+    cross = check_content.cross_repeats(lang, day, c)
+    return cross[0] if cross else None
+
+
 def audit(day: str):
-    """주간 갱신(ROUTINE.pool.md 0절)용: 언어별 비축분 수와, day 부터 7일 안에 꺼낼 때 건너뛸 비축분과 이유."""
+    """주간 갱신(ROUTINE.pool.md 0절)용: 언어별 비축분 수, day 부터 7일 안에 꺼낼 때 걸리는 비축분.
+    SKIP: 확실히 겹치거나 계절 밖이라 빼거나 months 를 단다. REVIEW: 낱말 하나만 겹쳐 뒤로 밀리지만 같은 소재가 아니면 둔다."""
     days = [(datetime.date.fromisoformat(day) + datetime.timedelta(days=i)).isoformat() for i in range(7)]
     for lang in langs.LANGS:
         ps = pool_candidates(lang)
@@ -82,9 +99,14 @@ def audit(day: str):
         for p in ps:
             c = json.loads(p.read_text(encoding="utf-8"))
             bad = [d for d in days if not fits(lang, d, c)]
-            if bad:
-                why = check_content.topic_repeats(lang, bad[0], c) + check_content.cross_repeats(lang, bad[0], c)
-                print(f"SKIP {lang} {p.name} {c.get('topic')} | {why[0] if why else '계절(months) 밖'}")
+            if not bad:
+                continue
+            why = strong_overlap(lang, bad[0], c)
+            if why:
+                print(f"SKIP {lang} {p.name} {c.get('topic')} | {why}")
+            else:
+                rep = check_content.topic_repeats(lang, bad[0], c)
+                print(f"REVIEW {lang} {p.name} {c.get('topic')} | {rep[0] if rep else ''}")
 
 
 def pool_candidates(lang: str) -> list:
@@ -105,6 +127,8 @@ def process_lang(lang: str, day: str, dry_run: bool, window: bool = False) -> st
 
     # 예약 실행이 늦게 돌면 아직 루틴이 쓰기 전일 수 있다. 시간 밖이면 비축분을 꺼내지 않는다
     if window and not WINDOW_KST[0] <= kst_hour() < WINDOW_KST[1]:
+        print(f"::warning::{lang} {day} 지문이 아직 없지만 {kst_hour()}시(KST)라 비축분을 꺼내지 않았어요. "
+              f"루틴이 실패했다면 fallback 을 day={day} 로 직접 돌리세요.")
         return f"LATE {lang}"
 
     used_topics = recent_topics(lang, day)

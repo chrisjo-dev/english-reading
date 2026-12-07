@@ -33,6 +33,10 @@ def test_pool_pick_skips_overlap_and_off_season(tmp_path, monkeypatch):
     assert not fallback.fits("en", "2026-12-04", {"topic": "문어의 몸"})
     assert fallback.fits("en", "2026-12-04", {"topic": "자전거 수리"})
     assert not fallback.fits("ja", "2026-12-03", {"topic": "벚꽃 구경", "months": [3, 4]})
+    # 지울 만큼 겹치는지(audit SKIP): 같은 topic 이거나 낱말 둘 이상. 낱말 하나(문어)는 뒤로 미루기만 한다(REVIEW)
+    assert fallback.strong_overlap("en", "2026-12-04", {"topic": "문어의 몸"}) is None
+    assert fallback.strong_overlap("en", "2026-12-04", {"topic": "문어의 뇌"})
+    assert fallback.strong_overlap("ja", "2026-12-03", {"topic": "벚꽃 구경", "months": [3, 4]}) == "계절(months) 밖"
     assert fallback.fits("ja", "2026-04-03", {"topic": "벚꽃 구경", "months": [3, 4]})
 
 
@@ -40,10 +44,11 @@ def test_late_scheduled_run_does_not_use_pool(tmp_path, monkeypatch):
     monkeypatch.setattr(fallback, "CONTENT_DIR", tmp_path / "content")
     monkeypatch.setattr(fallback, "kst_hour", lambda: 2)  # 02시(늦게 돈 예약 실행)
     assert fallback.process_lang("en", "2026-12-03", dry_run=True, window=True) == "LATE en"
-    monkeypatch.setattr(fallback, "kst_hour", lambda: 7)
+    monkeypatch.setattr(fallback, "kst_hour", lambda: 11)
     assert fallback.process_lang("en", "2026-12-03", dry_run=True, window=True).startswith(("USED en", "EMPTY en"))
 
 
 def test_workflow_passes_window_only_without_day():
     wf = (ROOT / ".github/workflows/fallback.yml").read_text(encoding="utf-8")
-    assert '[ -z "$FALLBACK_DAY" ] && args="$args --window"' in wf
+    assert '[ "$EVENT_NAME" = schedule ] && [ -z "$FALLBACK_DAY" ] && args="$args --window"' in wf
+    assert "EVENT_NAME: ${{ github.event_name }}" in wf
