@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "words_total": 1452,
+ "words_total": 1463,
  "langs": {
   "en": {
    "count": 67,
@@ -141,66 +141,66 @@
    }
   },
   "de": {
-   "count": 41,
-   "latest": "2026-12-07",
-   "topic": "디지털 통행권",
+   "count": 42,
+   "latest": "2026-12-08",
+   "topic": "슈비보겐",
    "sentences": [
-    "Seit dem 1. Dezember verkauft Österreich die **Vignette** für seine **Autobahnen** nur noch in digitaler Form, das Pickerl gibt es nicht mehr.",
-    "Fast 30 Jahre lang haben Autofahrer den kleinen **Aufkleber** an die **Windschutzscheibe** geklebt, seit 2017 gab es daneben auch eine digitale Version.",
-    "Das alte Pickerl für 2026 bleibt noch bis Ende Januar 2027 **gültig**, danach braucht man auf jeden Fall die digitale Version.",
-    "Die digitale Vignette ist an das **Kennzeichen** des Autos gebunden, deshalb klebt man nichts mehr an die Scheibe."
+    "Im Advent leuchtet im Erzgebirge in vielen Fenstern ein Schwibbogen, also ein **Bogen** mit vielen kleinen Lichtern.",
+    "Dieser **Brauch** kommt aus dem Bergbau, denn in dieser Region haben früher sehr viele Menschen unter der Erde gearbeitet.",
+    "Im Winter fuhren die **Bergleute** schon vor der **Dämmerung** in die Grube ein und kamen erst nach Sonnenuntergang wieder heraus.",
+    "Deshalb sahen sie in diesen Monaten an Arbeitstagen kaum Tageslicht, weil es morgens und abends schon dunkel war."
    ],
    "chips": [
-    "9문장",
+    "10문장",
     "B1 위주",
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "12월 1일부터 오스트리아는 고속도로 통행권을 디지털 형태로만 팔고, 이제 스티커(Pickerl)는 없습니다.",
+   "answer": "대림절이 되면 에르츠산맥 지역의 많은 창가에 슈비보겐, 곧 작은 불빛이 여러 개 달린 아치가 빛납니다.",
    "words": [
     [
-     "Vignette",
-     "(고속도로) 통행권 (여성 die, 복수 Vignetten)"
+     "Bogen",
+     "아치 (남성 der, 복수 Bögen)"
     ],
     [
-     "Autobahn",
-     "고속도로 (여성 die, 복수 Autobahnen)"
+     "Brauch",
+     "풍습 (남성 der, 복수 Bräuche)"
     ],
     [
-     "Aufkleber",
-     "스티커 (남성 der, 복수 Aufkleber)"
+     "Bergmann",
+     "광부 (남성 der, 복수 Bergleute)"
     ],
     [
-     "Windschutzscheibe",
-     "(자동차) 앞유리 (여성 die, 복수 Windschutzscheiben)"
+     "Dämmerung",
+     "여명, 어스름 (여성 die)"
     ],
     [
-     "gültig",
-     "유효한"
+     "gelten",
+     "여겨지다"
     ],
     [
-     "Kennzeichen",
-     "번호판 (중성 das, 복수 Kennzeichen)"
+     "Stollen",
+     "갱도 (남성 der, 복수 Stollen)"
     ],
     [
-     "zurücktreten",
-     "철회하다, 물러나다"
+     "Schmied",
+     "대장장이 (남성 der, 복수 Schmiede)"
     ],
     [
-     "Verkaufsstelle",
-     "판매처 (여성 die, 복수 Verkaufsstellen)"
+     "Steckdose",
+     "콘센트 (여성 die, 복수 Steckdosen)"
     ],
     [
-     "steigen",
-     "오르다"
+     "Fensterbrett",
+     "창턱 (중성 das, 복수 Fensterbretter)"
     ],
     [
-     "Pass",
-     "고갯길 (남성 der, 복수 Pässe)"
+     "Riese",
+     "거인 (남성 der, 복수 Riesen)"
     ],
     [
-     "Streckenmaut",
-     "구간 통행료 (여성 die)"
+     "Dekoration",
+     "장식 (여성 die, 복수 Dekorationen)"
     ]
    ],
    "review": {
@@ -220,6 +220,11 @@
    "lang": "ja",
    "day": "2026-12-08",
    "topic": "연하장"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-08",
+   "topic": "슈비보겐"
   },
   {
    "lang": "en",
@@ -310,11 +315,6 @@
    "lang": "de",
    "day": "2026-12-02",
    "topic": "오스트리아 올해의 단어"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-01",
-   "topic": "대림절 달력"
   }
  ],
  "hl": {
