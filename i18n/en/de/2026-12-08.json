@@ -1,0 +1,650 @@
+{
+ "title_ko": "The candle arch that carries the miners' light",
+ "summary_ko": "A B1–B2 German reading about the Schwibbogen, the candle arch that lights up windows in Germany's Erzgebirge region. The arch stands for the light that greeted miners coming out of the tunnels, and the oldest known metal arch was made in Johanngeorgenstadt in 1740.",
+ "topic": "Schwibbogen",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "Schwibbogen",
+  "miners",
+  "candle arch",
+  "winter custom"
+ ],
+ "words": [
+  [
+   "Bogen",
+   "arch (masculine der, plural Bögen)"
+  ],
+  [
+   "Brauch",
+   "custom, tradition (masculine der, plural Bräuche)"
+  ],
+  [
+   "Bergmann",
+   "miner (masculine der, plural Bergleute)"
+  ],
+  [
+   "Dämmerung",
+   "dawn, twilight (feminine die)"
+  ],
+  [
+   "gelten",
+   "to be considered, to count as"
+  ],
+  [
+   "Stollen",
+   "mine tunnel (masculine der, plural Stollen)"
+  ],
+  [
+   "Schmied",
+   "blacksmith (masculine der, plural Schmiede)"
+  ],
+  [
+   "Steckdose",
+   "power socket (feminine die, plural Steckdosen)"
+  ],
+  [
+   "Fensterbrett",
+   "windowsill (neuter das, plural Fensterbretter)"
+  ],
+  [
+   "Riese",
+   "giant (masculine der, plural Riesen)"
+  ],
+  [
+   "Dekoration",
+   "decoration (feminine die, plural Dekorationen)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Present passive — werden ... eingebaut",
+   "body": "Sentence 8, `Heute werden ... eigene Steckdosen ... eingebaut`, means 'sockets are installed' — the present passive. `werden` sits in second position and agrees with the plural subject `Steckdosen`, while the past participle `eingebaut` moves to the end. Sentence 10, `wird dort das Schwibbogenfest gefeiert`, follows the same pattern and focuses on what happens rather than who does it."
+  },
+  {
+   "title": "Präteritum with separable verbs — fuhren ... ein, kamen ... heraus",
+   "body": "In sentence 3, `fuhren die Bergleute ... in die Grube ein` is the simple past of the separable verb `einfahren` (to go down into a mine). Even in the simple past, the prefix `ein` splits off and goes to the end of its clause; the same happens with `kamen ... wieder heraus` (herauskommen) after `und`. In written explanations of past events, German often prefers the Präteritum to the present perfect."
+  }
+ ],
+ "answers": [
+  "During Advent, a Schwibbogen — an arch with many small lights — shines in many windows in the Erzgebirge.",
+  "This custom comes from mining, because in the past a great many people in this region worked underground.",
+  "In winter, the miners went down into the mine before dawn and only came back out after sunset.",
+  "So during these months they hardly saw any daylight on working days, because it was already dark in the morning and evening.",
+  "The Schwibbogen is seen as a symbol of the light that shone toward the miners when they left the tunnel after their shift.",
+  "Johanngeorgenstadt is considered the birthplace of the metal Schwibbogen, because the oldest known arch was made there in 1740.",
+  "It was made by a blacksmith named Teller, who worked as a mining smith for the local mines.",
+  "Today, some new apartments in the Erzgebirge have special sockets built in under the windowsills so that the Schwibbogen can shine there.",
+  "A freestanding Schwibbogen in Johanngeorgenstadt is even 15 meters high and 25 meters wide, which makes it a real giant.",
+  "On the third weekend of Advent, the Schwibbogen Festival is held there, and without the miners' history the arch would probably be just a pretty decoration."
+ ],
+ "advanced": [
+  {
+   "word": "Erz",
+   "meaning": "ore (neuter das, plural Erze)",
+   "confuse": "`Erzgebirge` is a place name meaning 'Ore Mountains'",
+   "example": "Früher wurde in den Bergen viel **Erz** abgebaut.",
+   "example_ko": "In the past, a lot of ore was mined in the mountains."
+  },
+  {
+   "word": "Schicht",
+   "meaning": "shift (feminine die, plural Schichten)",
+   "confuse": "also means 'layer' (eine dünne Schicht Schnee)",
+   "example": "Nach der langen **Schicht** war er sehr müde.",
+   "example_ko": "He was very tired after the long shift."
+  },
+  {
+   "word": "Bergwerk",
+   "meaning": "mine (neuter das, plural Bergwerke)",
+   "confuse": "`Grube` also means mine, but it can also mean 'pit'",
+   "example": "Heute kann man das alte **Bergwerk** besichtigen.",
+   "example_ko": "Today you can visit the old mine."
+  },
+  {
+   "word": "schnitzen",
+   "meaning": "to carve (wood)",
+   "confuse": "`schneiden` just means to cut",
+   "example": "Im Winter **schnitzten** viele Familien Figuren aus Holz.",
+   "example_ko": "In winter, many families carved figures out of wood."
+  },
+  {
+   "word": "erhellen",
+   "meaning": "to light up, to brighten",
+   "confuse": "looks similar to `erklären` (to explain)",
+   "example": "Die Kerzen **erhellen** das dunkle Zimmer.",
+   "example_ko": "The candles light up the dark room."
+  },
+  {
+   "word": "Brauchtum",
+   "meaning": "customs, folk traditions (neuter das)",
+   "confuse": "`Brauch` is one custom; `Brauchtum` is customs as a whole",
+   "example": "Das **Brauchtum** im Erzgebirge ist eng mit dem Bergbau verbunden.",
+   "example_ko": "The folk traditions of the Erzgebirge are closely linked to mining."
+  },
+  {
+   "word": "aufstellen",
+   "meaning": "to set up, to put up",
+   "confuse": "`aufstehen` means to get up (yourself)",
+   "example": "Auf dem Marktplatz wurde ein großer Baum **aufgestellt**.",
+   "example_ko": "A big tree was put up on the market square."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Im Advent leuchtet im Erzgebirge in vielen Fenstern ein Schwibbogen, also ein **Bogen** mit vielen kleinen Lichtern.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im Advent",
+     "During Advent"
+    ],
+    [
+     "leuchtet",
+     "shines"
+    ],
+    [
+     "im Erzgebirge",
+     "in the Erzgebirge"
+    ],
+    [
+     "in vielen Fenstern",
+     "in many windows"
+    ],
+    [
+     "ein Schwibbogen,",
+     "a Schwibbogen,"
+    ],
+    [
+     "also ein **Bogen**",
+     "that is, an arch"
+    ],
+    [
+     "mit vielen kleinen Lichtern.",
+     "with many small lights."
+    ]
+   ]
+  },
+  {
+   "en": "Dieser **Brauch** kommt aus dem Bergbau, denn in dieser Region haben früher sehr viele Menschen unter der Erde gearbeitet.",
+   "b2": false,
+   "chunks": [
+    [
+     "Dieser **Brauch**",
+     "This custom"
+    ],
+    [
+     "kommt",
+     "comes"
+    ],
+    [
+     "aus dem Bergbau,",
+     "from mining,"
+    ],
+    [
+     "denn in dieser Region",
+     "because in this region"
+    ],
+    [
+     "haben früher sehr viele Menschen",
+     "in the past very many people"
+    ],
+    [
+     "unter der Erde gearbeitet.",
+     "worked underground."
+    ]
+   ]
+  },
+  {
+   "en": "Im Winter fuhren die **Bergleute** schon vor der **Dämmerung** in die Grube ein und kamen erst nach Sonnenuntergang wieder heraus.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im Winter",
+     "In winter"
+    ],
+    [
+     "fuhren die **Bergleute**",
+     "the miners went down"
+    ],
+    [
+     "schon vor der **Dämmerung**",
+     "even before dawn"
+    ],
+    [
+     "in die Grube ein",
+     "into the mine"
+    ],
+    [
+     "und kamen",
+     "and came"
+    ],
+    [
+     "erst nach Sonnenuntergang",
+     "only after sunset"
+    ],
+    [
+     "wieder heraus.",
+     "back out."
+    ]
+   ]
+  },
+  {
+   "en": "Deshalb sahen sie in diesen Monaten an Arbeitstagen kaum Tageslicht, weil es morgens und abends schon dunkel war.",
+   "b2": false,
+   "chunks": [
+    [
+     "Deshalb sahen sie",
+     "So they saw"
+    ],
+    [
+     "in diesen Monaten",
+     "during these months"
+    ],
+    [
+     "an Arbeitstagen",
+     "on working days"
+    ],
+    [
+     "kaum Tageslicht,",
+     "hardly any daylight,"
+    ],
+    [
+     "weil es morgens und abends",
+     "because in the morning and evening"
+    ],
+    [
+     "schon dunkel war.",
+     "it was already dark."
+    ]
+   ]
+  },
+  {
+   "en": "Der Schwibbogen **gilt** als Symbol für das Licht, das den Bergleuten entgegenleuchtete, wenn sie nach der Schicht den **Stollen** verließen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Der Schwibbogen **gilt**",
+     "The Schwibbogen is considered"
+    ],
+    [
+     "als Symbol für das Licht,",
+     "a symbol of the light"
+    ],
+    [
+     "das den Bergleuten entgegenleuchtete,",
+     "that shone toward the miners"
+    ],
+    [
+     "wenn sie nach der Schicht",
+     "when after their shift"
+    ],
+    [
+     "den **Stollen** verließen.",
+     "they left the tunnel."
+    ]
+   ]
+  },
+  {
+   "en": "Johanngeorgenstadt gilt als Geburtsort des Schwibbogens aus Metall, denn dort entstand 1740 der älteste bekannte Bogen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Johanngeorgenstadt gilt",
+     "Johanngeorgenstadt is considered"
+    ],
+    [
+     "als Geburtsort",
+     "the birthplace"
+    ],
+    [
+     "des Schwibbogens aus Metall,",
+     "of the metal Schwibbogen,"
+    ],
+    [
+     "denn dort entstand 1740",
+     "because there in 1740 was made"
+    ],
+    [
+     "der älteste bekannte Bogen.",
+     "the oldest known arch."
+    ]
+   ]
+  },
+  {
+   "en": "Hergestellt hat ihn ein **Schmied** namens Teller, der als Bergschmied für den Bergbau des Ortes arbeitete.",
+   "b2": false,
+   "chunks": [
+    [
+     "Hergestellt hat ihn",
+     "It was made by"
+    ],
+    [
+     "ein **Schmied** namens Teller,",
+     "a blacksmith named Teller,"
+    ],
+    [
+     "der als Bergschmied",
+     "who as a mining smith"
+    ],
+    [
+     "für den Bergbau des Ortes arbeitete.",
+     "worked for the local mines."
+    ]
+   ]
+  },
+  {
+   "en": "Heute werden in manchen neuen Wohnungen im Erzgebirge eigene **Steckdosen** unter den **Fensterbrettern** eingebaut, damit der Schwibbogen dort leuchten kann.",
+   "b2": false,
+   "chunks": [
+    [
+     "Heute werden",
+     "Today"
+    ],
+    [
+     "in manchen neuen Wohnungen",
+     "in some new apartments"
+    ],
+    [
+     "im Erzgebirge",
+     "in the Erzgebirge"
+    ],
+    [
+     "eigene **Steckdosen**",
+     "special sockets"
+    ],
+    [
+     "unter den **Fensterbrettern** eingebaut,",
+     "are built in under the windowsills,"
+    ],
+    [
+     "damit der Schwibbogen",
+     "so that the Schwibbogen"
+    ],
+    [
+     "dort leuchten kann.",
+     "can shine there."
+    ]
+   ]
+  },
+  {
+   "en": "Ein in Johanngeorgenstadt frei aufgestellter Schwibbogen ist sogar 15 Meter hoch und 25 Meter breit und damit ein echter **Riese**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Ein in Johanngeorgenstadt frei aufgestellter Schwibbogen",
+     "A freestanding Schwibbogen in Johanngeorgenstadt"
+    ],
+    [
+     "ist sogar 15 Meter hoch",
+     "is even 15 meters high"
+    ],
+    [
+     "und 25 Meter breit",
+     "and 25 meters wide"
+    ],
+    [
+     "und damit ein echter **Riese**.",
+     "and so a real giant."
+    ]
+   ]
+  },
+  {
+   "en": "Am dritten Adventswochenende wird dort das Schwibbogenfest gefeiert, und ohne die Geschichte der Bergleute wäre der Bogen wohl nur eine hübsche **Dekoration**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Am dritten Adventswochenende",
+     "On the third weekend of Advent"
+    ],
+    [
+     "wird dort das Schwibbogenfest gefeiert,",
+     "the Schwibbogen Festival is held there,"
+    ],
+    [
+     "und ohne die Geschichte der Bergleute",
+     "and without the miners' history"
+    ],
+    [
+     "wäre der Bogen",
+     "the arch would be"
+    ],
+    [
+     "wohl nur eine hübsche **Dekoration**.",
+     "probably just a pretty decoration."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In the Erzgebirge, an arch with lights stands in many windows during Advent.",
+    "This custom comes from mining in this region.",
+    "In winter, the miners went into the mine before dawn.",
+    "It was dark in the morning and evening, and they hardly saw any daylight.",
+    "The arch is seen as a symbol of the light after work in the tunnel.",
+    "The oldest known metal arch was made in Johanngeorgenstadt in 1740.",
+    "A blacksmith named Teller made it.",
+    "Today some apartments have a socket under the windowsill.",
+    "There is a giant there: it is 15 meters high and 25 meters wide.",
+    "During Advent, people there hold a festival, because the arch is more than decoration."
+   ],
+   "sentences": [
+    {
+     "en": "Im Erzgebirge steht im Advent ein **Bogen** mit Lichtern in vielen Fenstern.",
+     "chunks": [
+      [
+       "Im Erzgebirge",
+       "In the Erzgebirge"
+      ],
+      [
+       "steht im Advent",
+       "stands during Advent"
+      ],
+      [
+       "ein **Bogen** mit Lichtern",
+       "an arch with lights"
+      ],
+      [
+       "in vielen Fenstern.",
+       "in many windows."
+      ]
+     ]
+    },
+    {
+     "en": "Dieser **Brauch** kommt aus dem Bergbau in dieser Region.",
+     "chunks": [
+      [
+       "Dieser **Brauch**",
+       "This custom"
+      ],
+      [
+       "kommt",
+       "comes"
+      ],
+      [
+       "aus dem Bergbau",
+       "from mining"
+      ],
+      [
+       "in dieser Region.",
+       "in this region."
+      ]
+     ]
+    },
+    {
+     "en": "Im Winter gingen die **Bergleute** vor der **Dämmerung** in die Grube.",
+     "chunks": [
+      [
+       "Im Winter",
+       "In winter"
+      ],
+      [
+       "gingen die **Bergleute**",
+       "the miners went"
+      ],
+      [
+       "vor der **Dämmerung**",
+       "before dawn"
+      ],
+      [
+       "in die Grube.",
+       "into the mine."
+      ]
+     ]
+    },
+    {
+     "en": "Morgens und abends war es dunkel, und sie sahen kaum Tageslicht.",
+     "chunks": [
+      [
+       "Morgens und abends",
+       "In the morning and evening"
+      ],
+      [
+       "war es dunkel,",
+       "it was dark,"
+      ],
+      [
+       "und sie sahen",
+       "and they saw"
+      ],
+      [
+       "kaum Tageslicht.",
+       "hardly any daylight."
+      ]
+     ]
+    },
+    {
+     "en": "Der Bogen **gilt** als Symbol für das Licht nach der Arbeit im **Stollen**.",
+     "chunks": [
+      [
+       "Der Bogen **gilt**",
+       "The arch is considered"
+      ],
+      [
+       "als Symbol für das Licht",
+       "a symbol of the light"
+      ],
+      [
+       "nach der Arbeit",
+       "after work"
+      ],
+      [
+       "im **Stollen**.",
+       "in the tunnel."
+      ]
+     ]
+    },
+    {
+     "en": "Der älteste bekannte Bogen aus Metall entstand 1740 in Johanngeorgenstadt.",
+     "chunks": [
+      [
+       "Der älteste bekannte Bogen",
+       "The oldest known arch"
+      ],
+      [
+       "aus Metall",
+       "made of metal"
+      ],
+      [
+       "entstand 1740",
+       "was made in 1740"
+      ],
+      [
+       "in Johanngeorgenstadt.",
+       "in Johanngeorgenstadt."
+      ]
+     ]
+    },
+    {
+     "en": "Ein **Schmied** mit dem Namen Teller hat ihn gemacht.",
+     "chunks": [
+      [
+       "Ein **Schmied**",
+       "A blacksmith"
+      ],
+      [
+       "mit dem Namen Teller",
+       "by the name of Teller"
+      ],
+      [
+       "hat ihn gemacht.",
+       "made it."
+      ]
+     ]
+    },
+    {
+     "en": "Heute haben manche Wohnungen eine **Steckdose** unter dem **Fensterbrett**.",
+     "chunks": [
+      [
+       "Heute haben",
+       "Today"
+      ],
+      [
+       "manche Wohnungen",
+       "some apartments have"
+      ],
+      [
+       "eine **Steckdose**",
+       "a socket"
+      ],
+      [
+       "unter dem **Fensterbrett**.",
+       "under the windowsill."
+      ]
+     ]
+    },
+    {
+     "en": "Dort gibt es einen **Riesen**: Er ist 15 Meter hoch und 25 Meter breit.",
+     "chunks": [
+      [
+       "Dort gibt es",
+       "There is"
+      ],
+      [
+       "einen **Riesen**:",
+       "a giant there:"
+      ],
+      [
+       "Er ist 15 Meter hoch",
+       "It is 15 meters high"
+      ],
+      [
+       "und 25 Meter breit.",
+       "and 25 meters wide."
+      ]
+     ]
+    },
+    {
+     "en": "Im Advent feiert man dort ein Fest, denn der Bogen ist mehr als **Dekoration**.",
+     "chunks": [
+      [
+       "Im Advent",
+       "During Advent"
+      ],
+      [
+       "feiert man dort",
+       "people there celebrate"
+      ],
+      [
+       "ein Fest,",
+       "a festival,"
+      ],
+      [
+       "denn der Bogen ist",
+       "because the arch is"
+      ],
+      [
+       "mehr als **Dekoration**.",
+       "more than decoration."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
