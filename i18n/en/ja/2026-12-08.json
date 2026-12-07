@@ -1,0 +1,143 @@
+{
+ "title_ko": "New dates for this year's New Year cards",
+ "summary_ko": "A JLPT N3 Japanese reading about nengajo, Japan's New Year greeting postcards, and the schedule for 2027 cards. This year the post office starts accepting them on December 20, and cards posted by December 27 should arrive on New Year's Day.",
+ "topic": "New Year cards",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "New Year cards",
+  "post office",
+  "New Year's Day",
+  "New Year custom"
+ ],
+ "words": [
+  [
+   "{年賀状|ねんがじょう}",
+   "New Year card"
+  ],
+  [
+   "{挨拶|あいさつ}",
+   "greeting"
+  ],
+  [
+   "{郵便局|ゆうびんきょく}",
+   "post office"
+  ],
+  [
+   "{目安|めやす}",
+   "guideline, target"
+  ],
+  [
+   "{受|う}け{付|つ}ける",
+   "to accept (applications, mail)"
+  ],
+  [
+   "{元日|がんじつ}",
+   "New Year's Day, January 1"
+  ],
+  [
+   "{届|とど}く",
+   "to arrive, to reach"
+  ],
+  [
+   "{年内|ねんない}",
+   "within the year"
+  ],
+  [
+   "{減|へ}る",
+   "to decrease"
+  ],
+  [
+   "{番号|ばんごう}",
+   "number"
+  ],
+  [
+   "{用意|ようい}する",
+   "to prepare"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～はずです (should, is expected to)",
+   "body": "`{元日|がんじつ}に{届|とど}くはずです` means 'it should arrive on New Year's Day.' Use `はずです` when you are confident something will happen because there is a rule or clear reason behind it. Here the reason is the date set by the post office. For a vague guess without a basis, use `～でしょう`."
+  },
+  {
+   "title": "Reading large numbers: 5.6億枚",
+   "body": "`5.6{億|おく}{枚|まい}` is read 'go-ten-roku-oku-mai' and means 560 million cards. The decimal point is read `てん`. Japanese counts large numbers in units of ten thousand (`{万|まん}`) and one hundred million (`{億|おく}`). `{枚|まい}` is the counter for thin, flat things like postcards and paper."
+  }
+ ],
+ "answers": [
+  "In Japan, there is a custom of sending a greeting postcard called a 'nengajo' to people you are close to at New Year.",
+  "Japan Post started selling New Year postcards for 2027 at post offices and other places from November 2.",
+  "This year, the day the post office starts accepting New Year cards and the target date for sending them so they arrive on New Year's Day have changed.",
+  "Until last year they were accepted from December 15, but this year it is from December 20.",
+  "If you put them in a mailbox by December 27, two days later than last year, they should arrive on New Year's Day.",
+  "If you send them before the 19th, they will arrive within the year like ordinary letters, so be careful.",
+  "Meanwhile, the first print run of New Year postcards was 560 million, down to about 74% of the previous year.",
+  "New Year postcards have a number on them, and if you win first prize, you get 300,000 yen in cash.",
+  "Everyone gets busy at the end of the year, so let's get our postcards ready early."
+ ],
+ "advanced": [
+  {
+   "word": "{投函|とうかん}する",
+   "meaning": "to post, to drop in a mailbox",
+   "confuse": null,
+   "example": "12{月|がつ}27{日|にち}までに**{投函|とうかん}すれば**、{元日|がんじつ}に{届|とど}きます。",
+   "example_ko": "If you post them by December 27, they will arrive on New Year's Day."
+  },
+  {
+   "word": "{発行|はっこう}する",
+   "meaning": "to issue",
+   "confuse": null,
+   "example": "{今年|ことし}は5.6{億|おく}{枚|まい}の{年賀|ねんが}はがきが**{発行|はっこう}されました**。",
+   "example_ko": "This year, 560 million New Year postcards were issued."
+  },
+  {
+   "word": "{減少|げんしょう}する",
+   "meaning": "to decrease",
+   "confuse": "{減|へ}る is used widely in everyday speech, while {減少|げんしょう}する is common in news and writing when talking about figures.",
+   "example": "{年賀|ねんが}はがきの{数|かず}は、{前|まえ}の{年|とし}より**{減少|げんしょう}しました**。",
+   "example_ko": "The number of New Year postcards decreased from the previous year."
+  },
+  {
+   "word": "{繰|く}り{下|さ}げる",
+   "meaning": "to postpone (a date)",
+   "confuse": "{繰|く}り{上|あ}げる is the opposite: to move a date earlier.",
+   "example": "{元日|がんじつ}に{届|とど}けるための{目安|めやす}が、2{日|ふつか}**{繰|く}り{下|さ}げられました**。",
+   "example_ko": "The target date for New Year's Day delivery was pushed back by two days."
+  },
+  {
+   "word": "{賞品|しょうひん}",
+   "meaning": "prize",
+   "confuse": "It is read the same as {商品|しょうひん} (goods sold in a shop). {賞品|しょうひん} is something you receive as a prize.",
+   "example": "{年賀|ねんが}はがきの1{等|とう}の**{賞品|しょうひん}**は{現金|げんきん}30{万|まん}{円|えん}です。",
+   "example_ko": "The first prize for New Year postcards is 300,000 yen in cash."
+  },
+  {
+   "word": "{余裕|よゆう}",
+   "meaning": "room, margin (of time)",
+   "confuse": null,
+   "example": "**{余裕|よゆう}**を{持|も}って、{年賀状|ねんがじょう}を{書|か}き{始|はじ}めましょう。",
+   "example_ko": "Let's start writing New Year cards with plenty of time to spare."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Japan, people send greetings with New Year cards at New Year.",
+    "New Year postcards are sold at post offices from November 2.",
+    "This year, the days for sending postcards changed a little.",
+    "The post office accepts them from December 20.",
+    "If you want someone to read your card on New Year's Day, you have to send it by the 27th.",
+    "If you send it before the 19th, it will arrive within the year.",
+    "The number of postcards went down from last year.",
+    "Postcards have a number, and first prize is 300,000 yen.",
+    "December is busy, so let's get ready early."
+   ]
+  }
+ }
+}
