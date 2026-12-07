@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "words_total": 1441,
+ "words_total": 1452,
  "langs": {
   "en": {
-   "count": 66,
-   "latest": "2026-12-07",
-   "topic": "물곰",
+   "count": 67,
+   "latest": "2026-12-08",
+   "topic": "냉장고",
    "sentences": [
-    "Tardigrades, also called water bears, are tiny animals that are famous for surviving in very **harsh** places.",
-    "A new study says that these little animals might last for over a thousand years on Mars if they are kept out of strong sunlight.",
-    "When their home starts to **dry up**, they **curl** into little balls and their bodies nearly shut down, a state that scientists call a tun.",
-    "To test how long they could stay this way, a team at Penn State Altoona put 6,000 dried tardigrades into boxes copying the **conditions** on Earth and on Mars."
+    "Many people think a fridge **produces** cold air, but it actually works by moving heat out of the box and into your kitchen.",
+    "To do this, it uses a special liquid called a **refrigerant**, which travels around a closed **loop** of thin metal tubes.",
+    "The refrigerant can **evaporate**, or turn into a gas, at a very low temperature, and this change pulls heat from everything around it.",
+    "Inside the fridge, the cold refrigerant flows through a set of **coils**, where it collects heat from your food and drinks and turns into a gas."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "물곰이라고도 불리는 완보동물은 아주 혹독한 곳에서도 살아남는 것으로 유명한 아주 작은 동물이다.",
+   "answer": "많은 사람이 냉장고가 찬 공기를 만들어 낸다고 생각하지만, 실제로 냉장고는 열을 상자 밖으로, 부엌 안으로 옮기는 방식으로 작동한다.",
    "words": [
     [
-     "harsh",
-     "혹독한, 가혹한"
+     "produce",
+     "만들어 내다, 생산하다"
     ],
     [
-     "dry up",
-     "바싹 마르다"
+     "refrigerant",
+     "냉매"
     ],
     [
-     "curl",
-     "웅크리다, 몸을 말다"
+     "loop",
+     "고리, 순환 회로"
     ],
     [
-     "condition",
-     "조건, 환경"
+     "evaporate",
+     "증발하다"
     ],
     [
-     "harm",
-     "해, 피해"
+     "coil",
+     "코일, 감은 관"
     ],
     [
-     "radiation",
-     "방사선"
+     "compressor",
+     "압축기"
     ],
     [
-     "dose",
-     "(방사선, 약의) 양"
+     "squeeze",
+     "짜다, 압착하다"
     ],
     [
-     "soil",
-     "흙, 토양"
+     "release",
+     "내보내다, 방출하다"
     ],
     [
-     "unless",
-     "~하지 않는 한"
+     "valve",
+     "밸브"
     ],
     [
-     "estimate",
-     "추정하다"
+     "cycle",
+     "순환, 주기"
     ],
     [
-     "tough",
-     "강인한, 튼튼한"
+     "dust",
+     "먼지"
     ]
    ],
    "review": {
@@ -212,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-08",
+   "topic": "냉장고"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-08",
    "topic": "연하장"
@@ -305,11 +310,6 @@
    "lang": "de",
    "day": "2026-12-02",
    "topic": "오스트리아 올해의 단어"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-01",
-   "topic": "GPS"
   },
   {
    "lang": "de",
