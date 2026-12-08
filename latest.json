@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "words_total": 1487,
+ "words_total": 1498,
  "langs": {
   "en": {
-   "count": 67,
-   "latest": "2026-12-08",
-   "topic": "냉장고",
+   "count": 68,
+   "latest": "2026-12-09",
+   "topic": "성탄 장식",
    "sentences": [
-    "Many people think a fridge **produces** cold air, but it actually works by moving heat out of the box and into your kitchen.",
-    "To do this, it uses a special liquid called a **refrigerant**, which travels around a closed **loop** of thin metal tubes.",
-    "The refrigerant can **evaporate**, or turn into a gas, at a very low temperature, and this change pulls heat from everything around it.",
-    "Inside the fridge, the cold refrigerant flows through a set of **coils**, where it collects heat from your food and drinks and turns into a gas."
+    "In early December, a neighborhood on the far south side of Chicago began to **glow** with bright holiday lights.",
+    "On Saturday, more than 300 people gathered at a local school in Altgeld Gardens to **decorate** homes for the holidays.",
+    "The event, which is run by a local community group, is now in its eighth year, but it had never come to this neighborhood before.",
+    "Before the event, at least 500 people had **signed up** to help, as excitement passed quickly from one person to the next."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "많은 사람이 냉장고가 찬 공기를 만들어 낸다고 생각하지만, 실제로 냉장고는 열을 상자 밖으로, 부엌 안으로 옮기는 방식으로 작동한다.",
+   "answer": "12월 초, 시카고 남쪽 끝의 한 동네가 밝은 연말 불빛으로 빛나기 시작했다.",
    "words": [
     [
-     "produce",
-     "만들어 내다, 생산하다"
+     "glow",
+     "빛나다"
     ],
     [
-     "refrigerant",
-     "냉매"
+     "decorate",
+     "꾸미다, 장식하다"
     ],
     [
-     "loop",
-     "고리, 순환 회로"
+     "sign up",
+     "신청하다, 등록하다"
     ],
     [
-     "evaporate",
-     "증발하다"
+     "bin",
+     "통, 상자"
     ],
     [
-     "coil",
-     "코일, 감은 관"
+     "inflatable",
+     "공기 주입식의"
     ],
     [
-     "compressor",
-     "압축기"
+     "garland",
+     "화환, 가랜드"
     ],
     [
-     "squeeze",
-     "짜다, 압착하다"
+     "in advance",
+     "미리"
     ],
     [
-     "release",
-     "내보내다, 방출하다"
+     "light up",
+     "환해지다"
     ],
     [
-     "valve",
-     "밸브"
+     "shine",
+     "반짝이다 (과거 shone)"
     ],
     [
-     "cycle",
-     "순환, 주기"
+     "deserve",
+     "(~을 받을) 자격이 있다"
     ],
     [
-     "dust",
-     "먼지"
+     "help out",
+     "거들다, 돕다"
     ]
    ],
    "review": {
@@ -220,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-09",
+   "topic": "성탄 장식"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-09",
    "topic": "지하철 자동운전"
@@ -318,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-03",
    "topic": "대중교통"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-02",
-   "topic": "나눔의 날"
   }
  ],
  "hl": {

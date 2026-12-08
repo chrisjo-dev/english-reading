@@ -8,18 +8,18 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 67편
+- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 68편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 67편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 43편
 
 ## 최근 지문
+- [영어, 2026-12-09, 시카고 동네를 밝힌 성탄 장식](https://dokhaehanip.com/en/2026-12-09/): 출처 'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays (Chicago Sun-Times, 2026-12-05)
 - [영어, 2026-12-08, 열을 밖으로 옮기는 냉장고](https://dokhaehanip.com/en/2026-12-08/): 출처 How Refrigerators Work (iFixit, 2019-07-15)
 - [영어, 2026-12-07, 화성에서 천 년 버티는 물곰](https://dokhaehanip.com/en/2026-12-07/): 출처 Tiny tardigrades could survive on Mars for 1,000 years, scientists say (Space.com, 2026-12-03)
 - [영어, 2026-12-06, 은퇴하는 선배에게 쓴 송별 카드](https://dokhaehanip.com/en/2026-12-06/)
 - [영어, 2026-12-05, 동생에게 배운 첫 스케이트](https://dokhaehanip.com/en/2026-12-05/)
 - [영어, 2026-12-04, 심장이 셋인 문어의 몸](https://dokhaehanip.com/en/2026-12-04/): 출처 Octopus (PBS Nature)
 - [영어, 2026-12-03, 하늘이 파란 이유](https://dokhaehanip.com/en/2026-12-03/)
-- [영어, 2026-12-02, 쇼핑 다음 날의 나눔 축제](https://dokhaehanip.com/en/2026-12-02/): 출처 GivingTuesday 2025 Results (GivingTuesday, 2025-12-03)
 - [일본어, 2026-12-09, 운전사 없는 지하철을 향한 시험](https://dokhaehanip.com/ja/2026-12-09/): 출처 東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も (NHK, 2026-12-08)
 - [일본어, 2026-12-08, 보내는 날이 바뀐 올해 연하장](https://dokhaehanip.com/ja/2026-12-08/): 출처 2027（令和9）年用年賀はがき等の発行概要 (日本郵便)
 - [일본어, 2026-12-07, 12월 더위에 멈춘 오키나와 마라톤](https://dokhaehanip.com/ja/2026-12-07/): 출처 ＮＡＨＡマラソン暑さで途中打ち切り　大会史上初 (琉球朝日放送, 2026-12-06)
