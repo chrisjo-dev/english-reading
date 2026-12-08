@@ -1,0 +1,147 @@
+{
+ "title_ko": "A test for subway trains without drivers",
+ "summary_ko": "A JLPT N3 Japanese reading about a new automated driving test that Tokyo Metro showed on the Marunouchi Line. The company aims to run trains with only staff members who do not hold a driver's license.",
+ "topic": "Subway self-driving",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "subway",
+  "automated driving",
+  "train driver",
+  "transport news"
+ ],
+ "words": [
+  [
+   "{自動運転|じどううんてん}",
+   "automated driving"
+  ],
+  [
+   "{公開|こうかい}する",
+   "to make public, to show"
+  ],
+  [
+   "{夜中|よなか}",
+   "the middle of the night"
+  ],
+  [
+   "ワンマン{運転|うんてん}",
+   "one-person train operation"
+  ],
+  [
+   "{資格|しかく}",
+   "qualification, license"
+  ],
+  [
+   "{係員|かかりいん}",
+   "staff member (in charge)"
+  ],
+  [
+   "{実現|じつげん}する",
+   "to realize, to make happen"
+  ],
+  [
+   "{動|うご}かす",
+   "to move, to operate"
+  ],
+  [
+   "モニター",
+   "monitor"
+  ],
+  [
+   "{確|たし}かめる",
+   "to check, to make sure"
+  ],
+  [
+   "センサー",
+   "sensor"
+  ],
+  [
+   "{想像|そうぞう}する",
+   "to imagine"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Passive form: 公開されました, 行われました",
+   "body": "`{公開|こうかい}されました` is the passive of `{公開|こうかい}する` and means 'was made public.' For する verbs the passive is `される`; for group 1 verbs, change the final u-sound to an a-sound and add `れる`, as in `{行|おこな}う → {行|おこな}われる`. News reports often use the passive to focus on what happened rather than who did it."
+  },
+  {
+   "title": "～ようになる (become able to)",
+   "body": "`{動|うご}かせるようになる` means 'will become able to run (the trains).' Adding `ようになる` to the potential form `{動|うご}かせる` shows a change from not possible to possible. The earlier `{実現|じつげん}すれば` ('if this is realized') is a `～ば` conditional: the result comes after it."
+  }
+ ],
+ "answers": [
+  "The automated driving test that Tokyo Metro is carrying out on the Marunouchi Line was shown to reporters on December 8.",
+  "The test was held in the middle of the night on the 8th, when it was still dark outside and there were no passengers at the stations.",
+  "The Marunouchi Line now uses one-person operation, with only a driver on board, so there is no conductor.",
+  "What Tokyo Metro is aiming for is a way to run trains with only staff members who do not hold a train driver's license.",
+  "If this is realized, they will be able to run trains even without a driver on board.",
+  "On Tokyo Metro's Ginza Line, too, one-person operation started on the whole line on June 27 this year.",
+  "The driver uses a monitor in the cab to check passengers getting on and off.",
+  "Also, the platform doors have sensors that detect objects and people, so trains can depart safely.",
+  "If you ride the subway every day, can you imagine a train with no driver in the cab?"
+ ],
+ "advanced": [
+  {
+   "word": "{導入|どうにゅう}する",
+   "meaning": "to introduce, to adopt",
+   "confuse": null,
+   "example": "{東京|とうきょう}メトロは、{新|あたら}しい{自動運転|じどううんてん}の**{導入|どうにゅう}**を{目指|めざ}しています。",
+   "example_ko": "Tokyo Metro is aiming to introduce a new kind of automated driving."
+  },
+  {
+   "word": "{乗務|じょうむ}する",
+   "meaning": "to work on board (as crew)",
+   "confuse": "{乗|の}る is used for anyone riding, including passengers, while {乗務|じょうむ}する is only for drivers or conductors riding to work.",
+   "example": "{将来|しょうらい}は、{運転士|うんてんし}が**{乗務|じょうむ}しない**{列車|れっしゃ}が{走|はし}るかもしれません。",
+   "example_ko": "In the future, trains with no driver on board may run."
+  },
+  {
+   "word": "{実証|じっしょう}",
+   "meaning": "demonstration, proof",
+   "confuse": null,
+   "example": "{丸ノ内線|まるのうちせん}で、{自動運転|じどううんてん}の**{実証|じっしょう}**{試験|しけん}が{行|おこな}われました。",
+   "example_ko": "A demonstration test of automated driving was held on the Marunouchi Line."
+  },
+  {
+   "word": "{検知|けんち}する",
+   "meaning": "to detect",
+   "confuse": "{見|み}つける is everyday and broad, while {検知|けんち}する is used when a machine or sensor detects something.",
+   "example": "ホームドアのセンサーが、{物|もの}や{人|ひと}を**{検知|けんち}します**。",
+   "example_ko": "The sensors on the platform doors detect objects and people."
+  },
+  {
+   "word": "{運行|うんこう}する",
+   "meaning": "to operate (a train or bus service)",
+   "confuse": null,
+   "example": "{係員|かかりいん}だけで{列車|れっしゃ}を**{運行|うんこう}する**{方法|ほうほう}が{試|ため}されています。",
+   "example_ko": "A way to operate trains with only staff members is being tested."
+  },
+  {
+   "word": "{無人|むじん}",
+   "meaning": "unmanned, with nobody present",
+   "confuse": null,
+   "example": "{運転席|うんてんせき}が**{無人|むじん}**の{電車|でんしゃ}を{想像|そうぞう}できますか。",
+   "example_ko": "Can you imagine a train with nobody in the driver's seat?"
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On December 8, Tokyo Metro showed an automated driving test.",
+    "The test took place in the middle of the night on the 8th.",
+    "The Marunouchi Line now has one-person operation with one driver.",
+    "They want to run trains with only staff members who have no license.",
+    "Then they can run trains even without a driver.",
+    "The Ginza Line also changed to one-person operation from June 27.",
+    "The driver watches the people getting on with a monitor.",
+    "The platform doors also have sensors.",
+    "Can you imagine a train with no driver?"
+   ]
+  }
+ }
+}
