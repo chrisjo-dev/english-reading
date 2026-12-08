@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 67편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 66편
+- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 67편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 43편
 
 ## 최근 지문
@@ -20,13 +20,13 @@
 - [영어, 2026-12-04, 심장이 셋인 문어의 몸](https://dokhaehanip.com/en/2026-12-04/): 출처 Octopus (PBS Nature)
 - [영어, 2026-12-03, 하늘이 파란 이유](https://dokhaehanip.com/en/2026-12-03/)
 - [영어, 2026-12-02, 쇼핑 다음 날의 나눔 축제](https://dokhaehanip.com/en/2026-12-02/): 출처 GivingTuesday 2025 Results (GivingTuesday, 2025-12-03)
+- [일본어, 2026-12-09, 운전사 없는 지하철을 향한 시험](https://dokhaehanip.com/ja/2026-12-09/): 출처 東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も (NHK, 2026-12-08)
 - [일본어, 2026-12-08, 보내는 날이 바뀐 올해 연하장](https://dokhaehanip.com/ja/2026-12-08/): 출처 2027（令和9）年用年賀はがき等の発行概要 (日本郵便)
 - [일본어, 2026-12-07, 12월 더위에 멈춘 오키나와 마라톤](https://dokhaehanip.com/ja/2026-12-07/): 출처 ＮＡＨＡマラソン暑さで途中打ち切り　大会史上初 (琉球朝日放送, 2026-12-06)
 - [일본어, 2026-12-06, 12월에 미리 시작한 대청소](https://dokhaehanip.com/ja/2026-12-06/)
 - [일본어, 2026-12-05, 로프웨이로 만난 눈 덮인 수빙](https://dokhaehanip.com/ja/2026-12-05/)
 - [일본어, 2026-12-04, 일본의 도시락](https://dokhaehanip.com/ja/2026-12-04/)
 - [일본어, 2026-12-03, 벚꽃 아래 꽃구경](https://dokhaehanip.com/ja/2026-12-03/)
-- [일본어, 2026-12-02, 무형문화유산이 된 일본의 서도](https://dokhaehanip.com/ja/2026-12-02/): 출처 日本の「書道」 無形文化遺産に登録決定 ユネスコ (NHKニュース, 2026-12-01)
 - [독일어, 2026-12-09, 처음 나오는 스위스 13번째 연금](https://dokhaehanip.com/de/2026-12-09/): 출처 Zusatzzahlung für Schweizer Senioren: Rentner erhalten erstmals eine 13. Rentenzahlung (Stuttgarter Zeitung)
 - [독일어, 2026-12-08, 광부의 빛을 담은 촛불 아치](https://dokhaehanip.com/de/2026-12-08/): 출처 Herzlich willkommen in der Stadt des Schwibbogens (Bergstadt Johanngeorgenstadt)
 - [독일어, 2026-12-07, 디지털로 바뀐 오스트리아 통행권](https://dokhaehanip.com/de/2026-12-07/): 출처 Maut wird digital: Österreich sagt der Klebevignette endgültig Servus (ADAC)
