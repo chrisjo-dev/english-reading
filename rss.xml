@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>처음 나오는 스위스 13번째 연금: 독일어 독해 B1~B2, 2026년 12월 9일</title>
+    <link>https://dokhaehanip.com/de/2026-12-09/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-09/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 처음 나오는 스위스 13번째 연금. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>열을 밖으로 옮기는 냉장고: 영어 독해 B1~B2, 2026년 12월 8일</title>
     <link>https://dokhaehanip.com/en/2026-12-08/</link>
@@ -238,14 +246,6 @@
     <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 문구점에서 고른 내년 수첩. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>모자 속 쪽지로 정한 비밀 선물: 독일어 독해 B1~B2, 2026년 11월 29일</title>
-    <link>https://dokhaehanip.com/de/2026-11-29/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-11-29/</guid>
-    <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 모자 속 쪽지로 정한 비밀 선물. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>

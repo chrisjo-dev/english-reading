@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "words_total": 1463,
+ "date": "2026-12-09",
+ "words_total": 1475,
  "langs": {
   "en": {
    "count": 67,
@@ -141,14 +141,14 @@
    }
   },
   "de": {
-   "count": 42,
-   "latest": "2026-12-08",
-   "topic": "슈비보겐",
+   "count": 43,
+   "latest": "2026-12-09",
+   "topic": "13번째 연금",
    "sentences": [
-    "Im Advent leuchtet im Erzgebirge in vielen Fenstern ein Schwibbogen, also ein **Bogen** mit vielen kleinen Lichtern.",
-    "Dieser **Brauch** kommt aus dem Bergbau, denn in dieser Region haben früher sehr viele Menschen unter der Erde gearbeitet.",
-    "Im Winter fuhren die **Bergleute** schon vor der **Dämmerung** in die Grube ein und kamen erst nach Sonnenuntergang wieder heraus.",
-    "Deshalb sahen sie in diesen Monaten an Arbeitstagen kaum Tageslicht, weil es morgens und abends schon dunkel war."
+    "In der Schweiz bekommen Menschen im **Ruhestand** in diesem Dezember zum ersten Mal eine zusätzliche Zahlung von der AHV.",
+    "Die AHV ist die staatliche **Altersversicherung** des Landes, und bisher hat sie ihre **Renten** zwölfmal im Jahr überwiesen.",
+    "Im März 2024 haben die Stimmberechtigten eine **Volksinitiative** angenommen, die eine dreizehnte Rente für alle Rentnerinnen und Rentner verlangte.",
+    "Die Stuttgarter Zeitung berichtete Anfang Dezember, die Auszahlung erfolge automatisch und ein zusätzlicher **Antrag** sei nicht nötig."
    ],
    "chips": [
     "10문장",
@@ -156,51 +156,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "대림절이 되면 에르츠산맥 지역의 많은 창가에 슈비보겐, 곧 작은 불빛이 여러 개 달린 아치가 빛납니다.",
+   "answer": "스위스에서는 은퇴한 사람들이 올해 12월 처음으로 AHV로부터 추가 지급을 받습니다.",
    "words": [
     [
-     "Bogen",
-     "아치 (남성 der, 복수 Bögen)"
+     "Ruhestand",
+     "은퇴, 퇴직 (남성 der)"
     ],
     [
-     "Brauch",
-     "풍습 (남성 der, 복수 Bräuche)"
+     "Altersversicherung",
+     "노령 보험 (여성 die)"
     ],
     [
-     "Bergmann",
-     "광부 (남성 der, 복수 Bergleute)"
+     "Rente",
+     "연금 (여성 die, 복수 Renten)"
     ],
     [
-     "Dämmerung",
-     "여명, 어스름 (여성 die)"
+     "Volksinitiative",
+     "국민 발의 (여성 die, 복수 Volksinitiativen)"
     ],
     [
-     "gelten",
-     "여겨지다"
+     "Antrag",
+     "신청 (남성 der, 복수 Anträge)"
     ],
     [
-     "Stollen",
-     "갱도 (남성 der, 복수 Stollen)"
+     "Ausland",
+     "외국, 해외 (중성 das)"
     ],
     [
-     "Schmied",
-     "대장장이 (남성 der, 복수 Schmiede)"
+     "entsprechen",
+     "해당하다, 상응하다"
     ],
     [
-     "Steckdose",
-     "콘센트 (여성 die, 복수 Steckdosen)"
+     "zusätzlich",
+     "추가로"
     ],
     [
-     "Fensterbrett",
-     "창턱 (중성 das, 복수 Fensterbretter)"
+     "spätestens",
+     "늦어도"
     ],
     [
-     "Riese",
-     "거인 (남성 der, 복수 Riesen)"
+     "Konto",
+     "계좌 (중성 das, 복수 Konten)"
     ],
     [
-     "Dekoration",
-     "장식 (여성 die, 복수 Dekorationen)"
+     "Einkommen",
+     "소득 (중성 das)"
+    ],
+    [
+     "steuerpflichtig",
+     "과세 대상인"
     ]
    ],
    "review": {
@@ -211,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-09",
+   "topic": "13번째 연금"
+  },
   {
    "lang": "en",
    "day": "2026-12-08",
@@ -310,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-02",
    "topic": "서도 문화유산"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-02",
-   "topic": "오스트리아 올해의 단어"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-08/en/"
+  "en": "/de/2026-12-09/en/"
  }
 }
