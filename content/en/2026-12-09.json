@@ -1,0 +1,648 @@
+{
+  "date": "2026-12-09",
+  "category": "society",
+  "topic": "성탄 장식",
+  "title_ko": "시카고 동네를 밝힌 성탄 장식",
+  "headline": "Holiday Lights for a Whole Neighborhood",
+  "summary_ko": "시카고 남쪽 끝 동네의 집들을 연말 불빛으로 꾸민 행사 소식을 다룬 B1~B2 영어 지문이에요. 300명 넘는 사람이 팀을 나눠 하루 동안 100채가 넘는 집을 장식했어요.",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "fit": "news",
+  "grammar": {
+    "b": [
+      "b-past-perfect"
+    ],
+    "a": [
+      "a-present-continuous"
+    ]
+  },
+  "keywords": [
+    "성탄 장식",
+    "크리스마스 불빛",
+    "주택가",
+    "동네 꾸미기 소식"
+  ],
+  "sentences": [
+    {
+      "en": "In early December, a neighborhood on the far south side of Chicago began to **glow** with bright holiday lights.",
+      "b2": false,
+      "chunks": [
+        [
+          "In early December,",
+          "12월 초에"
+        ],
+        [
+          "a neighborhood on the far south side of Chicago",
+          "시카고 남쪽 끝의 한 동네가"
+        ],
+        [
+          "began to **glow**",
+          "빛나기 시작했다"
+        ],
+        [
+          "with bright holiday lights.",
+          "밝은 연말 불빛으로"
+        ]
+      ]
+    },
+    {
+      "en": "On Saturday, more than 300 people gathered at a local school in Altgeld Gardens to **decorate** homes for the holidays.",
+      "b2": false,
+      "chunks": [
+        [
+          "On Saturday,",
+          "토요일에"
+        ],
+        [
+          "more than 300 people gathered",
+          "300명이 넘는 사람이 모였다"
+        ],
+        [
+          "at a local school in Altgeld Gardens",
+          "올트겔드 가든스의 한 동네 학교에"
+        ],
+        [
+          "to **decorate** homes",
+          "집들을 꾸미려고"
+        ],
+        [
+          "for the holidays.",
+          "연휴를 맞아"
+        ]
+      ]
+    },
+    {
+      "en": "The event, which is run by a local community group, is now in its eighth year, but it had never come to this neighborhood before.",
+      "b2": true,
+      "chunks": [
+        [
+          "The event,",
+          "그 행사는"
+        ],
+        [
+          "which is run by a local community group,",
+          "지역 공동체 단체가 운영하는데"
+        ],
+        [
+          "is now in its eighth year,",
+          "올해로 8년째지만"
+        ],
+        [
+          "but it had never come",
+          "한 번도 온 적이 없었다"
+        ],
+        [
+          "to this neighborhood before.",
+          "이 동네에는 그전까지"
+        ]
+      ]
+    },
+    {
+      "en": "Before the event, at least 500 people had **signed up** to help, as excitement passed quickly from one person to the next.",
+      "b2": false,
+      "chunks": [
+        [
+          "Before the event,",
+          "행사 전에"
+        ],
+        [
+          "at least 500 people",
+          "적어도 500명이"
+        ],
+        [
+          "had **signed up** to help,",
+          "돕겠다고 신청해 두었다"
+        ],
+        [
+          "as excitement passed quickly",
+          "들뜬 마음이 빠르게 옮겨 가면서"
+        ],
+        [
+          "from one person to the next.",
+          "한 사람에게서 다음 사람으로"
+        ]
+      ]
+    },
+    {
+      "en": "Volunteers worked in small teams, and each team carried a **bin** filled with enough decorations for four homes.",
+      "b2": false,
+      "chunks": [
+        [
+          "Volunteers worked in small teams,",
+          "자원봉사자들은 작은 팀으로 움직였고"
+        ],
+        [
+          "and each team carried a **bin**",
+          "팀마다 통 하나를 들고 다녔다"
+        ],
+        [
+          "filled with enough decorations",
+          "장식이 넉넉히 든"
+        ],
+        [
+          "for four homes.",
+          "집 네 채 분량의"
+        ]
+      ]
+    },
+    {
+      "en": "Inside each bin were **inflatable** Santas and snowmen, **garland**, and string lights.",
+      "b2": false,
+      "chunks": [
+        [
+          "Inside each bin were",
+          "통마다 안에는 들어 있었다"
+        ],
+        [
+          "**inflatable** Santas and snowmen,",
+          "바람을 넣는 산타와 눈사람,"
+        ],
+        [
+          "**garland**, and string lights.",
+          "가랜드, 그리고 줄 전구가"
+        ]
+      ]
+    },
+    {
+      "en": "About 125 homes were registered **in advance**, but more residents asked to join on the day after they saw their neighbors' houses **light up**.",
+      "b2": true,
+      "chunks": [
+        [
+          "About 125 homes were registered **in advance**,",
+          "약 125가구가 미리 등록되어 있었지만"
+        ],
+        [
+          "but more residents asked to join",
+          "더 많은 주민이 참여하겠다고 했다"
+        ],
+        [
+          "on the day",
+          "당일에"
+        ],
+        [
+          "after they saw their neighbors' houses **light up**.",
+          "이웃집들이 환해지는 것을 보고 나서"
+        ]
+      ]
+    },
+    {
+      "en": "By the end of the day, more than 100 homes were **shining**, and one 70-year-old resident simply said, \"I love it.\"",
+      "b2": false,
+      "chunks": [
+        [
+          "By the end of the day,",
+          "하루가 끝날 무렵"
+        ],
+        [
+          "more than 100 homes were **shining**,",
+          "100채가 넘는 집이 반짝이고 있었고"
+        ],
+        [
+          "and one 70-year-old resident simply said,",
+          "70세 주민 한 명은 짧게 말했다"
+        ],
+        [
+          "\"I love it.\"",
+          "\"정말 좋아요.\""
+        ]
+      ]
+    },
+    {
+      "en": "The group's founder said that every child in the city **deserves** some joy, no matter which neighborhood they live in.",
+      "b2": true,
+      "chunks": [
+        [
+          "The group's founder said",
+          "그 단체의 설립자는 말했다"
+        ],
+        [
+          "that every child in the city",
+          "그 도시의 모든 아이는"
+        ],
+        [
+          "**deserves** some joy,",
+          "기쁨을 누릴 자격이 있다고"
+        ],
+        [
+          "no matter which neighborhood",
+          "어느 동네에"
+        ],
+        [
+          "they live in.",
+          "살든 상관없이"
+        ]
+      ]
+    },
+    {
+      "en": "A 20-year-old university student who was **helping out** for the second year said it was important to show that the city is for everyone.",
+      "b2": false,
+      "chunks": [
+        [
+          "A 20-year-old university student",
+          "20세 대학생 한 명은"
+        ],
+        [
+          "who was **helping out** for the second year",
+          "2년째 일손을 돕고 있는"
+        ],
+        [
+          "said it was important to show",
+          "보여 주는 것이 중요하다고 말했다"
+        ],
+        [
+          "that the city is for everyone.",
+          "도시는 모두를 위한 곳이라는 것을"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "glow",
+      "빛나다"
+    ],
+    [
+      "decorate",
+      "꾸미다, 장식하다"
+    ],
+    [
+      "sign up",
+      "신청하다, 등록하다"
+    ],
+    [
+      "bin",
+      "통, 상자"
+    ],
+    [
+      "inflatable",
+      "공기 주입식의"
+    ],
+    [
+      "garland",
+      "화환, 가랜드"
+    ],
+    [
+      "in advance",
+      "미리"
+    ],
+    [
+      "light up",
+      "환해지다"
+    ],
+    [
+      "shine",
+      "반짝이다 (과거 shone)"
+    ],
+    [
+      "deserve",
+      "(~을 받을) 자격이 있다"
+    ],
+    [
+      "help out",
+      "거들다, 돕다"
+    ]
+  ],
+  "syn": {
+    "decorate": [
+      "adorn"
+    ],
+    "sign up": [
+      "register",
+      "enroll"
+    ],
+    "bin": [
+      "box",
+      "container"
+    ],
+    "in advance": [
+      "beforehand",
+      "ahead of time"
+    ],
+    "deserve": [
+      "merit"
+    ],
+    "help out": [
+      "assist"
+    ]
+  },
+  "points": [
+    {
+      "title": "had never come, had signed up: 과거완료",
+      "body": "`it had never come to this neighborhood before`는 행사가 열린 토요일(과거)보다 더 앞선 시점까지 한 번도 없었던 일을 말해요. `500 people had signed up`도 행사 날보다 먼저 신청이 끝나 있었다는 뜻이에요. 기준이 되는 과거 시점을 먼저 잡고, had + 과거분사는 '그보다 앞서'로 읽으면 됩니다."
+    },
+    {
+      "title": "no matter which + 명사: 어느 ~든 상관없이",
+      "body": "`no matter which neighborhood they live in`은 '어느 동네에 살든 상관없이'예요. 앞의 `every child ... deserves some joy`에 조건을 붙여, 사는 곳과 관계없이 모든 아이에게 해당한다고 강조합니다. 문장 끝의 `in`은 `live in a neighborhood`의 in이 뒤로 간 것이에요."
+    }
+  ],
+  "answers": [
+    "12월 초, 시카고 남쪽 끝의 한 동네가 밝은 연말 불빛으로 빛나기 시작했다.",
+    "토요일에 300명이 넘는 사람이 연휴를 맞아 집들을 꾸미려고 올트겔드 가든스의 한 동네 학교에 모였다.",
+    "지역 공동체 단체가 운영하는 이 행사는 올해로 8년째지만, 그전까지 이 동네에 온 적은 한 번도 없었다.",
+    "행사 전에 이미 적어도 500명이 돕겠다고 신청해 두었는데, 들뜬 마음이 한 사람에게서 다음 사람으로 빠르게 옮겨 갔기 때문이다.",
+    "자원봉사자들은 작은 팀으로 움직였고, 팀마다 집 네 채를 꾸밀 만큼 장식이 든 통을 하나씩 들고 다녔다.",
+    "통마다 바람을 넣어 세우는 산타와 눈사람, 가랜드, 줄 전구가 들어 있었다.",
+    "약 125가구가 미리 등록되어 있었지만, 당일 이웃집들이 환해지는 것을 보고 더 많은 주민이 참여하겠다고 나섰다.",
+    "하루가 끝날 무렵 100채가 넘는 집이 반짝이고 있었고, 70세 주민 한 명은 \"정말 좋아요\"라고 짧게 말했다.",
+    "그 단체의 설립자는 어느 동네에 살든 그 도시의 모든 아이는 기쁨을 누릴 자격이 있다고 말했다.",
+    "2년째 일손을 돕고 있는 20세 대학생 한 명은 도시가 모두를 위한 곳이라는 것을 보여 주는 일이 중요하다고 말했다."
+  ],
+  "advanced": [
+    {
+      "word": "illuminate",
+      "meaning": "밝히다, 비추다",
+      "confuse": "eliminate(없애다)와 혼동 주의",
+      "example": "Strings of lights **illuminated** the streets of the neighborhood.",
+      "example_ko": "줄 전구들이 동네 거리를 환하게 밝혔습니다."
+    },
+    {
+      "word": "adorn",
+      "meaning": "꾸미다, 장식하다",
+      "confuse": "adore(아주 좋아하다)와 혼동 주의",
+      "example": "Volunteers **adorned** more than 100 homes with garland and lights.",
+      "example_ko": "자원봉사자들이 100채가 넘는 집을 가랜드와 전구로 꾸몄습니다."
+    },
+    {
+      "word": "turnout",
+      "meaning": "참가자 수, 참석률",
+      "confuse": null,
+      "example": "The **turnout** was strong, with more than 300 people arriving on Saturday.",
+      "example_ko": "토요일에 300명이 넘게 와서 참가자 수가 많았습니다."
+    },
+    {
+      "word": "contagious",
+      "meaning": "전염성 있는, 퍼지기 쉬운",
+      "confuse": null,
+      "example": "The excitement was **contagious**, and sign-ups grew quickly.",
+      "example_ko": "들뜬 분위기가 금세 퍼져 신청자가 빠르게 늘었습니다."
+    },
+    {
+      "word": "transform",
+      "meaning": "바꾸어 놓다, 변모시키다",
+      "confuse": null,
+      "example": "A single day of work **transformed** the quiet streets.",
+      "example_ko": "하루 동안의 작업이 조용하던 거리를 바꾸어 놓았습니다."
+    },
+    {
+      "word": "spontaneously",
+      "meaning": "즉흥적으로, 자발적으로",
+      "confuse": "simultaneously(동시에)와 혼동 주의",
+      "example": "Some residents **spontaneously** asked to join after seeing their neighbors' homes.",
+      "example_ko": "몇몇 주민은 이웃집을 보고 즉흥적으로 참여하겠다고 했습니다."
+    },
+    {
+      "word": "inclusive",
+      "meaning": "포용적인",
+      "confuse": null,
+      "example": "The organizers want the holidays to feel **inclusive** for every part of the city.",
+      "example_ko": "주최 측은 도시의 모든 곳에서 연휴가 함께하는 시간이 되기를 바랍니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "시카고의 한 학교가 연말 공연을 처음 열었다",
+        "300명 넘는 사람이 한 동네의 집들을 연말 장식으로 꾸몄다",
+        "한 단체가 주민에게 장식 비용을 나눠 주었다"
+      ],
+      "answer": 1,
+      "ref": [
+        2,
+        8
+      ],
+      "why": "토요일에 300명 넘게 모여 집들을 꾸몄고, 하루가 끝날 때 100채가 넘는 집이 반짝였어요. 학교는 사람들이 모인 장소일 뿐이에요."
+    },
+    {
+      "q": "팀마다 들고 다닌 통에는 몇 채 분량의 장식이 들어 있었나요?",
+      "options": [
+        "네 채",
+        "125채",
+        "100채"
+      ],
+      "answer": 0,
+      "ref": [
+        5
+      ],
+      "why": "each team carried a bin filled with enough decorations for four homes라고 했어요. 125는 미리 등록한 집 수, 100은 꾸민 집 수예요."
+    },
+    {
+      "q": "7번 문장에서 알 수 있는 것은?",
+      "options": [
+        "미리 등록한 집만 장식을 받을 수 있었다",
+        "등록한 집 가운데 절반만 장식되었다",
+        "장식된 이웃집을 보고 당일에 참여를 원한 주민도 있었다"
+      ],
+      "answer": 2,
+      "ref": [
+        7
+      ],
+      "why": "more residents asked to join on the day after they saw their neighbors' houses light up이라고 했어요. 미리 등록하지 않은 주민도 당일에 함께했어요."
+    }
+  ],
+  "source": {
+    "title": "'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays (Chicago Sun-Times, 2026-12-05)",
+    "url": "https://chicago.suntimes.com/news/2026/12/05/the-city-is-for-everyone-volunteers-help-light-up-altgeld-gardens-for-the-holidays"
+  },
+  "photo_scene": "Close-up at dusk of the front porch of a small brick house wrapped in warm string lights and green garland, an inflatable snowman standing on the lawn, soft blue evening light.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "In early December, a neighborhood in Chicago began to **glow** with holiday lights.",
+          "chunks": [
+            [
+              "In early December,",
+              "12월 초에"
+            ],
+            [
+              "a neighborhood in Chicago",
+              "시카고의 한 동네가"
+            ],
+            [
+              "began to **glow**",
+              "빛나기 시작했다"
+            ],
+            [
+              "with holiday lights.",
+              "연말 불빛으로"
+            ]
+          ]
+        },
+        {
+          "en": "On Saturday, more than 300 people came to Altgeld Gardens to **decorate** homes.",
+          "chunks": [
+            [
+              "On Saturday,",
+              "토요일에"
+            ],
+            [
+              "more than 300 people came",
+              "300명이 넘는 사람이 왔다"
+            ],
+            [
+              "to Altgeld Gardens",
+              "올트겔드 가든스에"
+            ],
+            [
+              "to **decorate** homes.",
+              "집들을 꾸미려고"
+            ]
+          ]
+        },
+        {
+          "en": "The event is eight years old, but it came to this neighborhood for the first time.",
+          "chunks": [
+            [
+              "The event is eight years old,",
+              "그 행사는 8년째지만"
+            ],
+            [
+              "but it came to this neighborhood",
+              "이 동네에 왔다"
+            ],
+            [
+              "for the first time.",
+              "처음으로"
+            ]
+          ]
+        },
+        {
+          "en": "At least 500 people **signed up** to help before the event.",
+          "chunks": [
+            [
+              "At least 500 people",
+              "적어도 500명이"
+            ],
+            [
+              "**signed up** to help",
+              "돕겠다고 신청했다"
+            ],
+            [
+              "before the event.",
+              "행사 전에"
+            ]
+          ]
+        },
+        {
+          "en": "Volunteers worked in teams, and each team carried a **bin** for four homes.",
+          "chunks": [
+            [
+              "Volunteers worked in teams,",
+              "자원봉사자들은 팀으로 일했고"
+            ],
+            [
+              "and each team carried a **bin**",
+              "팀마다 통 하나를 들었다"
+            ],
+            [
+              "for four homes.",
+              "집 네 채를 위한"
+            ]
+          ]
+        },
+        {
+          "en": "Each bin had **inflatable** Santas, snowmen, **garland**, and string lights.",
+          "chunks": [
+            [
+              "Each bin had",
+              "통마다 들어 있었다"
+            ],
+            [
+              "**inflatable** Santas, snowmen,",
+              "바람을 넣는 산타, 눈사람,"
+            ],
+            [
+              "**garland**, and string lights.",
+              "가랜드, 줄 전구가"
+            ]
+          ]
+        },
+        {
+          "en": "About 125 homes registered **in advance**, and more joined when houses began to **light up**.",
+          "chunks": [
+            [
+              "About 125 homes registered **in advance**,",
+              "약 125가구가 미리 등록했고"
+            ],
+            [
+              "and more joined",
+              "더 많은 집이 함께했다"
+            ],
+            [
+              "when houses began to **light up**.",
+              "집들이 환해지기 시작하자"
+            ]
+          ]
+        },
+        {
+          "en": "Now more than 100 homes are **shining** at night, and one man says, \"I love it.\"",
+          "chunks": [
+            [
+              "Now more than 100 homes",
+              "이제 100채가 넘는 집이"
+            ],
+            [
+              "are **shining** at night,",
+              "밤에 반짝이고 있고"
+            ],
+            [
+              "and one man says,",
+              "한 남성은 말한다"
+            ],
+            [
+              "\"I love it.\"",
+              "\"정말 좋아요.\""
+            ]
+          ]
+        },
+        {
+          "en": "The group's founder says every child **deserves** some joy.",
+          "chunks": [
+            [
+              "The group's founder says",
+              "단체의 설립자는 말한다"
+            ],
+            [
+              "every child **deserves** some joy.",
+              "모든 아이는 기쁨을 누릴 자격이 있다고"
+            ]
+          ]
+        },
+        {
+          "en": "A student **helping out** for the second year said the city is for everyone.",
+          "chunks": [
+            [
+              "A student",
+              "한 학생은"
+            ],
+            [
+              "**helping out** for the second year",
+              "2년째 일손을 돕는"
+            ],
+            [
+              "said the city is for everyone.",
+              "도시는 모두를 위한 곳이라고 말했다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "12월 초, 시카고의 한 동네가 연말 불빛으로 빛나기 시작했다.",
+        "토요일에 300명이 넘는 사람이 집들을 꾸미려고 올트겔드 가든스에 왔다.",
+        "그 행사는 8년째지만, 이 동네에는 처음 왔다.",
+        "행사 전에 적어도 500명이 돕겠다고 신청했다.",
+        "자원봉사자들은 팀으로 일했고, 팀마다 집 네 채 분량의 통을 하나씩 들었다.",
+        "통마다 바람을 넣는 산타와 눈사람, 가랜드, 줄 전구가 들어 있었다.",
+        "약 125가구가 미리 등록했고, 집들이 환해지기 시작하자 더 많은 집이 함께했다.",
+        "이제 100채가 넘는 집이 밤에 반짝이고 있고, 한 남성은 \"정말 좋아요\"라고 말한다.",
+        "단체의 설립자는 모든 아이가 기쁨을 누릴 자격이 있다고 말한다.",
+        "2년째 일손을 돕는 한 학생은 도시는 모두를 위한 곳이라고 말했다."
+      ]
+    }
+  }
+}
