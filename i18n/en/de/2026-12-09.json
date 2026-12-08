@@ -1,0 +1,698 @@
+{
+ "title_ko": "Switzerland's first 13th pension payment",
+ "summary_ko": "A B1–B2 German reading about the 13th AHV pension that Swiss retirees receive for the first time this December. About 2.7 million people get it automatically without applying, and the money counts as taxable income.",
+ "topic": "13th pension",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "pension",
+  "retirement",
+  "popular initiative",
+  "society news"
+ ],
+ "words": [
+  [
+   "Ruhestand",
+   "retirement (masculine der)"
+  ],
+  [
+   "Altersversicherung",
+   "old-age insurance (feminine die)"
+  ],
+  [
+   "Rente",
+   "pension (feminine die, plural Renten)"
+  ],
+  [
+   "Volksinitiative",
+   "popular initiative (feminine die, plural Volksinitiativen)"
+  ],
+  [
+   "Antrag",
+   "application (masculine der, plural Anträge)"
+  ],
+  [
+   "Ausland",
+   "abroad, foreign countries (neuter das)"
+  ],
+  [
+   "entsprechen",
+   "to correspond to, to equal"
+  ],
+  [
+   "zusätzlich",
+   "additionally, extra"
+  ],
+  [
+   "spätestens",
+   "at the latest"
+  ],
+  [
+   "Konto",
+   "account (neuter das, plural Konten)"
+  ],
+  [
+   "Einkommen",
+   "income (neuter das)"
+  ],
+  [
+   "steuerpflichtig",
+   "taxable"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Konjunktiv I for reported speech — erfolge, sei",
+   "body": "In sentence 4, `Die Stuttgarter Zeitung berichtete ..., die Auszahlung erfolge automatisch und ein zusätzlicher Antrag sei nicht nötig`, the forms `erfolge` and `sei` are Konjunktiv I. Instead of the plain `erfolgt` and `ist`, news writing uses these forms to show that it is passing on what someone else said. In sentence 9, `wird ... kommen` is Futur I, describing something that will happen every year from now on."
+  },
+  {
+   "title": "A long modifier between article and noun — der ... ausgezahlten AHV-Renten",
+   "body": "In sentence 6, `der im Laufe des Jahres ausgezahlten AHV-Renten` puts a participle phrase ('paid out over the year') between the article `der` and the noun `AHV-Renten`. As a relative clause it would be `der AHV-Renten, die im Laufe des Jahres ausgezahlt wurden`. When you see an article, keep reading until you reach the noun that belongs to it."
+  }
+ ],
+ "answers": [
+  "In Switzerland, retired people are receiving an extra payment from the AHV for the first time this December.",
+  "The AHV is the country's state old-age insurance, and until now it has paid out its pensions twelve times a year.",
+  "In March 2024, voters approved a popular initiative that called for a 13th pension for all pensioners.",
+  "In early December, the Stuttgarter Zeitung reported that the payment is made automatically and no extra application is needed.",
+  "About 2.7 million people receive the money, and roughly a third of them live not in Switzerland but abroad.",
+  "The amount of the extra pension equals one twelfth of the AHV pensions a person was paid over the course of the year.",
+  "So someone who received 1,540 francs every month all year gets an extra 1,540 francs in December.",
+  "By law, the payment must be made by December 20 at the latest, but when the money arrives depends on the bank.",
+  "From now on, the extra pension will arrive in people's accounts every December together with the normal pension.",
+  "However, recipients have to pay tax on the money as income, because the 13th pension is fully taxable."
+ ],
+ "advanced": [
+  {
+   "word": "Rentner",
+   "meaning": "pensioner (masculine der, plural Rentner)",
+   "confuse": "The feminine form is `Rentnerin`; in Austria `Pensionist` is also used",
+   "example": "Viele **Rentner** freuen sich über das zusätzliche Geld.",
+   "example_ko": "Many pensioners are happy about the extra money."
+  },
+  {
+   "word": "abstimmen",
+   "meaning": "to vote",
+   "confuse": "`zustimmen` means to agree or approve",
+   "example": "Die Schweizer **stimmen** mehrmals im Jahr über Gesetze **ab**.",
+   "example_ko": "The Swiss vote on laws several times a year."
+  },
+  {
+   "word": "überweisen",
+   "meaning": "to transfer (money)",
+   "confuse": "`überweisen` is also used when a doctor refers a patient elsewhere",
+   "example": "Die Firma **überweist** den Lohn am Ende des Monats.",
+   "example_ko": "The company transfers the wages at the end of the month."
+  },
+  {
+   "word": "Steuererklärung",
+   "meaning": "tax return (feminine die, plural Steuererklärungen)",
+   "confuse": null,
+   "example": "Im Frühling muss ich meine **Steuererklärung** abgeben.",
+   "example_ko": "In spring I have to hand in my tax return."
+  },
+  {
+   "word": "Vorsorge",
+   "meaning": "provision, retirement planning (feminine die)",
+   "confuse": "`Sorge` means worry",
+   "example": "Junge Menschen denken selten an die **Vorsorge** für das Alter.",
+   "example_ko": "Young people rarely think about planning for old age."
+  },
+  {
+   "word": "Empfänger",
+   "meaning": "recipient (masculine der, plural Empfänger)",
+   "confuse": "`Absender` is the sender",
+   "example": "Der **Empfänger** muss das Paket selbst abholen.",
+   "example_ko": "The recipient has to pick up the parcel in person."
+  },
+  {
+   "word": "verlangen",
+   "meaning": "to demand",
+   "confuse": "`verlängern` means to extend",
+   "example": "Die Kunden **verlangen** bessere Informationen.",
+   "example_ko": "The customers demand better information."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In der Schweiz bekommen Menschen im **Ruhestand** in diesem Dezember zum ersten Mal eine zusätzliche Zahlung von der AHV.",
+   "b2": false,
+   "chunks": [
+    [
+     "In der Schweiz",
+     "in Switzerland"
+    ],
+    [
+     "bekommen",
+     "receive"
+    ],
+    [
+     "Menschen im **Ruhestand**",
+     "retired people"
+    ],
+    [
+     "in diesem Dezember",
+     "this December"
+    ],
+    [
+     "zum ersten Mal",
+     "for the first time"
+    ],
+    [
+     "eine zusätzliche Zahlung",
+     "an extra payment"
+    ],
+    [
+     "von der AHV.",
+     "from the AHV"
+    ]
+   ]
+  },
+  {
+   "en": "Die AHV ist die staatliche **Altersversicherung** des Landes, und bisher hat sie ihre **Renten** zwölfmal im Jahr überwiesen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die AHV",
+     "the AHV"
+    ],
+    [
+     "ist",
+     "is"
+    ],
+    [
+     "die staatliche **Altersversicherung**",
+     "the state old-age insurance"
+    ],
+    [
+     "des Landes,",
+     "of the country"
+    ],
+    [
+     "und bisher",
+     "and until now"
+    ],
+    [
+     "hat sie",
+     "it has"
+    ],
+    [
+     "ihre **Renten**",
+     "its pensions"
+    ],
+    [
+     "zwölfmal im Jahr",
+     "twelve times a year"
+    ],
+    [
+     "überwiesen.",
+     "paid out"
+    ]
+   ]
+  },
+  {
+   "en": "Im März 2024 haben die Stimmberechtigten eine **Volksinitiative** angenommen, die eine dreizehnte Rente für alle Rentnerinnen und Rentner verlangte.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im März 2024",
+     "in March 2024"
+    ],
+    [
+     "haben die Stimmberechtigten",
+     "the voters have"
+    ],
+    [
+     "eine **Volksinitiative** angenommen,",
+     "approved a popular initiative"
+    ],
+    [
+     "die eine dreizehnte Rente",
+     "that a 13th pension"
+    ],
+    [
+     "für alle Rentnerinnen und Rentner",
+     "for all pensioners"
+    ],
+    [
+     "verlangte.",
+     "demanded"
+    ]
+   ]
+  },
+  {
+   "en": "Die Stuttgarter Zeitung berichtete Anfang Dezember, die Auszahlung erfolge automatisch und ein zusätzlicher **Antrag** sei nicht nötig.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die Stuttgarter Zeitung",
+     "the Stuttgarter Zeitung"
+    ],
+    [
+     "berichtete",
+     "reported"
+    ],
+    [
+     "Anfang Dezember,",
+     "in early December"
+    ],
+    [
+     "die Auszahlung",
+     "the payment"
+    ],
+    [
+     "erfolge automatisch",
+     "happens automatically"
+    ],
+    [
+     "und ein zusätzlicher **Antrag**",
+     "and an extra application"
+    ],
+    [
+     "sei nicht nötig.",
+     "is not needed"
+    ]
+   ]
+  },
+  {
+   "en": "Etwa 2,7 Millionen Menschen erhalten das Geld, und ungefähr ein Drittel von ihnen lebt nicht in der Schweiz, sondern im **Ausland**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Etwa 2,7 Millionen Menschen",
+     "about 2.7 million people"
+    ],
+    [
+     "erhalten das Geld,",
+     "receive the money"
+    ],
+    [
+     "und ungefähr ein Drittel von ihnen",
+     "and about a third of them"
+    ],
+    [
+     "lebt nicht in der Schweiz,",
+     "do not live in Switzerland"
+    ],
+    [
+     "sondern im **Ausland**.",
+     "but abroad"
+    ]
+   ]
+  },
+  {
+   "en": "Die Höhe der zusätzlichen Rente **entspricht** einem Zwölftel der im Laufe des Jahres ausgezahlten AHV-Renten einer Person.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die Höhe",
+     "the amount"
+    ],
+    [
+     "der zusätzlichen Rente",
+     "of the extra pension"
+    ],
+    [
+     "**entspricht**",
+     "equals"
+    ],
+    [
+     "einem Zwölftel",
+     "one twelfth"
+    ],
+    [
+     "der im Laufe des Jahres ausgezahlten AHV-Renten",
+     "of the AHV pensions paid out over the year"
+    ],
+    [
+     "einer Person.",
+     "to one person"
+    ]
+   ]
+  },
+  {
+   "en": "Wer das ganze Jahr monatlich 1540 Franken bekommen hat, erhält im Dezember also noch einmal 1540 Franken **zusätzlich**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wer das ganze Jahr",
+     "whoever all year"
+    ],
+    [
+     "monatlich 1540 Franken",
+     "1,540 francs a month"
+    ],
+    [
+     "bekommen hat,",
+     "has received"
+    ],
+    [
+     "erhält im Dezember",
+     "gets in December"
+    ],
+    [
+     "also noch einmal",
+     "so once more"
+    ],
+    [
+     "1540 Franken **zusätzlich**.",
+     "1,540 francs extra"
+    ]
+   ]
+  },
+  {
+   "en": "Laut Gesetz muss die Zahlung **spätestens** am 20. Dezember geleistet werden, doch wann das Geld ankommt, hängt von der Bank ab.",
+   "b2": true,
+   "chunks": [
+    [
+     "Laut Gesetz",
+     "by law"
+    ],
+    [
+     "muss die Zahlung",
+     "the payment must"
+    ],
+    [
+     "**spätestens** am 20. Dezember",
+     "by December 20 at the latest"
+    ],
+    [
+     "geleistet werden,",
+     "be made"
+    ],
+    [
+     "doch wann das Geld ankommt,",
+     "but when the money arrives"
+    ],
+    [
+     "hängt von der Bank ab.",
+     "depends on the bank"
+    ]
+   ]
+  },
+  {
+   "en": "Die zusätzliche Rente wird von nun an jedes Jahr im Dezember gemeinsam mit der normalen Rente auf das **Konto** kommen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die zusätzliche Rente",
+     "the extra pension"
+    ],
+    [
+     "wird",
+     "will"
+    ],
+    [
+     "von nun an",
+     "from now on"
+    ],
+    [
+     "jedes Jahr im Dezember",
+     "every year in December"
+    ],
+    [
+     "gemeinsam mit der normalen Rente",
+     "together with the normal pension"
+    ],
+    [
+     "auf das **Konto**",
+     "into the account"
+    ],
+    [
+     "kommen.",
+     "come"
+    ]
+   ]
+  },
+  {
+   "en": "Allerdings müssen die Empfänger das Geld als **Einkommen** versteuern, denn die dreizehnte Rente ist vollständig **steuerpflichtig**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Allerdings",
+     "however"
+    ],
+    [
+     "müssen die Empfänger",
+     "the recipients must"
+    ],
+    [
+     "das Geld",
+     "the money"
+    ],
+    [
+     "als **Einkommen**",
+     "as income"
+    ],
+    [
+     "versteuern,",
+     "pay tax on"
+    ],
+    [
+     "denn die dreizehnte Rente",
+     "because the 13th pension"
+    ],
+    [
+     "ist vollständig **steuerpflichtig**.",
+     "is fully taxable"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Switzerland, retired people get more money in December.",
+    "Until now, the AHV, the old-age insurance, has paid the pension twelve times a year.",
+    "In March 2024, citizens approved a popular initiative for a 13th pension.",
+    "A newspaper writes that you do not need to apply for it.",
+    "About 2.7 million people get the money, and a third live abroad.",
+    "The extra pension equals about one normal monthly pension.",
+    "For example, 1,540 francs a month means an extra 1,540 francs in December.",
+    "The money must arrive by December 20 at the latest.",
+    "From now on, this pension arrives in the account every December.",
+    "You have to pay tax on the money, because it is income."
+   ],
+   "sentences": [
+    {
+     "en": "In der Schweiz bekommen Menschen im **Ruhestand** im Dezember mehr Geld.",
+     "chunks": [
+      [
+       "In der Schweiz",
+       "in Switzerland"
+      ],
+      [
+       "bekommen",
+       "receive"
+      ],
+      [
+       "Menschen im **Ruhestand**",
+       "retired people"
+      ],
+      [
+       "im Dezember",
+       "in December"
+      ],
+      [
+       "mehr Geld.",
+       "more money"
+      ]
+     ]
+    },
+    {
+     "en": "Bisher zahlt die AHV, die **Altersversicherung**, die **Rente** zwölfmal im Jahr.",
+     "chunks": [
+      [
+       "Bisher",
+       "until now"
+      ],
+      [
+       "zahlt die AHV,",
+       "the AHV pays"
+      ],
+      [
+       "die **Altersversicherung**,",
+       "the old-age insurance"
+      ],
+      [
+       "die **Rente**",
+       "the pension"
+      ],
+      [
+       "zwölfmal im Jahr.",
+       "twelve times a year"
+      ]
+     ]
+    },
+    {
+     "en": "Im März 2024 haben die Bürger einer **Volksinitiative** für eine dreizehnte Rente zugestimmt.",
+     "chunks": [
+      [
+       "Im März 2024",
+       "in March 2024"
+      ],
+      [
+       "haben die Bürger",
+       "the citizens have"
+      ],
+      [
+       "einer **Volksinitiative**",
+       "a popular initiative"
+      ],
+      [
+       "für eine dreizehnte Rente",
+       "for a 13th pension"
+      ],
+      [
+       "zugestimmt.",
+       "approved"
+      ]
+     ]
+    },
+    {
+     "en": "Eine Zeitung schreibt, dass man dafür keinen **Antrag** braucht.",
+     "chunks": [
+      [
+       "Eine Zeitung schreibt,",
+       "a newspaper writes"
+      ],
+      [
+       "dass man dafür",
+       "that for it"
+      ],
+      [
+       "keinen **Antrag** braucht.",
+       "you need no application"
+      ]
+     ]
+    },
+    {
+     "en": "Etwa 2,7 Millionen Menschen bekommen das Geld, ein Drittel lebt im **Ausland**.",
+     "chunks": [
+      [
+       "Etwa 2,7 Millionen Menschen",
+       "about 2.7 million people"
+      ],
+      [
+       "bekommen das Geld,",
+       "receive the money"
+      ],
+      [
+       "ein Drittel",
+       "a third"
+      ],
+      [
+       "lebt im **Ausland**.",
+       "lives abroad"
+      ]
+     ]
+    },
+    {
+     "en": "Die zusätzliche Rente **entspricht** etwa einer normalen Monatsrente.",
+     "chunks": [
+      [
+       "Die zusätzliche Rente",
+       "the extra pension"
+      ],
+      [
+       "**entspricht**",
+       "equals"
+      ],
+      [
+       "etwa einer normalen Monatsrente.",
+       "about one normal monthly pension"
+      ]
+     ]
+    },
+    {
+     "en": "Ein Beispiel: 1540 Franken pro Monat bedeuten im Dezember 1540 Franken **zusätzlich**.",
+     "chunks": [
+      [
+       "Ein Beispiel:",
+       "an example"
+      ],
+      [
+       "1540 Franken pro Monat",
+       "1,540 francs a month"
+      ],
+      [
+       "bedeuten im Dezember",
+       "means in December"
+      ],
+      [
+       "1540 Franken **zusätzlich**.",
+       "1,540 francs extra"
+      ]
+     ]
+    },
+    {
+     "en": "Das Geld muss **spätestens** am 20. Dezember ankommen.",
+     "chunks": [
+      [
+       "Das Geld",
+       "the money"
+      ],
+      [
+       "muss",
+       "must"
+      ],
+      [
+       "**spätestens** am 20. Dezember",
+       "by December 20 at the latest"
+      ],
+      [
+       "ankommen.",
+       "arrive"
+      ]
+     ]
+    },
+    {
+     "en": "Ab jetzt kommt diese Rente jedes Jahr im Dezember auf das **Konto**.",
+     "chunks": [
+      [
+       "Ab jetzt",
+       "from now on"
+      ],
+      [
+       "kommt diese Rente",
+       "this pension comes"
+      ],
+      [
+       "jedes Jahr im Dezember",
+       "every year in December"
+      ],
+      [
+       "auf das **Konto**.",
+       "into the account"
+      ]
+     ]
+    },
+    {
+     "en": "Man muss für das Geld Steuern zahlen, denn es ist **Einkommen**.",
+     "chunks": [
+      [
+       "Man muss",
+       "you must"
+      ],
+      [
+       "für das Geld",
+       "for the money"
+      ],
+      [
+       "Steuern zahlen,",
+       "pay taxes"
+      ],
+      [
+       "denn es ist **Einkommen**.",
+       "because it is income"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
