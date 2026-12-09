@@ -1,16 +1,16 @@
 {
  "date": "2026-12-10",
- "words_total": 1522,
+ "words_total": 1533,
  "langs": {
   "en": {
-   "count": 68,
-   "latest": "2026-12-09",
-   "topic": "성탄 장식",
+   "count": 69,
+   "latest": "2026-12-10",
+   "topic": "겨울 콧물",
    "sentences": [
-    "In early December, a neighborhood on the far south side of Chicago began to **glow** with bright holiday lights.",
-    "On Saturday, more than 300 people gathered at a local school in Altgeld Gardens to **decorate** homes for the holidays.",
-    "The event, which is run by a local community group, is now in its eighth year, but it had never come to this neighborhood before.",
-    "Before the event, at least 500 people had **signed up** to help, as excitement passed quickly from one person to the next."
+    "You step outside on a freezing morning, and almost right away your nose starts to **drip**, even though you are not sick at all.",
+    "This is not a cold or an **allergy**; it is simply your nose doing its normal job a little too well.",
+    "Before air reaches your **lungs**, the nose has to warm it up and add **moisture** to it, because dry, cold air can harm the delicate tissue deep inside your chest.",
+    "According to experts, it often starts when the temperature drops below about 4°C and the air feels dry."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "12월 초, 시카고 남쪽 끝의 한 동네가 밝은 연말 불빛으로 빛나기 시작했다.",
+   "answer": "몹시 추운 아침에 밖으로 나가면 전혀 아프지 않은데도 거의 곧바로 코에서 콧물이 떨어지기 시작한다.",
    "words": [
     [
-     "glow",
-     "빛나다"
+     "drip",
+     "(방울방울) 떨어지다"
     ],
     [
-     "decorate",
-     "꾸미다, 장식하다"
+     "allergy",
+     "알레르기"
     ],
     [
-     "sign up",
-     "신청하다, 등록하다"
+     "lung",
+     "폐, 허파"
     ],
     [
-     "bin",
-     "통, 상자"
+     "moisture",
+     "수분, 습기"
     ],
     [
-     "inflatable",
-     "공기 주입식의"
+     "gland",
+     "샘, 분비샘"
     ],
     [
-     "garland",
-     "화환, 가랜드"
+     "mucus",
+     "점액"
     ],
     [
-     "in advance",
-     "미리"
+     "condense",
+     "응결하다"
     ],
     [
-     "light up",
-     "환해지다"
+     "drop",
+     "방울"
     ],
     [
-     "shine",
-     "반짝이다 (과거 shone)"
+     "nostril",
+     "콧구멍"
     ],
     [
-     "deserve",
-     "(~을 받을) 자격이 있다"
+     "take turns",
+     "교대로 하다, 번갈아 하다"
     ],
     [
-     "help out",
-     "거들다, 돕다"
+     "scarf",
+     "목도리 (복수 scarves)"
     ]
    ],
    "review": {
@@ -220,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-10",
+   "topic": "겨울 콧물"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-10",
    "topic": "연말정산"
@@ -318,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-04",
    "topic": "곰벌레 화성 실험"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-03",
-   "topic": "하늘이 파란 이유"
   }
  ],
  "hl": {
