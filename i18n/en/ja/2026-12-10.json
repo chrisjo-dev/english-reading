@@ -1,0 +1,154 @@
+{
+ "title_ko": "Year-end tax adjustment at Japanese companies",
+ "summary_ko": "A JLPT N3 Japanese reading that explains the year-end tax adjustment Japanese companies carry out in December. The company works out the gap between the income tax taken from each month's pay and the tax actually owed for the year, and settles it.",
+ "topic": "Year-end tax adjustment",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "year-end tax adjustment",
+  "income tax",
+  "office workers",
+  "system explainer"
+ ],
+ "words": [
+  [
+   "{年末調整|ねんまつちょうせい}",
+   "year-end tax adjustment"
+  ],
+  [
+   "{時期|じき}",
+   "period, season"
+  ],
+  [
+   "{税金|ぜいきん}",
+   "tax"
+  ],
+  [
+   "{引|ひ}く",
+   "to deduct, to subtract"
+  ],
+  [
+   "{金額|きんがく}",
+   "amount of money"
+  ],
+  [
+   "{差|さ}",
+   "difference"
+  ],
+  [
+   "{精算|せいさん}する",
+   "to settle (an account)"
+  ],
+  [
+   "{戻|もど}る",
+   "to come back, to return"
+  ],
+  [
+   "{就職|しゅうしょく}する",
+   "to get a job"
+  ],
+  [
+   "{対象|たいしょう}",
+   "target, those covered"
+  ],
+  [
+   "{申告書|しんこくしょ}",
+   "tax declaration form"
+  ],
+  [
+   "{働|はたら}き{始|はじ}める",
+   "to start working"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～てきました (has come, up to now)",
+   "body": "`やってきました` is the past form of `やってくる` (to arrive, to come around). `～てくる` gives the sense that a time or event has come toward the present. The same form is used for a change that has continued up to now, as in `{寒|さむ}くなってきました` (it has gotten colder)."
+  },
+  {
+   "title": "～ていないと (unless you have done it)",
+   "body": "`{出|だ}していないと、{対象|たいしょう}になれません` means \"unless you have handed it in, you cannot be covered.\" `～ていない` (a state of not having done something) + conditional `と`, followed by a negative such as `なれません`, sets a condition that must be met in advance."
+  }
+ ],
+ "answers": [
+  "It is December, and at Japanese companies the busy season of preparing for the \"year-end tax adjustment\" has arrived.",
+  "From office workers' pay, a tax called income tax is taken out in advance every month.",
+  "But even if you add up all the tax taken out each month, it does not necessarily equal the amount you really have to pay for the year.",
+  "So in December, when a full year's pay is settled, the company calculates the difference and settles it.",
+  "People who paid too much get money back, and people who paid too little end up paying a little more.",
+  "Those covered are people who have worked all year, and people who got a job partway through the year and are working until the end of the year.",
+  "However, people whose pay for the year is more than 20 million yen, among others, are not covered by the company's year-end adjustment.",
+  "Also, unless you have handed in a document called a declaration form to the company by the day of the year-end adjustment, you cannot be covered.",
+  "People who started working this year might want to ask their company how much tax will come back through the year-end adjustment."
+ ],
+ "advanced": [
+  {
+   "word": "{差額|さがく}",
+   "meaning": "difference (in amount)",
+   "confuse": null,
+   "example": "{会社|かいしゃ}は、{引|ひ}いた{税金|ぜいきん}と{本当|ほんとう}の{税金|ぜいきん}の**{差額|さがく}**を{計算|けいさん}します。",
+   "example_ko": "The company calculates the difference between the tax it deducted and the actual tax."
+  },
+  {
+   "word": "{源泉徴収|げんせんちょうしゅう}",
+   "meaning": "withholding at source",
+   "confuse": null,
+   "example": "{毎月|まいつき}の{給料|きゅうりょう}から、{所得税|しょとくぜい}が**{源泉徴収|げんせんちょうしゅう}**されています。",
+   "example_ko": "Income tax is withheld at source from every month's pay."
+  },
+  {
+   "word": "{還付|かんぷ}",
+   "meaning": "refund",
+   "confuse": "{戻|もど}る is an everyday word; {還付|かんぷ} is used when a government or institution pays back taxes or fees.",
+   "example": "{多|おお}く{払|はら}っていた{税金|ぜいきん}は、{年末調整|ねんまつちょうせい}で**{還付|かんぷ}**されます。",
+   "example_ko": "Tax that was overpaid is refunded through the year-end adjustment."
+  },
+  {
+   "word": "{控除|こうじょ}",
+   "meaning": "deduction",
+   "confuse": null,
+   "example": "{年末調整|ねんまつちょうせい}の{前|まえ}に、「{扶養|ふよう}**{控除|こうじょ}**{等|とう}{申告書|しんこくしょ}」を{会社|かいしゃ}に{出|だ}します。",
+   "example_ko": "Before the year-end adjustment, you hand in the \"declaration form for dependent deductions, etc.\" to your company."
+  },
+  {
+   "word": "{給与|きゅうよ}",
+   "meaning": "salary, pay",
+   "confuse": "{給料|きゅうりょう} is common in conversation; {給与|きゅうよ} is often used in formal writing such as tax documents.",
+   "example": "1{年|ねん}の**{給与|きゅうよ}**が2,000{万円|まんえん}を{超|こ}える{人|ひと}は、{対象|たいしょう}になりません。",
+   "example_ko": "People whose pay for the year exceeds 20 million yen are not covered."
+  },
+  {
+   "word": "{勤務|きんむ}する",
+   "meaning": "to work (at a workplace), to be employed",
+   "confuse": null,
+   "example": "1{年|ねん}を{通|つう}じて**{勤務|きんむ}している**{人|ひと}は、{年末調整|ねんまつちょうせい}の{対象|たいしょう}です。",
+   "example_ko": "People who have been working all year are covered by the year-end adjustment."
+  },
+  {
+   "word": "{納|おさ}める",
+   "meaning": "to pay (taxes, fees)",
+   "confuse": "{払|はら}う is used broadly; {納|おさ}める is used when paying taxes or dues to the proper body.",
+   "example": "{足|た}りなかった{税金|ぜいきん}は、{年末調整|ねんまつちょうせい}で**{納|おさ}めます**。",
+   "example_ko": "Tax that fell short is paid through the year-end adjustment."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "December is the time when Japanese companies do the \"year-end tax adjustment.\"",
+    "Every month, the company takes tax out of people's pay.",
+    "But that amount is a little different from the tax for the whole year.",
+    "So in December, the company calculates the difference.",
+    "People who paid a lot get money back, and people who paid too little pay.",
+    "People who worked all year, or who joined a company partway through, do it.",
+    "People whose pay is more than 20 million yen are not covered.",
+    "People who do not hand in the declaration form cannot get the year-end adjustment.",
+    "If you started working this year, ask your company."
+   ]
+  }
+ }
+}
