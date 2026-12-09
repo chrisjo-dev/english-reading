@@ -1,0 +1,650 @@
+{
+ "title_ko": "The probation period at German jobs",
+ "summary_ko": "A B1–B2 German text about the probation period that often comes with a new job in Germany. It lasts at most six months, and during that time both the company and the employee can end the contract with two weeks' notice.",
+ "topic": "Probation period",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "probation period",
+  "employment contract",
+  "notice period",
+  "system explained"
+ ],
+ "words": [
+  [
+   "Stelle",
+   "job, position (feminine die, plural Stellen)"
+  ],
+  [
+   "Probezeit",
+   "probation period (feminine die)"
+  ],
+  [
+   "zusammenpassen",
+   "to fit together, to match"
+  ],
+  [
+   "Arbeitsvertrag",
+   "employment contract (masculine der, plural Arbeitsverträge)"
+  ],
+  [
+   "vereinbaren",
+   "to agree on"
+  ],
+  [
+   "höchstens",
+   "at most"
+  ],
+  [
+   "Frist",
+   "deadline, notice period (feminine die, plural Fristen)"
+  ],
+  [
+   "kündigen",
+   "to give notice, to terminate"
+  ],
+  [
+   "Betrieb",
+   "company, workplace (masculine der, plural Betriebe)"
+  ],
+  [
+   "betragen",
+   "to amount to, to be"
+  ],
+  [
+   "Kündigungsschutz",
+   "protection against dismissal (masculine der)"
+  ],
+  [
+   "wechseln",
+   "to switch, to change"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Modal verb + passive — kann ... gekündigt werden",
+   "body": "Sentence 5, `kann das Arbeitsverhältnis ... gekündigt werden`, is a passive with a modal verb: `kann` stands in second position, and the past participle `gekündigt` plus `werden` go to the end. It means 'can be terminated', and `von beiden Seiten` says by whom. Sentence 7, `Je länger ..., desto länger wird ...`, is the 'the longer ..., the longer ...' pattern."
+  },
+  {
+   "title": "erst — 'only after, not until'",
+   "body": "In sentence 9, `erst nach sechs Monaten gilt` means the protection applies 'only after six months', i.e. not before. It is the opposite feeling of `schon nach sechs Monaten` ('already after six months')."
+  }
+ ],
+ "answers": [
+  "Anyone in Germany who starts a new job often works through a so-called probation period in the first months.",
+  "During this time, both sides want to check whether the work, the team and the new person really fit together well.",
+  "However, a probation period does not exist automatically; the company and the employee must explicitly agree on it in the employment contract.",
+  "By law, the shorter notice period of the probation period applies at most to the first six months of an employment relationship.",
+  "During this time, either side can end the employment with only two weeks' notice.",
+  "After the probation period, a notice period of four weeks normally applies, namely to the 15th or to the end of a calendar month.",
+  "The longer someone works at the same company, the longer the notice period the employer has to keep.",
+  "After two years, for example, it is one month, and after five years even two months, each to the end of the month.",
+  "General protection against dismissal is also important; in companies with more than ten employees it only applies after six months.",
+  "For new employees this means: anyone who notices that the job doesn't suit them could quickly move on during the probation period."
+ ],
+ "advanced": [
+  {
+   "word": "unbefristet",
+   "meaning": "permanent, open-ended",
+   "confuse": "The opposite is `befristet` (fixed-term).",
+   "example": "Sie hat endlich einen **unbefristeten** Vertrag bekommen.",
+   "example_ko": "She finally got a permanent contract."
+  },
+  {
+   "word": "fristlos",
+   "meaning": "without notice",
+   "confuse": "`fristlos kündigen` means ending a job immediately, with no notice period; it is only allowed for serious reasons.",
+   "example": "Nach dem Diebstahl wurde ihm **fristlos** gekündigt.",
+   "example_ko": "After the theft he was dismissed without notice."
+  },
+  {
+   "word": "Arbeitnehmer",
+   "meaning": "employee (masculine der, plural Arbeitnehmer)",
+   "confuse": "`Arbeitgeber` is the employer, `Arbeitnehmer` the employee: the one who 'gives' work and the one who 'takes' it.",
+   "example": "Jeder **Arbeitnehmer** hat Anspruch auf bezahlten Urlaub.",
+   "example_ko": "Every employee is entitled to paid leave."
+  },
+  {
+   "word": "einarbeiten",
+   "meaning": "to train in, to get to know a job",
+   "confuse": null,
+   "example": "In den ersten Wochen **arbeitet** eine Kollegin sie **ein**.",
+   "example_ko": "In the first weeks, a colleague shows her the ropes."
+  },
+  {
+   "word": "Abfindung",
+   "meaning": "severance pay (feminine die, plural Abfindungen)",
+   "confuse": null,
+   "example": "Nach zehn Jahren in der Firma bekam er eine **Abfindung**.",
+   "example_ko": "After ten years at the company he received severance pay."
+  },
+  {
+   "word": "verlängern",
+   "meaning": "to extend",
+   "confuse": "`verlängern` makes a period longer; `vergrößern` makes something bigger in size.",
+   "example": "Die Firma möchte seinen Vertrag um ein Jahr **verlängern**.",
+   "example_ko": "The company wants to extend his contract by one year."
+  },
+  {
+   "word": "Anspruch",
+   "meaning": "right, entitlement (masculine der, plural Ansprüche)",
+   "confuse": "Used with `auf`: `Anspruch auf etwas haben` (to be entitled to something).",
+   "example": "Neue Mitarbeiter haben auch in der Probezeit **Anspruch** auf Urlaub.",
+   "example_ko": "New employees are entitled to holidays even during the probation period."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Wer in Deutschland eine neue **Stelle** antritt, arbeitet in den ersten Monaten oft in einer sogenannten **Probezeit**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wer in Deutschland",
+     "anyone in Germany who"
+    ],
+    [
+     "eine neue **Stelle** antritt,",
+     "a new job starts,"
+    ],
+    [
+     "arbeitet",
+     "works"
+    ],
+    [
+     "in den ersten Monaten",
+     "in the first months"
+    ],
+    [
+     "oft",
+     "often"
+    ],
+    [
+     "in einer sogenannten **Probezeit**.",
+     "in a so-called probation period."
+    ]
+   ]
+  },
+  {
+   "en": "In dieser Zeit wollen beide Seiten prüfen, ob die Arbeit, das Team und die neue Person wirklich gut **zusammenpassen**.",
+   "b2": false,
+   "chunks": [
+    [
+     "In dieser Zeit",
+     "during this time"
+    ],
+    [
+     "wollen beide Seiten prüfen,",
+     "both sides want to check"
+    ],
+    [
+     "ob die Arbeit, das Team und die neue Person",
+     "whether the work, the team and the new person"
+    ],
+    [
+     "wirklich gut **zusammenpassen**.",
+     "really fit together well."
+    ]
+   ]
+  },
+  {
+   "en": "Eine Probezeit gibt es allerdings nicht automatisch, sondern Firma und Beschäftigte müssen sie im **Arbeitsvertrag** ausdrücklich **vereinbaren**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Eine Probezeit",
+     "a probation period"
+    ],
+    [
+     "gibt es allerdings nicht automatisch,",
+     "does not exist automatically, however,"
+    ],
+    [
+     "sondern Firma und Beschäftigte",
+     "but the company and employees"
+    ],
+    [
+     "müssen sie",
+     "must ... it"
+    ],
+    [
+     "im **Arbeitsvertrag**",
+     "in the employment contract"
+    ],
+    [
+     "ausdrücklich **vereinbaren**.",
+     "explicitly agree on."
+    ]
+   ]
+  },
+  {
+   "en": "Laut Gesetz gilt die kürzere Kündigungsfrist der Probezeit **höchstens** für die ersten sechs Monate eines Arbeitsverhältnisses.",
+   "b2": false,
+   "chunks": [
+    [
+     "Laut Gesetz",
+     "by law"
+    ],
+    [
+     "gilt",
+     "applies"
+    ],
+    [
+     "die kürzere Kündigungsfrist der Probezeit",
+     "the shorter notice period of the probation period"
+    ],
+    [
+     "**höchstens**",
+     "at most"
+    ],
+    [
+     "für die ersten sechs Monate",
+     "for the first six months"
+    ],
+    [
+     "eines Arbeitsverhältnisses.",
+     "of an employment relationship."
+    ]
+   ]
+  },
+  {
+   "en": "Während dieser Zeit kann das Arbeitsverhältnis von beiden Seiten mit einer **Frist** von nur zwei Wochen **gekündigt** werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Während dieser Zeit",
+     "during this time"
+    ],
+    [
+     "kann das Arbeitsverhältnis",
+     "the employment can be"
+    ],
+    [
+     "von beiden Seiten",
+     "by both sides"
+    ],
+    [
+     "mit einer **Frist**",
+     "with a notice period"
+    ],
+    [
+     "von nur zwei Wochen",
+     "of only two weeks"
+    ],
+    [
+     "**gekündigt** werden.",
+     "terminated."
+    ]
+   ]
+  },
+  {
+   "en": "Nach der Probezeit gilt normalerweise eine Frist von vier Wochen, und zwar zum 15. oder zum Ende eines Kalendermonats.",
+   "b2": false,
+   "chunks": [
+    [
+     "Nach der Probezeit",
+     "after the probation period"
+    ],
+    [
+     "gilt normalerweise",
+     "normally applies"
+    ],
+    [
+     "eine Frist von vier Wochen,",
+     "a notice period of four weeks,"
+    ],
+    [
+     "und zwar",
+     "namely"
+    ],
+    [
+     "zum 15. oder zum Ende",
+     "to the 15th or to the end"
+    ],
+    [
+     "eines Kalendermonats.",
+     "of a calendar month."
+    ]
+   ]
+  },
+  {
+   "en": "Je länger jemand im selben **Betrieb** arbeitet, desto länger wird die Frist, an die sich der Arbeitgeber halten muss.",
+   "b2": true,
+   "chunks": [
+    [
+     "Je länger jemand",
+     "the longer someone"
+    ],
+    [
+     "im selben **Betrieb** arbeitet,",
+     "works at the same company,"
+    ],
+    [
+     "desto länger wird die Frist,",
+     "the longer the notice period becomes,"
+    ],
+    [
+     "an die sich der Arbeitgeber",
+     "which the employer"
+    ],
+    [
+     "halten muss.",
+     "has to keep to."
+    ]
+   ]
+  },
+  {
+   "en": "Nach zwei Jahren **beträgt** sie zum Beispiel einen Monat, nach fünf Jahren sogar zwei Monate, jeweils zum Ende des Monats.",
+   "b2": false,
+   "chunks": [
+    [
+     "Nach zwei Jahren",
+     "after two years"
+    ],
+    [
+     "**beträgt** sie",
+     "it amounts to"
+    ],
+    [
+     "zum Beispiel einen Monat,",
+     "for example one month,"
+    ],
+    [
+     "nach fünf Jahren",
+     "after five years"
+    ],
+    [
+     "sogar zwei Monate,",
+     "even two months,"
+    ],
+    [
+     "jeweils zum Ende des Monats.",
+     "each to the end of the month."
+    ]
+   ]
+  },
+  {
+   "en": "Wichtig ist auch der allgemeine **Kündigungsschutz**, der in Firmen mit mehr als zehn Beschäftigten erst nach sechs Monaten gilt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wichtig ist auch",
+     "also important is"
+    ],
+    [
+     "der allgemeine **Kündigungsschutz**,",
+     "the general protection against dismissal,"
+    ],
+    [
+     "der in Firmen",
+     "which in companies"
+    ],
+    [
+     "mit mehr als zehn Beschäftigten",
+     "with more than ten employees"
+    ],
+    [
+     "erst nach sechs Monaten gilt.",
+     "only applies after six months."
+    ]
+   ]
+  },
+  {
+   "en": "Für neue Beschäftigte bedeutet das: Wer merkt, dass die Stelle nicht passt, könnte in der Probezeit schnell wieder **wechseln**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Für neue Beschäftigte",
+     "for new employees"
+    ],
+    [
+     "bedeutet das:",
+     "this means:"
+    ],
+    [
+     "Wer merkt,",
+     "anyone who notices"
+    ],
+    [
+     "dass die Stelle nicht passt,",
+     "that the job doesn't fit"
+    ],
+    [
+     "könnte in der Probezeit",
+     "could during the probation period"
+    ],
+    [
+     "schnell wieder **wechseln**.",
+     "quickly switch again."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Germany, a new job often comes with a probation period.",
+    "During this time, both sides test whether everything fits well.",
+    "The company and the employee must agree on the probation period in the employment contract.",
+    "By law, the probation period may last at most six months.",
+    "During the probation period, both sides can terminate with two weeks' notice.",
+    "After that, the notice period is normally four weeks.",
+    "If someone works at the same company for a long time, the notice period is longer for the employer.",
+    "After two years it is one month, after five years two months.",
+    "In companies with more than ten people, protection against dismissal only starts after six months.",
+    "If the job doesn't suit you, you can switch quickly during the probation period."
+   ],
+   "sentences": [
+    {
+     "en": "Bei einer neuen **Stelle** gibt es in Deutschland oft eine **Probezeit**.",
+     "chunks": [
+      [
+       "Bei einer neuen **Stelle**",
+       "with a new job"
+      ],
+      [
+       "gibt es",
+       "there is"
+      ],
+      [
+       "in Deutschland oft",
+       "in Germany often"
+      ],
+      [
+       "eine **Probezeit**.",
+       "a probation period."
+      ]
+     ]
+    },
+    {
+     "en": "In dieser Zeit testen beide Seiten, ob alles gut **zusammenpasst**.",
+     "chunks": [
+      [
+       "In dieser Zeit",
+       "during this time"
+      ],
+      [
+       "testen beide Seiten,",
+       "both sides test"
+      ],
+      [
+       "ob alles gut **zusammenpasst**.",
+       "whether everything fits well."
+      ]
+     ]
+    },
+    {
+     "en": "Firma und Mitarbeiter müssen die Probezeit im **Arbeitsvertrag** **vereinbaren**.",
+     "chunks": [
+      [
+       "Firma und Mitarbeiter",
+       "company and employee"
+      ],
+      [
+       "müssen die Probezeit",
+       "must ... the probation period"
+      ],
+      [
+       "im **Arbeitsvertrag**",
+       "in the employment contract"
+      ],
+      [
+       "**vereinbaren**.",
+       "agree on."
+      ]
+     ]
+    },
+    {
+     "en": "Nach dem Gesetz darf die Probezeit **höchstens** sechs Monate dauern.",
+     "chunks": [
+      [
+       "Nach dem Gesetz",
+       "by law"
+      ],
+      [
+       "darf die Probezeit",
+       "the probation period may"
+      ],
+      [
+       "**höchstens** sechs Monate",
+       "at most six months"
+      ],
+      [
+       "dauern.",
+       "last."
+      ]
+     ]
+    },
+    {
+     "en": "In der Probezeit können beide Seiten mit zwei Wochen **Frist** **kündigen**.",
+     "chunks": [
+      [
+       "In der Probezeit",
+       "in the probation period"
+      ],
+      [
+       "können beide Seiten",
+       "both sides can"
+      ],
+      [
+       "mit zwei Wochen **Frist**",
+       "with two weeks' notice"
+      ],
+      [
+       "**kündigen**.",
+       "terminate."
+      ]
+     ]
+    },
+    {
+     "en": "Danach ist die Frist normalerweise vier Wochen lang.",
+     "chunks": [
+      [
+       "Danach",
+       "after that"
+      ],
+      [
+       "ist die Frist",
+       "the notice period is"
+      ],
+      [
+       "normalerweise",
+       "normally"
+      ],
+      [
+       "vier Wochen lang.",
+       "four weeks long."
+      ]
+     ]
+    },
+    {
+     "en": "Arbeitet jemand lange im selben **Betrieb**, ist die Frist für den Arbeitgeber länger.",
+     "chunks": [
+      [
+       "Arbeitet jemand lange",
+       "if someone works long"
+      ],
+      [
+       "im selben **Betrieb**,",
+       "at the same company,"
+      ],
+      [
+       "ist die Frist",
+       "the notice period is"
+      ],
+      [
+       "für den Arbeitgeber länger.",
+       "longer for the employer."
+      ]
+     ]
+    },
+    {
+     "en": "Nach zwei Jahren **beträgt** sie einen Monat, nach fünf Jahren zwei Monate.",
+     "chunks": [
+      [
+       "Nach zwei Jahren",
+       "after two years"
+      ],
+      [
+       "**beträgt** sie einen Monat,",
+       "it is one month,"
+      ],
+      [
+       "nach fünf Jahren",
+       "after five years"
+      ],
+      [
+       "zwei Monate.",
+       "two months."
+      ]
+     ]
+    },
+    {
+     "en": "In Firmen mit mehr als zehn Leuten gibt es **Kündigungsschutz** erst nach sechs Monaten.",
+     "chunks": [
+      [
+       "In Firmen",
+       "in companies"
+      ],
+      [
+       "mit mehr als zehn Leuten",
+       "with more than ten people"
+      ],
+      [
+       "gibt es **Kündigungsschutz**",
+       "there is protection against dismissal"
+      ],
+      [
+       "erst nach sechs Monaten.",
+       "only after six months."
+      ]
+     ]
+    },
+    {
+     "en": "Passt die Stelle nicht, kann man in der Probezeit schnell **wechseln**.",
+     "chunks": [
+      [
+       "Passt die Stelle nicht,",
+       "if the job doesn't fit,"
+      ],
+      [
+       "kann man",
+       "you can"
+      ],
+      [
+       "in der Probezeit",
+       "in the probation period"
+      ],
+      [
+       "schnell **wechseln**.",
+       "quickly switch."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
