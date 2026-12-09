@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-09
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-10
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 68편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 67편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 43편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 44편
 
 ## 최근 지문
 - [영어, 2026-12-09, 시카고 동네를 밝힌 성탄 장식](https://dokhaehanip.com/en/2026-12-09/): 출처 'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays (Chicago Sun-Times, 2026-12-05)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-05, 로프웨이로 만난 눈 덮인 수빙](https://dokhaehanip.com/ja/2026-12-05/)
 - [일본어, 2026-12-04, 일본의 도시락](https://dokhaehanip.com/ja/2026-12-04/)
 - [일본어, 2026-12-03, 벚꽃 아래 꽃구경](https://dokhaehanip.com/ja/2026-12-03/)
+- [독일어, 2026-12-10, 독일 직장의 수습 기간](https://dokhaehanip.com/de/2026-12-10/): 출처 Kündigungsfristen (Bundesministerium für Arbeit und Soziales)
 - [독일어, 2026-12-09, 처음 나오는 스위스 13번째 연금](https://dokhaehanip.com/de/2026-12-09/): 출처 Zusatzzahlung für Schweizer Senioren: Rentner erhalten erstmals eine 13. Rentenzahlung (Stuttgarter Zeitung)
 - [독일어, 2026-12-08, 광부의 빛을 담은 촛불 아치](https://dokhaehanip.com/de/2026-12-08/): 출처 Herzlich willkommen in der Stadt des Schwibbogens (Bergstadt Johanngeorgenstadt)
 - [독일어, 2026-12-07, 디지털로 바뀐 오스트리아 통행권](https://dokhaehanip.com/de/2026-12-07/): 출처 Maut wird digital: Österreich sagt der Klebevignette endgültig Servus (ADAC)
 - [독일어, 2026-12-06, 니콜라우스를 기다리는 반짝이는 장화](https://dokhaehanip.com/de/2026-12-06/)
 - [독일어, 2026-12-05, 비 오는 날 걸은 베른의 아케이드](https://dokhaehanip.com/de/2026-12-05/)
 - [독일어, 2026-12-04, 화성 흙 위에서 버틴 곰벌레](https://dokhaehanip.com/de/2026-12-04/): 출처 Bärtierchen können über 1.000 Jahre auf dem Mars überleben (scinexx.de)
-- [독일어, 2026-12-03, 독일 도시의 대중교통 이용법](https://dokhaehanip.com/de/2026-12-03/)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-06](https://dokhaehanip.com/en/review/2026-12-06/): 그 주 지문의 주요 단어 72개

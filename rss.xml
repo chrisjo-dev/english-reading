@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>독일 직장의 수습 기간: 독일어 독해 B1~B2, 2026년 12월 10일</title>
+    <link>https://dokhaehanip.com/de/2026-12-10/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-10/</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 독일 직장의 수습 기간. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>시카고 동네를 밝힌 성탄 장식: 영어 독해 B1~B2, 2026년 12월 9일</title>
     <link>https://dokhaehanip.com/en/2026-12-09/</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 1만 그루 은행나무의 노란 축제. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>더 빨라지는 독일 겨울 열차 시간표: 독일어 독해 B1~B2, 2026년 11월 30일</title>
-    <link>https://dokhaehanip.com/de/2026-11-30/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-11-30/</guid>
-    <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 더 빨라지는 독일 겨울 열차 시간표. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
