@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-10",
+  "category": "science",
+  "topic": "겨울 콧물",
+  "title_ko": "추운 날 저절로 흐르는 콧물",
+  "headline": "Why Your Nose Runs in the Cold",
+  "summary_ko": "감기가 아닌데도 추운 날 콧물이 흐르는 까닭을 다룬 B1~B2 영어 지문이에요. 코가 폐로 가는 찬 공기를 데우고 촉촉하게 하려고 물기를 더 만들고, 코 안의 따뜻한 공기가 찬 공기를 만나 물방울로 응결해요.",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "fit": "explain",
+  "grammar": {
+    "b": [
+      "b-gerund-subject"
+    ],
+    "a": [
+      "a-comparative"
+    ]
+  },
+  "keywords": [
+    "콧물",
+    "추운 날씨",
+    "콧구멍",
+    "건강 상식"
+  ],
+  "sentences": [
+    {
+      "en": "You step outside on a freezing morning, and almost right away your nose starts to **drip**, even though you are not sick at all.",
+      "b2": false,
+      "chunks": [
+        [
+          "You step outside",
+          "당신은 밖으로 나간다"
+        ],
+        [
+          "on a freezing morning,",
+          "몹시 추운 아침에"
+        ],
+        [
+          "and almost right away",
+          "그리고 거의 곧바로"
+        ],
+        [
+          "your nose starts to **drip**,",
+          "코에서 (콧물이) 떨어지기 시작한다"
+        ],
+        [
+          "even though you are not sick",
+          "아프지 않은데도"
+        ],
+        [
+          "at all.",
+          "전혀"
+        ]
+      ]
+    },
+    {
+      "en": "This is not a cold or an **allergy**; it is simply your nose doing its normal job a little too well.",
+      "b2": false,
+      "chunks": [
+        [
+          "This is not a cold",
+          "이것은 감기가 아니다"
+        ],
+        [
+          "or an **allergy**;",
+          "알레르기도 아니다"
+        ],
+        [
+          "it is simply your nose",
+          "그것은 그저 당신의 코가"
+        ],
+        [
+          "doing its normal job",
+          "평소 하는 일을 하는 것이다"
+        ],
+        [
+          "a little too well.",
+          "조금 지나치게 잘"
+        ]
+      ]
+    },
+    {
+      "en": "Before air reaches your **lungs**, the nose has to warm it up and add **moisture** to it, because dry, cold air can harm the delicate tissue deep inside your chest.",
+      "b2": true,
+      "chunks": [
+        [
+          "Before air reaches your **lungs**,",
+          "공기가 폐에 닿기 전에"
+        ],
+        [
+          "the nose has to warm it up",
+          "코는 그것을 데워야 한다"
+        ],
+        [
+          "and add **moisture** to it,",
+          "그리고 거기에 수분을 더해야 한다"
+        ],
+        [
+          "because dry, cold air",
+          "왜냐하면 건조하고 찬 공기는"
+        ],
+        [
+          "can harm the delicate tissue",
+          "연약한 조직을 해칠 수 있기 때문이다"
+        ],
+        [
+          "deep inside your chest.",
+          "가슴 깊은 곳의"
+        ]
+      ]
+    },
+    {
+      "en": "According to experts, it often starts when the temperature drops below about 4°C and the air feels dry.",
+      "b2": false,
+      "chunks": [
+        [
+          "According to experts,",
+          "전문가들에 따르면"
+        ],
+        [
+          "it often starts",
+          "그것은 흔히 시작된다"
+        ],
+        [
+          "when the temperature drops",
+          "기온이 떨어질 때"
+        ],
+        [
+          "below about 4°C",
+          "약 4도 아래로"
+        ],
+        [
+          "and the air feels dry.",
+          "그리고 공기가 건조하게 느껴질 때"
+        ]
+      ]
+    },
+    {
+      "en": "Your nervous system notices the cold, dry air and tells small **glands** in your nose to make extra **mucus** and liquid.",
+      "b2": false,
+      "chunks": [
+        [
+          "Your nervous system notices",
+          "당신의 신경계는 알아챈다"
+        ],
+        [
+          "the cold, dry air",
+          "차갑고 건조한 공기를"
+        ],
+        [
+          "and tells small **glands** in your nose",
+          "그리고 코 안의 작은 샘들에게 시킨다"
+        ],
+        [
+          "to make extra **mucus** and liquid.",
+          "점액과 물기를 더 만들라고"
+        ]
+      ]
+    },
+    {
+      "en": "One allergist compares this to the way your mouth waters when you are about to eat a meal.",
+      "b2": false,
+      "chunks": [
+        [
+          "One allergist compares this",
+          "한 알레르기 전문의는 이것을 비유한다"
+        ],
+        [
+          "to the way your mouth waters",
+          "입에 침이 고이는 방식에"
+        ],
+        [
+          "when you are about to eat",
+          "당신이 막 먹으려 할 때"
+        ],
+        [
+          "a meal.",
+          "식사를"
+        ]
+      ]
+    },
+    {
+      "en": "Also, the nose keeps the air inside it at around 36°C, which is much warmer than a winter day.",
+      "b2": false,
+      "chunks": [
+        [
+          "Also, the nose keeps",
+          "또한 코는 유지한다"
+        ],
+        [
+          "the air inside it",
+          "그 안의 공기를"
+        ],
+        [
+          "at around 36°C,",
+          "약 36도로"
+        ],
+        [
+          "which is much warmer",
+          "그것은 훨씬 더 따뜻하다"
+        ],
+        [
+          "than a winter day.",
+          "겨울날보다"
+        ]
+      ]
+    },
+    {
+      "en": "When this warm, wet air meets the cold air coming in, some of the water vapor **condenses** into tiny **drops** that run out of your nose.",
+      "b2": true,
+      "chunks": [
+        [
+          "When this warm, wet air",
+          "이 따뜻하고 축축한 공기가"
+        ],
+        [
+          "meets the cold air coming in,",
+          "들어오는 찬 공기와 만나면"
+        ],
+        [
+          "some of the water vapor **condenses**",
+          "수증기 일부가 응결한다"
+        ],
+        [
+          "into tiny **drops**",
+          "작은 방울로"
+        ],
+        [
+          "that run out of your nose.",
+          "코 밖으로 흘러나오는"
+        ]
+      ]
+    },
+    {
+      "en": "Interestingly, the two **nostrils** usually **take turns**, so one does most of the work while the other rests, and they switch about every four hours.",
+      "b2": true,
+      "chunks": [
+        [
+          "Interestingly, the two **nostrils**",
+          "흥미롭게도 두 콧구멍은"
+        ],
+        [
+          "usually **take turns**,",
+          "보통 번갈아 일한다"
+        ],
+        [
+          "so one does most of the work",
+          "그래서 하나가 일을 대부분 하고"
+        ],
+        [
+          "while the other rests,",
+          "다른 하나는 쉬는 동안"
+        ],
+        [
+          "and they switch",
+          "그리고 둘은 바꾼다"
+        ],
+        [
+          "about every four hours.",
+          "약 네 시간마다"
+        ]
+      ]
+    },
+    {
+      "en": "Breathing through a **scarf** on cold days warms the air a little first, so your nose does not have to work as hard.",
+      "b2": false,
+      "chunks": [
+        [
+          "Breathing through a **scarf**",
+          "목도리를 대고 숨 쉬는 것은"
+        ],
+        [
+          "on cold days",
+          "추운 날에"
+        ],
+        [
+          "warms the air a little first,",
+          "공기를 먼저 조금 데운다"
+        ],
+        [
+          "so your nose does not have to work",
+          "그래서 코가 일하지 않아도 된다"
+        ],
+        [
+          "as hard.",
+          "그만큼 힘들게"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "drip",
+      "(방울방울) 떨어지다"
+    ],
+    [
+      "allergy",
+      "알레르기"
+    ],
+    [
+      "lung",
+      "폐, 허파"
+    ],
+    [
+      "moisture",
+      "수분, 습기"
+    ],
+    [
+      "gland",
+      "샘, 분비샘"
+    ],
+    [
+      "mucus",
+      "점액"
+    ],
+    [
+      "condense",
+      "응결하다"
+    ],
+    [
+      "drop",
+      "방울"
+    ],
+    [
+      "nostril",
+      "콧구멍"
+    ],
+    [
+      "take turns",
+      "교대로 하다, 번갈아 하다"
+    ],
+    [
+      "scarf",
+      "목도리 (복수 scarves)"
+    ]
+  ],
+  "syn": {
+    "moisture": [
+      "humidity",
+      "wetness"
+    ],
+    "drop": [
+      "droplet",
+      "bead"
+    ],
+    "take turns": [
+      "alternate",
+      "rotate"
+    ]
+  },
+  "points": [
+    {
+      "title": "Breathing through a scarf ...: 동명사 주어",
+      "body": "10번 문장의 `Breathing through a scarf on cold days`가 문장 전체의 주어예요. 동사 breathe에 -ing를 붙여 '숨 쉬는 것'이라는 명사 덩어리가 됐어요. 주어가 길어도 동사는 `warms` 하나이고, 동명사 주어는 단수로 취급하므로 warm이 아니라 warms를 썼어요. 문장 앞의 -ing 덩어리를 보면 '~하는 것은'으로 묶어 읽고 동사를 찾으세요."
+    },
+    {
+      "title": "has to, does not have to: 해야 한다와 안 해도 된다",
+      "body": "3번 문장의 `the nose has to warm it up`은 '데워야 한다'로 꼭 필요한 일을 말해요. 10번 문장의 `does not have to work as hard`는 '해서는 안 된다'가 아니라 '그만큼 힘들게 일하지 않아도 된다'예요. must not(금지)과 do not have to(불필요)를 헷갈리지 마세요. 끝의 `as hard`는 뒤에 생략된 as before를 떠올리면 '전처럼 그렇게 힘들게'로 읽혀요."
+    }
+  ],
+  "answers": [
+    "몹시 추운 아침에 밖으로 나가면 전혀 아프지 않은데도 거의 곧바로 코에서 콧물이 떨어지기 시작한다.",
+    "이것은 감기도 알레르기도 아니다. 그저 코가 평소 하는 일을 조금 지나치게 잘하고 있는 것이다.",
+    "공기가 폐에 닿기 전에 코는 그 공기를 데우고 수분을 더해야 한다. 건조하고 찬 공기는 가슴 깊은 곳의 연약한 조직을 해칠 수 있기 때문이다.",
+    "전문가들에 따르면 이 현상은 흔히 기온이 약 4도 아래로 떨어지고 공기가 건조하게 느껴질 때 시작된다.",
+    "신경계가 차갑고 건조한 공기를 알아채고, 코 안의 작은 샘들에 점액과 물기를 더 만들라고 신호를 보낸다.",
+    "한 알레르기 전문의는 이것을 막 식사하려 할 때 입에 침이 고이는 것에 비유한다.",
+    "또한 코는 그 안의 공기를 약 36도로 유지하는데, 이는 겨울날보다 훨씬 따뜻하다.",
+    "이 따뜻하고 축축한 공기가 들어오는 찬 공기와 만나면, 수증기 일부가 응결해 코 밖으로 흘러나오는 작은 방울이 된다.",
+    "흥미롭게도 두 콧구멍은 보통 번갈아 일해서, 하나가 일을 대부분 하는 동안 다른 하나는 쉬고, 약 네 시간마다 역할을 바꾼다.",
+    "추운 날 목도리를 대고 숨을 쉬면 공기가 먼저 조금 데워져서 코가 그만큼 힘들게 일하지 않아도 된다."
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "추운 날 콧물은 감기에 걸렸다는 신호다",
+        "추운 날 콧물은 코가 공기를 데우고 촉촉하게 하는 과정에서 생긴다",
+        "콧물을 막으려면 입으로 숨을 쉬어야 한다"
+      ],
+      "answer": 1,
+      "ref": [
+        2,
+        3
+      ],
+      "why": "2번과 3번 문장에서 이것은 감기가 아니라 코가 폐로 갈 공기를 데우고 수분을 더하는 일을 하다 생긴다고 했어요."
+    },
+    {
+      "q": "두 콧구멍은 약 몇 시간마다 역할을 바꾸나요?",
+      "options": [
+        "네 시간",
+        "네 분",
+        "서른여섯 시간"
+      ],
+      "answer": 0,
+      "ref": [
+        9
+      ],
+      "why": "9번 문장에서 두 콧구멍이 약 네 시간마다(about every four hours) 바꾼다고 했어요. 4와 36은 4번, 7번 문장의 온도예요."
+    },
+    {
+      "q": "8번 문장에서 알 수 있는 것은?",
+      "options": [
+        "콧물의 일부는 코 안의 수증기가 찬 공기를 만나 생긴 물방울이다",
+        "콧물은 모두 폐에서 올라온다",
+        "찬 공기가 코 안의 공기를 더 따뜻하게 만든다"
+      ],
+      "answer": 0,
+      "ref": [
+        8
+      ],
+      "why": "코 안의 따뜻하고 축축한 공기가 들어오는 찬 공기와 만나면 수증기 일부가 작은 물방울로 응결해 흘러나와요."
+    }
+  ],
+  "advanced": [
+    {
+      "word": "secrete",
+      "meaning": "분비하다",
+      "confuse": "secret(비밀)과 혼동 주의",
+      "example": "Small glands in the nose **secrete** extra mucus in the cold.",
+      "example_ko": "추울 때 코 안의 작은 샘들이 점액을 더 분비합니다."
+    },
+    {
+      "word": "humidify",
+      "meaning": "가습하다, 촉촉하게 하다",
+      "confuse": "humiliate(굴욕감을 주다)와 혼동 주의",
+      "example": "The nose warms and **humidifies** the air before it reaches the lungs.",
+      "example_ko": "코는 공기가 폐에 닿기 전에 데우고 촉촉하게 합니다."
+    },
+    {
+      "word": "inhale",
+      "meaning": "들이쉬다",
+      "confuse": "inhabit(거주하다)과 혼동 주의",
+      "example": "The air you **inhale** on a winter morning is cold and dry.",
+      "example_ko": "겨울 아침에 들이쉬는 공기는 차고 건조합니다."
+    },
+    {
+      "word": "trigger",
+      "meaning": "유발하다, 일으키다",
+      "confuse": null,
+      "example": "Cold, dry air can **trigger** a runny nose almost right away.",
+      "example_ko": "차고 건조한 공기는 거의 곧바로 콧물을 일으킬 수 있습니다."
+    },
+    {
+      "word": "alternate",
+      "meaning": "번갈아 하다, 교대하다",
+      "confuse": null,
+      "example": "The two nostrils **alternate** about every four hours.",
+      "example_ko": "두 콧구멍은 약 네 시간마다 번갈아 일합니다."
+    },
+    {
+      "word": "condensation",
+      "meaning": "응결",
+      "confuse": "condition(상태)과 혼동 주의",
+      "example": "**Condensation** adds to the flow from your nose.",
+      "example_ko": "응결이 콧물의 양을 늘립니다."
+    },
+    {
+      "word": "constrict",
+      "meaning": "수축하다, 좁아지다",
+      "confuse": "construct(건설하다)와 혼동 주의",
+      "example": "Without enough moisture, the airways in the lungs can **constrict**.",
+      "example_ko": "수분이 충분하지 않으면 폐의 기도가 좁아질 수 있습니다."
+    }
+  ],
+  "source": {
+    "title": "Ask Smithsonian: Why Does My Nose Run When It's Cold? (Smithsonian Magazine)",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/"
+  },
+  "photo_scene": "Close-up of a young woman with a thick knitted wool scarf pulled up over her mouth and nose, standing on a snowy street on a cold morning, soft pale winter sunlight, her red nose and bright eyes in sharp focus.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "On a cold morning, your nose starts to **drip**, but you are not sick.",
+          "chunks": [
+            [
+              "On a cold morning,",
+              "추운 아침에"
+            ],
+            [
+              "your nose starts to **drip**,",
+              "코에서 콧물이 떨어지기 시작한다"
+            ],
+            [
+              "but you are not sick.",
+              "하지만 당신은 아프지 않다"
+            ]
+          ]
+        },
+        {
+          "en": "It is not a cold or an **allergy**; your nose is just doing its job.",
+          "chunks": [
+            [
+              "It is not a cold",
+              "그것은 감기가 아니다"
+            ],
+            [
+              "or an **allergy**;",
+              "알레르기도 아니다"
+            ],
+            [
+              "your nose is just doing its job.",
+              "코가 그저 제 일을 하는 것이다"
+            ]
+          ]
+        },
+        {
+          "en": "Your nose warms the air and adds **moisture** before it goes to your **lungs**.",
+          "chunks": [
+            [
+              "Your nose warms the air",
+              "코는 공기를 데운다"
+            ],
+            [
+              "and adds **moisture**",
+              "그리고 수분을 더한다"
+            ],
+            [
+              "before it goes to your **lungs**.",
+              "그것이 폐로 가기 전에"
+            ]
+          ]
+        },
+        {
+          "en": "This often starts when it is colder than about 4°C outside.",
+          "chunks": [
+            [
+              "This often starts",
+              "이것은 흔히 시작된다"
+            ],
+            [
+              "when it is colder than about 4°C",
+              "약 4도보다 추울 때"
+            ],
+            [
+              "outside.",
+              "밖이"
+            ]
+          ]
+        },
+        {
+          "en": "Small **glands** in your nose make more **mucus** and water.",
+          "chunks": [
+            [
+              "Small **glands** in your nose",
+              "코 안의 작은 샘들이"
+            ],
+            [
+              "make more **mucus** and water.",
+              "점액과 물을 더 만든다"
+            ]
+          ]
+        },
+        {
+          "en": "It is like your mouth watering before a meal.",
+          "chunks": [
+            [
+              "It is like your mouth watering",
+              "그것은 입에 침이 고이는 것과 같다"
+            ],
+            [
+              "before a meal.",
+              "식사 전에"
+            ]
+          ]
+        },
+        {
+          "en": "The air inside your nose is about 36°C, much warmer than winter air.",
+          "chunks": [
+            [
+              "The air inside your nose",
+              "코 안의 공기는"
+            ],
+            [
+              "is about 36°C,",
+              "약 36도다"
+            ],
+            [
+              "much warmer than winter air.",
+              "겨울 공기보다 훨씬 따뜻하다"
+            ]
+          ]
+        },
+        {
+          "en": "When warm air meets cold air, water **condenses** into tiny **drops**.",
+          "chunks": [
+            [
+              "When warm air meets cold air,",
+              "따뜻한 공기가 찬 공기를 만나면"
+            ],
+            [
+              "water **condenses**",
+              "물이 응결한다"
+            ],
+            [
+              "into tiny **drops**.",
+              "작은 방울로"
+            ]
+          ]
+        },
+        {
+          "en": "Your two **nostrils** **take turns**, and they switch about every four hours.",
+          "chunks": [
+            [
+              "Your two **nostrils** **take turns**,",
+              "두 콧구멍은 번갈아 일한다"
+            ],
+            [
+              "and they switch",
+              "그리고 둘은 바꾼다"
+            ],
+            [
+              "about every four hours.",
+              "약 네 시간마다"
+            ]
+          ]
+        },
+        {
+          "en": "Breathing through a **scarf** helps your nose on cold days.",
+          "chunks": [
+            [
+              "Breathing through a **scarf**",
+              "목도리를 대고 숨 쉬는 것은"
+            ],
+            [
+              "helps your nose",
+              "코를 돕는다"
+            ],
+            [
+              "on cold days.",
+              "추운 날에"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "추운 아침에 코에서 콧물이 떨어지기 시작하지만, 당신은 아픈 것이 아니다.",
+        "그것은 감기도 알레르기도 아니다. 코가 그저 제 일을 하는 것이다.",
+        "코는 공기가 폐로 가기 전에 그 공기를 데우고 수분을 더한다.",
+        "이것은 흔히 밖이 약 4도보다 추울 때 시작된다.",
+        "코 안의 작은 샘들이 점액과 물을 더 만든다.",
+        "그것은 식사 전에 입에 침이 고이는 것과 같다.",
+        "코 안의 공기는 약 36도로, 겨울 공기보다 훨씬 따뜻하다.",
+        "따뜻한 공기가 찬 공기를 만나면 물이 작은 방울로 응결한다.",
+        "두 콧구멍은 번갈아 일하고, 약 네 시간마다 역할을 바꾼다.",
+        "추운 날 목도리를 대고 숨 쉬면 코에 도움이 된다."
+      ]
+    }
+  }
+}
