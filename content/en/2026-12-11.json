@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-11",
+ "category": "future",
+ "topic": "서비스 로봇",
+ "title_ko": "아부다비 건물을 돌보는 로봇 330대",
+ "summary_ko": "아부다비의 건물 관리 회사가 들여오는 서비스 로봇 330대를 다룬 B1~B2 영어 지문이에요. 로봇은 청소, 배달, 순찰, 안내를 맡고, 직원들은 로봇을 감독하고 고객을 돕는 쪽으로 일이 바뀌어요.",
+ "headline": "Robots That Take Care of Buildings",
+ "fit": "news",
+ "grammar": {
+  "b": [
+   "b-expected-to"
+  ],
+  "a": [
+   "a-going-to"
+  ]
+ },
+ "keywords": [
+  "서비스 로봇",
+  "건물 관리",
+  "아부다비",
+  "기술 소식"
+ ],
+ "chips": [
+  "10문장",
+  "B1 위주",
+  "B2 3문장",
+  "약 5분"
+ ],
+ "sentences": [
+  {
+   "en": "Aldar Estates, a company that manages buildings in Abu Dhabi, says it is building the largest **fleet** of service robots in the region.",
+   "b2": false,
+   "chunks": [
+    [
+     "Aldar Estates,",
+     "알다르 이스테이츠는"
+    ],
+    [
+     "a company that manages buildings",
+     "건물을 관리하는 회사인데"
+    ],
+    [
+     "in Abu Dhabi,",
+     "아부다비에서"
+    ],
+    [
+     "says it is building",
+     "만들고 있다고 말한다"
+    ],
+    [
+     "the largest **fleet**",
+     "가장 큰 무리를"
+    ],
+    [
+     "of service robots",
+     "서비스 로봇의"
+    ],
+    [
+     "in the region.",
+     "그 지역에서"
+    ]
+   ]
+  },
+  {
+   "en": "The plan includes 330 robots, and 208 of them are already working in homes, offices, schools and shopping areas.",
+   "b2": false,
+   "chunks": [
+    [
+     "The plan includes 330 robots,",
+     "그 계획에는 로봇 330대가 들어 있고"
+    ],
+    [
+     "and 208 of them",
+     "그중 208대는"
+    ],
+    [
+     "are already working",
+     "이미 일하고 있다"
+    ],
+    [
+     "in homes, offices, schools",
+     "주택, 사무실, 학교에서"
+    ],
+    [
+     "and shopping areas.",
+     "그리고 쇼핑 공간에서"
+    ]
+   ]
+  },
+  {
+   "en": "The other 122 robots are expected to join them in the first three months of 2027.",
+   "b2": false,
+   "chunks": [
+    [
+     "The other 122 robots",
+     "나머지 로봇 122대는"
+    ],
+    [
+     "are expected to join them",
+     "그들과 합류할 예정이다"
+    ],
+    [
+     "in the first three months",
+     "첫 석 달 안에"
+    ],
+    [
+     "of 2027.",
+     "2027년의"
+    ]
+   ]
+  },
+  {
+   "en": "The machines do many different jobs, such as cleaning floors, **sweeping** car parks, delivering packages and washing the outside walls of buildings.",
+   "b2": false,
+   "chunks": [
+    [
+     "The machines do",
+     "그 기계들은 한다"
+    ],
+    [
+     "many different jobs,",
+     "여러 가지 일을"
+    ],
+    [
+     "such as cleaning floors,",
+     "예를 들어 바닥 청소"
+    ],
+    [
+     "**sweeping** car parks,",
+     "주차장 쓸기"
+    ],
+    [
+     "delivering packages",
+     "택배 배달"
+    ],
+    [
+     "and washing the outside walls",
+     "그리고 바깥벽 닦기"
+    ],
+    [
+     "of buildings.",
+     "건물의"
+    ]
+   ]
+  },
+  {
+   "en": "Some of them also **patrol** buildings for security, while others greet visitors and answer simple questions at the front desk.",
+   "b2": false,
+   "chunks": [
+    [
+     "Some of them also **patrol** buildings",
+     "일부는 건물을 순찰하기도 한다"
+    ],
+    [
+     "for security,",
+     "보안을 위해"
+    ],
+    [
+     "while others greet visitors",
+     "다른 로봇들은 방문객을 맞이하고"
+    ],
+    [
+     "and answer simple questions",
+     "간단한 질문에 답한다"
+    ],
+    [
+     "at the front desk.",
+     "안내 데스크에서"
+    ]
+   ]
+  },
+  {
+   "en": "Each robot uses built-in **sensors** to find its way and avoid **obstacles**, and an AI system decides which robot should handle each task and when.",
+   "b2": true,
+   "chunks": [
+    [
+     "Each robot uses",
+     "로봇마다 사용한다"
+    ],
+    [
+     "built-in **sensors**",
+     "내장된 감지기를"
+    ],
+    [
+     "to find its way",
+     "길을 찾고"
+    ],
+    [
+     "and avoid **obstacles**,",
+     "장애물을 피하려고"
+    ],
+    [
+     "and an AI system decides",
+     "그리고 AI 시스템이 정한다"
+    ],
+    [
+     "which robot should handle",
+     "어느 로봇이 맡을지"
+    ],
+    [
+     "each task and when.",
+     "각 일을, 그리고 언제 할지"
+    ]
+   ]
+  },
+  {
+   "en": "Because the system runs **around the clock**, managers can see in real time which jobs are finished and which are still waiting.",
+   "b2": false,
+   "chunks": [
+    [
+     "Because the system runs",
+     "그 시스템이 돌아가기 때문에"
+    ],
+    [
+     "**around the clock**,",
+     "24시간 내내"
+    ],
+    [
+     "managers can see in real time",
+     "관리자들은 실시간으로 볼 수 있다"
+    ],
+    [
+     "which jobs are finished",
+     "어떤 일이 끝났고"
+    ],
+    [
+     "and which are still waiting.",
+     "어떤 일이 아직 남아 있는지"
+    ]
+   ]
+  },
+  {
+   "en": "The company says **routine** work will **shift** to the robots, while employees focus on **supervising** them, solving harder problems and helping customers.",
+   "b2": true,
+   "chunks": [
+    [
+     "The company says",
+     "회사는 말한다"
+    ],
+    [
+     "**routine** work will **shift**",
+     "반복되는 일이 옮겨 갈 것이라고"
+    ],
+    [
+     "to the robots,",
+     "로봇에게로"
+    ],
+    [
+     "while employees focus on",
+     "반면 직원들은 집중한다고"
+    ],
+    [
+     "**supervising** them,",
+     "로봇을 감독하는 일"
+    ],
+    [
+     "solving harder problems",
+     "더 어려운 문제 해결"
+    ],
+    [
+     "and helping customers.",
+     "그리고 고객 돕기에"
+    ]
+   ]
+  },
+  {
+   "en": "Workers are also being trained to **operate**, set up and support the machines, so people will still play an important part in the system.",
+   "b2": true,
+   "chunks": [
+    [
+     "Workers are also being trained",
+     "직원들은 교육도 받고 있다"
+    ],
+    [
+     "to **operate**, set up and support",
+     "작동하고, 설정하고, 지원하도록"
+    ],
+    [
+     "the machines,",
+     "그 기계들을"
+    ],
+    [
+     "so people will still play",
+     "그러니 사람들은 여전히 맡을 것이다"
+    ],
+    [
+     "an important part",
+     "중요한 역할을"
+    ],
+    [
+     "in the system.",
+     "그 시스템에서"
+    ]
+   ]
+  },
+  {
+   "en": "The company promises more **consistent** service, but its announcement did not say how much the robots cost or what happens to the data they collect.",
+   "b2": false,
+   "chunks": [
+    [
+     "The company promises",
+     "회사는 약속한다"
+    ],
+    [
+     "more **consistent** service,",
+     "더 한결같은 서비스를"
+    ],
+    [
+     "but its announcement did not say",
+     "하지만 발표에서는 말하지 않았다"
+    ],
+    [
+     "how much the robots cost",
+     "로봇이 얼마인지"
+    ],
+    [
+     "or what happens",
+     "또는 무슨 일이 생기는지"
+    ],
+    [
+     "to the data they collect.",
+     "로봇이 모으는 데이터에"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "fleet",
+   "(차량, 기계의) 무리, 군단"
+  ],
+  [
+   "sweep",
+   "쓸다 (과거 swept)"
+  ],
+  [
+   "patrol",
+   "순찰하다"
+  ],
+  [
+   "sensor",
+   "감지기, 센서"
+  ],
+  [
+   "obstacle",
+   "장애물"
+  ],
+  [
+   "around the clock",
+   "24시간 내내"
+  ],
+  [
+   "routine",
+   "일상적인, 반복되는"
+  ],
+  [
+   "shift",
+   "옮겨 가다, 바뀌다"
+  ],
+  [
+   "supervise",
+   "감독하다"
+  ],
+  [
+   "operate",
+   "작동하다, 운용하다"
+  ],
+  [
+   "consistent",
+   "한결같은, 일관된"
+  ]
+ ],
+ "syn": {
+  "obstacle": [
+   "barrier"
+  ],
+  "around the clock": [
+   "day and night",
+   "24/7"
+  ],
+  "supervise": [
+   "oversee",
+   "monitor"
+  ],
+  "operate": [
+   "run"
+  ],
+  "consistent": [
+   "steady",
+   "reliable"
+  ]
+ },
+ "points": [
+  {
+   "title": "are expected to + 동사: ~할 예정이다",
+   "body": "`The other 122 robots are expected to join them`은 나머지 122대가 '합류할 예정'이라는 뜻이에요. 아직 일어나지 않았지만 계획이나 일정에 잡혀 있는 일을 소식 글에서 전할 때 자주 써요. 뒤의 `in the first three months of 2027`이 언제인지를 알려 주니, 문장 끝의 시간 정보까지 꼭 읽으세요."
+  },
+  {
+   "title": "while: ~하는 반면",
+   "body": "`Some of them also patrol buildings for security, while others greet visitors`와 `routine work will shift to the robots, while employees focus on ...`의 while은 '~하는 동안'이 아니라 두 쪽을 나란히 비교하는 '반면'이에요. 앞은 로봇이, 뒤는 직원이 하는 일로 나뉘어 있어요."
+  }
+ ],
+ "answers": [
+  "아부다비에서 건물을 관리하는 회사인 알다르 이스테이츠는 그 지역에서 가장 큰 서비스 로봇 무리를 꾸리고 있다고 말한다.",
+  "이 계획에는 로봇 330대가 들어 있고, 그중 208대는 이미 주택, 사무실, 학교, 쇼핑 공간에서 일하고 있다.",
+  "나머지 122대는 2027년 첫 석 달 안에 합류할 예정이다.",
+  "이 기계들은 바닥 청소, 주차장 쓸기, 택배 배달, 건물 바깥벽 닦기 같은 여러 가지 일을 한다.",
+  "일부는 보안을 위해 건물을 순찰하기도 하고, 다른 로봇들은 방문객을 맞이하고 안내 데스크에서 간단한 질문에 답한다.",
+  "로봇마다 내장된 센서로 길을 찾고 장애물을 피하며, AI 시스템이 어느 로봇이 어떤 일을 언제 맡을지 정한다.",
+  "시스템이 24시간 내내 돌아가기 때문에, 관리자들은 어떤 일이 끝났고 어떤 일이 아직 남아 있는지 실시간으로 볼 수 있다.",
+  "회사는 반복되는 일은 로봇에게 넘어가고, 직원들은 로봇을 감독하고 더 어려운 문제를 해결하며 고객을 돕는 데 집중하게 될 것이라고 말한다.",
+  "직원들은 이 기계들을 작동하고 설정하고 지원하는 교육도 받고 있으므로, 사람들은 여전히 이 시스템에서 중요한 역할을 맡게 된다.",
+  "회사는 더 한결같은 서비스를 약속하지만, 발표에서는 로봇 비용이 얼마인지, 로봇이 모으는 데이터가 어떻게 되는지는 말하지 않았다."
+ ],
+ "advanced": [
+  {
+   "word": "deploy",
+   "meaning": "배치하다, 투입하다",
+   "confuse": "employ(고용하다)와 혼동 주의",
+   "example": "The company has already **deployed** 208 robots across its buildings.",
+   "example_ko": "그 회사는 이미 건물 곳곳에 로봇 208대를 배치했습니다."
+  },
+  {
+   "word": "autonomous",
+   "meaning": "자율적인",
+   "confuse": null,
+   "example": "**Autonomous** machines find their way around buildings without a driver.",
+   "example_ko": "자율 기계들은 조종하는 사람 없이 건물 안에서 길을 찾습니다."
+  },
+  {
+   "word": "oversee",
+   "meaning": "감독하다",
+   "confuse": "overlook(간과하다)와 혼동 주의",
+   "example": "Employees will **oversee** the robots instead of doing every task themselves.",
+   "example_ko": "직원들은 모든 일을 직접 하는 대신 로봇을 감독하게 됩니다."
+  },
+  {
+   "word": "automate",
+   "meaning": "자동화하다",
+   "confuse": null,
+   "example": "The company plans to **automate** routine jobs such as sweeping car parks.",
+   "example_ko": "회사는 주차장 쓸기 같은 반복 작업을 자동화할 계획입니다."
+  },
+  {
+   "word": "dispatch",
+   "meaning": "보내다, 파견하다",
+   "confuse": null,
+   "example": "An AI system **dispatches** each robot to the next task.",
+   "example_ko": "AI 시스템이 로봇마다 다음 일로 보냅니다."
+  },
+  {
+   "word": "displace",
+   "meaning": "대체하다, 밀어내다",
+   "confuse": "replace(교체하다)와 혼동 주의",
+   "example": "Some people may ask whether robots will **displace** cleaning staff.",
+   "example_ko": "로봇이 청소 직원의 자리를 대신하게 될지 묻는 사람도 있을 수 있습니다."
+  },
+  {
+   "word": "transparency",
+   "meaning": "투명성",
+   "confuse": null,
+   "example": "The announcement offered little **transparency** about cost or data.",
+   "example_ko": "발표는 비용이나 데이터에 관해 거의 투명하게 밝히지 않았습니다."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "이 글의 중심 내용은?",
+   "options": [
+    "아부다비의 한 회사가 로봇 공장을 새로 지었다",
+    "아부다비의 건물 관리 회사가 서비스 로봇 330대를 건물에 들이고 있다",
+    "아부다비 학교들이 로봇 사용을 금지했다"
+   ],
+   "answer": 1,
+   "ref": [
+    1,
+    2
+   ],
+   "why": "건물을 관리하는 회사가 서비스 로봇 330대로 된 큰 로봇 무리를 꾸리고 있다는 소식이에요. 학교는 로봇이 일하는 장소 가운데 하나일 뿐이에요."
+  },
+  {
+   "q": "나머지 로봇 122대는 언제 합류할 예정인가요?",
+   "options": [
+    "이미 모두 일하고 있다",
+    "2027년 첫 석 달 안에",
+    "2027년 말"
+   ],
+   "answer": 1,
+   "ref": [
+    3
+   ],
+   "why": "are expected to join them in the first three months of 2027이라고 했어요. 이미 일하고 있는 것은 208대예요."
+  },
+  {
+   "q": "10번 문장에서 알 수 있는 것은?",
+   "options": [
+    "발표에 로봇 비용이 나오지 않았다",
+    "로봇이 데이터를 전혀 모으지 않는다",
+    "회사가 서비스 요금을 낮추겠다고 했다"
+   ],
+   "answer": 0,
+   "ref": [
+    10
+   ],
+   "why": "its announcement did not say how much the robots cost라고 했어요. 데이터를 모으지 않는다는 말도, 요금을 낮춘다는 말도 없어요."
+  }
+ ],
+ "source": {
+  "title": "Aldar Estates to deploy 330-robot fleet across Abu Dhabi properties (TradeArabia, 2026-12-08)",
+  "url": "https://tradearabia.com/News/491039/Aldar-Estates-to-deploy-330-robot-fleet-across-Abu-Dhabi-properties"
+ },
+ "photo_scene": "Close-up in a bright modern apartment lobby of a white floor-cleaning robot gliding across a shiny marble floor, soft morning sunlight from tall windows.",
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "Aldar Estates manages buildings in Abu Dhabi.",
+     "chunks": [
+      [
+       "Aldar Estates manages buildings",
+       "알다르 이스테이츠는 건물을 관리한다"
+      ],
+      [
+       "in Abu Dhabi.",
+       "아부다비에서"
+      ]
+     ]
+    },
+    {
+     "en": "It now has a big **fleet** of 330 service robots.",
+     "chunks": [
+      [
+       "It now has",
+       "그 회사는 이제 가지고 있다"
+      ],
+      [
+       "a big **fleet**",
+       "큰 무리를"
+      ],
+      [
+       "of 330 service robots.",
+       "서비스 로봇 330대의"
+      ]
+     ]
+    },
+    {
+     "en": "208 robots are already working, and 122 more are going to start in early 2027.",
+     "chunks": [
+      [
+       "208 robots are already working,",
+       "208대는 이미 일하고 있고"
+      ],
+      [
+       "and 122 more are going to start",
+       "122대가 더 시작할 예정이다"
+      ],
+      [
+       "in early 2027.",
+       "2027년 초에"
+      ]
+     ]
+    },
+    {
+     "en": "The robots clean floors, **sweep** car parks and deliver packages.",
+     "chunks": [
+      [
+       "The robots clean floors,",
+       "로봇들은 바닥을 청소하고"
+      ],
+      [
+       "**sweep** car parks",
+       "주차장을 쓸고"
+      ],
+      [
+       "and deliver packages.",
+       "택배를 배달한다"
+      ]
+     ]
+    },
+    {
+     "en": "Some robots **patrol** buildings, and some help visitors.",
+     "chunks": [
+      [
+       "Some robots **patrol** buildings,",
+       "어떤 로봇은 건물을 순찰하고"
+      ],
+      [
+       "and some help visitors.",
+       "어떤 로봇은 방문객을 돕는다"
+      ]
+     ]
+    },
+    {
+     "en": "They use **sensors** to avoid **obstacles**.",
+     "chunks": [
+      [
+       "They use **sensors**",
+       "그것들은 감지기를 쓴다"
+      ],
+      [
+       "to avoid **obstacles**.",
+       "장애물을 피하려고"
+      ]
+     ]
+    },
+    {
+     "en": "The system works **around the clock**.",
+     "chunks": [
+      [
+       "The system works",
+       "그 시스템은 일한다"
+      ],
+      [
+       "**around the clock**.",
+       "24시간 내내"
+      ]
+     ]
+    },
+    {
+     "en": "Robots will do **routine** work, and people will help customers.",
+     "chunks": [
+      [
+       "Robots will do **routine** work,",
+       "로봇이 반복되는 일을 하고"
+      ],
+      [
+       "and people will help customers.",
+       "사람들은 고객을 도울 것이다"
+      ]
+     ]
+    },
+    {
+     "en": "Workers are learning to **operate** the robots.",
+     "chunks": [
+      [
+       "Workers are learning",
+       "직원들은 배우고 있다"
+      ],
+      [
+       "to **operate** the robots.",
+       "로봇을 작동하는 법을"
+      ]
+     ]
+    },
+    {
+     "en": "The company did not say how much the robots cost.",
+     "chunks": [
+      [
+       "The company did not say",
+       "회사는 말하지 않았다"
+      ],
+      [
+       "how much the robots cost.",
+       "로봇이 얼마인지"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "알다르 이스테이츠는 아부다비에서 건물을 관리한다.",
+    "그 회사는 이제 서비스 로봇 330대로 이루어진 큰 로봇 무리를 갖고 있다.",
+    "208대는 이미 일하고 있고, 122대가 2027년 초에 더 일을 시작할 예정이다.",
+    "로봇들은 바닥을 청소하고, 주차장을 쓸고, 택배를 배달한다.",
+    "어떤 로봇은 건물을 순찰하고, 어떤 로봇은 방문객을 돕는다.",
+    "로봇들은 장애물을 피하려고 감지기를 쓴다.",
+    "그 시스템은 24시간 내내 돌아간다.",
+    "로봇이 반복되는 일을 하고, 사람들은 고객을 도울 것이다.",
+    "직원들은 로봇을 작동하는 법을 배우고 있다.",
+    "회사는 로봇이 얼마인지 말하지 않았다."
+   ]
+  }
+ }
+}
