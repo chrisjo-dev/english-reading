@@ -1,16 +1,16 @@
 {
  "date": "2026-12-11",
- "words_total": 1545,
+ "words_total": 1556,
  "langs": {
   "en": {
-   "count": 69,
-   "latest": "2026-12-10",
-   "topic": "겨울 콧물",
+   "count": 70,
+   "latest": "2026-12-11",
+   "topic": "서비스 로봇",
    "sentences": [
-    "You step outside on a freezing morning, and almost right away your nose starts to **drip**, even though you are not sick at all.",
-    "This is not a cold or an **allergy**; it is simply your nose doing its normal job a little too well.",
-    "Before air reaches your **lungs**, the nose has to warm it up and add **moisture** to it, because dry, cold air can harm the delicate tissue deep inside your chest.",
-    "According to experts, it often starts when the temperature drops below about 4°C and the air feels dry."
+    "Aldar Estates, a company that manages buildings in Abu Dhabi, says it is building the largest **fleet** of service robots in the region.",
+    "The plan includes 330 robots, and 208 of them are already working in homes, offices, schools and shopping areas.",
+    "The other 122 robots are expected to join them in the first three months of 2027.",
+    "The machines do many different jobs, such as cleaning floors, **sweeping** car parks, delivering packages and washing the outside walls of buildings."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "몹시 추운 아침에 밖으로 나가면 전혀 아프지 않은데도 거의 곧바로 코에서 콧물이 떨어지기 시작한다.",
+   "answer": "아부다비에서 건물을 관리하는 회사인 알다르 이스테이츠는 그 지역에서 가장 큰 서비스 로봇 무리를 꾸리고 있다고 말한다.",
    "words": [
     [
-     "drip",
-     "(방울방울) 떨어지다"
+     "fleet",
+     "(차량, 기계의) 무리, 군단"
     ],
     [
-     "allergy",
-     "알레르기"
+     "sweep",
+     "쓸다 (과거 swept)"
     ],
     [
-     "lung",
-     "폐, 허파"
+     "patrol",
+     "순찰하다"
     ],
     [
-     "moisture",
-     "수분, 습기"
+     "sensor",
+     "감지기, 센서"
     ],
     [
-     "gland",
-     "샘, 분비샘"
+     "obstacle",
+     "장애물"
     ],
     [
-     "mucus",
-     "점액"
+     "around the clock",
+     "24시간 내내"
     ],
     [
-     "condense",
-     "응결하다"
+     "routine",
+     "일상적인, 반복되는"
     ],
     [
-     "drop",
-     "방울"
+     "shift",
+     "옮겨 가다, 바뀌다"
     ],
     [
-     "nostril",
-     "콧구멍"
+     "supervise",
+     "감독하다"
     ],
     [
-     "take turns",
-     "교대로 하다, 번갈아 하다"
+     "operate",
+     "작동하다, 운용하다"
     ],
     [
-     "scarf",
-     "목도리 (복수 scarves)"
+     "consistent",
+     "한결같은, 일관된"
     ]
    ],
    "review": {
@@ -220,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-11",
+   "topic": "서비스 로봇"
+  },
+  {
    "lang": "de",
    "day": "2026-12-11",
    "topic": "비둘기 시선 경고"
@@ -313,11 +318,6 @@
    "lang": "de",
    "day": "2026-12-05",
    "topic": "베른 아케이드"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-04",
-   "topic": "문어의 몸"
   },
   {
    "lang": "ja",
