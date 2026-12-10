@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 70편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 68편
+- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 69편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 45편
 
 ## 최근 지문
@@ -20,13 +20,13 @@
 - [영어, 2026-12-07, 화성에서 천 년 버티는 물곰](https://dokhaehanip.com/en/2026-12-07/): 출처 Tiny tardigrades could survive on Mars for 1,000 years, scientists say (Space.com, 2026-12-03)
 - [영어, 2026-12-06, 은퇴하는 선배에게 쓴 송별 카드](https://dokhaehanip.com/en/2026-12-06/)
 - [영어, 2026-12-05, 동생에게 배운 첫 스케이트](https://dokhaehanip.com/en/2026-12-05/)
+- [일본어, 2026-12-11, 12월 밤하늘의 쌍둥이자리 유성군](https://dokhaehanip.com/ja/2026-12-11/): 출처 ふたご座流星群2026 来週14日(月)夜に見頃!三大流星群のひとつ (ウェザーニュース, 2026-12-07)
 - [일본어, 2026-12-10, 일본 회사원의 12월 연말정산](https://dokhaehanip.com/ja/2026-12-10/): 출처 No.2665 年末調整の対象となる人 (国税庁)
 - [일본어, 2026-12-09, 운전사 없는 지하철을 향한 시험](https://dokhaehanip.com/ja/2026-12-09/): 출처 東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も (NHK, 2026-12-08)
 - [일본어, 2026-12-08, 보내는 날이 바뀐 올해 연하장](https://dokhaehanip.com/ja/2026-12-08/): 출처 2027（令和9）年用年賀はがき等の発行概要 (日本郵便)
 - [일본어, 2026-12-07, 12월 더위에 멈춘 오키나와 마라톤](https://dokhaehanip.com/ja/2026-12-07/): 출처 ＮＡＨＡマラソン暑さで途中打ち切り　大会史上初 (琉球朝日放送, 2026-12-06)
 - [일본어, 2026-12-06, 12월에 미리 시작한 대청소](https://dokhaehanip.com/ja/2026-12-06/)
 - [일본어, 2026-12-05, 로프웨이로 만난 눈 덮인 수빙](https://dokhaehanip.com/ja/2026-12-05/)
-- [일본어, 2026-12-04, 일본의 도시락](https://dokhaehanip.com/ja/2026-12-04/)
 - [독일어, 2026-12-11, 눈길로 위험을 알리는 비둘기](https://dokhaehanip.com/de/2026-12-11/): 출처 Pigeons warn each other of danger with a glance (EurekAlert!, Max-Planck-Institut für Verhaltensbiologie)
 - [독일어, 2026-12-10, 독일 직장의 수습 기간](https://dokhaehanip.com/de/2026-12-10/): 출처 Kündigungsfristen (Bundesministerium für Arbeit und Soziales)
 - [독일어, 2026-12-09, 처음 나오는 스위스 13번째 연금](https://dokhaehanip.com/de/2026-12-09/): 출처 Zusatzzahlung für Schweizer Senioren: Rentner erhalten erstmals eine 13. Rentenzahlung (Stuttgarter Zeitung)
