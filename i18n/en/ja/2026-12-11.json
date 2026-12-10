@@ -1,0 +1,156 @@
+{
+ "title_ko": "The Geminid Meteor Shower in the December Sky",
+ "summary_ko": "A JLPT N3 Japanese reading about the Geminid meteor shower, which peaks on the night of December 14. According to the National Astronomical Observatory of Japan, about 35 to 40 meteors an hour can be seen from a dark place around 9 p.m.",
+ "topic": "Winter meteor shower",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "meteor shower",
+  "Gemini",
+  "night sky",
+  "science news"
+ ],
+ "words": [
+  [
+   "{流星群|りゅうせいぐん}",
+   "meteor shower"
+  ],
+  [
+   "ピーク",
+   "peak"
+  ],
+  [
+   "{流|なが}れる",
+   "to flow; (of a meteor) to shoot across the sky"
+  ],
+  [
+   "{位置|いち}",
+   "position, location"
+  ],
+  [
+   "{増|ふ}える",
+   "to increase"
+  ],
+  [
+   "{沈|しず}む",
+   "(of the sun or moon) to set"
+  ],
+  [
+   "{小惑星|しょうわくせい}",
+   "asteroid"
+  ],
+  [
+   "{全体|ぜんたい}",
+   "whole, entire"
+  ],
+  [
+   "{慣|な}れる",
+   "to get used to"
+  ],
+  [
+   "{望遠鏡|ぼうえんきょう}",
+   "telescope"
+  ],
+  [
+   "{離|はな}れる",
+   "to be away from, to leave"
+  ],
+  [
+   "{予想|よそう}する",
+   "to forecast, to expect"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～おかげで vs ～せいで (good cause, bad cause)",
+   "body": "`{沈|しず}むおかげで` means 'thanks to (the moon) setting' and is used when the cause leads to a good result. `{寒気|かんき}のせいで` means 'because of the cold air' and is used when the result is bad. Attach them to the dictionary form of a verb, or to a noun with `の`, as in `{寒気|かんき}の`. In sentence 3, `～によると～そうです` passes on information you heard from someone else ('according to ..., it is said that ...')."
+  },
+  {
+   "title": "Dates and counters: 14日, 15日, 35個",
+   "body": "`14{日|か}` is read 'じゅうよっか' and `15{日|にち}` is read 'じゅうごにち'. Days 1-10, the 14th, the 20th (はつか) and the 24th (にじゅうよっか) have special readings ending in か. Small things like meteors are counted with `{個|こ}`: `35{個|こ}` (さんじゅうごこ), `60{個|こ}` (ろくじっこ)."
+  }
+ ],
+ "answers": [
+  "The Geminid meteor shower, one of the three major meteor showers, reaches its peak on the night of Monday, December 14.",
+  "The number of meteors is expected to be highest at around 11 p.m. on the 14th.",
+  "According to the National Astronomical Observatory of Japan, from a dark place you can see about 35 to 40 meteors an hour at around 9 p.m.",
+  "From about midnight to 2 a.m. on the 15th, the center of the shower is high in the sky, so the number rises to about 60 an hour.",
+  "In Tokyo the moon sets at around 9 p.m., so after that you don't have to worry about moonlight.",
+  "These meteors are dust left behind by an asteroid called Phaethon, which glows when it hits Earth's atmosphere.",
+  "Meteors can appear anywhere in the sky, so it is better to look widely at the whole sky than at one spot.",
+  "It takes time for your eyes to get used to the dark, so it is said to be good to keep looking at the sky for at least 15 minutes.",
+  "It is recommended not to use a telescope or similar, but to watch from a place away from city lights where you can see a wide area of sky.",
+  "However, on the night of the 14th, cold air is expected to bring many clouds to the Sea of Japan side, so the Pacific side should have a better view."
+ ],
+ "advanced": [
+  {
+   "word": "{観測|かんそく}する",
+   "meaning": "to observe",
+   "confuse": "{見|み}る is general 'to see'; {観測|かんそく}する means to watch the sky or weather carefully and on purpose.",
+   "example": "ふたご{座|ざ}{流星群|りゅうせいぐん}は、14{日|か}の{夜|よる}に**{観測|かんそく}**しやすくなります。",
+   "example_ko": "The Geminid meteor shower becomes easier to observe on the night of the 14th."
+  },
+  {
+   "word": "{肉眼|にくがん}",
+   "meaning": "the naked eye",
+   "confuse": null,
+   "example": "{流|なが}れ{星|ぼし}は、{望遠鏡|ぼうえんきょう}を{使|つか}わずに**{肉眼|にくがん}**で{見|み}るのがおすすめです。",
+   "example_ko": "It is recommended to watch meteors with the naked eye, without a telescope."
+  },
+  {
+   "word": "{天体|てんたい}",
+   "meaning": "celestial body",
+   "confuse": null,
+   "example": "ファエトンは、{流星群|りゅうせいぐん}のもとになる**{天体|てんたい}**です。",
+   "example_ko": "Phaethon is the celestial body that is the source of the meteor shower."
+  },
+  {
+   "word": "{見頃|みごろ}",
+   "meaning": "the best time to see",
+   "confuse": null,
+   "example": "{流星群|りゅうせいぐん}の**{見頃|みごろ}**は、14{日|か}の{夜|よる}から15{日|にち}の{明|あ}け{方|がた}までです。",
+   "example_ko": "The best time to see the meteor shower is from the night of the 14th to dawn on the 15th."
+  },
+  {
+   "word": "{輝|かがや}く",
+   "meaning": "to shine, to sparkle",
+   "confuse": "It is used for shining more brightly and beautifully than {光|ひか}る.",
+   "example": "{暗|くら}い{空|そら}に、{流|なが}れ{星|ぼし}が{明|あか}るく**{輝|かがや}きました**。",
+   "example_ko": "A meteor shone brightly in the dark sky."
+  },
+  {
+   "word": "{防寒|ぼうかん}",
+   "meaning": "protection against the cold",
+   "confuse": null,
+   "example": "{冬|ふゆ}の{夜|よる}に{星|ほし}を{見|み}るときは、**{防寒|ぼうかん}**をしっかりしましょう。",
+   "example_ko": "When you watch the stars on a winter night, dress warmly against the cold."
+  },
+  {
+   "word": "{晴|は}れ{間|ま}",
+   "meaning": "a break in the clouds",
+   "confuse": null,
+   "example": "{太平洋側|たいへいようがわ}では、{夜中|よなか}に**{晴|は}れ{間|ま}**が{出|で}るかもしれません。",
+   "example_ko": "On the Pacific side, there may be breaks in the clouds in the middle of the night."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the night of December 14, the Geminid meteor shower reaches its peak.",
+    "Around 11 p.m., the number of meteors is highest.",
+    "In a dark place, about 35 to 40 meteors an hour will probably fall.",
+    "From midnight to about 2 a.m. on the 15th, it increases to about 60.",
+    "In Tokyo, the moon sets at around 9 o'clock.",
+    "Dust from an asteroid called Phaethon glows.",
+    "Look at the whole sky, not just one place.",
+    "If you look for about 15 minutes, your eyes get used to the dark.",
+    "Don't use a telescope; let's watch from a place away from the town.",
+    "On the Sea of Japan side, there will probably be many clouds."
+   ]
+  }
+ }
+}
