@@ -1,0 +1,795 @@
+{
+ "date": "2026-12-11",
+ "category": "science",
+ "topic": "비둘기 시선 경고",
+ "title_ko": "눈길로 위험을 알리는 비둘기",
+ "headline": "Tauben warnen mit den Augen",
+ "chips": [
+  "10문장",
+  "B1 위주",
+  "B2 3문장",
+  "약 6분"
+ ],
+ "fit": "news",
+ "grammar": {
+  "b": [
+   "b-passiv-praeteritum",
+   "b-obwohl"
+  ],
+  "a": [
+   "a-weil"
+  ]
+ },
+ "keywords": [
+  "비둘기",
+  "시선",
+  "맹금류",
+  "과학 소식"
+ ],
+ "summary_ko": "비둘기가 소리 없이 시선만으로 무리에게 위험을 알린다는 연구를 다룬 B1~B2 독일어 지문이에요. 이미 맹금류를 본 이웃이 시야에 있으면 비둘기는 위험을 두 배에서 다섯 배 빨리 찾아냈어요.",
+ "photo_scene": "Close-up of three grey pigeons pecking grain on the wooden floor of a barn, one pigeon turning its head sideways with an alert eye, warm afternoon light falling through the open barn door.",
+ "source": {
+  "title": "Pigeons warn each other of danger with a glance (EurekAlert!, Max-Planck-Institut für Verhaltensbiologie)",
+  "url": "https://www.eurekalert.org/news-releases/1154030"
+ },
+ "sentences": [
+  {
+   "en": "Forschende aus Konstanz haben gezeigt, dass **Tauben** ihre Nachbarn vor Gefahr **warnen** können, ohne einen einzigen Laut zu machen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Forschende aus Konstanz",
+     "콘스탄츠의 연구자들이"
+    ],
+    [
+     "haben gezeigt,",
+     "보여 주었다"
+    ],
+    [
+     "dass **Tauben**",
+     "비둘기가"
+    ],
+    [
+     "ihre Nachbarn",
+     "자기 이웃들에게"
+    ],
+    [
+     "vor Gefahr **warnen** können,",
+     "위험을 경고할 수 있다는 것을"
+    ],
+    [
+     "ohne einen einzigen Laut zu machen.",
+     "소리 하나 내지 않고"
+    ]
+   ]
+  },
+  {
+   "en": "Die Studie wurde Anfang Dezember in der Fachzeitschrift PLOS Biology **veröffentlicht** und stammt vom Max-Planck-Institut für Verhaltensbiologie und der Universität Konstanz.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Studie",
+     "그 연구는"
+    ],
+    [
+     "wurde Anfang Dezember",
+     "12월 초에"
+    ],
+    [
+     "in der Fachzeitschrift PLOS Biology",
+     "학술지 PLOS Biology에"
+    ],
+    [
+     "**veröffentlicht**",
+     "실렸다"
+    ],
+    [
+     "und stammt",
+     "그리고 나왔다"
+    ],
+    [
+     "vom Max-Planck-Institut für Verhaltensbiologie",
+     "막스 플랑크 동물행동연구소와"
+    ],
+    [
+     "und der Universität Konstanz.",
+     "콘스탄츠 대학교에서"
+    ]
+   ]
+  },
+  {
+   "en": "Für das Experiment suchten **Schwärme** von jeweils zehn Tauben in einer Scheune nach Körnern, während 32 Kameras jede Bewegung aufzeichneten.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für das Experiment",
+     "실험을 위해"
+    ],
+    [
+     "suchten **Schwärme**",
+     "무리들이 찾았다"
+    ],
+    [
+     "von jeweils zehn Tauben",
+     "각각 비둘기 열 마리로 된"
+    ],
+    [
+     "in einer Scheune",
+     "헛간에서"
+    ],
+    [
+     "nach Körnern,",
+     "곡식 낟알을"
+    ],
+    [
+     "während 32 Kameras",
+     "그동안 카메라 32대가"
+    ],
+    [
+     "jede Bewegung aufzeichneten.",
+     "모든 움직임을 기록했다"
+    ]
+   ]
+  },
+  {
+   "en": "An Kopf und Rücken trugen die Vögel kleine reflektierende Marker, sodass man später genau **berechnen** konnte, was jede Taube gesehen hatte.",
+   "b2": false,
+   "chunks": [
+    [
+     "An Kopf und Rücken",
+     "머리와 등에"
+    ],
+    [
+     "trugen die Vögel",
+     "새들은 달았다"
+    ],
+    [
+     "kleine reflektierende Marker,",
+     "작은 반사 표지를"
+    ],
+    [
+     "sodass man später",
+     "그래서 나중에"
+    ],
+    [
+     "genau **berechnen** konnte,",
+     "정확히 계산할 수 있었다"
+    ],
+    [
+     "was jede Taube gesehen hatte.",
+     "비둘기마다 무엇을 보았는지"
+    ]
+   ]
+  },
+  {
+   "en": "Insgesamt wurden 24 Angriffe eines **Raubvogels** **vorgetäuscht**: mit einem wachsenden Schatten auf einem Bildschirm und mit einem Habicht aus Plastik.",
+   "b2": false,
+   "chunks": [
+    [
+     "Insgesamt",
+     "모두 합쳐"
+    ],
+    [
+     "wurden 24 Angriffe",
+     "24번의 공격이"
+    ],
+    [
+     "eines **Raubvogels**",
+     "맹금류의"
+    ],
+    [
+     "**vorgetäuscht**:",
+     "꾸며졌다"
+    ],
+    [
+     "mit einem wachsenden Schatten",
+     "커지는 그림자로"
+    ],
+    [
+     "auf einem Bildschirm",
+     "화면 위의"
+    ],
+    [
+     "und mit einem Habicht aus Plastik.",
+     "그리고 플라스틱 매로"
+    ]
+   ]
+  },
+  {
+   "en": "Obwohl die meisten Tauben den Feind selbst entdeckten, wurde etwa ein Drittel der Entdeckungen durch einen Nachbarn **ausgelöst**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Obwohl die meisten Tauben",
+     "대부분의 비둘기가"
+    ],
+    [
+     "den Feind selbst entdeckten,",
+     "적을 스스로 발견했지만"
+    ],
+    [
+     "wurde etwa ein Drittel",
+     "약 3분의 1은"
+    ],
+    [
+     "der Entdeckungen",
+     "발견 가운데"
+    ],
+    [
+     "durch einen Nachbarn **ausgelöst**.",
+     "이웃 때문에 일어났다"
+    ]
+   ]
+  },
+  {
+   "en": "Wenn eine Taube einen Nachbarn im Blick hatte, der den Raubvogel bereits **bemerkt** hatte, fand sie die Gefahr zwei- bis fünfmal schneller.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wenn eine Taube",
+     "비둘기 한 마리가"
+    ],
+    [
+     "einen Nachbarn im Blick hatte,",
+     "이웃을 시야에 두고 있으면"
+    ],
+    [
+     "der den Raubvogel",
+     "맹금류를"
+    ],
+    [
+     "bereits **bemerkt** hatte,",
+     "이미 알아챈 (이웃을)"
+    ],
+    [
+     "fand sie die Gefahr",
+     "그 비둘기는 위험을 찾았다"
+    ],
+    [
+     "zwei- bis fünfmal schneller.",
+     "두 배에서 다섯 배 빨리"
+    ]
+   ]
+  },
+  {
+   "en": "Die Vögel nutzten dabei vor allem ihr seitliches Sehen, sodass sie die von den Nachbarn ausgehenden Signale während des Fressens **wahrnehmen** konnten.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die Vögel nutzten dabei",
+     "이때 새들은 썼다"
+    ],
+    [
+     "vor allem ihr seitliches Sehen,",
+     "주로 옆쪽 시야를"
+    ],
+    [
+     "sodass sie",
+     "그래서 그들은"
+    ],
+    [
+     "die von den Nachbarn ausgehenden Signale",
+     "이웃에게서 나오는 신호를"
+    ],
+    [
+     "während des Fressens",
+     "먹는 동안에"
+    ],
+    [
+     "**wahrnehmen** konnten.",
+     "알아챌 수 있었다"
+    ]
+   ]
+  },
+  {
+   "en": "Auf die anderen Bewegungen der Nachbarn, etwa das Heben des Kopfes, das Laufen oder das Auffliegen, **reagierten** die Tauben dagegen nicht.",
+   "b2": true,
+   "chunks": [
+    [
+     "Auf die anderen Bewegungen",
+     "다른 움직임에는"
+    ],
+    [
+     "der Nachbarn,",
+     "이웃들의"
+    ],
+    [
+     "etwa das Heben des Kopfes,",
+     "예를 들어 머리 들기,"
+    ],
+    [
+     "das Laufen oder das Auffliegen,",
+     "걷기나 날아오르기"
+    ],
+    [
+     "**reagierten** die Tauben",
+     "비둘기들은 반응했다"
+    ],
+    [
+     "dagegen nicht.",
+     "반면 (반응하지) 않았다"
+    ]
+   ]
+  },
+  {
+   "en": "Michael Chimento von der Universität Zürich erklärt, ein Vogel zeige durch seinen **Blick**, wo die Gefahr sei, ohne das unbedingt zu wollen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Michael Chimento",
+     "미하엘 키멘토는"
+    ],
+    [
+     "von der Universität Zürich",
+     "취리히 대학교의"
+    ],
+    [
+     "erklärt,",
+     "설명한다"
+    ],
+    [
+     "ein Vogel zeige",
+     "새 한 마리가 보여 준다고"
+    ],
+    [
+     "durch seinen **Blick**,",
+     "자기 시선으로"
+    ],
+    [
+     "wo die Gefahr sei,",
+     "위험이 어디 있는지"
+    ],
+    [
+     "ohne das unbedingt zu wollen.",
+     "꼭 그러려는 것은 아니면서"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "Taube",
+   "비둘기 (여성 die, 복수 Tauben)"
+  ],
+  [
+   "warnen",
+   "경고하다"
+  ],
+  [
+   "veröffentlichen",
+   "발표하다, 게재하다"
+  ],
+  [
+   "Schwarm",
+   "(새, 물고기의) 떼 (남성 der, 복수 Schwärme)"
+  ],
+  [
+   "berechnen",
+   "계산하다"
+  ],
+  [
+   "Raubvogel",
+   "맹금류 (남성 der, 복수 Raubvögel)"
+  ],
+  [
+   "vortäuschen",
+   "꾸미다, 가장하다"
+  ],
+  [
+   "auslösen",
+   "일으키다, 유발하다"
+  ],
+  [
+   "bemerken",
+   "알아채다"
+  ],
+  [
+   "wahrnehmen",
+   "지각하다, 알아차리다"
+  ],
+  [
+   "reagieren",
+   "반응하다"
+  ],
+  [
+   "Blick",
+   "시선, 눈길 (남성 der, 복수 Blicke)"
+  ]
+ ],
+ "forms": {
+  "Schwarm": [
+   "Schwärme"
+  ],
+  "Raubvogel": [
+   "Raubvogels"
+  ],
+  "vortäuschen": [
+   "vorgetäuscht"
+  ],
+  "auslösen": [
+   "ausgelöst"
+  ],
+  "reagieren": [
+   "reagierten"
+  ],
+  "berechnen": [
+   "berechneten"
+  ]
+ },
+ "syn": {
+  "Schwarm": [
+   "Herde"
+  ],
+  "bemerken": [
+   "merken",
+   "entdecken"
+  ],
+  "wahrnehmen": [
+   "erkennen"
+  ],
+  "Raubvogel": [
+   "Greifvogel"
+  ],
+  "auslösen": [
+   "verursachen"
+  ],
+  "Blick": [
+   "Sicht"
+  ]
+ },
+ "points": [
+  {
+   "title": "과거 수동태 — wurde veröffentlicht, wurden vorgetäuscht",
+   "body": "2번 문장 `Die Studie wurde ... veröffentlicht`, 5번 문장 `wurden 24 Angriffe ... vorgetäuscht`는 `werden`의 과거형(`wurde`/`wurden`) + 과거분사로 만든 과거 수동태입니다. 누가 했는지보다 '무엇이 되었는지'가 중요한 연구 보도에서 자주 씁니다. 주어가 복수(`24 Angriffe`)면 `wurden`이 되는 것도 함께 보세요. 6번 `Obwohl ... entdeckten, wurde ... ausgelöst`는 obwohl 부문장(동사가 끝)과 주문장(동사가 맨 앞)이 이어진 꼴입니다."
+  },
+  {
+   "title": "명사가 된 동사 — das Heben, das Laufen, des Fressens",
+   "body": "9번 문장 `das Heben des Kopfes, das Laufen oder das Auffliegen`과 8번 `während des Fressens`는 동사 원형을 대문자로 써서 중성 명사로 만든 꼴입니다. 언제나 `das`를 붙이고, 2격에서는 `des Fressens`처럼 -s가 붙어요. '~하기, ~하는 것'으로 옮기면 자연스럽습니다."
+  }
+ ],
+ "answers": [
+  "콘스탄츠의 연구자들은 비둘기가 소리 하나 내지 않고도 이웃에게 위험을 알릴 수 있다는 것을 보여 주었습니다.",
+  "이 연구는 12월 초 학술지 PLOS Biology에 실렸으며, 막스 플랑크 동물행동연구소와 콘스탄츠 대학교가 진행했습니다.",
+  "실험에서는 비둘기 열 마리씩으로 된 무리들이 헛간에서 곡식 낟알을 찾는 동안 카메라 32대가 모든 움직임을 기록했습니다.",
+  "새들은 머리와 등에 작은 반사 표지를 달아서, 나중에 비둘기마다 무엇을 보았는지 정확히 계산할 수 있었습니다.",
+  "모두 24번의 맹금류 공격을 꾸몄는데, 화면 위에서 커지는 그림자와 플라스틱으로 만든 매를 썼습니다.",
+  "대부분의 비둘기는 적을 스스로 발견했지만, 발견의 약 3분의 1은 이웃 때문에 일어났습니다.",
+  "비둘기가 이미 맹금류를 알아챈 이웃을 시야에 두고 있으면, 위험을 두 배에서 다섯 배 빨리 찾아냈습니다.",
+  "이때 새들은 주로 옆쪽 시야를 써서, 먹이를 먹는 동안에도 이웃에게서 나오는 신호를 알아챌 수 있었습니다.",
+  "반면 머리를 들거나 걷거나 날아오르는 것 같은 이웃의 다른 움직임에는 비둘기들이 반응하지 않았습니다.",
+  "취리히 대학교의 미하엘 키멘토는 새가 꼭 그러려고 하지 않아도 시선만으로 위험이 어디 있는지 보여 준다고 설명합니다."
+ ],
+ "advanced": [
+  {
+   "word": "Fressfeind",
+   "meaning": "천적 (남성 der, 복수 Fressfeinde)",
+   "confuse": "`Feind`는 일반적인 적",
+   "example": "Der Habicht ist ein gefährlicher **Fressfeind** der Taube.",
+   "example_ko": "매는 비둘기의 위험한 천적입니다."
+  },
+  {
+   "word": "Artgenosse",
+   "meaning": "같은 종의 동물, 동족 (남성 der, 복수 Artgenossen)",
+   "confuse": "`Genosse`만 쓰면 동지라는 뜻",
+   "example": "Viele Vögel lernen von ihren **Artgenossen**.",
+   "example_ko": "많은 새가 같은 종의 다른 새에게서 배웁니다."
+  },
+  {
+   "word": "Aufmerksamkeit",
+   "meaning": "주의, 주목 (여성 die)",
+   "confuse": null,
+   "example": "Der laute Ruf zieht die **Aufmerksamkeit** aller Vögel auf sich.",
+   "example_ko": "큰 울음소리는 모든 새의 주의를 끕니다."
+  },
+  {
+   "word": "Verhaltensforschung",
+   "meaning": "행동 연구 (여성 die)",
+   "confuse": "`Verhältnis`는 관계, 비율",
+   "example": "Die **Verhaltensforschung** beobachtet Tiere oft über viele Jahre.",
+   "example_ko": "행동 연구는 동물을 흔히 여러 해에 걸쳐 관찰합니다."
+  },
+  {
+   "word": "sich verständigen",
+   "meaning": "의사소통하다",
+   "confuse": "`verständigen + Akk.`는 (누구에게) 알리다",
+   "example": "Bienen **verständigen sich** durch einen Tanz.",
+   "example_ko": "꿀벌은 춤으로 의사소통합니다."
+  },
+  {
+   "word": "unbemerkt",
+   "meaning": "눈에 띄지 않게, 모르는 사이에",
+   "confuse": null,
+   "example": "Die Katze schlich sich **unbemerkt** an die Vögel heran.",
+   "example_ko": "고양이는 눈에 띄지 않게 새들에게 살금살금 다가갔습니다."
+  },
+  {
+   "word": "Gefieder",
+   "meaning": "깃털 (전체) (중성 das)",
+   "confuse": "`Feder`는 깃털 한 가닥",
+   "example": "Das **Gefieder** der Taube glänzt in der Sonne.",
+   "example_ko": "비둘기의 깃털이 햇빛에 반짝입니다."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "이 글은 주로 무엇을 전하나요?",
+   "options": [
+    "비둘기가 울음소리로 무리에게 위험을 알린다는 연구",
+    "비둘기가 시선만으로 이웃에게 위험을 알린다는 연구",
+    "비둘기가 카메라를 보고 사람을 알아본다는 연구"
+   ],
+   "answer": 1,
+   "ref": [
+    1,
+    10
+   ],
+   "why": "비둘기는 소리 없이 시선만으로 위험이 있는 곳을 이웃에게 보여 준다는 연구예요. 카메라는 새들의 움직임을 기록하는 데 쓰였어요."
+  },
+  {
+   "q": "실험에서 맹금류 공격은 모두 몇 번 꾸며졌나요?",
+   "options": [
+    "10번",
+    "32번",
+    "24번"
+   ],
+   "answer": 2,
+   "ref": [
+    5
+   ],
+   "why": "5번 문장에 공격 24번(24 Angriffe)을 꾸몄다고 나와요. 10은 한 무리의 비둘기 수, 32는 카메라 수예요."
+  },
+  {
+   "q": "9번 문장에서 알 수 있는 것은?",
+   "options": [
+    "이웃이 머리를 들어도 비둘기는 그것을 위험 신호로 받아들이지 않았다",
+    "이웃이 날아오르면 비둘기도 곧바로 따라 날아올랐다",
+    "비둘기는 이웃이 걷는 모습을 보고 먹이를 찾았다"
+   ],
+   "answer": 0,
+   "ref": [
+    9
+   ],
+   "why": "머리 들기, 걷기, 날아오르기 같은 다른 움직임에는 반응하지 않았다고 했으니, 신호가 된 것은 시선이었어요."
+  }
+ ],
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "Forschende aus Konstanz zeigen: **Tauben** können andere Tauben ohne Laut **warnen**.",
+     "chunks": [
+      [
+       "Forschende aus Konstanz",
+       "콘스탄츠의 연구자들이"
+      ],
+      [
+       "zeigen:",
+       "보여 줍니다"
+      ],
+      [
+       "**Tauben** können",
+       "비둘기는 할 수 있습니다"
+      ],
+      [
+       "andere Tauben",
+       "다른 비둘기에게"
+      ],
+      [
+       "ohne Laut",
+       "소리 없이"
+      ],
+      [
+       "**warnen**.",
+       "경고하는 것을"
+      ]
+     ]
+    },
+    {
+     "en": "Die Studie wurde Anfang Dezember in einer Fachzeitschrift **veröffentlicht**.",
+     "chunks": [
+      [
+       "Die Studie",
+       "그 연구는"
+      ],
+      [
+       "wurde Anfang Dezember",
+       "12월 초에"
+      ],
+      [
+       "in einer Fachzeitschrift",
+       "한 학술지에"
+      ],
+      [
+       "**veröffentlicht**.",
+       "실렸습니다"
+      ]
+     ]
+    },
+    {
+     "en": "Ein **Schwarm** aus zehn Tauben suchte in einer Scheune nach Körnern.",
+     "chunks": [
+      [
+       "Ein **Schwarm** aus zehn Tauben",
+       "비둘기 열 마리의 무리가"
+      ],
+      [
+       "suchte",
+       "찾았습니다"
+      ],
+      [
+       "in einer Scheune",
+       "헛간에서"
+      ],
+      [
+       "nach Körnern.",
+       "곡식 낟알을"
+      ]
+     ]
+    },
+    {
+     "en": "Viele Kameras filmten die Vögel, und Computer **berechneten** später ihre Sicht.",
+     "chunks": [
+      [
+       "Viele Kameras",
+       "많은 카메라가"
+      ],
+      [
+       "filmten die Vögel,",
+       "새들을 찍었습니다"
+      ],
+      [
+       "und Computer",
+       "그리고 컴퓨터가"
+      ],
+      [
+       "**berechneten** später",
+       "나중에 계산했습니다"
+      ],
+      [
+       "ihre Sicht.",
+       "새들의 시야를"
+      ]
+     ]
+    },
+    {
+     "en": "Die Forschenden zeigten 24 falsche Angriffe von einem **Raubvogel**.",
+     "chunks": [
+      [
+       "Die Forschenden",
+       "연구자들은"
+      ],
+      [
+       "zeigten",
+       "보여 주었습니다"
+      ],
+      [
+       "24 falsche Angriffe",
+       "가짜 공격 24번을"
+      ],
+      [
+       "von einem **Raubvogel**.",
+       "맹금류의"
+      ]
+     ]
+    },
+    {
+     "en": "Etwa jede dritte Entdeckung wurde von einem Nachbarn **ausgelöst**.",
+     "chunks": [
+      [
+       "Etwa jede dritte Entdeckung",
+       "발견 세 번 중 한 번쯤은"
+      ],
+      [
+       "wurde von einem Nachbarn",
+       "이웃에 의해"
+      ],
+      [
+       "**ausgelöst**.",
+       "일어났습니다"
+      ]
+     ]
+    },
+    {
+     "en": "Manche Tauben waren zwei- bis fünfmal schneller, weil ein Nachbar den Feind **bemerkt** hatte.",
+     "chunks": [
+      [
+       "Manche Tauben",
+       "어떤 비둘기들은"
+      ],
+      [
+       "waren zwei- bis fünfmal schneller,",
+       "두 배에서 다섯 배 빨랐습니다"
+      ],
+      [
+       "weil ein Nachbar",
+       "왜냐하면 이웃이"
+      ],
+      [
+       "den Feind **bemerkt** hatte.",
+       "적을 알아챘기 때문에"
+      ]
+     ]
+    },
+    {
+     "en": "Die Tauben können beim Fressen die Nachbarn von der Seite **wahrnehmen**.",
+     "chunks": [
+      [
+       "Die Tauben können",
+       "비둘기들은 할 수 있습니다"
+      ],
+      [
+       "beim Fressen",
+       "먹으면서"
+      ],
+      [
+       "die Nachbarn",
+       "이웃들을"
+      ],
+      [
+       "von der Seite",
+       "옆으로"
+      ],
+      [
+       "**wahrnehmen**.",
+       "알아채는 것을"
+      ]
+     ]
+    },
+    {
+     "en": "Auf andere Bewegungen der Nachbarn **reagierten** die Tauben nicht.",
+     "chunks": [
+      [
+       "Auf andere Bewegungen",
+       "다른 움직임에는"
+      ],
+      [
+       "der Nachbarn",
+       "이웃들의"
+      ],
+      [
+       "**reagierten** die Tauben",
+       "비둘기들은 반응했습니다"
+      ],
+      [
+       "nicht.",
+       "~지 않았습니다"
+      ]
+     ]
+    },
+    {
+     "en": "Ein Forscher sagt: Schon ein **Blick** zeigt, wo die Gefahr ist.",
+     "chunks": [
+      [
+       "Ein Forscher sagt:",
+       "한 연구자는 말합니다"
+      ],
+      [
+       "Schon ein **Blick**",
+       "시선 하나만으로도"
+      ],
+      [
+       "zeigt,",
+       "보여 줍니다"
+      ],
+      [
+       "wo die Gefahr ist.",
+       "위험이 어디 있는지"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "콘스탄츠의 연구자들은 비둘기가 다른 비둘기에게 소리 없이 경고할 수 있다는 것을 보여 줍니다.",
+    "이 연구는 12월 초 한 학술지에 실렸습니다.",
+    "비둘기 열 마리로 된 무리가 헛간에서 곡식 낟알을 찾았습니다.",
+    "많은 카메라가 새들을 찍었고, 나중에 컴퓨터가 새들의 시야를 계산했습니다.",
+    "연구자들은 맹금류의 가짜 공격을 24번 보여 주었습니다.",
+    "발견 세 번 중 한 번쯤은 이웃 때문에 일어났습니다.",
+    "이웃이 적을 알아챘기 때문에 어떤 비둘기들은 두 배에서 다섯 배 빨랐습니다.",
+    "비둘기들은 먹으면서도 옆으로 이웃들을 알아챌 수 있습니다.",
+    "비둘기들은 이웃의 다른 움직임에는 반응하지 않았습니다.",
+    "한 연구자는 시선 하나만으로도 위험이 어디 있는지 보여 준다고 말합니다."
+   ]
+  }
+ }
+}

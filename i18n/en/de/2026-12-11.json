@@ -1,0 +1,694 @@
+{
+ "title_ko": "Pigeons that warn with a glance",
+ "summary_ko": "A B1–B2 German reading about a study showing that pigeons warn their flock of danger without a sound, just by where they look. When a neighbor that had already seen the bird of prey was in view, a pigeon found the danger two to five times faster.",
+ "topic": "Pigeon gaze warnings",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "pigeons",
+  "gaze",
+  "birds of prey",
+  "science news"
+ ],
+ "words": [
+  [
+   "Taube",
+   "pigeon, dove (feminine die, plural Tauben)"
+  ],
+  [
+   "warnen",
+   "to warn"
+  ],
+  [
+   "veröffentlichen",
+   "to publish"
+  ],
+  [
+   "Schwarm",
+   "flock, swarm (masculine der, plural Schwärme)"
+  ],
+  [
+   "berechnen",
+   "to calculate"
+  ],
+  [
+   "Raubvogel",
+   "bird of prey (masculine der, plural Raubvögel)"
+  ],
+  [
+   "vortäuschen",
+   "to fake, to simulate"
+  ],
+  [
+   "auslösen",
+   "to trigger, to cause"
+  ],
+  [
+   "bemerken",
+   "to notice"
+  ],
+  [
+   "wahrnehmen",
+   "to perceive"
+  ],
+  [
+   "reagieren",
+   "to react"
+  ],
+  [
+   "Blick",
+   "glance, gaze (masculine der, plural Blicke)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Past passive — wurde veröffentlicht, wurden vorgetäuscht",
+   "body": "In sentence 2, `Die Studie wurde ... veröffentlicht`, and sentence 5, `wurden 24 Angriffe ... vorgetäuscht`, the past passive is formed with the simple past of `werden` (`wurde`/`wurden`) plus a past participle. Science news uses it often because what was done matters more than who did it. With a plural subject (`24 Angriffe`) the verb becomes `wurden`. Sentence 6, `Obwohl ... entdeckten, wurde ... ausgelöst`, shows an obwohl clause (verb at the end) followed by a main clause that starts with its verb."
+  },
+  {
+   "title": "Verbs used as nouns — das Heben, das Laufen, des Fressens",
+   "body": "In sentence 9, `das Heben des Kopfes, das Laufen oder das Auffliegen`, and sentence 8, `während des Fressens`, infinitives are capitalised and used as neuter nouns. They always take `das`, and in the genitive they add -s: `des Fressens`. Translate them with an -ing form: 'lifting', 'walking', 'eating'."
+  }
+ ],
+ "answers": [
+  "Researchers from Konstanz have shown that pigeons can warn their neighbors of danger without making a single sound.",
+  "The study was published in early December in the journal PLOS Biology and comes from the Max Planck Institute of Animal Behavior and the University of Konstanz.",
+  "For the experiment, flocks of ten pigeons each searched for grain in a barn while 32 cameras recorded every movement.",
+  "The birds wore small reflective markers on their heads and backs, so the team could later calculate exactly what each pigeon had seen.",
+  "In total, 24 attacks by a bird of prey were simulated: with a growing shadow on a screen and with a plastic hawk.",
+  "Although most pigeons spotted the enemy on their own, about a third of the detections were triggered by a neighbor.",
+  "When a pigeon had a neighbor in view that had already noticed the bird of prey, it found the danger two to five times faster.",
+  "The birds mainly used their side vision, so they could perceive the signals coming from their neighbors while eating.",
+  "By contrast, the pigeons did not react to their neighbors' other movements, such as lifting the head, walking or flying up.",
+  "Michael Chimento of the University of Zurich explains that a bird shows where the danger is through its gaze, without necessarily meaning to."
+ ],
+ "advanced": [
+  {
+   "word": "Fressfeind",
+   "meaning": "natural predator (masculine der, plural Fressfeinde)",
+   "confuse": "`Feind` is an enemy in general",
+   "example": "Der Habicht ist ein gefährlicher **Fressfeind** der Taube.",
+   "example_ko": "The hawk is a dangerous natural predator of the pigeon."
+  },
+  {
+   "word": "Artgenosse",
+   "meaning": "fellow member of the same species (masculine der, plural Artgenossen)",
+   "confuse": "`Genosse` on its own means comrade",
+   "example": "Viele Vögel lernen von ihren **Artgenossen**.",
+   "example_ko": "Many birds learn from other members of their species."
+  },
+  {
+   "word": "Aufmerksamkeit",
+   "meaning": "attention (feminine die)",
+   "confuse": null,
+   "example": "Der laute Ruf zieht die **Aufmerksamkeit** aller Vögel auf sich.",
+   "example_ko": "The loud call draws the attention of all the birds."
+  },
+  {
+   "word": "Verhaltensforschung",
+   "meaning": "behavioral research (feminine die)",
+   "confuse": "`Verhältnis` means relationship or ratio",
+   "example": "Die **Verhaltensforschung** beobachtet Tiere oft über viele Jahre.",
+   "example_ko": "Behavioral research often observes animals over many years."
+  },
+  {
+   "word": "sich verständigen",
+   "meaning": "to communicate",
+   "confuse": "`verständigen + accusative` means to notify someone",
+   "example": "Bienen **verständigen sich** durch einen Tanz.",
+   "example_ko": "Bees communicate through a dance."
+  },
+  {
+   "word": "unbemerkt",
+   "meaning": "unnoticed",
+   "confuse": null,
+   "example": "Die Katze schlich sich **unbemerkt** an die Vögel heran.",
+   "example_ko": "The cat crept up on the birds unnoticed."
+  },
+  {
+   "word": "Gefieder",
+   "meaning": "plumage, feathers (neuter das)",
+   "confuse": "`Feder` is a single feather",
+   "example": "Das **Gefieder** der Taube glänzt in der Sonne.",
+   "example_ko": "The pigeon's plumage shines in the sun."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Forschende aus Konstanz haben gezeigt, dass **Tauben** ihre Nachbarn vor Gefahr **warnen** können, ohne einen einzigen Laut zu machen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Forschende aus Konstanz",
+     "researchers from Konstanz"
+    ],
+    [
+     "haben gezeigt,",
+     "have shown"
+    ],
+    [
+     "dass **Tauben**",
+     "that pigeons"
+    ],
+    [
+     "ihre Nachbarn",
+     "their neighbors"
+    ],
+    [
+     "vor Gefahr **warnen** können,",
+     "can warn of danger"
+    ],
+    [
+     "ohne einen einzigen Laut zu machen.",
+     "without making a single sound"
+    ]
+   ]
+  },
+  {
+   "en": "Die Studie wurde Anfang Dezember in der Fachzeitschrift PLOS Biology **veröffentlicht** und stammt vom Max-Planck-Institut für Verhaltensbiologie und der Universität Konstanz.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Studie",
+     "the study"
+    ],
+    [
+     "wurde Anfang Dezember",
+     "was in early December"
+    ],
+    [
+     "in der Fachzeitschrift PLOS Biology",
+     "in the journal PLOS Biology"
+    ],
+    [
+     "**veröffentlicht**",
+     "published"
+    ],
+    [
+     "und stammt",
+     "and comes"
+    ],
+    [
+     "vom Max-Planck-Institut für Verhaltensbiologie",
+     "from the Max Planck Institute of Animal Behavior"
+    ],
+    [
+     "und der Universität Konstanz.",
+     "and the University of Konstanz"
+    ]
+   ]
+  },
+  {
+   "en": "Für das Experiment suchten **Schwärme** von jeweils zehn Tauben in einer Scheune nach Körnern, während 32 Kameras jede Bewegung aufzeichneten.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für das Experiment",
+     "for the experiment"
+    ],
+    [
+     "suchten **Schwärme**",
+     "flocks searched"
+    ],
+    [
+     "von jeweils zehn Tauben",
+     "of ten pigeons each"
+    ],
+    [
+     "in einer Scheune",
+     "in a barn"
+    ],
+    [
+     "nach Körnern,",
+     "for grain"
+    ],
+    [
+     "während 32 Kameras",
+     "while 32 cameras"
+    ],
+    [
+     "jede Bewegung aufzeichneten.",
+     "recorded every movement"
+    ]
+   ]
+  },
+  {
+   "en": "An Kopf und Rücken trugen die Vögel kleine reflektierende Marker, sodass man später genau **berechnen** konnte, was jede Taube gesehen hatte.",
+   "b2": false,
+   "chunks": [
+    [
+     "An Kopf und Rücken",
+     "on head and back"
+    ],
+    [
+     "trugen die Vögel",
+     "the birds wore"
+    ],
+    [
+     "kleine reflektierende Marker,",
+     "small reflective markers"
+    ],
+    [
+     "sodass man später",
+     "so that later"
+    ],
+    [
+     "genau **berechnen** konnte,",
+     "(one) could calculate exactly"
+    ],
+    [
+     "was jede Taube gesehen hatte.",
+     "what each pigeon had seen"
+    ]
+   ]
+  },
+  {
+   "en": "Insgesamt wurden 24 Angriffe eines **Raubvogels** **vorgetäuscht**: mit einem wachsenden Schatten auf einem Bildschirm und mit einem Habicht aus Plastik.",
+   "b2": false,
+   "chunks": [
+    [
+     "Insgesamt",
+     "in total"
+    ],
+    [
+     "wurden 24 Angriffe",
+     "24 attacks were"
+    ],
+    [
+     "eines **Raubvogels**",
+     "by a bird of prey"
+    ],
+    [
+     "**vorgetäuscht**:",
+     "simulated"
+    ],
+    [
+     "mit einem wachsenden Schatten",
+     "with a growing shadow"
+    ],
+    [
+     "auf einem Bildschirm",
+     "on a screen"
+    ],
+    [
+     "und mit einem Habicht aus Plastik.",
+     "and with a plastic hawk"
+    ]
+   ]
+  },
+  {
+   "en": "Obwohl die meisten Tauben den Feind selbst entdeckten, wurde etwa ein Drittel der Entdeckungen durch einen Nachbarn **ausgelöst**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Obwohl die meisten Tauben",
+     "although most pigeons"
+    ],
+    [
+     "den Feind selbst entdeckten,",
+     "spotted the enemy themselves"
+    ],
+    [
+     "wurde etwa ein Drittel",
+     "about a third"
+    ],
+    [
+     "der Entdeckungen",
+     "of the detections"
+    ],
+    [
+     "durch einen Nachbarn **ausgelöst**.",
+     "was triggered by a neighbor"
+    ]
+   ]
+  },
+  {
+   "en": "Wenn eine Taube einen Nachbarn im Blick hatte, der den Raubvogel bereits **bemerkt** hatte, fand sie die Gefahr zwei- bis fünfmal schneller.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wenn eine Taube",
+     "when a pigeon"
+    ],
+    [
+     "einen Nachbarn im Blick hatte,",
+     "had a neighbor in view"
+    ],
+    [
+     "der den Raubvogel",
+     "who the bird of prey"
+    ],
+    [
+     "bereits **bemerkt** hatte,",
+     "had already noticed"
+    ],
+    [
+     "fand sie die Gefahr",
+     "it found the danger"
+    ],
+    [
+     "zwei- bis fünfmal schneller.",
+     "two to five times faster"
+    ]
+   ]
+  },
+  {
+   "en": "Die Vögel nutzten dabei vor allem ihr seitliches Sehen, sodass sie die von den Nachbarn ausgehenden Signale während des Fressens **wahrnehmen** konnten.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die Vögel nutzten dabei",
+     "the birds used here"
+    ],
+    [
+     "vor allem ihr seitliches Sehen,",
+     "above all their side vision"
+    ],
+    [
+     "sodass sie",
+     "so that they"
+    ],
+    [
+     "die von den Nachbarn ausgehenden Signale",
+     "the signals coming from the neighbors"
+    ],
+    [
+     "während des Fressens",
+     "while eating"
+    ],
+    [
+     "**wahrnehmen** konnten.",
+     "could perceive"
+    ]
+   ]
+  },
+  {
+   "en": "Auf die anderen Bewegungen der Nachbarn, etwa das Heben des Kopfes, das Laufen oder das Auffliegen, **reagierten** die Tauben dagegen nicht.",
+   "b2": true,
+   "chunks": [
+    [
+     "Auf die anderen Bewegungen",
+     "to the other movements"
+    ],
+    [
+     "der Nachbarn,",
+     "of the neighbors"
+    ],
+    [
+     "etwa das Heben des Kopfes,",
+     "such as lifting the head"
+    ],
+    [
+     "das Laufen oder das Auffliegen,",
+     "walking or flying up"
+    ],
+    [
+     "**reagierten** die Tauben",
+     "the pigeons reacted"
+    ],
+    [
+     "dagegen nicht.",
+     "on the other hand not"
+    ]
+   ]
+  },
+  {
+   "en": "Michael Chimento von der Universität Zürich erklärt, ein Vogel zeige durch seinen **Blick**, wo die Gefahr sei, ohne das unbedingt zu wollen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Michael Chimento",
+     "Michael Chimento"
+    ],
+    [
+     "von der Universität Zürich",
+     "of the University of Zurich"
+    ],
+    [
+     "erklärt,",
+     "explains"
+    ],
+    [
+     "ein Vogel zeige",
+     "a bird shows"
+    ],
+    [
+     "durch seinen **Blick**,",
+     "through its gaze"
+    ],
+    [
+     "wo die Gefahr sei,",
+     "where the danger is"
+    ],
+    [
+     "ohne das unbedingt zu wollen.",
+     "without necessarily wanting to"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Researchers from Konstanz show that pigeons can warn other pigeons without a sound.",
+    "The study was published in a journal in early December.",
+    "A flock of ten pigeons searched for grain in a barn.",
+    "Many cameras filmed the birds, and computers later calculated what they could see.",
+    "The researchers showed 24 fake attacks by a bird of prey.",
+    "About one in three detections was triggered by a neighbor.",
+    "Some pigeons were two to five times faster because a neighbor had noticed the enemy.",
+    "While eating, the pigeons can perceive their neighbors from the side.",
+    "The pigeons did not react to their neighbors' other movements.",
+    "A researcher says that just a glance shows where the danger is."
+   ],
+   "sentences": [
+    {
+     "en": "Forschende aus Konstanz zeigen: **Tauben** können andere Tauben ohne Laut **warnen**.",
+     "chunks": [
+      [
+       "Forschende aus Konstanz",
+       "researchers from Konstanz"
+      ],
+      [
+       "zeigen:",
+       "show"
+      ],
+      [
+       "**Tauben** können",
+       "pigeons can"
+      ],
+      [
+       "andere Tauben",
+       "other pigeons"
+      ],
+      [
+       "ohne Laut",
+       "without a sound"
+      ],
+      [
+       "**warnen**.",
+       "warn"
+      ]
+     ]
+    },
+    {
+     "en": "Die Studie wurde Anfang Dezember in einer Fachzeitschrift **veröffentlicht**.",
+     "chunks": [
+      [
+       "Die Studie",
+       "the study"
+      ],
+      [
+       "wurde Anfang Dezember",
+       "was in early December"
+      ],
+      [
+       "in einer Fachzeitschrift",
+       "in a journal"
+      ],
+      [
+       "**veröffentlicht**.",
+       "published"
+      ]
+     ]
+    },
+    {
+     "en": "Ein **Schwarm** aus zehn Tauben suchte in einer Scheune nach Körnern.",
+     "chunks": [
+      [
+       "Ein **Schwarm** aus zehn Tauben",
+       "a flock of ten pigeons"
+      ],
+      [
+       "suchte",
+       "searched"
+      ],
+      [
+       "in einer Scheune",
+       "in a barn"
+      ],
+      [
+       "nach Körnern.",
+       "for grain"
+      ]
+     ]
+    },
+    {
+     "en": "Viele Kameras filmten die Vögel, und Computer **berechneten** später ihre Sicht.",
+     "chunks": [
+      [
+       "Viele Kameras",
+       "many cameras"
+      ],
+      [
+       "filmten die Vögel,",
+       "filmed the birds"
+      ],
+      [
+       "und Computer",
+       "and computers"
+      ],
+      [
+       "**berechneten** später",
+       "later calculated"
+      ],
+      [
+       "ihre Sicht.",
+       "their view"
+      ]
+     ]
+    },
+    {
+     "en": "Die Forschenden zeigten 24 falsche Angriffe von einem **Raubvogel**.",
+     "chunks": [
+      [
+       "Die Forschenden",
+       "the researchers"
+      ],
+      [
+       "zeigten",
+       "showed"
+      ],
+      [
+       "24 falsche Angriffe",
+       "24 fake attacks"
+      ],
+      [
+       "von einem **Raubvogel**.",
+       "by a bird of prey"
+      ]
+     ]
+    },
+    {
+     "en": "Etwa jede dritte Entdeckung wurde von einem Nachbarn **ausgelöst**.",
+     "chunks": [
+      [
+       "Etwa jede dritte Entdeckung",
+       "about every third detection"
+      ],
+      [
+       "wurde von einem Nachbarn",
+       "was by a neighbor"
+      ],
+      [
+       "**ausgelöst**.",
+       "triggered"
+      ]
+     ]
+    },
+    {
+     "en": "Manche Tauben waren zwei- bis fünfmal schneller, weil ein Nachbar den Feind **bemerkt** hatte.",
+     "chunks": [
+      [
+       "Manche Tauben",
+       "some pigeons"
+      ],
+      [
+       "waren zwei- bis fünfmal schneller,",
+       "were two to five times faster"
+      ],
+      [
+       "weil ein Nachbar",
+       "because a neighbor"
+      ],
+      [
+       "den Feind **bemerkt** hatte.",
+       "had noticed the enemy"
+      ]
+     ]
+    },
+    {
+     "en": "Die Tauben können beim Fressen die Nachbarn von der Seite **wahrnehmen**.",
+     "chunks": [
+      [
+       "Die Tauben können",
+       "the pigeons can"
+      ],
+      [
+       "beim Fressen",
+       "while eating"
+      ],
+      [
+       "die Nachbarn",
+       "the neighbors"
+      ],
+      [
+       "von der Seite",
+       "from the side"
+      ],
+      [
+       "**wahrnehmen**.",
+       "perceive"
+      ]
+     ]
+    },
+    {
+     "en": "Auf andere Bewegungen der Nachbarn **reagierten** die Tauben nicht.",
+     "chunks": [
+      [
+       "Auf andere Bewegungen",
+       "to other movements"
+      ],
+      [
+       "der Nachbarn",
+       "of the neighbors"
+      ],
+      [
+       "**reagierten** die Tauben",
+       "the pigeons reacted"
+      ],
+      [
+       "nicht.",
+       "not"
+      ]
+     ]
+    },
+    {
+     "en": "Ein Forscher sagt: Schon ein **Blick** zeigt, wo die Gefahr ist.",
+     "chunks": [
+      [
+       "Ein Forscher sagt:",
+       "a researcher says"
+      ],
+      [
+       "Schon ein **Blick**",
+       "just a glance"
+      ],
+      [
+       "zeigt,",
+       "shows"
+      ],
+      [
+       "wo die Gefahr ist.",
+       "where the danger is"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
