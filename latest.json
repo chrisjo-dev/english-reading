@@ -1,16 +1,16 @@
 {
  "date": "2026-12-12",
- "words_total": 1592,
+ "words_total": 1602,
  "langs": {
   "en": {
-   "count": 70,
-   "latest": "2026-12-11",
-   "topic": "서비스 로봇",
+   "count": 71,
+   "latest": "2026-12-12",
+   "topic": "자전거 펑크",
    "sentences": [
-    "Aldar Estates, a company that manages buildings in Abu Dhabi, says it is building the largest **fleet** of service robots in the region.",
-    "The plan includes 330 robots, and 208 of them are already working in homes, offices, schools and shopping areas.",
-    "The other 122 robots are expected to join them in the first three months of 2027.",
-    "The machines do many different jobs, such as cleaning floors, **sweeping** car parks, delivering packages and washing the outside walls of buildings."
+    "Last Saturday morning, I was riding my bike to the farmers' market when the back tire suddenly went **flat**.",
+    "When I checked the tire at home, I found a tiny piece of glass, so I must have run over something **sharp** near the park.",
+    "The bike shop was closed that day, so I was relieved when my neighbor Mr. Han offered to lend me his tools and teach me.",
+    "First, we took the tube out, filled it with air, and put it in a bowl of water to find the **leak**."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,47 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "아부다비에서 건물을 관리하는 회사인 알다르 이스테이츠는 그 지역에서 가장 큰 서비스 로봇 무리를 꾸리고 있다고 말한다.",
+   "answer": "지난 토요일 아침, 농산물 시장에 자전거를 타고 가고 있는데 갑자기 뒷바퀴가 펑크 났다.",
    "words": [
     [
-     "fleet",
-     "(차량, 기계의) 무리, 군단"
+     "flat",
+     "바람이 빠진, 펑크 난"
     ],
     [
-     "sweep",
-     "쓸다 (과거 swept)"
+     "sharp",
+     "날카로운"
     ],
     [
-     "patrol",
-     "순찰하다"
+     "leak",
+     "새는 곳, 누출"
     ],
     [
-     "sensor",
-     "감지기, 센서"
+     "bubble",
+     "거품, 기포"
     ],
     [
-     "obstacle",
-     "장애물"
+     "glue",
+     "접착제, 풀"
     ],
     [
-     "around the clock",
-     "24시간 내내"
+     "patch",
+     "(구멍 메우는) 조각, 패치"
     ],
     [
-     "routine",
-     "일상적인, 반복되는"
+     "eventually",
+     "결국, 마침내"
     ],
     [
-     "shift",
-     "옮겨 가다, 바뀌다"
+     "pump",
+     "펌프"
     ],
     [
-     "supervise",
-     "감독하다"
+     "spare",
+     "여분의, 예비의"
     ],
     [
-     "operate",
-     "작동하다, 운용하다"
-    ],
-    [
-     "consistent",
-     "한결같은, 일관된"
+     "confident",
+     "자신 있는"
     ]
    ],
    "review": {
@@ -220,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-12",
+   "topic": "자전거 펑크"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-12",
    "topic": "항구 아침시장"
@@ -318,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-06",
    "topic": "니콜라우스 날"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-05",
-   "topic": "첫 스케이트"
   }
  ],
  "hl": {
