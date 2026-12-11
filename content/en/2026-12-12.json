@@ -1,0 +1,648 @@
+{
+  "date": "2026-12-12",
+  "category": "culture",
+  "topic": "자전거 펑크",
+  "title_ko": "이웃에게 배운 자전거 펑크 수리",
+  "summary_ko": "토요일 아침 자전거 바퀴가 펑크 난 날을 담은 B1~B2 영어 지문이에요. 학습용으로 지어낸 이야기로, 나는 가게가 문을 닫은 날 이웃의 도움을 받아 물그릇과 패치로 튜브를 직접 고쳐요.",
+  "headline": "Fixing My Own Flat Tire",
+  "fit": "life",
+  "grammar": {
+    "b": [
+      "b-modal-perfect",
+      "b-third-conditional"
+    ],
+    "a": [
+      "a-past-continuous"
+    ]
+  },
+  "keywords": [
+    "자전거",
+    "타이어 펑크",
+    "이웃",
+    "직접 고치기"
+  ],
+  "example": true,
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "sentences": [
+    {
+      "en": "Last Saturday morning, I was riding my bike to the farmers' market when the back tire suddenly went **flat**.",
+      "chunks": [
+        [
+          "Last Saturday morning,",
+          "지난 토요일 아침"
+        ],
+        [
+          "I was riding my bike",
+          "나는 자전거를 타고 가고 있었다"
+        ],
+        [
+          "to the farmers' market",
+          "농산물 시장으로"
+        ],
+        [
+          "when the back tire",
+          "그때 뒷바퀴가"
+        ],
+        [
+          "suddenly went **flat**.",
+          "갑자기 펑크 났다"
+        ]
+      ]
+    },
+    {
+      "en": "When I checked the tire at home, I found a tiny piece of glass, so I must have run over something **sharp** near the park.",
+      "chunks": [
+        [
+          "When I checked the tire at home,",
+          "집에서 타이어를 살펴보니"
+        ],
+        [
+          "I found a tiny piece of glass,",
+          "작은 유리 조각이 보였다"
+        ],
+        [
+          "so I must have run",
+          "그러니 나는 밟고 지나간 게 틀림없었다"
+        ],
+        [
+          "over something **sharp**",
+          "뭔가 날카로운 것을"
+        ],
+        [
+          "near the park.",
+          "공원 근처에서"
+        ]
+      ]
+    },
+    {
+      "en": "The bike shop was closed that day, so I was relieved when my neighbor Mr. Han offered to lend me his tools and teach me.",
+      "chunks": [
+        [
+          "The bike shop was closed that day,",
+          "자전거 가게는 그날 문을 닫았다"
+        ],
+        [
+          "so I was relieved",
+          "그래서 나는 안심했다"
+        ],
+        [
+          "when my neighbor Mr. Han offered",
+          "이웃 한 씨 아저씨가 제안했을 때"
+        ],
+        [
+          "to lend me his tools",
+          "공구를 빌려주고"
+        ],
+        [
+          "and teach me.",
+          "가르쳐 주겠다고"
+        ]
+      ]
+    },
+    {
+      "en": "First, we took the tube out, filled it with air, and put it in a bowl of water to find the **leak**.",
+      "chunks": [
+        [
+          "First, we took the tube out,",
+          "먼저 우리는 튜브를 꺼내"
+        ],
+        [
+          "filled it with air,",
+          "공기를 채우고"
+        ],
+        [
+          "and put it in a bowl of water",
+          "물이 담긴 그릇에 넣었다"
+        ],
+        [
+          "to find the **leak**.",
+          "새는 곳을 찾으려고"
+        ]
+      ]
+    },
+    {
+      "en": "A thin line of **bubbles** came out of one spot, which showed us exactly where the hole was.",
+      "chunks": [
+        [
+          "A thin line of **bubbles**",
+          "가느다란 기포 줄기가"
+        ],
+        [
+          "came out of one spot,",
+          "한 곳에서 올라왔고"
+        ],
+        [
+          "which showed us",
+          "그것이 우리에게 보여 주었다"
+        ],
+        [
+          "exactly where the hole was.",
+          "구멍이 정확히 어디 있는지"
+        ]
+      ]
+    },
+    {
+      "en": "After rubbing the area with sandpaper, I spread a little **glue** around the hole, waited a few minutes, and pressed a rubber **patch** on it as hard as I could.",
+      "b2": true,
+      "chunks": [
+        [
+          "After rubbing the area",
+          "그 부분을 문지른 뒤"
+        ],
+        [
+          "with sandpaper,",
+          "사포로"
+        ],
+        [
+          "I spread a little **glue**",
+          "나는 접착제를 조금 펴 발랐고"
+        ],
+        [
+          "around the hole,",
+          "구멍 둘레에"
+        ],
+        [
+          "waited a few minutes,",
+          "몇 분 기다렸다가"
+        ],
+        [
+          "and pressed a rubber **patch** on it",
+          "고무 패치를 그 위에 눌러 붙였다"
+        ],
+        [
+          "as hard as I could.",
+          "있는 힘껏"
+        ]
+      ]
+    },
+    {
+      "en": "I made a few mistakes while I was putting the tire back on, but Mr. Han showed great patience and only helped when I asked.",
+      "chunks": [
+        [
+          "I made a few mistakes",
+          "나는 몇 번 실수했다"
+        ],
+        [
+          "while I was putting the tire back on,",
+          "타이어를 다시 끼우는 동안"
+        ],
+        [
+          "but Mr. Han showed great patience",
+          "하지만 한 씨 아저씨는 큰 인내심을 보였고"
+        ],
+        [
+          "and only helped",
+          "도와주기만 했다"
+        ],
+        [
+          "when I asked.",
+          "내가 부탁할 때만"
+        ]
+      ]
+    },
+    {
+      "en": "When I **eventually** used the **pump**, I asked Mr. Han to wait an hour with me, because I wanted to be sure that the patch would really hold.",
+      "b2": true,
+      "chunks": [
+        [
+          "When I **eventually** used the **pump**,",
+          "마침내 펌프를 썼을 때"
+        ],
+        [
+          "I asked Mr. Han",
+          "나는 한 씨 아저씨에게 부탁했다"
+        ],
+        [
+          "to wait an hour with me,",
+          "나와 한 시간 기다려 달라고"
+        ],
+        [
+          "because I wanted to be sure",
+          "확인하고 싶었기 때문이다"
+        ],
+        [
+          "that the patch would really hold.",
+          "패치가 정말 버틸지"
+        ]
+      ]
+    },
+    {
+      "en": "If the shop had been open, I would have paid someone else to fix it, and I would never have learned such a useful skill.",
+      "b2": true,
+      "chunks": [
+        [
+          "If the shop had been open,",
+          "가게가 문을 열었더라면"
+        ],
+        [
+          "I would have paid someone else",
+          "나는 다른 사람에게 돈을 냈을 것이다"
+        ],
+        [
+          "to fix it,",
+          "그것을 고치라고"
+        ],
+        [
+          "and I would never have learned",
+          "그리고 결코 배우지 못했을 것이다"
+        ],
+        [
+          "such a useful skill.",
+          "이렇게 쓸모 있는 기술을"
+        ]
+      ]
+    },
+    {
+      "en": "Now I carry a **spare** tube in my bag, and I feel much more **confident** about riding to places far from home.",
+      "chunks": [
+        [
+          "Now I carry a **spare** tube",
+          "이제 나는 여분의 튜브를 가지고 다니고"
+        ],
+        [
+          "in my bag,",
+          "가방에"
+        ],
+        [
+          "and I feel much more **confident**",
+          "훨씬 더 자신 있다"
+        ],
+        [
+          "about riding to places",
+          "여러 곳으로 자전거를 타고 가는 것이"
+        ],
+        [
+          "far from home.",
+          "집에서 먼"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "flat",
+      "바람이 빠진, 펑크 난"
+    ],
+    [
+      "sharp",
+      "날카로운"
+    ],
+    [
+      "leak",
+      "새는 곳, 누출"
+    ],
+    [
+      "bubble",
+      "거품, 기포"
+    ],
+    [
+      "glue",
+      "접착제, 풀"
+    ],
+    [
+      "patch",
+      "(구멍 메우는) 조각, 패치"
+    ],
+    [
+      "eventually",
+      "결국, 마침내"
+    ],
+    [
+      "pump",
+      "펌프"
+    ],
+    [
+      "spare",
+      "여분의, 예비의"
+    ],
+    [
+      "confident",
+      "자신 있는"
+    ]
+  ],
+  "syn": {
+    "sharp": [
+      "pointed"
+    ],
+    "leak": [
+      "hole"
+    ],
+    "eventually": [
+      "finally",
+      "in the end"
+    ],
+    "spare": [
+      "extra"
+    ],
+    "confident": [
+      "sure"
+    ],
+    "glue": [
+      "adhesive"
+    ]
+  },
+  "points": [
+    {
+      "title": "must have + 과거분사: 틀림없이 ~했을 것이다",
+      "body": "2번 문장 `I must have run over something sharp`는 '날카로운 것을 밟고 지나간 게 틀림없다'는 뜻이에요. 지나가는 순간을 직접 보지는 못했지만, 타이어 속 유리 조각이라는 증거를 보고 과거 일을 강하게 추측할 때 써요. `must ride`가 아니라 `must have run`이라서 지금이 아닌 '그때' 일에 대한 추측이 돼요."
+    },
+    {
+      "title": "If + had p.p., would have p.p.: 실제와 반대인 과거 가정",
+      "body": "9번 문장 `If the shop had been open, I would have paid someone else`는 '가게가 열려 있었더라면 다른 사람에게 돈을 냈을 것이다'라는 뜻이에요. 실제로는 가게가 닫혀 있었고 돈을 내지 않았어요. 뒤의 `would never have learned`(결코 배우지 못했을 것이다)까지 읽으면, 가게가 닫힌 덕분에 기술을 배웠다는 속뜻이 보여요."
+    }
+  ],
+  "answers": [
+    "지난 토요일 아침, 농산물 시장에 자전거를 타고 가고 있는데 갑자기 뒷바퀴가 펑크 났다.",
+    "집에서 타이어를 살펴보니 작은 유리 조각이 있었으니, 공원 근처에서 뭔가 날카로운 것을 밟고 지나간 게 틀림없었다.",
+    "그날 자전거 가게가 문을 닫아서, 이웃 한 씨 아저씨가 공구를 빌려주고 가르쳐 주겠다고 했을 때 안심이 됐다.",
+    "먼저 우리는 튜브를 꺼내 공기를 채운 뒤, 새는 곳을 찾으려고 물이 담긴 그릇에 넣었다.",
+    "한 곳에서 가느다란 기포 줄기가 올라와서 구멍이 정확히 어디 있는지 알 수 있었다.",
+    "그 부분을 사포로 문지른 뒤 구멍 둘레에 접착제를 조금 펴 바르고, 몇 분 기다렸다가 고무 패치를 있는 힘껏 눌러 붙였다.",
+    "타이어를 다시 끼우는 동안 나는 몇 번 실수했지만, 한 씨 아저씨는 꾹 참고 내가 부탁할 때만 도와주었다.",
+    "마침내 펌프로 바람을 넣었을 때, 패치가 정말 버티는지 확인하고 싶어서 한 씨 아저씨에게 한 시간만 같이 기다려 달라고 했다.",
+    "가게가 문을 열었더라면 나는 다른 사람에게 돈을 내고 고쳤을 테고, 이렇게 쓸모 있는 기술은 결코 배우지 못했을 것이다.",
+    "이제 나는 가방에 여분의 튜브를 넣고 다니고, 집에서 먼 곳까지 자전거를 타고 가는 데 훨씬 자신이 생겼다."
+  ],
+  "advanced": [
+    {
+      "word": "puncture",
+      "meaning": "(타이어의) 펑크, 구멍",
+      "confuse": "punctual(시간을 잘 지키는)과 혼동 주의",
+      "example": "A tiny piece of glass caused the **puncture**.",
+      "example_ko": "작은 유리 조각 하나가 펑크를 냈습니다."
+    },
+    {
+      "word": "deflate",
+      "meaning": "(공기가) 빠지다",
+      "confuse": "inflate(부풀리다)와 반대말",
+      "example": "The back tire **deflated** on the way to the market.",
+      "example_ko": "시장에 가는 길에 뒷바퀴 바람이 빠졌습니다."
+    },
+    {
+      "word": "pinpoint",
+      "meaning": "정확히 찾아내다",
+      "confuse": null,
+      "example": "The bubbles helped us **pinpoint** the hole.",
+      "example_ko": "기포 덕분에 우리는 구멍을 정확히 찾아냈습니다."
+    },
+    {
+      "word": "adhesive",
+      "meaning": "접착제",
+      "confuse": "adhere(들러붙다, 지키다)는 동사",
+      "example": "I spread a thin layer of **adhesive** around the hole.",
+      "example_ko": "나는 구멍 둘레에 접착제를 얇게 펴 발랐습니다."
+    },
+    {
+      "word": "fumble",
+      "meaning": "(손으로) 더듬거리다, 서툴게 다루다",
+      "confuse": "stumble(발을 헛디디다)과 혼동 주의",
+      "example": "I **fumbled** with the tire for a long time.",
+      "example_ko": "나는 한참 동안 타이어를 서툴게 만지작거렸습니다."
+    },
+    {
+      "word": "self-reliant",
+      "meaning": "자립적인, 남에게 기대지 않는",
+      "confuse": "reliable(믿을 수 있는)과 혼동 주의",
+      "example": "Fixing the bike made me more **self-reliant**.",
+      "example_ko": "자전거를 고치면서 나는 더 자립적이 되었습니다."
+    },
+    {
+      "word": "makeshift",
+      "meaning": "임시변통의, 임시의",
+      "confuse": null,
+      "example": "A bowl of water became our **makeshift** testing tool.",
+      "example_ko": "물그릇 하나가 우리의 임시 검사 도구가 되었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용으로 알맞은 것은?",
+      "options": [
+        "이웃이 펑크 난 자전거를 대신 고쳐 준 이야기",
+        "펑크 난 자전거를 이웃에게 배워 직접 고친 이야기",
+        "자전거 가게에서 새 타이어를 산 이야기"
+      ],
+      "answer": 1,
+      "ref": [
+        3,
+        7,
+        9
+      ],
+      "why": "가게가 닫혀 있어 한 씨 아저씨에게 배우며 내가 직접 고쳤어요. 아저씨는 부탁할 때만 도와주었어요."
+    },
+    {
+      "q": "튜브의 구멍 위치를 어떻게 찾았나요?",
+      "options": [
+        "튜브를 물그릇에 넣어 기포가 나오는 곳을 봤다",
+        "사포로 튜브 전체를 문질러 봤다",
+        "펌프로 바람을 넣고 소리를 들었다"
+      ],
+      "answer": 0,
+      "ref": [
+        4,
+        5
+      ],
+      "why": "공기를 채운 튜브를 물그릇에 넣자 한 곳에서 기포가 올라와 구멍 위치를 알았어요. 사포는 구멍을 찾은 뒤 패치를 붙이기 전에 썼어요."
+    },
+    {
+      "q": "8번 문장을 읽고 알 수 있는 것은?",
+      "options": [
+        "펌프가 고장 나서 한 시간을 기다렸다",
+        "한 씨 아저씨가 먼저 기다리자고 했다",
+        "나는 패치가 잘 붙었는지 아직 확신하지 못했다"
+      ],
+      "answer": 2,
+      "ref": [
+        8
+      ],
+      "why": "`I wanted to be sure that the patch would really hold`는 패치가 정말 버틸지 확인하고 싶었다는 뜻이라, 아직 확신이 없었던 거예요. 기다리자고 한 사람은 나예요."
+    }
+  ],
+  "source": null,
+  "photo_scene": "Close-up of two pairs of hands pressing a small rubber patch onto a black bicycle inner tube beside a metal bowl of water, on a wooden workbench in a garage, soft morning daylight from the side.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "I was riding my bike to the market when the back tire went **flat**.",
+          "chunks": [
+            [
+              "I was riding my bike",
+              "나는 자전거를 타고 가고 있었다"
+            ],
+            [
+              "to the market",
+              "시장으로"
+            ],
+            [
+              "when the back tire went **flat**.",
+              "그때 뒷바퀴가 펑크 났다"
+            ]
+          ]
+        },
+        {
+          "en": "At home, I found something **sharp** in the tire: a small piece of glass.",
+          "chunks": [
+            [
+              "At home, I found",
+              "집에서 나는 발견했다"
+            ],
+            [
+              "something **sharp** in the tire:",
+              "타이어 속 날카로운 것을"
+            ],
+            [
+              "a small piece of glass.",
+              "작은 유리 조각이었다"
+            ]
+          ]
+        },
+        {
+          "en": "The bike shop was closed, so my neighbor Mr. Han offered to help me.",
+          "chunks": [
+            [
+              "The bike shop was closed,",
+              "자전거 가게는 문을 닫았다"
+            ],
+            [
+              "so my neighbor Mr. Han",
+              "그래서 이웃 한 씨 아저씨가"
+            ],
+            [
+              "offered to help me.",
+              "나를 돕겠다고 했다"
+            ]
+          ]
+        },
+        {
+          "en": "We put the tube in a bowl of water to find the **leak**.",
+          "chunks": [
+            [
+              "We put the tube",
+              "우리는 튜브를 넣었다"
+            ],
+            [
+              "in a bowl of water",
+              "물그릇에"
+            ],
+            [
+              "to find the **leak**.",
+              "새는 곳을 찾으려고"
+            ]
+          ]
+        },
+        {
+          "en": "Small **bubbles** came out of one spot, so we found the hole.",
+          "chunks": [
+            [
+              "Small **bubbles** came out",
+              "작은 기포들이 올라왔다"
+            ],
+            [
+              "of one spot,",
+              "한 곳에서"
+            ],
+            [
+              "so we found the hole.",
+              "그래서 우리는 구멍을 찾았다"
+            ]
+          ]
+        },
+        {
+          "en": "I put some **glue** on the hole and pressed a **patch** on it.",
+          "chunks": [
+            [
+              "I put some **glue**",
+              "나는 접착제를 조금 발랐다"
+            ],
+            [
+              "on the hole",
+              "구멍에"
+            ],
+            [
+              "and pressed a **patch** on it.",
+              "그리고 패치를 그 위에 눌러 붙였다"
+            ]
+          ]
+        },
+        {
+          "en": "I made some mistakes, but Mr. Han was very patient.",
+          "chunks": [
+            [
+              "I made some mistakes,",
+              "나는 몇 번 실수했다"
+            ],
+            [
+              "but Mr. Han was very patient.",
+              "하지만 한 씨 아저씨는 아주 참을성 있었다"
+            ]
+          ]
+        },
+        {
+          "en": "**Eventually**, I used the **pump**, and we waited an hour to check the tire.",
+          "chunks": [
+            [
+              "**Eventually**, I used the **pump**,",
+              "마침내 나는 펌프를 썼고"
+            ],
+            [
+              "and we waited an hour",
+              "우리는 한 시간 기다렸다"
+            ],
+            [
+              "to check the tire.",
+              "타이어를 확인하려고"
+            ]
+          ]
+        },
+        {
+          "en": "Because the shop was closed, I learned a new skill.",
+          "chunks": [
+            [
+              "Because the shop was closed,",
+              "가게가 문을 닫아서"
+            ],
+            [
+              "I learned a new skill.",
+              "나는 새 기술을 배웠다"
+            ]
+          ]
+        },
+        {
+          "en": "Now I carry a **spare** tube, and I feel more **confident** on my bike.",
+          "chunks": [
+            [
+              "Now I carry a **spare** tube,",
+              "이제 나는 여분의 튜브를 가지고 다닌다"
+            ],
+            [
+              "and I feel more **confident**",
+              "그리고 더 자신 있다"
+            ],
+            [
+              "on my bike.",
+              "자전거를 탈 때"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "나는 시장으로 자전거를 타고 가고 있었는데, 그때 뒷바퀴가 펑크 났다.",
+        "집에서 나는 타이어 속에서 날카로운 것을 찾았다. 작은 유리 조각이었다.",
+        "자전거 가게가 문을 닫아서, 이웃 한 씨 아저씨가 나를 돕겠다고 했다.",
+        "우리는 새는 곳을 찾으려고 튜브를 물그릇에 넣었다.",
+        "한 곳에서 작은 기포들이 올라와서 우리는 구멍을 찾았다.",
+        "나는 구멍에 접착제를 조금 바르고 그 위에 패치를 눌러 붙였다.",
+        "나는 몇 번 실수했지만, 한 씨 아저씨는 아주 참을성 있게 기다려 주었다.",
+        "마침내 나는 펌프를 썼고, 우리는 타이어를 확인하려고 한 시간 기다렸다.",
+        "가게가 문을 닫은 덕분에 나는 새 기술을 배웠다.",
+        "이제 나는 여분의 튜브를 가지고 다니고, 자전거를 탈 때 더 자신이 있다."
+      ]
+    }
+  }
+}
