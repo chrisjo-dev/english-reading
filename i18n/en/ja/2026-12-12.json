@@ -1,0 +1,149 @@
+{
+ "title_ko": "Seafood bowls at a harbor-town morning market",
+ "summary_ko": "This JLPT N3 Japanese passage follows a solo winter Saturday trip to a morning market in a harbor town. It is a made-up story for learners: the writer tastes dried fish and builds a seafood rice bowl with their own pick of sashimi, eating it while looking at the sea.",
+ "topic": "Harbor morning market",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "morning market",
+  "seafood bowl",
+  "harbor town",
+  "breakfast by the sea"
+ ],
+ "words": [
+  [
+   "{朝市|あさいち}",
+   "morning market"
+  ],
+  [
+   "{向|む}かう",
+   "to head for"
+  ],
+  [
+   "{潮風|しおかぜ}",
+   "sea breeze"
+  ],
+  [
+   "{市場|いちば}",
+   "market"
+  ],
+  [
+   "{響|ひび}く",
+   "to echo, to ring out"
+  ],
+  [
+   "{干物|ひもの}",
+   "dried fish"
+  ],
+  [
+   "{脂|あぶら}",
+   "fat, oil"
+  ],
+  [
+   "お{土産|みやげ}",
+   "souvenir, gift"
+  ],
+  [
+   "{刺身|さしみ}",
+   "sashimi (sliced raw fish)"
+  ],
+  [
+   "{挑戦|ちょうせん}",
+   "challenge, try"
+  ],
+  [
+   "{眺|なが}める",
+   "to gaze at"
+  ],
+  [
+   "{味噌汁|みそしる}",
+   "miso soup"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～つもり (intend to, plan to)",
+   "body": "`{食|た}べるつもりだった` means 'I was planning to eat', and `{食|た}べてみるつもりです` means 'I plan to try eating'. Dictionary form + `つもり` states a plan you have already decided on. The past `つもりだった` describes what you planned at that time."
+  },
+  {
+   "title": "～たびに and the passive かけられる",
+   "body": "`{回|まわ}るたびに` means 'every time I went around (the stalls)': each time one thing happens, the same result follows. The next part, `{声|こえ}をかけられて`, is the passive of `かける`: the stall people called out to me. The subject 'I' is left unsaid."
+  }
+ ],
+ "answers": [
+  "At 6 a.m. on Saturday, while it was still dark, I took a train by myself heading for the morning market in a harbor town.",
+  "I was planning to have breakfast at the morning market, so I only drank one cup of hot tea at home.",
+  "When I left the station, a cold sea breeze was blowing, and lots of small boats were lined up in the harbor.",
+  "Inside the market there were about 50 stalls, and the lively voices of people selling fish and vegetables were ringing out.",
+  "While I was looking at dried fish at one shop, the old woman running it said, \"Try one that's grilled,\" and gave me a piece.",
+  "It was rich and fatty and very tasty, so I bought three as souvenirs for my family.",
+  "Next, I tried a 'make-your-own seafood bowl', where you buy just the rice and top it with the sashimi you like.",
+  "Every time I went around the stalls, people called out, \"How about this one too?\", and my bowl quickly filled up.",
+  "Gazing at the sea, I slowly ate the seafood bowl together with hot miso soup.",
+  "I have been to this town once before in summer, but next time I plan to come in spring and try the fish of a different season too."
+ ],
+ "advanced": [
+  {
+   "word": "{賑|にぎ}わう",
+   "meaning": "to be lively, to be bustling",
+   "confuse": "`{混|こ}む` suggests a crowd that is uncomfortable; `{賑|にぎ}わう` has a positive, lively feeling.",
+   "example": "{朝市|あさいち}は{朝|あさ}6{時|じ}から{多|おお}くの{人|ひと}で**{賑|にぎ}わって**いました。",
+   "example_ko": "The morning market was bustling with many people from 6 a.m."
+  },
+  {
+   "word": "{鮮度|せんど}",
+   "meaning": "freshness",
+   "confuse": null,
+   "example": "{港|みなと}のすぐ{近|ちか}くなので、{魚|さかな}の**{鮮度|せんど}**がとても{高|たか}いです。",
+   "example_ko": "Because it is right next to the harbor, the fish is very fresh."
+  },
+  {
+   "word": "{漁港|ぎょこう}",
+   "meaning": "fishing port",
+   "confuse": null,
+   "example": "{駅|えき}を{出|で}ると、{小|ちい}さい{船|ふね}が{並|なら}ぶ**{漁港|ぎょこう}**が{見|み}えました。",
+   "example_ko": "When I left the station, I could see a fishing port lined with small boats."
+  },
+  {
+   "word": "{旬|しゅん}",
+   "meaning": "in season, peak season (of food)",
+   "confuse": "`{季節|きせつ}` is the season itself; `{旬|しゅん}` is the time when a food tastes best.",
+   "example": "{次|つぎ}は{春|はる}に{来|き}て、**{旬|しゅん}**の{魚|さかな}を{食|た}べてみたいです。",
+   "example_ko": "Next time I want to come in spring and eat fish that is in season."
+  },
+  {
+   "word": "{手頃|てごろ}",
+   "meaning": "reasonable, affordable",
+   "confuse": null,
+   "example": "{干物|ひもの}は**{手頃|てごろ}**な{値段|ねだん}だったので、お{土産|みやげ}に3{枚|まい}{買|か}いました。",
+   "example_ko": "The dried fish was reasonably priced, so I bought three as souvenirs."
+  },
+  {
+   "word": "{堪能|たんのう}する",
+   "meaning": "to fully enjoy",
+   "confuse": "There is also the adjective `{堪能|たんのう}だ`, 'skilled'. The verb `{堪能|たんのう}する` means 'to enjoy to the full'.",
+   "example": "{海|うみ}を{眺|なが}めながら、{海鮮丼|かいせんどん}を**{堪能|たんのう}しました**。",
+   "example_ko": "Gazing at the sea, I fully enjoyed the seafood bowl."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "At 6 a.m. on Saturday, I headed to the morning market alone.",
+    "I didn't eat breakfast and drank a cup of tea.",
+    "When I left the station, the sea wind was cold.",
+    "There were about 50 stalls at the market.",
+    "An old woman gave me a piece of dried fish.",
+    "It was very tasty, so I bought three as souvenirs.",
+    "Next, I put sashimi on rice.",
+    "The stall people talked to me, and my bowl soon filled up.",
+    "I ate it with miso soup while looking at the sea.",
+    "I have come here in summer too, but next time I will come in spring."
+   ]
+  }
+ }
+}
