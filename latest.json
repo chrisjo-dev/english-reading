@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "words_total": 1568,
+ "date": "2026-12-12",
+ "words_total": 1580,
  "langs": {
   "en": {
    "count": 70,
@@ -145,70 +145,70 @@
    }
   },
   "de": {
-   "count": 45,
-   "latest": "2026-12-11",
-   "topic": "비둘기 시선 경고",
+   "count": 46,
+   "latest": "2026-12-12",
+   "topic": "뤼베크 홀스텐 문",
    "sentences": [
-    "Forschende aus Konstanz haben gezeigt, dass **Tauben** ihre Nachbarn vor Gefahr **warnen** können, ohne einen einzigen Laut zu machen.",
-    "Die Studie wurde Anfang Dezember in der Fachzeitschrift PLOS Biology **veröffentlicht** und stammt vom Max-Planck-Institut für Verhaltensbiologie und der Universität Konstanz.",
-    "Für das Experiment suchten **Schwärme** von jeweils zehn Tauben in einer Scheune nach Körnern, während 32 Kameras jede Bewegung aufzeichneten.",
-    "An Kopf und Rücken trugen die Vögel kleine reflektierende Marker, sodass man später genau **berechnen** konnte, was jede Taube gesehen hatte."
+    "An einem kalten Samstag im Dezember fuhr ich mit dem Regionalzug nach Lübeck, weil eine Freundin mir die Stadt **empfohlen** hatte.",
+    "Schon auf dem Weg vom Bahnhof sah ich das berühmte Holstentor, dessen zwei runde Türme ein wenig **schief** stehen.",
+    "Das aus dunkelroten **Ziegeln** gebaute Tor ist so schwer, dass es im weichen Boden über viele Jahrhunderte langsam **eingesunken** ist.",
+    "Hinter dem Tor beginnt die Altstadt, die auf einer kleinen **Insel** liegt und rundherum von Wasser umgeben ist."
    ],
    "chips": [
-    "10문장",
+    "9문장",
     "B1 위주",
     "B2 3문장",
-    "약 6분"
+    "약 5분"
    ],
-   "answer": "콘스탄츠의 연구자들은 비둘기가 소리 하나 내지 않고도 이웃에게 위험을 알릴 수 있다는 것을 보여 주었습니다.",
+   "answer": "12월의 어느 추운 토요일, 친구가 추천해 준 도시라서 저는 지역 열차를 타고 뤼베크에 갔습니다.",
    "words": [
     [
-     "Taube",
-     "비둘기 (여성 die, 복수 Tauben)"
+     "empfehlen",
+     "추천하다, 권하다"
     ],
     [
-     "warnen",
-     "경고하다"
+     "schief",
+     "기울어진, 비뚤어진"
     ],
     [
-     "veröffentlichen",
-     "발표하다, 게재하다"
+     "Ziegel",
+     "벽돌 (남성 der, 복수 Ziegel)"
     ],
     [
-     "Schwarm",
-     "(새, 물고기의) 떼 (남성 der, 복수 Schwärme)"
+     "einsinken",
+     "가라앉다, 꺼지다"
     ],
     [
-     "berechnen",
-     "계산하다"
+     "Insel",
+     "섬 (여성 die, 복수 Inseln)"
     ],
     [
-     "Raubvogel",
-     "맹금류 (남성 der, 복수 Raubvögel)"
+     "Innenhof",
+     "안뜰, 중정 (남성 der, 복수 Innenhöfe)"
     ],
     [
-     "vortäuschen",
-     "꾸미다, 가장하다"
+     "gemütlich",
+     "아늑한, 편안한"
     ],
     [
-     "auslösen",
-     "일으키다, 유발하다"
+     "Marzipan",
+     "마르치판 (중성 das)"
     ],
     [
-     "bemerken",
-     "알아채다"
+     "Mandel",
+     "아몬드 (여성 die, 복수 Mandeln)"
     ],
     [
-     "wahrnehmen",
-     "지각하다, 알아차리다"
+     "eisig",
+     "얼음같이 찬, 몹시 추운"
     ],
     [
-     "reagieren",
-     "반응하다"
+     "Rückfahrt",
+     "돌아오는 길, 귀로 (여성 die, 복수 Rückfahrten)"
     ],
     [
-     "Blick",
-     "시선, 눈길 (남성 der, 복수 Blicke)"
+     "überlegen",
+     "곰곰이 생각하다, 궁리하다"
     ]
    ],
    "review": {
@@ -219,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-12",
+   "topic": "뤼베크 홀스텐 문"
+  },
   {
    "lang": "en",
    "day": "2026-12-11",
@@ -318,14 +323,9 @@
    "lang": "ja",
    "day": "2026-12-05",
    "topic": "수빙 산행"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-05",
-   "topic": "베른 아케이드"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-11/en/"
+  "en": "/de/2026-12-12/en/"
  }
 }
