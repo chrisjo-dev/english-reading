@@ -1,0 +1,718 @@
+{
+  "date": "2026-12-12",
+  "category": "culture",
+  "topic": "뤼베크 홀스텐 문",
+  "title_ko": "기울어진 성문과 마르치판의 도시 뤼베크",
+  "headline": "Ein Wintertag in Lübeck",
+  "chips": [
+    "9문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-lassen",
+      "b-konjunktiv-wuerde"
+    ],
+    "a": [
+      "a-um-zu"
+    ]
+  },
+  "keywords": [
+    "성문",
+    "마르치판",
+    "안뜰",
+    "겨울 당일 나들이"
+  ],
+  "summary_ko": "친구의 추천으로 겨울 뤼베크에 다녀온 여행자의 하루를 지어낸 이야기로 쓴 B1~B2 독일어 지문이에요. 땅속으로 조금씩 가라앉아 기울어진 홀스텐 문과 섬 위의 구시가지, 아몬드로 만든 마르치판 이야기를 담았어요.",
+  "photo_scene": "Close-up on a cold clear December afternoon of a slice of marzipan cake and a cup of tea on a small wooden cafe table, an old dark red brick city gate with two round towers softly blurred outside the window behind.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "An einem kalten Samstag im Dezember fuhr ich mit dem Regionalzug nach Lübeck, weil eine Freundin mir die Stadt **empfohlen** hatte.",
+      "b2": false,
+      "chunks": [
+        [
+          "An einem kalten Samstag im Dezember",
+          "12월의 어느 추운 토요일에"
+        ],
+        [
+          "fuhr ich",
+          "나는 갔습니다"
+        ],
+        [
+          "mit dem Regionalzug",
+          "지역 열차를 타고"
+        ],
+        [
+          "nach Lübeck,",
+          "뤼베크로"
+        ],
+        [
+          "weil eine Freundin mir",
+          "한 친구가 나에게"
+        ],
+        [
+          "die Stadt **empfohlen** hatte.",
+          "그 도시를 추천했기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Schon auf dem Weg vom Bahnhof sah ich das berühmte Holstentor, dessen zwei runde Türme ein wenig **schief** stehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Schon auf dem Weg vom Bahnhof",
+          "벌써 역에서 오는 길에"
+        ],
+        [
+          "sah ich",
+          "나는 보았습니다"
+        ],
+        [
+          "das berühmte Holstentor,",
+          "유명한 홀스텐 문을"
+        ],
+        [
+          "dessen zwei runde Türme",
+          "그 문의 둥근 탑 두 개는"
+        ],
+        [
+          "ein wenig **schief** stehen.",
+          "조금 기울어져 서 있습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Das aus dunkelroten **Ziegeln** gebaute Tor ist so schwer, dass es im weichen Boden über viele Jahrhunderte langsam **eingesunken** ist.",
+      "b2": true,
+      "chunks": [
+        [
+          "Das aus dunkelroten **Ziegeln** gebaute Tor",
+          "검붉은 벽돌로 지은 그 문은"
+        ],
+        [
+          "ist so schwer,",
+          "아주 무거워서"
+        ],
+        [
+          "dass es",
+          "그것은"
+        ],
+        [
+          "im weichen Boden",
+          "무른 땅속으로"
+        ],
+        [
+          "über viele Jahrhunderte",
+          "수백 년에 걸쳐"
+        ],
+        [
+          "langsam **eingesunken** ist.",
+          "천천히 가라앉았습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Hinter dem Tor beginnt die Altstadt, die auf einer kleinen **Insel** liegt und rundherum von Wasser umgeben ist.",
+      "b2": false,
+      "chunks": [
+        [
+          "Hinter dem Tor",
+          "문 뒤에서"
+        ],
+        [
+          "beginnt die Altstadt,",
+          "구시가지가 시작됩니다"
+        ],
+        [
+          "die auf einer kleinen **Insel** liegt",
+          "그곳은 작은 섬 위에 있고"
+        ],
+        [
+          "und rundherum",
+          "그리고 빙 둘러"
+        ],
+        [
+          "von Wasser umgeben ist.",
+          "물로 둘러싸여 있습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Besonders gefielen mir die engen Gänge, die durch niedrige Türen in versteckte **Innenhöfe** mit kleinen, bunten Häusern führen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Besonders gefielen mir",
+          "특히 내 마음에 들었던 것은"
+        ],
+        [
+          "die engen Gänge,",
+          "좁은 통로들이었습니다"
+        ],
+        [
+          "die durch niedrige Türen",
+          "그 통로들은 낮은 문을 지나"
+        ],
+        [
+          "in versteckte **Innenhöfe**",
+          "숨겨진 안뜰로"
+        ],
+        [
+          "mit kleinen, bunten Häusern führen.",
+          "작고 알록달록한 집들이 있는 곳으로 이어집니다"
+        ]
+      ]
+    },
+    {
+      "en": "Am Nachmittag setzte ich mich in ein **gemütliches** Café und ließ mir ein Stück Torte und einen Tee bringen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Nachmittag",
+          "오후에"
+        ],
+        [
+          "setzte ich mich",
+          "나는 앉았습니다"
+        ],
+        [
+          "in ein **gemütliches** Café",
+          "아늑한 카페에"
+        ],
+        [
+          "und ließ mir",
+          "그리고 나에게 ~하게 했습니다"
+        ],
+        [
+          "ein Stück Torte und einen Tee",
+          "케이크 한 조각과 차 한 잔을"
+        ],
+        [
+          "bringen.",
+          "가져다주게"
+        ]
+      ]
+    },
+    {
+      "en": "Die Kellnerin erzählte mir, dass gutes **Marzipan** vor allem aus gemahlenen **Mandeln** und Zucker besteht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Kellnerin",
+          "여종업원이"
+        ],
+        [
+          "erzählte mir,",
+          "나에게 이야기해 주었습니다"
+        ],
+        [
+          "dass gutes **Marzipan**",
+          "좋은 마르치판은"
+        ],
+        [
+          "vor allem",
+          "주로"
+        ],
+        [
+          "aus gemahlenen **Mandeln** und Zucker",
+          "간 아몬드와 설탕으로"
+        ],
+        [
+          "besteht.",
+          "이루어진다고"
+        ]
+      ]
+    },
+    {
+      "en": "Ohne den **eisigen** Wind vom Wasser wäre ich gern noch länger durch die Gassen gelaufen, doch es wurde schon früh dunkel.",
+      "b2": true,
+      "chunks": [
+        [
+          "Ohne den **eisigen** Wind",
+          "얼음같이 찬 바람이 없었다면"
+        ],
+        [
+          "vom Wasser",
+          "물에서 부는"
+        ],
+        [
+          "wäre ich gern",
+          "나는 기꺼이 ~했을 것입니다"
+        ],
+        [
+          "noch länger",
+          "더 오래"
+        ],
+        [
+          "durch die Gassen gelaufen,",
+          "골목길을 걸어 다녔을"
+        ],
+        [
+          "doch es wurde",
+          "하지만 ~졌습니다"
+        ],
+        [
+          "schon früh dunkel.",
+          "벌써 일찍 어두워"
+        ]
+      ]
+    },
+    {
+      "en": "Auf der **Rückfahrt** **überlegte** ich, dass ich im Sommer gern wiederkommen würde, um auf der Trave eine Bootsfahrt zu machen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Auf der **Rückfahrt**",
+          "돌아오는 길에"
+        ],
+        [
+          "**überlegte** ich,",
+          "나는 생각했습니다"
+        ],
+        [
+          "dass ich im Sommer",
+          "여름에"
+        ],
+        [
+          "gern wiederkommen würde,",
+          "다시 오고 싶다고"
+        ],
+        [
+          "um auf der Trave",
+          "트라베강에서"
+        ],
+        [
+          "eine Bootsfahrt zu machen.",
+          "배를 타기 위해"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "empfehlen",
+      "추천하다, 권하다"
+    ],
+    [
+      "schief",
+      "기울어진, 비뚤어진"
+    ],
+    [
+      "Ziegel",
+      "벽돌 (남성 der, 복수 Ziegel)"
+    ],
+    [
+      "einsinken",
+      "가라앉다, 꺼지다"
+    ],
+    [
+      "Insel",
+      "섬 (여성 die, 복수 Inseln)"
+    ],
+    [
+      "Innenhof",
+      "안뜰, 중정 (남성 der, 복수 Innenhöfe)"
+    ],
+    [
+      "gemütlich",
+      "아늑한, 편안한"
+    ],
+    [
+      "Marzipan",
+      "마르치판 (중성 das)"
+    ],
+    [
+      "Mandel",
+      "아몬드 (여성 die, 복수 Mandeln)"
+    ],
+    [
+      "eisig",
+      "얼음같이 찬, 몹시 추운"
+    ],
+    [
+      "Rückfahrt",
+      "돌아오는 길, 귀로 (여성 die, 복수 Rückfahrten)"
+    ],
+    [
+      "überlegen",
+      "곰곰이 생각하다, 궁리하다"
+    ]
+  ],
+  "forms": {
+    "empfehlen": [
+      "empfohlen"
+    ],
+    "schief": [
+      "schiefen"
+    ],
+    "einsinken": [
+      "eingesunken"
+    ],
+    "Innenhof": [
+      "Innenhöfe"
+    ],
+    "gemütlich": [
+      "gemütliches"
+    ],
+    "Mandel": [
+      "Mandeln"
+    ],
+    "eisig": [
+      "eisigen"
+    ],
+    "überlegen": [
+      "überlegte",
+      "überlege"
+    ]
+  },
+  "syn": {
+    "empfehlen": [
+      "raten"
+    ],
+    "Ziegel": [
+      "Backstein"
+    ],
+    "Innenhof": [
+      "Hof"
+    ],
+    "gemütlich": [
+      "behaglich"
+    ],
+    "eisig": [
+      "eiskalt"
+    ],
+    "Rückfahrt": [
+      "Heimfahrt"
+    ],
+    "überlegen": [
+      "nachdenken"
+    ]
+  },
+  "points": [
+    {
+      "title": "사역 lassen — 남에게 시키기",
+      "body": "`ließ mir ein Stück Torte und einen Tee bringen`은 '내가 직접 가져온' 것이 아니라 '종업원이 가져다주게 했다'는 뜻이에요. `lassen` + 동사원형은 '~하게 하다, ~시키다'로, 실제로 행동하는 사람은 따로 있습니다. `lassen`이 정동사 자리(2번째)에 오고 `bringen`은 문장 맨 끝으로 가요. `mir`(3격)는 '나를 위해, 나에게'를 나타냅니다. 같은 틀로 `Ich lasse mein Fahrrad reparieren.`(자전거를 수리 맡긴다)처럼 씁니다."
+    },
+    {
+      "title": "Konjunktiv II — 바람과 아쉬움",
+      "body": "`dass ich im Sommer gern wiederkommen würde`는 `würde` + 동사원형으로 '다시 오고 싶다'는 바람을 부드럽게 말해요. 부문장이라 `würde`가 맨 끝에 옵니다. `Ohne den eisigen Wind ... wäre ich gern noch länger ... gelaufen`은 과거 사실과 반대되는 가정이에요. `wäre/hätte` + 과거분사로 '바람이 없었다면 더 걸었을 텐데(실제로는 못 걸었다)'라는 아쉬움을 나타냅니다. `laufen`은 완료형에 `sein`을 써서 `hätte`가 아니라 `wäre`가 됐어요."
+    }
+  ],
+  "answers": [
+    "12월의 어느 추운 토요일, 친구가 추천해 준 도시라서 저는 지역 열차를 타고 뤼베크에 갔습니다.",
+    "역에서 걸어오는 길에 벌써 유명한 홀스텐 문이 보였는데, 둥근 탑 두 개가 조금 기울어져 서 있습니다.",
+    "검붉은 벽돌로 지은 이 문은 너무 무거워서 수백 년에 걸쳐 무른 땅속으로 천천히 가라앉았습니다.",
+    "문 뒤로는 구시가지가 시작되는데, 구시가지는 작은 섬 위에 있고 사방이 물로 둘러싸여 있습니다.",
+    "특히 좋았던 것은 좁은 통로들이었는데, 낮은 문을 지나면 작고 알록달록한 집들이 있는 숨은 안뜰이 나옵니다.",
+    "오후에는 아늑한 카페에 앉아 케이크 한 조각과 차 한 잔을 주문했습니다.",
+    "종업원은 좋은 마르치판이 주로 간 아몬드와 설탕으로 만들어진다고 이야기해 주었습니다.",
+    "물에서 불어오는 얼음장 같은 바람만 아니었다면 골목을 더 오래 걸었을 텐데, 날이 벌써 일찍 어두워졌습니다.",
+    "돌아오는 기차에서 저는 여름에 트라베강에서 배를 타러 다시 오고 싶다고 생각했습니다."
+  ],
+  "advanced": [
+    {
+      "word": "versinken",
+      "meaning": "가라앉다, 빠지다",
+      "confuse": "`einsinken`은 일부만 꺼져 들어가는 것, `versinken`은 완전히 잠기는 것",
+      "example": "Das alte Schiff ist im Meer **versunken**.",
+      "example_ko": "그 오래된 배는 바다에 가라앉았습니다."
+    },
+    {
+      "word": "Stadtmauer",
+      "meaning": "성벽 (여성 die, 복수 Stadtmauern)",
+      "confuse": null,
+      "example": "Von der alten **Stadtmauer** ist nur noch ein Tor übrig.",
+      "example_ko": "옛 성벽에서 남은 것은 문 하나뿐입니다."
+    },
+    {
+      "word": "umgeben",
+      "meaning": "둘러싸다",
+      "confuse": "`umgeben`은 비분리 동사라 과거분사도 `umgeben`이다",
+      "example": "Das Schloss ist von einem großen Park **umgeben**.",
+      "example_ko": "그 성은 큰 공원으로 둘러싸여 있습니다."
+    },
+    {
+      "word": "malerisch",
+      "meaning": "그림 같은",
+      "confuse": null,
+      "example": "Das Dorf liegt **malerisch** an einem kleinen See.",
+      "example_ko": "그 마을은 작은 호숫가에 그림처럼 자리 잡고 있습니다."
+    },
+    {
+      "word": "Andenken",
+      "meaning": "기념품 (중성 das, 복수 Andenken)",
+      "confuse": "`Gedenken`은 '추모'",
+      "example": "Als **Andenken** kaufte ich eine kleine Tasse.",
+      "example_ko": "기념품으로 저는 작은 컵을 샀습니다."
+    },
+    {
+      "word": "Abstecher",
+      "meaning": "잠깐 들르기 (남성 der, 복수 Abstecher)",
+      "confuse": null,
+      "example": "Auf dem Weg nach Hamburg machten wir einen **Abstecher** ans Meer.",
+      "example_ko": "함부르크로 가는 길에 우리는 바닷가에 잠깐 들렀습니다."
+    },
+    {
+      "word": "Köstlichkeit",
+      "meaning": "별미 (여성 die, 복수 Köstlichkeiten)",
+      "confuse": null,
+      "example": "Die Torte war eine echte **Köstlichkeit**.",
+      "example_ko": "그 케이크는 정말 별미였습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "뤼베크 카페에서 마르치판 만드는 법을 배운 수업",
+        "겨울 뤼베크를 기차로 다녀온 하루 여행",
+        "홀스텐 문을 바로 세우는 공사 소식"
+      ],
+      "answer": 1,
+      "ref": [
+        1,
+        9
+      ],
+      "why": "친구의 추천으로 지역 열차를 타고 뤼베크에 가서 성문, 구시가지, 카페를 둘러본 하루 이야기예요."
+    },
+    {
+      "q": "종업원이 말한 좋은 마르치판의 주재료는?",
+      "options": [
+        "간 아몬드와 설탕",
+        "호두와 꿀",
+        "밀가루와 버터"
+      ],
+      "answer": 0,
+      "ref": [
+        7
+      ],
+      "why": "7번 문장에서 좋은 마르치판은 주로 간 아몬드(gemahlene Mandeln)와 설탕으로 이루어진다고 해요."
+    },
+    {
+      "q": "3번 문장에서 알 수 있는, 홀스텐 문의 탑이 기울어진 까닭은?",
+      "options": [
+        "바람이 세게 불어서 탑을 밀었다",
+        "일부러 비스듬하게 지었다",
+        "무거운 문이 무른 땅속으로 조금씩 가라앉았다"
+      ],
+      "answer": 2,
+      "ref": [
+        2,
+        3
+      ],
+      "why": "벽돌로 지은 문이 무거워서 무른 땅속으로 수백 년 동안 천천히 가라앉았다고 해요. 그래서 2번 문장처럼 탑이 기울어져 보여요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Eine Freundin hat mir Lübeck **empfohlen**, also fahre ich im Dezember hin.",
+          "chunks": [
+            [
+              "Eine Freundin",
+              "한 친구가"
+            ],
+            [
+              "hat mir Lübeck **empfohlen**,",
+              "나에게 뤼베크를 추천했습니다"
+            ],
+            [
+              "also fahre ich",
+              "그래서 나는 갑니다"
+            ],
+            [
+              "im Dezember hin.",
+              "12월에 그곳에"
+            ]
+          ]
+        },
+        {
+          "en": "Vom Bahnhof sehe ich das Holstentor mit zwei **schiefen** Türmen.",
+          "chunks": [
+            [
+              "Vom Bahnhof",
+              "역에서"
+            ],
+            [
+              "sehe ich",
+              "나는 봅니다"
+            ],
+            [
+              "das Holstentor",
+              "홀스텐 문을"
+            ],
+            [
+              "mit zwei **schiefen** Türmen.",
+              "기울어진 탑 두 개가 있는"
+            ]
+          ]
+        },
+        {
+          "en": "Das Tor ist aus **Ziegeln** gebaut und langsam in den Boden **eingesunken**.",
+          "chunks": [
+            [
+              "Das Tor",
+              "그 문은"
+            ],
+            [
+              "ist aus **Ziegeln** gebaut",
+              "벽돌로 지어졌고"
+            ],
+            [
+              "und langsam",
+              "천천히"
+            ],
+            [
+              "in den Boden **eingesunken**.",
+              "땅속으로 가라앉았습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Die Altstadt liegt auf einer **Insel**, und rundherum ist Wasser.",
+          "chunks": [
+            [
+              "Die Altstadt",
+              "구시가지는"
+            ],
+            [
+              "liegt auf einer **Insel**,",
+              "섬 위에 있습니다"
+            ],
+            [
+              "und rundherum",
+              "그리고 빙 둘러"
+            ],
+            [
+              "ist Wasser.",
+              "물이 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Kleine Gänge führen in versteckte **Innenhöfe** mit bunten Häusern.",
+          "chunks": [
+            [
+              "Kleine Gänge",
+              "작은 통로들이"
+            ],
+            [
+              "führen",
+              "이어집니다"
+            ],
+            [
+              "in versteckte **Innenhöfe**",
+              "숨겨진 안뜰로"
+            ],
+            [
+              "mit bunten Häusern.",
+              "알록달록한 집들이 있는"
+            ]
+          ]
+        },
+        {
+          "en": "Am Nachmittag gehe ich in ein **gemütliches** Café, um Torte zu essen.",
+          "chunks": [
+            [
+              "Am Nachmittag",
+              "오후에"
+            ],
+            [
+              "gehe ich",
+              "나는 갑니다"
+            ],
+            [
+              "in ein **gemütliches** Café,",
+              "아늑한 카페에"
+            ],
+            [
+              "um Torte zu essen.",
+              "케이크를 먹으려고"
+            ]
+          ]
+        },
+        {
+          "en": "**Marzipan** macht man vor allem aus **Mandeln** und Zucker.",
+          "chunks": [
+            [
+              "**Marzipan**",
+              "마르치판은"
+            ],
+            [
+              "macht man",
+              "사람들이 만듭니다"
+            ],
+            [
+              "vor allem",
+              "주로"
+            ],
+            [
+              "aus **Mandeln** und Zucker.",
+              "아몬드와 설탕으로"
+            ]
+          ]
+        },
+        {
+          "en": "Der Wind ist **eisig**, und es wird früh dunkel.",
+          "chunks": [
+            [
+              "Der Wind",
+              "바람은"
+            ],
+            [
+              "ist **eisig**,",
+              "얼음같이 찹니다"
+            ],
+            [
+              "und es wird",
+              "그리고 ~집니다"
+            ],
+            [
+              "früh dunkel.",
+              "일찍 어두워"
+            ]
+          ]
+        },
+        {
+          "en": "Auf der **Rückfahrt** **überlege** ich: Im Sommer komme ich wieder.",
+          "chunks": [
+            [
+              "Auf der **Rückfahrt**",
+              "돌아오는 길에"
+            ],
+            [
+              "**überlege** ich:",
+              "나는 생각합니다"
+            ],
+            [
+              "Im Sommer",
+              "여름에"
+            ],
+            [
+              "komme ich wieder.",
+              "나는 다시 와요"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "친구가 저에게 뤼베크를 추천해서, 저는 12월에 그곳에 갑니다.",
+        "역에서 기울어진 탑 두 개가 있는 홀스텐 문이 보입니다.",
+        "그 문은 벽돌로 지어졌고 천천히 땅속으로 가라앉았습니다.",
+        "구시가지는 섬 위에 있고, 사방이 물입니다.",
+        "작은 통로들이 알록달록한 집들이 있는 숨은 안뜰로 이어집니다.",
+        "오후에 저는 케이크를 먹으려고 아늑한 카페에 갑니다.",
+        "마르치판은 주로 아몬드와 설탕으로 만듭니다.",
+        "바람이 얼음장같이 차고, 날이 일찍 어두워집니다.",
+        "돌아오는 길에 저는 생각합니다. 여름에 다시 올 거예요."
+      ]
+    }
+  }
+}

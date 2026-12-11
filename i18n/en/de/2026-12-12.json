@@ -1,0 +1,609 @@
+{
+ "title_ko": "Lübeck, City of the Leaning Gate and Marzipan",
+ "summary_ko": "A made-up B1 to B2 German story about a traveler's winter day trip to Lübeck on a friend's recommendation. It covers the Holsten Gate, which leans because it slowly sank into the ground, the old town on an island, and marzipan made from almonds.",
+ "topic": "Lübeck's Holsten Gate",
+ "chips": [
+  "9 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 5 min"
+ ],
+ "keywords": [
+  "city gate",
+  "marzipan",
+  "courtyard",
+  "winter day trip"
+ ],
+ "words": [
+  [
+   "empfehlen",
+   "to recommend"
+  ],
+  [
+   "schief",
+   "crooked, leaning"
+  ],
+  [
+   "Ziegel",
+   "brick (masculine der, plural Ziegel)"
+  ],
+  [
+   "einsinken",
+   "to sink in, to subside"
+  ],
+  [
+   "Insel",
+   "island (feminine die, plural Inseln)"
+  ],
+  [
+   "Innenhof",
+   "inner courtyard (masculine der, plural Innenhöfe)"
+  ],
+  [
+   "gemütlich",
+   "cozy, comfortable"
+  ],
+  [
+   "Marzipan",
+   "marzipan (neuter das)"
+  ],
+  [
+   "Mandel",
+   "almond (feminine die, plural Mandeln)"
+  ],
+  [
+   "eisig",
+   "icy, freezing"
+  ],
+  [
+   "Rückfahrt",
+   "return trip (feminine die, plural Rückfahrten)"
+  ],
+  [
+   "überlegen",
+   "to think over, to consider"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Causative lassen: having someone do something",
+   "body": "`ließ mir ein Stück Torte und einen Tee bringen` does not mean the narrator fetched the cake; it means they had it brought to them by the waitress. `lassen` + infinitive means 'to have something done' or 'to get someone to do something'; the person doing the action is someone else. `lassen` takes the verb slot (second position) and `bringen` goes to the very end. `mir` (dative) means 'for me, to me'. The same pattern gives `Ich lasse mein Fahrrad reparieren.` (I'm having my bike repaired)."
+  },
+  {
+   "title": "Konjunktiv II: wishes and regrets",
+   "body": "`dass ich im Sommer gern wiederkommen würde` uses `würde` + infinitive to express a wish politely: 'that I would like to come back'. It's a subordinate clause, so `würde` goes to the end. `Ohne den eisigen Wind ... wäre ich gern noch länger ... gelaufen` is a condition contrary to past fact: `wäre/hätte` + past participle means 'without the wind I would have walked longer (but I didn't)'. `laufen` forms its perfect with `sein`, so it's `wäre`, not `hätte`."
+  }
+ ],
+ "answers": [
+  "On a cold Saturday in December I took the regional train to Lübeck, because a friend had recommended the city to me.",
+  "Already on the way from the station I saw the famous Holsten Gate, whose two round towers lean slightly.",
+  "The gate, built of dark red bricks, is so heavy that it has slowly sunk into the soft ground over many centuries.",
+  "Behind the gate begins the old town, which lies on a small island and is surrounded by water on all sides.",
+  "I especially liked the narrow passages that lead through low doors into hidden courtyards with small, colorful houses.",
+  "In the afternoon I sat down in a cozy café and had a piece of cake and a cup of tea brought to me.",
+  "The waitress told me that good marzipan is made mainly of ground almonds and sugar.",
+  "Without the icy wind off the water I would gladly have walked through the lanes even longer, but it got dark early.",
+  "On the way home I thought that I would like to come back in summer to take a boat trip on the Trave."
+ ],
+ "advanced": [
+  {
+   "word": "versinken",
+   "meaning": "to sink, to go under",
+   "confuse": "`einsinken` means sinking in partly; `versinken` means going under completely",
+   "example": "Das alte Schiff ist im Meer **versunken**.",
+   "example_ko": "The old ship sank into the sea."
+  },
+  {
+   "word": "Stadtmauer",
+   "meaning": "city wall (feminine die, plural Stadtmauern)",
+   "confuse": null,
+   "example": "Von der alten **Stadtmauer** ist nur noch ein Tor übrig.",
+   "example_ko": "Only one gate is left of the old city wall."
+  },
+  {
+   "word": "umgeben",
+   "meaning": "to surround",
+   "confuse": "`umgeben` is inseparable, so its past participle is also `umgeben`",
+   "example": "Das Schloss ist von einem großen Park **umgeben**.",
+   "example_ko": "The castle is surrounded by a large park."
+  },
+  {
+   "word": "malerisch",
+   "meaning": "picturesque",
+   "confuse": null,
+   "example": "Das Dorf liegt **malerisch** an einem kleinen See.",
+   "example_ko": "The village lies picturesquely on a small lake."
+  },
+  {
+   "word": "Andenken",
+   "meaning": "souvenir, keepsake (neuter das, plural Andenken)",
+   "confuse": "`Gedenken` means 'remembrance, commemoration'",
+   "example": "Als **Andenken** kaufte ich eine kleine Tasse.",
+   "example_ko": "As a souvenir I bought a small cup."
+  },
+  {
+   "word": "Abstecher",
+   "meaning": "side trip, detour (masculine der, plural Abstecher)",
+   "confuse": null,
+   "example": "Auf dem Weg nach Hamburg machten wir einen **Abstecher** ans Meer.",
+   "example_ko": "On the way to Hamburg we made a side trip to the sea."
+  },
+  {
+   "word": "Köstlichkeit",
+   "meaning": "delicacy (feminine die, plural Köstlichkeiten)",
+   "confuse": null,
+   "example": "Die Torte war eine echte **Köstlichkeit**.",
+   "example_ko": "The cake was a real delicacy."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "An einem kalten Samstag im Dezember fuhr ich mit dem Regionalzug nach Lübeck, weil eine Freundin mir die Stadt **empfohlen** hatte.",
+   "b2": false,
+   "chunks": [
+    [
+     "An einem kalten Samstag im Dezember",
+     "On a cold Saturday in December"
+    ],
+    [
+     "fuhr ich",
+     "I went"
+    ],
+    [
+     "mit dem Regionalzug",
+     "by regional train"
+    ],
+    [
+     "nach Lübeck,",
+     "to Lübeck,"
+    ],
+    [
+     "weil eine Freundin mir",
+     "because a friend to me"
+    ],
+    [
+     "die Stadt **empfohlen** hatte.",
+     "had recommended the city."
+    ]
+   ]
+  },
+  {
+   "en": "Schon auf dem Weg vom Bahnhof sah ich das berühmte Holstentor, dessen zwei runde Türme ein wenig **schief** stehen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Schon auf dem Weg vom Bahnhof",
+     "Already on the way from the station"
+    ],
+    [
+     "sah ich",
+     "I saw"
+    ],
+    [
+     "das berühmte Holstentor,",
+     "the famous Holsten Gate,"
+    ],
+    [
+     "dessen zwei runde Türme",
+     "whose two round towers"
+    ],
+    [
+     "ein wenig **schief** stehen.",
+     "stand a little crooked."
+    ]
+   ]
+  },
+  {
+   "en": "Das aus dunkelroten **Ziegeln** gebaute Tor ist so schwer, dass es im weichen Boden über viele Jahrhunderte langsam **eingesunken** ist.",
+   "b2": true,
+   "chunks": [
+    [
+     "Das aus dunkelroten **Ziegeln** gebaute Tor",
+     "The gate built of dark red bricks"
+    ],
+    [
+     "ist so schwer,",
+     "is so heavy"
+    ],
+    [
+     "dass es",
+     "that it"
+    ],
+    [
+     "im weichen Boden",
+     "into the soft ground"
+    ],
+    [
+     "über viele Jahrhunderte",
+     "over many centuries"
+    ],
+    [
+     "langsam **eingesunken** ist.",
+     "has slowly sunk."
+    ]
+   ]
+  },
+  {
+   "en": "Hinter dem Tor beginnt die Altstadt, die auf einer kleinen **Insel** liegt und rundherum von Wasser umgeben ist.",
+   "b2": false,
+   "chunks": [
+    [
+     "Hinter dem Tor",
+     "Behind the gate"
+    ],
+    [
+     "beginnt die Altstadt,",
+     "begins the old town,"
+    ],
+    [
+     "die auf einer kleinen **Insel** liegt",
+     "which lies on a small island"
+    ],
+    [
+     "und rundherum",
+     "and all around"
+    ],
+    [
+     "von Wasser umgeben ist.",
+     "is surrounded by water."
+    ]
+   ]
+  },
+  {
+   "en": "Besonders gefielen mir die engen Gänge, die durch niedrige Türen in versteckte **Innenhöfe** mit kleinen, bunten Häusern führen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Besonders gefielen mir",
+     "What I especially liked"
+    ],
+    [
+     "die engen Gänge,",
+     "were the narrow passages,"
+    ],
+    [
+     "die durch niedrige Türen",
+     "which through low doors"
+    ],
+    [
+     "in versteckte **Innenhöfe**",
+     "into hidden courtyards"
+    ],
+    [
+     "mit kleinen, bunten Häusern führen.",
+     "with small, colorful houses lead."
+    ]
+   ]
+  },
+  {
+   "en": "Am Nachmittag setzte ich mich in ein **gemütliches** Café und ließ mir ein Stück Torte und einen Tee bringen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Nachmittag",
+     "In the afternoon"
+    ],
+    [
+     "setzte ich mich",
+     "I sat down"
+    ],
+    [
+     "in ein **gemütliches** Café",
+     "in a cozy café"
+    ],
+    [
+     "und ließ mir",
+     "and had"
+    ],
+    [
+     "ein Stück Torte und einen Tee",
+     "a piece of cake and a tea"
+    ],
+    [
+     "bringen.",
+     "brought to me."
+    ]
+   ]
+  },
+  {
+   "en": "Die Kellnerin erzählte mir, dass gutes **Marzipan** vor allem aus gemahlenen **Mandeln** und Zucker besteht.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Kellnerin",
+     "The waitress"
+    ],
+    [
+     "erzählte mir,",
+     "told me"
+    ],
+    [
+     "dass gutes **Marzipan**",
+     "that good marzipan"
+    ],
+    [
+     "vor allem",
+     "mainly"
+    ],
+    [
+     "aus gemahlenen **Mandeln** und Zucker",
+     "of ground almonds and sugar"
+    ],
+    [
+     "besteht.",
+     "consists."
+    ]
+   ]
+  },
+  {
+   "en": "Ohne den **eisigen** Wind vom Wasser wäre ich gern noch länger durch die Gassen gelaufen, doch es wurde schon früh dunkel.",
+   "b2": true,
+   "chunks": [
+    [
+     "Ohne den **eisigen** Wind",
+     "Without the icy wind"
+    ],
+    [
+     "vom Wasser",
+     "off the water"
+    ],
+    [
+     "wäre ich gern",
+     "I would gladly have"
+    ],
+    [
+     "noch länger",
+     "even longer"
+    ],
+    [
+     "durch die Gassen gelaufen,",
+     "walked through the lanes,"
+    ],
+    [
+     "doch es wurde",
+     "but it got"
+    ],
+    [
+     "schon früh dunkel.",
+     "dark early."
+    ]
+   ]
+  },
+  {
+   "en": "Auf der **Rückfahrt** **überlegte** ich, dass ich im Sommer gern wiederkommen würde, um auf der Trave eine Bootsfahrt zu machen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Auf der **Rückfahrt**",
+     "On the return trip"
+    ],
+    [
+     "**überlegte** ich,",
+     "I thought"
+    ],
+    [
+     "dass ich im Sommer",
+     "that in summer"
+    ],
+    [
+     "gern wiederkommen würde,",
+     "I would like to come back,"
+    ],
+    [
+     "um auf der Trave",
+     "on the Trave"
+    ],
+    [
+     "eine Bootsfahrt zu machen.",
+     "to take a boat trip."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "A friend recommended Lübeck to me, so I'm going there in December.",
+    "From the station I can see the Holsten Gate with its two leaning towers.",
+    "The gate is built of bricks and has slowly sunk into the ground.",
+    "The old town lies on an island, with water all around.",
+    "Small passages lead into hidden courtyards with colorful houses.",
+    "In the afternoon I go into a cozy café to eat cake.",
+    "Marzipan is made mainly from almonds and sugar.",
+    "The wind is icy, and it gets dark early.",
+    "On the way home I think: I'll come back in summer."
+   ],
+   "sentences": [
+    {
+     "en": "Eine Freundin hat mir Lübeck **empfohlen**, also fahre ich im Dezember hin.",
+     "chunks": [
+      [
+       "Eine Freundin",
+       "A friend"
+      ],
+      [
+       "hat mir Lübeck **empfohlen**,",
+       "recommended Lübeck to me,"
+      ],
+      [
+       "also fahre ich",
+       "so I'm going"
+      ],
+      [
+       "im Dezember hin.",
+       "there in December."
+      ]
+     ]
+    },
+    {
+     "en": "Vom Bahnhof sehe ich das Holstentor mit zwei **schiefen** Türmen.",
+     "chunks": [
+      [
+       "Vom Bahnhof",
+       "From the station"
+      ],
+      [
+       "sehe ich",
+       "I see"
+      ],
+      [
+       "das Holstentor",
+       "the Holsten Gate"
+      ],
+      [
+       "mit zwei **schiefen** Türmen.",
+       "with two leaning towers."
+      ]
+     ]
+    },
+    {
+     "en": "Das Tor ist aus **Ziegeln** gebaut und langsam in den Boden **eingesunken**.",
+     "chunks": [
+      [
+       "Das Tor",
+       "The gate"
+      ],
+      [
+       "ist aus **Ziegeln** gebaut",
+       "is built of bricks"
+      ],
+      [
+       "und langsam",
+       "and slowly"
+      ],
+      [
+       "in den Boden **eingesunken**.",
+       "sank into the ground."
+      ]
+     ]
+    },
+    {
+     "en": "Die Altstadt liegt auf einer **Insel**, und rundherum ist Wasser.",
+     "chunks": [
+      [
+       "Die Altstadt",
+       "The old town"
+      ],
+      [
+       "liegt auf einer **Insel**,",
+       "lies on an island,"
+      ],
+      [
+       "und rundherum",
+       "and all around"
+      ],
+      [
+       "ist Wasser.",
+       "is water."
+      ]
+     ]
+    },
+    {
+     "en": "Kleine Gänge führen in versteckte **Innenhöfe** mit bunten Häusern.",
+     "chunks": [
+      [
+       "Kleine Gänge",
+       "Small passages"
+      ],
+      [
+       "führen",
+       "lead"
+      ],
+      [
+       "in versteckte **Innenhöfe**",
+       "into hidden courtyards"
+      ],
+      [
+       "mit bunten Häusern.",
+       "with colorful houses."
+      ]
+     ]
+    },
+    {
+     "en": "Am Nachmittag gehe ich in ein **gemütliches** Café, um Torte zu essen.",
+     "chunks": [
+      [
+       "Am Nachmittag",
+       "In the afternoon"
+      ],
+      [
+       "gehe ich",
+       "I go"
+      ],
+      [
+       "in ein **gemütliches** Café,",
+       "into a cozy café"
+      ],
+      [
+       "um Torte zu essen.",
+       "to eat cake."
+      ]
+     ]
+    },
+    {
+     "en": "**Marzipan** macht man vor allem aus **Mandeln** und Zucker.",
+     "chunks": [
+      [
+       "**Marzipan**",
+       "Marzipan"
+      ],
+      [
+       "macht man",
+       "people make"
+      ],
+      [
+       "vor allem",
+       "mainly"
+      ],
+      [
+       "aus **Mandeln** und Zucker.",
+       "from almonds and sugar."
+      ]
+     ]
+    },
+    {
+     "en": "Der Wind ist **eisig**, und es wird früh dunkel.",
+     "chunks": [
+      [
+       "Der Wind",
+       "The wind"
+      ],
+      [
+       "ist **eisig**,",
+       "is icy,"
+      ],
+      [
+       "und es wird",
+       "and it gets"
+      ],
+      [
+       "früh dunkel.",
+       "dark early."
+      ]
+     ]
+    },
+    {
+     "en": "Auf der **Rückfahrt** **überlege** ich: Im Sommer komme ich wieder.",
+     "chunks": [
+      [
+       "Auf der **Rückfahrt**",
+       "On the way home"
+      ],
+      [
+       "**überlege** ich:",
+       "I think:"
+      ],
+      [
+       "Im Sommer",
+       "In summer"
+      ],
+      [
+       "komme ich wieder.",
+       "I'll come back."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
