@@ -1,0 +1,145 @@
+{
+ "title_ko": "Organizing my first office year-end party",
+ "summary_ko": "This JLPT N3 Japanese passage follows a new employee who is put in charge of their department's year-end party for the first time. It is a made-up story for learners: the writer finds a restaurant where everyone can sit, books it, and practices a short closing speech.",
+ "topic": "Year-end party organizer",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "4 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "year-end party",
+  "organizer",
+  "restaurant booking",
+  "preparing a work gathering"
+ ],
+ "words": [
+  [
+   "{忘年会|ぼうねんかい}",
+   "year-end party"
+  ],
+  [
+   "{幹事|かんじ}",
+   "organizer (of a party or event)"
+  ],
+  [
+   "{部署|ぶしょ}",
+   "department, section"
+  ],
+  [
+   "{狭|せま}い",
+   "narrow, cramped"
+  ],
+  [
+   "{全員|ぜんいん}",
+   "all members, everyone"
+  ],
+  [
+   "{探|さが}す",
+   "to look for"
+  ],
+  [
+   "{個室|こしつ}",
+   "private room"
+  ],
+  [
+   "{種類|しゅるい}",
+   "kind, type"
+  ],
+  [
+   "{会費|かいひ}",
+   "membership fee, party fee"
+  ],
+  [
+   "{乾杯|かんぱい}",
+   "toast, cheers"
+  ],
+  [
+   "{苦手|にがて}",
+   "weak point, not good at"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～たばかり (have just done)",
+   "body": "`{入社|にゅうしゃ}したばかり` means 'having just joined the company'. The ta-form of a verb + `ばかり` shows that only a short time has passed since something happened. Before a noun, add `の`: `{入社|にゅうしゃ}したばかりの{私|わたし}` ('I, who just joined')."
+  },
+  {
+   "title": "～ようと思います (I'm thinking of doing)",
+   "body": "`やってみようと{思|おも}います` adds `と{思|おも}います` to the volitional form `やってみよう` to say 'I think I'll try doing it'. Group 1 verbs change like `やる → やろう`, and group 2 verbs like `{見|み}る → {見|み}よう`."
+  }
+ ],
+ "answers": [
+  "I, who have only just joined the company, ended up being the organizer of this year's company year-end party.",
+  "The people taking part are the 15 members of my department, and the date was set for Friday, December 18, from 7 p.m.",
+  "According to a senior colleague, last year the restaurant was cramped, and several people had to eat standing up.",
+  "This year, to find a place where everyone could sit comfortably, I walked around the station during my lunch break.",
+  "The third place I went into, a Japanese restaurant, has a private room, and for 4,000 yen per person you can eat hot pot and tempura.",
+  "Some people can't drink alcohol, so I also asked the staff whether they had many kinds of juice and tea.",
+  "After making the reservation by phone, I emailed the participants a map of the restaurant and how to pay the party fee.",
+  "On the day, I've asked the department manager to give the toast, and at the end I plan to say a few short words of thanks.",
+  "I'm not good at speaking in front of people, so I make a point of practicing many times at home every night so I don't make mistakes.",
+  "The preparation is hard work, but if it turns out to be a gathering everyone can enjoy, I think I'll try being the organizer again next year."
+ ],
+ "advanced": [
+  {
+   "word": "{宴会|えんかい}",
+   "meaning": "banquet, party",
+   "confuse": null,
+   "example": "{和食|わしょく}の{店|みせ}の{個室|こしつ}で、15{人|にん}の**{宴会|えんかい}**を{予約|よやく}しました。",
+   "example_ko": "I booked a party for 15 people in a private room at a Japanese restaurant."
+  },
+  {
+   "word": "{手配|てはい}する",
+   "meaning": "to arrange",
+   "confuse": "`{準備|じゅんび}する` is preparing in general; `{手配|てはい}する` means arranging specific things in advance, like a venue, tickets or a car.",
+   "example": "{幹事|かんじ}として、{忘年会|ぼうねんかい}の{店|みせ}を**{手配|てはい}しました**。",
+   "example_ko": "As the organizer, I arranged the restaurant for the year-end party."
+  },
+  {
+   "word": "{集金|しゅうきん}",
+   "meaning": "collecting money",
+   "confuse": null,
+   "example": "{会費|かいひ}は{当日|とうじつ}、{店|みせ}に{入|はい}る{前|まえ}に**{集金|しゅうきん}**します。",
+   "example_ko": "We will collect the party fee on the day, before going into the restaurant."
+  },
+  {
+   "word": "{締|し}め",
+   "meaning": "wrap-up, closing",
+   "confuse": "`{締|し}め{切|き}り` is a different word meaning 'deadline'.",
+   "example": "{会|かい}の**{締|し}め**に、{私|わたし}が{短|みじか}いお{礼|れい}の{言葉|ことば}を{言|い}います。",
+   "example_ko": "To close the party, I will say a few short words of thanks."
+  },
+  {
+   "word": "{段取|だんど}り",
+   "meaning": "arrangements, plan of steps",
+   "confuse": null,
+   "example": "{乾杯|かんぱい}から{最後|さいご}のあいさつまで、**{段取|だんど}り**をメモにまとめました。",
+   "example_ko": "I wrote down the order of events, from the toast to the final speech, in a memo."
+  },
+  {
+   "word": "{貸|か}し{切|き}り",
+   "meaning": "reserved for exclusive use, private hire",
+   "confuse": null,
+   "example": "{店|みせ}を**{貸|か}し{切|き}り**にすれば、{全員|ぜんいん}がゆっくり{座|すわ}れます。",
+   "example_ko": "If we reserve the whole restaurant, everyone can sit comfortably."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "I, a new employee, became the organizer of the year-end party.",
+    "It's the 15 people in my department, from 7 p.m. on December 18.",
+    "Last year's restaurant was cramped, and some people ate standing up.",
+    "A bigger place is better, so I looked for a restaurant where everyone could sit.",
+    "The third restaurant has a private room, and you can eat hot pot for 4,000 yen.",
+    "I also asked the staff about the kinds of juice and tea.",
+    "I booked by phone and emailed everyone about the party fee.",
+    "The manager will give the toast, and I will speak at the end.",
+    "I'm not good at speaking, so I practice at home every night.",
+    "It's hard work, but I want to be the organizer again next year."
+   ]
+  }
+ }
+}
