@@ -1,16 +1,16 @@
 {
  "date": "2026-12-13",
- "words_total": 1625,
+ "words_total": 1635,
  "langs": {
   "en": {
-   "count": 71,
-   "latest": "2026-12-12",
-   "topic": "자전거 펑크",
+   "count": 72,
+   "latest": "2026-12-13",
+   "topic": "조별 과제",
    "sentences": [
-    "Last Saturday morning, I was riding my bike to the farmers' market when the back tire suddenly went **flat**.",
-    "When I checked the tire at home, I found a tiny piece of glass, so I must have run over something **sharp** near the park.",
-    "The bike shop was closed that day, so I was relieved when my neighbor Mr. Han offered to lend me his tools and teach me.",
-    "First, we took the tube out, filled it with air, and put it in a bowl of water to find the **leak**."
+    "This **semester**, I was put in a group of four for a history project, and our presentation was due right before winter break.",
+    "We **divided** the work at our first meeting, but one member, Jun, stopped answering our group chat after the second week.",
+    "The other two members wanted to **report** him to the professor, but I suggested talking to him first, because nobody really knew his situation.",
+    "I found him in the library on Tuesday, and he looked so **exhausted** that I almost forgot what I had planned to say."
    ],
    "chips": [
     "10문장",
@@ -18,47 +18,47 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "지난 토요일 아침, 농산물 시장에 자전거를 타고 가고 있는데 갑자기 뒷바퀴가 펑크 났다.",
+   "answer": "이번 학기에 나는 역사 과제를 하는 4명짜리 조에 들어갔고, 우리 발표 마감은 겨울방학 바로 전이었다.",
    "words": [
     [
-     "flat",
-     "바람이 빠진, 펑크 난"
+     "semester",
+     "학기"
     ],
     [
-     "sharp",
-     "날카로운"
+     "divide",
+     "나누다"
     ],
     [
-     "leak",
-     "새는 곳, 누출"
+     "report",
+     "신고하다, 알리다"
     ],
     [
-     "bubble",
-     "거품, 기포"
+     "exhausted",
+     "지친, 기진맥진한"
     ],
     [
-     "glue",
-     "접착제, 풀"
+     "guilty",
+     "죄책감이 드는, 미안한"
     ],
     [
-     "patch",
-     "(구멍 메우는) 조각, 패치"
+     "schedule",
+     "일정"
     ],
     [
-     "eventually",
-     "결국, 마침내"
+     "apology",
+     "사과"
     ],
     [
-     "pump",
-     "펌프"
+     "slide",
+     "(발표용) 슬라이드"
     ],
     [
-     "spare",
-     "여분의, 예비의"
+     "smoothly",
+     "매끄럽게, 순조롭게"
     ],
     [
-     "confident",
-     "자신 있는"
+     "honest",
+     "솔직한, 정직한"
     ]
    ],
    "review": {
@@ -212,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-13",
+   "topic": "조별 과제"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-13",
    "topic": "송년회 총무"
@@ -310,11 +315,6 @@
    "lang": "de",
    "day": "2026-12-07",
    "topic": "디지털 통행권"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-06",
-   "topic": "송별 카드"
   }
  ],
  "hl": {
