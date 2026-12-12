@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 12 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>동료 집에서 구운 성탄 쿠키: 독일어 독해 B1~B2, 2026년 12월 13일</title>
+    <link>https://dokhaehanip.com/de/2026-12-13/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 동료 집에서 구운 성탄 쿠키. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>이웃에게 배운 자전거 펑크 수리: 영어 독해 B1~B2, 2026년 12월 12일</title>
     <link>https://dokhaehanip.com/en/2026-12-12/</link>
@@ -238,14 +246,6 @@
     <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 벚꽃 아래 꽃구경. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>독일 도시의 대중교통 이용법: 독일어 독해 B1~B2, 2026년 12월 3일</title>
-    <link>https://dokhaehanip.com/de/2026-12-03/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-03/</guid>
-    <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 독일 도시의 대중교통 이용법. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>

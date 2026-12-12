@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "words_total": 1602,
+ "date": "2026-12-13",
+ "words_total": 1614,
  "langs": {
   "en": {
    "count": 71,
@@ -141,70 +141,70 @@
    }
   },
   "de": {
-   "count": 46,
-   "latest": "2026-12-12",
-   "topic": "뤼베크 홀스텐 문",
+   "count": 47,
+   "latest": "2026-12-13",
+   "topic": "성탄 쿠키 굽기",
    "sentences": [
-    "An einem kalten Samstag im Dezember fuhr ich mit dem Regionalzug nach Lübeck, weil eine Freundin mir die Stadt **empfohlen** hatte.",
-    "Schon auf dem Weg vom Bahnhof sah ich das berühmte Holstentor, dessen zwei runde Türme ein wenig **schief** stehen.",
-    "Das aus dunkelroten **Ziegeln** gebaute Tor ist so schwer, dass es im weichen Boden über viele Jahrhunderte langsam **eingesunken** ist.",
-    "Hinter dem Tor beginnt die Altstadt, die auf einer kleinen **Insel** liegt und rundherum von Wasser umgeben ist."
+    "Am dritten Adventssonntag hatte mich meine Kollegin Jana zu sich eingeladen, weil sie nicht allein **Plätzchen** backen wollte.",
+    "Bevor wir die Plätzchen formen konnten, musste der **Teig** aus Mehl, Butter, Zucker und Eiern eine Stunde im Kühlschrank ruhen.",
+    "Während wir warteten, tranken wir Tee und suchten in Janas Schublade nach den alten **Ausstechformen** ihrer Mutter.",
+    "Danach begannen wir, den kalten Teig mit einer Teigrolle dünn **auszurollen**, und stachen Sterne, Herzen und kleine Tannenbäume aus."
    ],
    "chips": [
-    "9문장",
+    "10문장",
     "B1 위주",
     "B2 3문장",
-    "약 5분"
+    "약 6분"
    ],
-   "answer": "12월의 어느 추운 토요일, 친구가 추천해 준 도시라서 저는 지역 열차를 타고 뤼베크에 갔습니다.",
+   "answer": "대림절 세 번째 일요일, 동료 야나가 혼자서 쿠키를 굽고 싶지 않다며 저를 집으로 초대했습니다.",
    "words": [
     [
-     "empfehlen",
-     "추천하다, 권하다"
+     "Plätzchen",
+     "쿠키, 과자 (중성 das, 복수 Plätzchen)"
     ],
     [
-     "schief",
-     "기울어진, 비뚤어진"
+     "Teig",
+     "반죽 (남성 der, 복수 Teige)"
     ],
     [
-     "Ziegel",
-     "벽돌 (남성 der, 복수 Ziegel)"
+     "Ausstechform",
+     "쿠키 틀 (여성 die, 복수 Ausstechformen)"
     ],
     [
-     "einsinken",
-     "가라앉다, 꺼지다"
+     "ausrollen",
+     "(반죽을) 밀어 펴다"
     ],
     [
-     "Insel",
-     "섬 (여성 die, 복수 Inseln)"
+     "Backblech",
+     "오븐 팬 (중성 das, 복수 Backbleche)"
     ],
     [
-     "Innenhof",
-     "안뜰, 중정 (남성 der, 복수 Innenhöfe)"
+     "verbrennen",
+     "타다, 태우다"
     ],
     [
-     "gemütlich",
-     "아늑한, 편안한"
+     "Geduld",
+     "인내심, 참을성 (여성 die)"
     ],
     [
-     "Marzipan",
-     "마르치판 (중성 das)"
+     "duften",
+     "향기가 나다"
     ],
     [
-     "Mandel",
-     "아몬드 (여성 die, 복수 Mandeln)"
+     "Zimt",
+     "계피 (남성 der)"
     ],
     [
-     "eisig",
-     "얼음같이 찬, 몹시 추운"
+     "verzieren",
+     "장식하다, 꾸미다"
     ],
     [
-     "Rückfahrt",
-     "돌아오는 길, 귀로 (여성 die, 복수 Rückfahrten)"
+     "Zuckerguss",
+     "설탕 아이싱 (남성 der)"
     ],
     [
-     "überlegen",
-     "곰곰이 생각하다, 궁리하다"
+     "verschenken",
+     "선물하다, 거저 주다"
     ]
    ],
    "review": {
@@ -215,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-13",
+   "topic": "성탄 쿠키 굽기"
+  },
   {
    "lang": "en",
    "day": "2026-12-12",
@@ -314,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-06",
    "topic": "미리 대청소"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-06",
-   "topic": "니콜라우스 날"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-12/en/"
+  "en": "/de/2026-12-13/en/"
  }
 }
