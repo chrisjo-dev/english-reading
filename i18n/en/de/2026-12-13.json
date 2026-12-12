@@ -1,0 +1,662 @@
+{
+ "title_ko": "Christmas Cookies Baked at a Colleague's Home",
+ "summary_ko": "A made-up B1 to B2 German story about baking Christmas cookies for the first time at a colleague's flat on an Advent Sunday. The first tray burns while they chat, but the second batch turns out well, gets decorated with icing, and is saved as a gift for coworkers.",
+ "topic": "Baking Christmas cookies",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "Christmas cookies",
+  "dough",
+  "cookie cutters",
+  "baking with a colleague"
+ ],
+ "words": [
+  [
+   "Plätzchen",
+   "cookie, biscuit (neuter das, plural Plätzchen)"
+  ],
+  [
+   "Teig",
+   "dough (masculine der, plural Teige)"
+  ],
+  [
+   "Ausstechform",
+   "cookie cutter (feminine die, plural Ausstechformen)"
+  ],
+  [
+   "ausrollen",
+   "to roll out (dough)"
+  ],
+  [
+   "Backblech",
+   "baking tray (neuter das, plural Backbleche)"
+  ],
+  [
+   "verbrennen",
+   "to burn"
+  ],
+  [
+   "Geduld",
+   "patience (feminine die)"
+  ],
+  [
+   "duften",
+   "to smell nice, to be fragrant"
+  ],
+  [
+   "Zimt",
+   "cinnamon (masculine der)"
+  ],
+  [
+   "verzieren",
+   "to decorate"
+  ],
+  [
+   "Zuckerguss",
+   "icing, sugar glaze (masculine der)"
+  ],
+  [
+   "verschenken",
+   "to give away (as a gift)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Konjunktiv II: imagining the opposite of reality",
+   "body": "`wenn sie mehr Geduld hätte, wäre sie wohl eine richtig gute Bäckerin` means 'if she had more patience, she would probably be a really good baker', so in reality she is not very patient. In the `wenn` clause the finite verb `hätte` goes to the end. The main clause then starts with the verb `wäre`, because the whole `wenn` clause fills the first position. With `haben` and `sein`, use `hätte` and `wäre` directly instead of `würde haben`."
+  },
+  {
+   "title": "bevor and während: clauses of time",
+   "body": "`Bevor wir die Plätzchen formen konnten` means 'before we could shape the cookies', and `Während wir warteten` means 'while we were waiting'. Both are subordinate clauses, so the finite verb (`konnten`, `warteten`) goes to the end, and the following main clause puts its verb first: `musste der Teig`, `tranken wir`. Sentence 5, `je länger wir erzählten, desto mehr vergaßen wir` ('the longer we talked, the more we forgot'), works the same way: verb at the end after `je`, verb right after the `desto` part."
+  }
+ ],
+ "answers": [
+  "On the third Sunday of Advent, my colleague Jana invited me over because she didn't want to bake cookies alone.",
+  "Before we could shape the cookies, the dough of flour, butter, sugar and eggs had to rest in the fridge for an hour.",
+  "While we waited, we drank tea and searched Jana's drawer for her mother's old cookie cutters.",
+  "Then we started rolling the cold dough out thin with a rolling pin and cut out stars, hearts and little fir trees.",
+  "We put the first cookies on a baking tray, but the longer we talked, the more we forgot about the time.",
+  "When I suddenly noticed a strange smell, the stars were already black around the edges and completely burnt.",
+  "Jana just laughed and said that if she had more patience, she would probably be a really good baker.",
+  "The second batch went better, and soon the whole flat smelled of butter, vanilla and cinnamon.",
+  "Finally, we decorated the cookies, which had cooled slowly on a rack, with white icing and colorful sugar pearls.",
+  "We packed the prettiest cookies into a tin to give them to our colleagues at the office on Monday."
+ ],
+ "advanced": [
+  {
+   "word": "Gebäck",
+   "meaning": "baked goods, pastries (neuter das)",
+   "confuse": "Differs by one letter from `Gepäck` (luggage)",
+   "example": "Zum Kaffee gab es selbst gemachtes **Gebäck**.",
+   "example_ko": "Homemade pastries were served with the coffee."
+  },
+  {
+   "word": "anbrennen",
+   "meaning": "to burn, to stick to the pan",
+   "confuse": "`verbrennen` means to burn completely; `anbrennen` means the bottom or edge gets scorched",
+   "example": "Die Milch ist im Topf **angebrannt**.",
+   "example_ko": "The milk burned onto the bottom of the pot."
+  },
+  {
+   "word": "abkühlen",
+   "meaning": "to cool down, to let cool",
+   "confuse": null,
+   "example": "Lass den Kuchen erst richtig **abkühlen**.",
+   "example_ko": "Let the cake cool down properly first."
+  },
+  {
+   "word": "Vorfreude",
+   "meaning": "anticipation, excitement (feminine die)",
+   "confuse": null,
+   "example": "Die **Vorfreude** auf Weihnachten wird jeden Tag größer.",
+   "example_ko": "The anticipation of Christmas grows every day."
+  },
+  {
+   "word": "bestreuen",
+   "meaning": "to sprinkle (something with)",
+   "confuse": "With `streuen` the thing sprinkled is the object; with `bestreuen` the surface being covered is the object",
+   "example": "Sie **bestreute** die Kekse mit Puderzucker.",
+   "example_ko": "She sprinkled the cookies with powdered sugar."
+  },
+  {
+   "word": "Rezept",
+   "meaning": "recipe (neuter das, plural Rezepte)",
+   "confuse": "It also means a doctor's prescription",
+   "example": "Das **Rezept** stammt von meiner Tante.",
+   "example_ko": "The recipe comes from my aunt."
+  },
+  {
+   "word": "naschen",
+   "meaning": "to snack on sweets, to nibble secretly",
+   "confuse": null,
+   "example": "Die Kinder haben heimlich vom Teig **genascht**.",
+   "example_ko": "The children secretly nibbled some of the dough."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Am dritten Adventssonntag hatte mich meine Kollegin Jana zu sich eingeladen, weil sie nicht allein **Plätzchen** backen wollte.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am dritten Adventssonntag",
+     "on the third Sunday of Advent"
+    ],
+    [
+     "hatte mich meine Kollegin Jana",
+     "my colleague Jana had (invited) me"
+    ],
+    [
+     "zu sich eingeladen,",
+     "to her place"
+    ],
+    [
+     "weil sie nicht allein",
+     "because she ... alone"
+    ],
+    [
+     "**Plätzchen** backen wollte.",
+     "didn't want to bake cookies"
+    ]
+   ]
+  },
+  {
+   "en": "Bevor wir die Plätzchen formen konnten, musste der **Teig** aus Mehl, Butter, Zucker und Eiern eine Stunde im Kühlschrank ruhen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Bevor wir die Plätzchen",
+     "before we ... the cookies"
+    ],
+    [
+     "formen konnten,",
+     "could shape"
+    ],
+    [
+     "musste der **Teig**",
+     "the dough had to"
+    ],
+    [
+     "aus Mehl, Butter, Zucker und Eiern",
+     "of flour, butter, sugar and eggs"
+    ],
+    [
+     "eine Stunde",
+     "for an hour"
+    ],
+    [
+     "im Kühlschrank ruhen.",
+     "rest in the fridge"
+    ]
+   ]
+  },
+  {
+   "en": "Während wir warteten, tranken wir Tee und suchten in Janas Schublade nach den alten **Ausstechformen** ihrer Mutter.",
+   "b2": false,
+   "chunks": [
+    [
+     "Während wir warteten,",
+     "while we waited"
+    ],
+    [
+     "tranken wir Tee",
+     "we drank tea"
+    ],
+    [
+     "und suchten",
+     "and searched"
+    ],
+    [
+     "in Janas Schublade",
+     "in Jana's drawer"
+    ],
+    [
+     "nach den alten **Ausstechformen**",
+     "for the old cookie cutters"
+    ],
+    [
+     "ihrer Mutter.",
+     "of her mother"
+    ]
+   ]
+  },
+  {
+   "en": "Danach begannen wir, den kalten Teig mit einer Teigrolle dünn **auszurollen**, und stachen Sterne, Herzen und kleine Tannenbäume aus.",
+   "b2": false,
+   "chunks": [
+    [
+     "Danach begannen wir,",
+     "then we began"
+    ],
+    [
+     "den kalten Teig",
+     "the cold dough"
+    ],
+    [
+     "mit einer Teigrolle",
+     "with a rolling pin"
+    ],
+    [
+     "dünn **auszurollen**,",
+     "to roll out thin"
+    ],
+    [
+     "und stachen",
+     "and cut"
+    ],
+    [
+     "Sterne, Herzen und kleine Tannenbäume",
+     "stars, hearts and little fir trees"
+    ],
+    [
+     "aus.",
+     "out"
+    ]
+   ]
+  },
+  {
+   "en": "Die ersten Plätzchen legten wir auf ein **Backblech**, doch je länger wir erzählten, desto mehr vergaßen wir die Zeit.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die ersten Plätzchen",
+     "the first cookies"
+    ],
+    [
+     "legten wir",
+     "we put"
+    ],
+    [
+     "auf ein **Backblech**,",
+     "on a baking tray"
+    ],
+    [
+     "doch je länger wir erzählten,",
+     "but the longer we talked"
+    ],
+    [
+     "desto mehr vergaßen wir",
+     "the more we forgot"
+    ],
+    [
+     "die Zeit.",
+     "the time"
+    ]
+   ]
+  },
+  {
+   "en": "Als ich plötzlich einen seltsamen Geruch bemerkte, waren die Sterne am Rand schon schwarz und völlig **verbrannt**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Als ich plötzlich",
+     "when I suddenly"
+    ],
+    [
+     "einen seltsamen Geruch bemerkte,",
+     "noticed a strange smell"
+    ],
+    [
+     "waren die Sterne",
+     "the stars were"
+    ],
+    [
+     "am Rand",
+     "at the edges"
+    ],
+    [
+     "schon schwarz",
+     "already black"
+    ],
+    [
+     "und völlig **verbrannt**.",
+     "and completely burnt"
+    ]
+   ]
+  },
+  {
+   "en": "Jana lachte nur und meinte, wenn sie mehr **Geduld** hätte, wäre sie wohl eine richtig gute Bäckerin.",
+   "b2": true,
+   "chunks": [
+    [
+     "Jana lachte nur",
+     "Jana just laughed"
+    ],
+    [
+     "und meinte,",
+     "and said"
+    ],
+    [
+     "wenn sie mehr **Geduld** hätte,",
+     "if she had more patience"
+    ],
+    [
+     "wäre sie wohl",
+     "she would probably be"
+    ],
+    [
+     "eine richtig gute Bäckerin.",
+     "a really good baker"
+    ]
+   ]
+  },
+  {
+   "en": "Die zweite Runde gelang besser, und bald **duftete** die ganze Wohnung nach Butter, Vanille und **Zimt**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die zweite Runde",
+     "the second batch"
+    ],
+    [
+     "gelang besser,",
+     "went better"
+    ],
+    [
+     "und bald",
+     "and soon"
+    ],
+    [
+     "**duftete** die ganze Wohnung",
+     "the whole flat smelled"
+    ],
+    [
+     "nach Butter, Vanille und **Zimt**.",
+     "of butter, vanilla and cinnamon"
+    ]
+   ]
+  },
+  {
+   "en": "Die auf einem Gitter langsam abgekühlten Plätzchen **verzierten** wir zum Schluss mit weißem **Zuckerguss** und bunten Zuckerperlen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die auf einem Gitter",
+     "the ... on a rack"
+    ],
+    [
+     "langsam abgekühlten Plätzchen",
+     "slowly cooled cookies"
+    ],
+    [
+     "**verzierten** wir",
+     "we decorated"
+    ],
+    [
+     "zum Schluss",
+     "at the end"
+    ],
+    [
+     "mit weißem **Zuckerguss**",
+     "with white icing"
+    ],
+    [
+     "und bunten Zuckerperlen.",
+     "and colorful sugar pearls"
+    ]
+   ]
+  },
+  {
+   "en": "Die schönsten Plätzchen packten wir in eine Blechdose, um sie am Montag im Büro an unsere Kollegen zu **verschenken**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die schönsten Plätzchen",
+     "the prettiest cookies"
+    ],
+    [
+     "packten wir",
+     "we packed"
+    ],
+    [
+     "in eine Blechdose,",
+     "into a tin"
+    ],
+    [
+     "um sie am Montag",
+     "to ... them on Monday"
+    ],
+    [
+     "im Büro",
+     "at the office"
+    ],
+    [
+     "an unsere Kollegen zu **verschenken**.",
+     "give to our colleagues"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "My colleague Jana invites me over because she wants to bake cookies.",
+    "First, the dough has to stay in the fridge for an hour.",
+    "We drink tea and look for the old cookie cutters of Jana's mother.",
+    "Then we start rolling out the cold dough thin with the rolling pin.",
+    "The cookies are on the baking tray, but we talk and forget the time.",
+    "Suddenly it smells strange, and the burnt stars look black.",
+    "Jana laughs and says she needs more patience when baking.",
+    "The second time it works, and the flat smells of cinnamon.",
+    "Finally, we decorate the cookies with white icing.",
+    "We want to give the prettiest cookies away at the office on Monday."
+   ],
+   "sentences": [
+    {
+     "en": "Meine Kollegin Jana lädt mich ein, denn sie will **Plätzchen** backen.",
+     "chunks": [
+      [
+       "Meine Kollegin Jana",
+       "my colleague Jana"
+      ],
+      [
+       "lädt mich ein,",
+       "invites me over"
+      ],
+      [
+       "denn sie will",
+       "because she wants"
+      ],
+      [
+       "**Plätzchen** backen.",
+       "to bake cookies"
+      ]
+     ]
+    },
+    {
+     "en": "Zuerst muss der **Teig** eine Stunde im Kühlschrank liegen.",
+     "chunks": [
+      [
+       "Zuerst",
+       "first"
+      ],
+      [
+       "muss der **Teig**",
+       "the dough has to"
+      ],
+      [
+       "eine Stunde",
+       "for an hour"
+      ],
+      [
+       "im Kühlschrank liegen.",
+       "stay in the fridge"
+      ]
+     ]
+    },
+    {
+     "en": "Wir trinken Tee und suchen die alten **Ausstechformen** von Janas Mutter.",
+     "chunks": [
+      [
+       "Wir trinken Tee",
+       "we drink tea"
+      ],
+      [
+       "und suchen",
+       "and look for"
+      ],
+      [
+       "die alten **Ausstechformen**",
+       "the old cookie cutters"
+      ],
+      [
+       "von Janas Mutter.",
+       "of Jana's mother"
+      ]
+     ]
+    },
+    {
+     "en": "Danach beginnen wir, den kalten Teig mit der Rolle dünn **auszurollen**.",
+     "chunks": [
+      [
+       "Danach beginnen wir,",
+       "then we begin"
+      ],
+      [
+       "den kalten Teig",
+       "the cold dough"
+      ],
+      [
+       "mit der Rolle",
+       "with the rolling pin"
+      ],
+      [
+       "dünn **auszurollen**.",
+       "to roll out thin"
+      ]
+     ]
+    },
+    {
+     "en": "Die Plätzchen liegen auf dem **Backblech**, aber wir reden und vergessen die Zeit.",
+     "chunks": [
+      [
+       "Die Plätzchen liegen",
+       "the cookies are lying"
+      ],
+      [
+       "auf dem **Backblech**,",
+       "on the baking tray"
+      ],
+      [
+       "aber wir reden",
+       "but we talk"
+      ],
+      [
+       "und vergessen die Zeit.",
+       "and forget the time"
+      ]
+     ]
+    },
+    {
+     "en": "Plötzlich riecht es komisch, und die **verbrannten** Sterne sehen schwarz aus.",
+     "chunks": [
+      [
+       "Plötzlich",
+       "suddenly"
+      ],
+      [
+       "riecht es komisch,",
+       "it smells strange"
+      ],
+      [
+       "und die **verbrannten** Sterne",
+       "and the burnt stars"
+      ],
+      [
+       "sehen schwarz aus.",
+       "look black"
+      ]
+     ]
+    },
+    {
+     "en": "Jana lacht und sagt, sie braucht beim Backen mehr **Geduld**.",
+     "chunks": [
+      [
+       "Jana lacht",
+       "Jana laughs"
+      ],
+      [
+       "und sagt,",
+       "and says"
+      ],
+      [
+       "sie braucht beim Backen",
+       "she needs, when baking,"
+      ],
+      [
+       "mehr **Geduld**.",
+       "more patience"
+      ]
+     ]
+    },
+    {
+     "en": "Beim zweiten Mal klappt es, und die Wohnung **duftet** nach **Zimt**.",
+     "chunks": [
+      [
+       "Beim zweiten Mal",
+       "the second time"
+      ],
+      [
+       "klappt es,",
+       "it works"
+      ],
+      [
+       "und die Wohnung",
+       "and the flat"
+      ],
+      [
+       "**duftet** nach **Zimt**.",
+       "smells of cinnamon"
+      ]
+     ]
+    },
+    {
+     "en": "Zum Schluss **verzieren** wir die Plätzchen mit weißem **Zuckerguss**.",
+     "chunks": [
+      [
+       "Zum Schluss",
+       "finally"
+      ],
+      [
+       "**verzieren** wir",
+       "we decorate"
+      ],
+      [
+       "die Plätzchen",
+       "the cookies"
+      ],
+      [
+       "mit weißem **Zuckerguss**.",
+       "with white icing"
+      ]
+     ]
+    },
+    {
+     "en": "Die schönsten Plätzchen wollen wir am Montag im Büro **verschenken**.",
+     "chunks": [
+      [
+       "Die schönsten Plätzchen",
+       "the prettiest cookies"
+      ],
+      [
+       "wollen wir",
+       "we want to"
+      ],
+      [
+       "am Montag im Büro",
+       "at the office on Monday"
+      ],
+      [
+       "**verschenken**.",
+       "give away"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

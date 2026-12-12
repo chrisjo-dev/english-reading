@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-13",
+  "category": "culture",
+  "topic": "성탄 쿠키 굽기",
+  "title_ko": "동료 집에서 구운 성탄 쿠키",
+  "headline": "Plätzchen backen mit Jana",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 6분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-konjunktiv-irreal",
+      "b-temporal"
+    ],
+    "a": [
+      "a-trennbar"
+    ]
+  },
+  "keywords": [
+    "성탄 쿠키",
+    "반죽",
+    "쿠키 틀",
+    "동료와 함께 굽기"
+  ],
+  "summary_ko": "대림절 일요일에 동료 집에서 처음으로 성탄 쿠키를 구운 하루를 지어낸 이야기로 쓴 B1~B2 독일어 지문이에요. 이야기에 빠져 첫 판을 태웠지만, 두 번째 판은 잘 구워 아이싱으로 꾸미고 동료들에게 선물하기로 해요.",
+  "photo_scene": "Close-up on a snowy December afternoon of two pairs of hands decorating star-shaped butter cookies with white icing on a wooden kitchen table, a baking tray and old metal cookie cutters beside them, warm lamp light.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Am dritten Adventssonntag hatte mich meine Kollegin Jana zu sich eingeladen, weil sie nicht allein **Plätzchen** backen wollte.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am dritten Adventssonntag",
+          "대림절 세 번째 일요일에"
+        ],
+        [
+          "hatte mich meine Kollegin Jana",
+          "내 동료 야나가 나를"
+        ],
+        [
+          "zu sich eingeladen,",
+          "자기 집에 초대했습니다"
+        ],
+        [
+          "weil sie nicht allein",
+          "왜냐하면 그녀는 혼자서"
+        ],
+        [
+          "**Plätzchen** backen wollte.",
+          "쿠키를 굽고 싶지 않았기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Bevor wir die Plätzchen formen konnten, musste der **Teig** aus Mehl, Butter, Zucker und Eiern eine Stunde im Kühlschrank ruhen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Bevor wir die Plätzchen",
+          "우리가 쿠키를"
+        ],
+        [
+          "formen konnten,",
+          "모양 내기 전에"
+        ],
+        [
+          "musste der **Teig**",
+          "반죽은 ~해야 했습니다"
+        ],
+        [
+          "aus Mehl, Butter, Zucker und Eiern",
+          "밀가루, 버터, 설탕, 달걀로 만든"
+        ],
+        [
+          "eine Stunde",
+          "한 시간 동안"
+        ],
+        [
+          "im Kühlschrank ruhen.",
+          "냉장고에서 쉬어야"
+        ]
+      ]
+    },
+    {
+      "en": "Während wir warteten, tranken wir Tee und suchten in Janas Schublade nach den alten **Ausstechformen** ihrer Mutter.",
+      "b2": false,
+      "chunks": [
+        [
+          "Während wir warteten,",
+          "우리가 기다리는 동안"
+        ],
+        [
+          "tranken wir Tee",
+          "우리는 차를 마셨고"
+        ],
+        [
+          "und suchten",
+          "찾았습니다"
+        ],
+        [
+          "in Janas Schublade",
+          "야나의 서랍에서"
+        ],
+        [
+          "nach den alten **Ausstechformen**",
+          "오래된 쿠키 틀을"
+        ],
+        [
+          "ihrer Mutter.",
+          "그녀 어머니의"
+        ]
+      ]
+    },
+    {
+      "en": "Danach begannen wir, den kalten Teig mit einer Teigrolle dünn **auszurollen**, und stachen Sterne, Herzen und kleine Tannenbäume aus.",
+      "b2": false,
+      "chunks": [
+        [
+          "Danach begannen wir,",
+          "그다음 우리는 시작했습니다"
+        ],
+        [
+          "den kalten Teig",
+          "차가운 반죽을"
+        ],
+        [
+          "mit einer Teigrolle",
+          "밀대로"
+        ],
+        [
+          "dünn **auszurollen**,",
+          "얇게 밀기를"
+        ],
+        [
+          "und stachen",
+          "그리고 찍어 냈습니다"
+        ],
+        [
+          "Sterne, Herzen und kleine Tannenbäume",
+          "별, 하트, 작은 전나무 모양을"
+        ],
+        [
+          "aus.",
+          "(찍어) 냈습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Die ersten Plätzchen legten wir auf ein **Backblech**, doch je länger wir erzählten, desto mehr vergaßen wir die Zeit.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die ersten Plätzchen",
+          "첫 쿠키들을"
+        ],
+        [
+          "legten wir",
+          "우리는 올렸습니다"
+        ],
+        [
+          "auf ein **Backblech**,",
+          "오븐 팬 위에"
+        ],
+        [
+          "doch je länger wir erzählten,",
+          "하지만 우리가 오래 이야기할수록"
+        ],
+        [
+          "desto mehr vergaßen wir",
+          "그만큼 더 잊었습니다"
+        ],
+        [
+          "die Zeit.",
+          "시간을"
+        ]
+      ]
+    },
+    {
+      "en": "Als ich plötzlich einen seltsamen Geruch bemerkte, waren die Sterne am Rand schon schwarz und völlig **verbrannt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich plötzlich",
+          "내가 갑자기"
+        ],
+        [
+          "einen seltsamen Geruch bemerkte,",
+          "이상한 냄새를 알아챘을 때"
+        ],
+        [
+          "waren die Sterne",
+          "별 모양 쿠키들은"
+        ],
+        [
+          "am Rand",
+          "가장자리가"
+        ],
+        [
+          "schon schwarz",
+          "벌써 까맣고"
+        ],
+        [
+          "und völlig **verbrannt**.",
+          "완전히 타 버렸습니다"
+        ]
+      ]
+    },
+    {
+      "en": "Jana lachte nur und meinte, wenn sie mehr **Geduld** hätte, wäre sie wohl eine richtig gute Bäckerin.",
+      "b2": true,
+      "chunks": [
+        [
+          "Jana lachte nur",
+          "야나는 그저 웃었고"
+        ],
+        [
+          "und meinte,",
+          "말했습니다"
+        ],
+        [
+          "wenn sie mehr **Geduld** hätte,",
+          "자기에게 인내심이 더 있다면"
+        ],
+        [
+          "wäre sie wohl",
+          "아마 ~일 거라고"
+        ],
+        [
+          "eine richtig gute Bäckerin.",
+          "정말 좋은 제빵사"
+        ]
+      ]
+    },
+    {
+      "en": "Die zweite Runde gelang besser, und bald **duftete** die ganze Wohnung nach Butter, Vanille und **Zimt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die zweite Runde",
+          "두 번째 판은"
+        ],
+        [
+          "gelang besser,",
+          "더 잘 되었고"
+        ],
+        [
+          "und bald",
+          "곧"
+        ],
+        [
+          "**duftete** die ganze Wohnung",
+          "집 안 전체에서 향기가 났습니다"
+        ],
+        [
+          "nach Butter, Vanille und **Zimt**.",
+          "버터, 바닐라, 계피 냄새가"
+        ]
+      ]
+    },
+    {
+      "en": "Die auf einem Gitter langsam abgekühlten Plätzchen **verzierten** wir zum Schluss mit weißem **Zuckerguss** und bunten Zuckerperlen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die auf einem Gitter",
+          "식힘망 위에서"
+        ],
+        [
+          "langsam abgekühlten Plätzchen",
+          "천천히 식힌 쿠키들을"
+        ],
+        [
+          "**verzierten** wir",
+          "우리는 장식했습니다"
+        ],
+        [
+          "zum Schluss",
+          "마지막으로"
+        ],
+        [
+          "mit weißem **Zuckerguss**",
+          "하얀 설탕 아이싱과"
+        ],
+        [
+          "und bunten Zuckerperlen.",
+          "알록달록한 설탕 구슬로"
+        ]
+      ]
+    },
+    {
+      "en": "Die schönsten Plätzchen packten wir in eine Blechdose, um sie am Montag im Büro an unsere Kollegen zu **verschenken**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die schönsten Plätzchen",
+          "가장 예쁜 쿠키들을"
+        ],
+        [
+          "packten wir",
+          "우리는 담았습니다"
+        ],
+        [
+          "in eine Blechdose,",
+          "양철 통에"
+        ],
+        [
+          "um sie am Montag",
+          "그것들을 월요일에"
+        ],
+        [
+          "im Büro",
+          "사무실에서"
+        ],
+        [
+          "an unsere Kollegen zu **verschenken**.",
+          "동료들에게 선물하려고"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Plätzchen",
+      "쿠키, 과자 (중성 das, 복수 Plätzchen)"
+    ],
+    [
+      "Teig",
+      "반죽 (남성 der, 복수 Teige)"
+    ],
+    [
+      "Ausstechform",
+      "쿠키 틀 (여성 die, 복수 Ausstechformen)"
+    ],
+    [
+      "ausrollen",
+      "(반죽을) 밀어 펴다"
+    ],
+    [
+      "Backblech",
+      "오븐 팬 (중성 das, 복수 Backbleche)"
+    ],
+    [
+      "verbrennen",
+      "타다, 태우다"
+    ],
+    [
+      "Geduld",
+      "인내심, 참을성 (여성 die)"
+    ],
+    [
+      "duften",
+      "향기가 나다"
+    ],
+    [
+      "Zimt",
+      "계피 (남성 der)"
+    ],
+    [
+      "verzieren",
+      "장식하다, 꾸미다"
+    ],
+    [
+      "Zuckerguss",
+      "설탕 아이싱 (남성 der)"
+    ],
+    [
+      "verschenken",
+      "선물하다, 거저 주다"
+    ]
+  ],
+  "forms": {
+    "Ausstechform": [
+      "Ausstechformen"
+    ],
+    "ausrollen": [
+      "auszurollen"
+    ],
+    "verbrennen": [
+      "verbrannt",
+      "verbrannten"
+    ],
+    "duften": [
+      "duftete",
+      "duftet"
+    ],
+    "verzieren": [
+      "verzierten",
+      "verzieren"
+    ]
+  },
+  "syn": {
+    "Plätzchen": [
+      "Keks"
+    ],
+    "Ausstechform": [
+      "Ausstecher"
+    ],
+    "Backblech": [
+      "Blech"
+    ],
+    "verbrennen": [
+      "anbrennen"
+    ],
+    "duften": [
+      "riechen"
+    ],
+    "verzieren": [
+      "dekorieren",
+      "schmücken"
+    ],
+    "verschenken": [
+      "schenken"
+    ]
+  },
+  "points": [
+    {
+      "title": "Konjunktiv II — 현재 사실과 반대되는 가정",
+      "body": "`wenn sie mehr Geduld hätte, wäre sie wohl eine richtig gute Bäckerin`은 '인내심이 더 있다면 좋은 제빵사일 텐데'라는 뜻으로, 실제로는 인내심이 부족하다는 말이에요. `wenn` 부문장에서는 정동사 `hätte`가 맨 끝에 오고, 주문장은 `wäre`로 시작해 동사가 먼저 나옵니다(부문장이 첫 자리를 차지하기 때문). `haben`, `sein`은 `würde haben`보다 `hätte`, `wäre`를 그대로 쓰는 것이 자연스러워요."
+    },
+    {
+      "title": "bevor와 während — 때를 나타내는 부문장",
+      "body": "`Bevor wir die Plätzchen formen konnten`은 '~하기 전에', `Während wir warteten`은 '~하는 동안'이에요. 둘 다 부문장이라 정동사(`konnten`, `warteten`)가 맨 끝으로 가고, 이어지는 주문장은 `musste der Teig`, `tranken wir`처럼 동사가 먼저 나옵니다. 5번 문장의 `je länger wir erzählten, desto mehr vergaßen wir`(~할수록 더 ~하다)도 같은 원리로 `je` 쪽은 동사가 끝, `desto` 쪽은 동사가 바로 뒤에 와요."
+    }
+  ],
+  "answers": [
+    "대림절 세 번째 일요일, 동료 야나가 혼자서 쿠키를 굽고 싶지 않다며 저를 집으로 초대했습니다.",
+    "쿠키 모양을 내기 전에, 밀가루와 버터, 설탕, 달걀로 만든 반죽을 냉장고에서 한 시간 동안 쉬게 해야 했습니다.",
+    "기다리는 동안 우리는 차를 마시며 야나의 서랍에서 어머니가 쓰던 오래된 쿠키 틀을 찾았습니다.",
+    "그다음 차가워진 반죽을 밀대로 얇게 밀기 시작했고, 별과 하트, 작은 전나무 모양을 찍어 냈습니다.",
+    "첫 쿠키들을 오븐 팬에 올렸지만, 이야기를 오래 할수록 우리는 시간을 점점 더 잊어버렸습니다.",
+    "갑자기 이상한 냄새를 알아챘을 때는 별 모양 쿠키의 가장자리가 이미 까맣게 완전히 타 버린 뒤였습니다.",
+    "야나는 그저 웃으면서, 자기에게 인내심이 조금만 더 있다면 꽤 괜찮은 제빵사일 거라고 말했습니다.",
+    "두 번째 판은 더 잘 구워졌고, 곧 온 집 안에 버터와 바닐라, 계피 향이 가득했습니다.",
+    "마지막으로 식힘망 위에서 천천히 식힌 쿠키들을 하얀 설탕 아이싱과 알록달록한 설탕 구슬로 꾸몄습니다.",
+    "가장 예쁜 쿠키들은 월요일에 사무실 동료들에게 선물하려고 양철 통에 담았습니다."
+  ],
+  "advanced": [
+    {
+      "word": "Gebäck",
+      "meaning": "구운 과자 (중성 das)",
+      "confuse": "`Gepäck`(짐)과 철자 한 글자 차이",
+      "example": "Zum Kaffee gab es selbst gemachtes **Gebäck**.",
+      "example_ko": "커피에 곁들여 직접 구운 과자가 나왔습니다."
+    },
+    {
+      "word": "anbrennen",
+      "meaning": "눌어붙다, 타다",
+      "confuse": "`verbrennen`은 완전히 타 버리는 것, `anbrennen`은 바닥이나 가장자리가 눌어붙는 것",
+      "example": "Die Milch ist im Topf **angebrannt**.",
+      "example_ko": "우유가 냄비에 눌어붙었습니다."
+    },
+    {
+      "word": "abkühlen",
+      "meaning": "식다, 식히다",
+      "confuse": null,
+      "example": "Lass den Kuchen erst richtig **abkühlen**.",
+      "example_ko": "케이크를 먼저 충분히 식혀."
+    },
+    {
+      "word": "Vorfreude",
+      "meaning": "기대감, 설렘 (여성 die)",
+      "confuse": null,
+      "example": "Die **Vorfreude** auf Weihnachten wird jeden Tag größer.",
+      "example_ko": "크리스마스를 기다리는 설렘이 날마다 커집니다."
+    },
+    {
+      "word": "bestreuen",
+      "meaning": "뿌리다, 흩뿌리다",
+      "confuse": "`streuen`은 뿌리는 재료가 목적어, `bestreuen`은 뿌림을 받는 대상이 목적어",
+      "example": "Sie **bestreute** die Kekse mit Puderzucker.",
+      "example_ko": "그녀는 쿠키에 슈거파우더를 뿌렸습니다."
+    },
+    {
+      "word": "Rezept",
+      "meaning": "조리법, 레시피 (중성 das, 복수 Rezepte)",
+      "confuse": "병원의 '처방전'이라는 뜻도 있다",
+      "example": "Das **Rezept** stammt von meiner Tante.",
+      "example_ko": "그 조리법은 이모에게서 받은 것입니다."
+    },
+    {
+      "word": "naschen",
+      "meaning": "군것질하다, 몰래 맛보다",
+      "confuse": null,
+      "example": "Die Kinder haben heimlich vom Teig **genascht**.",
+      "example_ko": "아이들이 몰래 반죽을 집어 먹었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "동료와 함께 성탄 쿠키를 구운 일요일",
+        "제과점에서 쿠키 굽는 법을 배운 수업",
+        "사무실에서 열린 성탄 파티"
+      ],
+      "answer": 0,
+      "ref": [
+        1,
+        10
+      ],
+      "why": "대림절 일요일에 동료 야나의 집에서 함께 쿠키를 굽고 꾸민 이야기예요. 사무실은 쿠키를 선물할 곳으로만 나와요."
+    },
+    {
+      "q": "반죽은 냉장고에서 얼마나 쉬었나요?",
+      "options": [
+        "10분",
+        "하룻밤",
+        "한 시간"
+      ],
+      "answer": 2,
+      "ref": [
+        2
+      ],
+      "why": "2번 문장에서 반죽이 냉장고에서 한 시간(eine Stunde) 쉬어야 했다고 해요."
+    },
+    {
+      "q": "5~6번 문장에서 알 수 있는, 첫 쿠키가 탄 까닭은?",
+      "options": [
+        "오븐 온도가 너무 높게 고장 나 있었다",
+        "이야기하느라 시간 가는 줄 몰랐다",
+        "반죽을 너무 두껍게 밀었다"
+      ],
+      "answer": 1,
+      "ref": [
+        5,
+        6
+      ],
+      "why": "이야기를 오래 할수록 시간을 잊었다고 하고, 이상한 냄새를 알아챘을 때는 이미 쿠키가 타 있었어요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Meine Kollegin Jana lädt mich ein, denn sie will **Plätzchen** backen.",
+          "chunks": [
+            [
+              "Meine Kollegin Jana",
+              "내 동료 야나가"
+            ],
+            [
+              "lädt mich ein,",
+              "나를 초대합니다"
+            ],
+            [
+              "denn sie will",
+              "그녀는 ~하고 싶기 때문입니다"
+            ],
+            [
+              "**Plätzchen** backen.",
+              "쿠키를 굽고"
+            ]
+          ]
+        },
+        {
+          "en": "Zuerst muss der **Teig** eine Stunde im Kühlschrank liegen.",
+          "chunks": [
+            [
+              "Zuerst",
+              "먼저"
+            ],
+            [
+              "muss der **Teig**",
+              "반죽은 ~해야 합니다"
+            ],
+            [
+              "eine Stunde",
+              "한 시간 동안"
+            ],
+            [
+              "im Kühlschrank liegen.",
+              "냉장고에 있어야"
+            ]
+          ]
+        },
+        {
+          "en": "Wir trinken Tee und suchen die alten **Ausstechformen** von Janas Mutter.",
+          "chunks": [
+            [
+              "Wir trinken Tee",
+              "우리는 차를 마시고"
+            ],
+            [
+              "und suchen",
+              "찾습니다"
+            ],
+            [
+              "die alten **Ausstechformen**",
+              "오래된 쿠키 틀을"
+            ],
+            [
+              "von Janas Mutter.",
+              "야나 어머니의"
+            ]
+          ]
+        },
+        {
+          "en": "Danach beginnen wir, den kalten Teig mit der Rolle dünn **auszurollen**.",
+          "chunks": [
+            [
+              "Danach beginnen wir,",
+              "그다음 우리는 시작합니다"
+            ],
+            [
+              "den kalten Teig",
+              "차가운 반죽을"
+            ],
+            [
+              "mit der Rolle",
+              "밀대로"
+            ],
+            [
+              "dünn **auszurollen**.",
+              "얇게 밀기를"
+            ]
+          ]
+        },
+        {
+          "en": "Die Plätzchen liegen auf dem **Backblech**, aber wir reden und vergessen die Zeit.",
+          "chunks": [
+            [
+              "Die Plätzchen liegen",
+              "쿠키들이 놓여 있습니다"
+            ],
+            [
+              "auf dem **Backblech**,",
+              "오븐 팬 위에"
+            ],
+            [
+              "aber wir reden",
+              "하지만 우리는 이야기하고"
+            ],
+            [
+              "und vergessen die Zeit.",
+              "시간을 잊습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Plötzlich riecht es komisch, und die **verbrannten** Sterne sehen schwarz aus.",
+          "chunks": [
+            [
+              "Plötzlich",
+              "갑자기"
+            ],
+            [
+              "riecht es komisch,",
+              "이상한 냄새가 나고"
+            ],
+            [
+              "und die **verbrannten** Sterne",
+              "탄 별 모양 쿠키들은"
+            ],
+            [
+              "sehen schwarz aus.",
+              "까맣게 보입니다"
+            ]
+          ]
+        },
+        {
+          "en": "Jana lacht und sagt, sie braucht beim Backen mehr **Geduld**.",
+          "chunks": [
+            [
+              "Jana lacht",
+              "야나는 웃고"
+            ],
+            [
+              "und sagt,",
+              "말합니다"
+            ],
+            [
+              "sie braucht beim Backen",
+              "자기는 빵 구울 때 필요하다고"
+            ],
+            [
+              "mehr **Geduld**.",
+              "더 많은 인내심이"
+            ]
+          ]
+        },
+        {
+          "en": "Beim zweiten Mal klappt es, und die Wohnung **duftet** nach **Zimt**.",
+          "chunks": [
+            [
+              "Beim zweiten Mal",
+              "두 번째에는"
+            ],
+            [
+              "klappt es,",
+              "잘 되고"
+            ],
+            [
+              "und die Wohnung",
+              "집 안은"
+            ],
+            [
+              "**duftet** nach **Zimt**.",
+              "계피 향이 납니다"
+            ]
+          ]
+        },
+        {
+          "en": "Zum Schluss **verzieren** wir die Plätzchen mit weißem **Zuckerguss**.",
+          "chunks": [
+            [
+              "Zum Schluss",
+              "마지막으로"
+            ],
+            [
+              "**verzieren** wir",
+              "우리는 장식합니다"
+            ],
+            [
+              "die Plätzchen",
+              "쿠키들을"
+            ],
+            [
+              "mit weißem **Zuckerguss**.",
+              "하얀 설탕 아이싱으로"
+            ]
+          ]
+        },
+        {
+          "en": "Die schönsten Plätzchen wollen wir am Montag im Büro **verschenken**.",
+          "chunks": [
+            [
+              "Die schönsten Plätzchen",
+              "가장 예쁜 쿠키들을"
+            ],
+            [
+              "wollen wir",
+              "우리는 ~하려고 합니다"
+            ],
+            [
+              "am Montag im Büro",
+              "월요일에 사무실에서"
+            ],
+            [
+              "**verschenken**.",
+              "선물하려고"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "동료 야나가 저를 초대합니다. 쿠키를 굽고 싶어서요.",
+        "먼저 반죽을 한 시간 동안 냉장고에 넣어 두어야 합니다.",
+        "우리는 차를 마시며 야나 어머니의 오래된 쿠키 틀을 찾습니다.",
+        "그다음 우리는 차가운 반죽을 밀대로 얇게 밀기 시작합니다.",
+        "쿠키가 오븐 팬 위에 있는데, 우리는 이야기하느라 시간을 잊습니다.",
+        "갑자기 이상한 냄새가 나고, 탄 별 모양 쿠키가 까맣게 보입니다.",
+        "야나는 웃으며 자기는 빵을 구울 때 인내심이 더 필요하다고 말합니다.",
+        "두 번째에는 잘 되고, 집 안에 계피 향이 납니다.",
+        "마지막으로 우리는 쿠키를 하얀 설탕 아이싱으로 꾸밉니다.",
+        "가장 예쁜 쿠키들은 월요일에 사무실에서 선물하려고 합니다."
+      ]
+    }
+  }
+}
