@@ -1,0 +1,145 @@
+{
+ "title_ko": "A Giant Sheep Panel for Next Year's Zodiac at the Zoo",
+ "summary_ko": "A JLPT N3 Japanese reading about a large panel of the sheep, next year's zodiac animal, set up at a zoo in Toyama City. Visitors took commemorative photos in front of it to use on their New Year's cards.",
+ "topic": "Year of the Sheep panel",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "zodiac",
+  "sheep",
+  "zoo",
+  "local news"
+ ],
+ "words": [
+  [
+   "{干支|えと}",
+   "Chinese zodiac sign (eto)"
+  ],
+  [
+   "{設置|せっち}する",
+   "to install, to set up"
+  ],
+  [
+   "{訪|おとず}れる",
+   "to visit"
+  ],
+  [
+   "{記念|きねん}",
+   "commemoration, memory"
+  ],
+  [
+   "{順番|じゅんばん}",
+   "order, turn"
+  ],
+  [
+   "{一回|ひとまわ}り",
+   "one full round, one cycle"
+  ],
+  [
+   "{年末|ねんまつ}",
+   "end of the year"
+  ],
+  [
+   "{年齢|ねんれい}",
+   "age"
+  ],
+  [
+   "{群|む}れ",
+   "herd, flock"
+  ],
+  [
+   "{穏|おだ}やか",
+   "calm, gentle"
+  ],
+  [
+   "{飼|か}う",
+   "to keep (an animal), to raise"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～予定だ (a fixed plan)",
+   "body": "`{使|つか}う{予定|よてい}だ` means 'plan to use' and describes a plan that has already been decided. Attach `{予定|よてい}だ` to the dictionary form of a verb; with a noun, link it with `の`, as in `{来週|らいしゅう}の{予定|よてい}`. In sentence 3, `～ということです` passes on what was reported, so the reporter is telling us the visitors' plans."
+  },
+  {
+   "title": "Passive forms 設置されました and 飼われている",
+   "body": "`{設置|せっち}されました` means 'was set up' and focuses on the result (the panel is there) rather than on who put it there. `{飼|か}われている` is the passive of `{飼|か}う` (to keep an animal) plus `～ている`, describing a current state: 'are being kept'. The basic version says the same thing in the active form, `{飼|か}っています`."
+  }
+ ],
+ "answers": [
+  "At Toyama Family Park, a zoo in Toyama City, a large panel of the sheep (hitsuji), next year's zodiac animal, was set up.",
+  "According to NHK news, people who visited the zoo were taking photos in front of the panel.",
+  "These were commemorative photos for New Year's greetings, and they plan to use them on next year's New Year's cards.",
+  "The zodiac is a cycle in which 12 animals, such as the rat, ox and tiger, come around in turn, one per year.",
+  "The zodiac completes a cycle every 12 years, so the Year of the Sheep comes back for the first time in 12 years, since 2015.",
+  "In Japan, as the end of the year approaches, many people send New Year's cards with a picture of the next year's zodiac animal.",
+  "Each time the year of the same zodiac sign as your birth year comes around, you are exactly 12 years older.",
+  "Sheep are calm animals that live quietly in flocks, so they are said to stand for peace in the family.",
+  "This zoo also keeps real sheep, so it would be nice to go and see them along with the panel.",
+  "There is not much left of this year, and from now on there will probably be more chances to see next year's zodiac sign around town."
+ ],
+ "advanced": [
+  {
+   "word": "{来園者|らいえんしゃ}",
+   "meaning": "visitor (to a zoo or park)",
+   "confuse": null,
+   "example": "パネルの{前|まえ}で、**{来園者|らいえんしゃ}**が{写真|しゃしん}を{撮|と}っていました。",
+   "example_ko": "Visitors were taking photos in front of the panel."
+  },
+  {
+   "word": "{撮影|さつえい}する",
+   "meaning": "to photograph, to film",
+   "confuse": "{撮|と}る is everyday speech; {撮影|さつえい}する is common in news and notices.",
+   "example": "{年賀状|ねんがじょう}に{使|つか}う{写真|しゃしん}を**{撮影|さつえい}**しました。",
+   "example_ko": "I photographed a picture to use on my New Year's card."
+  },
+  {
+   "word": "{縁起|えんぎ}",
+   "meaning": "omen, luck",
+   "confuse": null,
+   "example": "{新年|しんねん}に{干支|えと}の{動物|どうぶつ}を{見|み}るのは**{縁起|えんぎ}**がいいと{言|い}われます。",
+   "example_ko": "Seeing your zodiac animal at New Year's is said to bring good luck."
+  },
+  {
+   "word": "{象徴|しょうちょう}",
+   "meaning": "symbol",
+   "confuse": null,
+   "example": "ひつじは{家族|かぞく}の{平和|へいわ}の**{象徴|しょうちょう}**だと{言|い}われています。",
+   "example_ko": "The sheep is said to be a symbol of peace in the family."
+  },
+  {
+   "word": "{一巡|いちじゅん}する",
+   "meaning": "to go around once, to complete a cycle",
+   "confuse": "It means the same as {一回|ひとまわ}り, but {一巡|いちじゅん}する is mostly used in writing.",
+   "example": "{干支|えと}は12{年|ねん}で**{一巡|いちじゅん}**します。",
+   "example_ko": "The zodiac completes a cycle in 12 years."
+  },
+  {
+   "word": "{年男|としおとこ}",
+   "meaning": "a man born in the current year's zodiac sign",
+   "confuse": "For a woman, the word is {年女|としおんな}.",
+   "example": "2015{年|ねん}に{生|う}まれた{男|おとこ}の{子|こ}は、{来年|らいねん}**{年男|としおとこ}**になります。",
+   "example_ko": "A boy born in 2015 will be a toshiotoko next year, the year of his zodiac sign."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "At a zoo in Toyama City, a big panel of the zodiac sheep was put up.",
+    "People who came to the zoo took photos in front of the panel.",
+    "They plan to use the commemorative photos on their New Year's cards.",
+    "The zodiac has 12 animals, and they come in turn, one each year.",
+    "It goes around once in 12 years, so this is the first time in 12 years since 2015.",
+    "At the end of the year, many people write New Year's cards with a picture of the zodiac animal.",
+    "When the year of the same zodiac sign comes, you are 12 years older.",
+    "Sheep are gentle animals that live in flocks.",
+    "This zoo also keeps real sheep.",
+    "Soon we will often see next year's zodiac sign around town."
+   ]
+  }
+ }
+}
