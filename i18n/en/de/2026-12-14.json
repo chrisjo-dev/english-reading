@@ -1,0 +1,678 @@
+{
+ "title_ko": "Device batteries that are easier to replace",
+ "summary_ko": "A B1-B2 German text about the EU battery replacement rules that apply from February 2027. Batteries in new devices must come out without tools or with just a simple screwdriver, and manufacturers must offer replacement batteries for five years.",
+ "topic": "Replaceable batteries",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "battery",
+  "e-waste",
+  "repair",
+  "everyday news"
+ ],
+ "words": [
+  [
+   "Akku",
+   "battery, rechargeable battery (masculine der, plural Akkus)"
+  ],
+  [
+   "Elektroschrott",
+   "electronic waste, e-waste (masculine der)"
+  ],
+  [
+   "Handel",
+   "market, retail (masculine der)"
+  ],
+  [
+   "austauschbar",
+   "replaceable"
+  ],
+  [
+   "Werkzeug",
+   "tool, tools (neuter das, plural Werkzeuge)"
+  ],
+  [
+   "Hitze",
+   "heat (feminine die)"
+  ],
+  [
+   "Ausnahme",
+   "exception (feminine die, plural Ausnahmen)"
+  ],
+  [
+   "langlebig",
+   "durable, long-lasting"
+  ],
+  [
+   "Fachwerkstatt",
+   "specialist repair shop (feminine die, plural Fachwerkstätten)"
+  ],
+  [
+   "Lager",
+   "warehouse, stock (neuter das, plural Lager)"
+  ],
+  [
+   "Hersteller",
+   "manufacturer (masculine der, plural Hersteller)"
+  ],
+  [
+   "Anleitung",
+   "instructions, manual (feminine die, plural Anleitungen)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "sowohl ... als auch — both A and B",
+   "body": "In sentence 3, `sowohl Smartphones als auch Tablets` links two things as equals. `sowohl` goes before the first item and `als auch` before the second. In the same sentence, `die ab diesem Tag ... in den Handel kommen` is a relative clause, so the verb `kommen` moves to the end. Also look at sentence 8, `die schon gekauften Handys`: a past participle sits between article and noun and takes an adjective ending (`-en`)."
+  },
+  {
+   "title": "weder ... noch — neither A nor B",
+   "body": "Sentence 5, `dürfen weder Hitze noch spezielle Flüssigkeiten nötig sein`, means 'neither heat nor special liquids may be needed'. `weder ... noch` is already negative, so do not add `nicht` or `kein`. The basic text says the same thing with `kein` twice: `keine Hitze und keine speziellen Flüssigkeiten`."
+  }
+ ],
+ "answers": [
+  "From 18 February 2027, new rules will apply in the European Union to the batteries in many electronic devices.",
+  "The goal is clear: devices should last longer, and Europe should produce less electronic waste.",
+  "The new obligations cover both smartphones and tablets that go on sale for the first time from that day.",
+  "A battery counts as replaceable if you can take it out without tools or with just a simple screwdriver.",
+  "Replacing it must not require heat or special liquids that dissolve the glue inside the device.",
+  "There is an exception for smartphones and tablets: the built-in battery may stay if the device is waterproof and durable.",
+  "After 1,000 charging cycles it must still have 80 percent of its capacity, and it may only be replaced in a specialist repair shop.",
+  "Nothing changes for phones that have already been bought or for devices that are still in stock.",
+  "Manufacturers must offer replacement batteries for at least five years after the last device of a model was sold.",
+  "In addition, every device must come with instructions that are also online and explain how to replace the battery safely."
+ ],
+ "advanced": [
+  {
+   "word": "Reparatur",
+   "meaning": "repair (feminine die, plural Reparaturen)",
+   "confuse": null,
+   "example": "Die **Reparatur** des Handys hat nur eine Stunde gedauert.",
+   "example_ko": "The repair of the phone took only one hour."
+  },
+  {
+   "word": "Ladezyklus",
+   "meaning": "charging cycle (masculine der, plural Ladezyklen)",
+   "confuse": null,
+   "example": "Nach vielen **Ladezyklen** hält der Akku nicht mehr so lange.",
+   "example_ko": "After many charging cycles, the battery no longer lasts as long."
+  },
+  {
+   "word": "wasserdicht",
+   "meaning": "waterproof",
+   "confuse": "`wasserfest` means water-resistant",
+   "example": "Meine neue Uhr ist **wasserdicht**, ich kann damit schwimmen.",
+   "example_ko": "My new watch is waterproof, so I can swim with it."
+  },
+  {
+   "word": "Lebensdauer",
+   "meaning": "lifespan, service life (feminine die)",
+   "confuse": "`Lebenszeit` is the time a person lives",
+   "example": "Eine gute Pflege verlängert die **Lebensdauer** des Geräts.",
+   "example_ko": "Good care extends the lifespan of the device."
+  },
+  {
+   "word": "entsorgen",
+   "meaning": "to dispose of",
+   "confuse": "`wegwerfen` simply means to throw away",
+   "example": "Alte Akkus muss man im Geschäft oder beim Wertstoffhof **entsorgen**.",
+   "example_ko": "Old batteries must be disposed of in a shop or at a recycling centre."
+  },
+  {
+   "word": "Verbraucher",
+   "meaning": "consumer (masculine der, plural Verbraucher)",
+   "confuse": null,
+   "example": "Die neuen Regeln sollen den **Verbrauchern** Geld sparen.",
+   "example_ko": "The new rules are meant to save consumers money."
+  },
+  {
+   "word": "verpflichten",
+   "meaning": "to oblige, to require",
+   "confuse": "`sich verpflichten` means to commit oneself",
+   "example": "Das Gesetz **verpflichtet** die Firmen, Ersatzteile anzubieten.",
+   "example_ko": "The law requires companies to offer spare parts."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Ab dem 18. Februar 2027 gelten in der Europäischen Union neue Regeln für die **Akkus** in vielen elektronischen Geräten.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ab dem 18. Februar 2027",
+     "From 18 February 2027"
+    ],
+    [
+     "gelten",
+     "apply"
+    ],
+    [
+     "in der Europäischen Union",
+     "in the European Union"
+    ],
+    [
+     "neue Regeln",
+     "new rules"
+    ],
+    [
+     "für die **Akkus**",
+     "for the batteries"
+    ],
+    [
+     "in vielen elektronischen Geräten.",
+     "in many electronic devices"
+    ]
+   ]
+  },
+  {
+   "en": "Das Ziel ist klar: Die Geräte sollen länger halten, und in Europa soll weniger **Elektroschrott** entstehen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Das Ziel ist klar:",
+     "The goal is clear:"
+    ],
+    [
+     "Die Geräte",
+     "the devices"
+    ],
+    [
+     "sollen länger halten,",
+     "should last longer,"
+    ],
+    [
+     "und in Europa",
+     "and in Europe"
+    ],
+    [
+     "soll weniger **Elektroschrott**",
+     "less e-waste should"
+    ],
+    [
+     "entstehen.",
+     "be produced"
+    ]
+   ]
+  },
+  {
+   "en": "Die neuen Pflichten betreffen sowohl Smartphones als auch Tablets, die ab diesem Tag zum ersten Mal in den **Handel** kommen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die neuen Pflichten",
+     "The new obligations"
+    ],
+    [
+     "betreffen",
+     "cover"
+    ],
+    [
+     "sowohl Smartphones",
+     "both smartphones"
+    ],
+    [
+     "als auch Tablets,",
+     "and tablets"
+    ],
+    [
+     "die ab diesem Tag",
+     "that from this day"
+    ],
+    [
+     "zum ersten Mal",
+     "for the first time"
+    ],
+    [
+     "in den **Handel** kommen.",
+     "go on sale"
+    ]
+   ]
+  },
+  {
+   "en": "Ein Akku gilt als **austauschbar**, wenn man ihn ohne **Werkzeug** oder nur mit einem einfachen Schraubendreher herausnehmen kann.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ein Akku",
+     "A battery"
+    ],
+    [
+     "gilt als **austauschbar**,",
+     "counts as replaceable"
+    ],
+    [
+     "wenn man ihn",
+     "if you can"
+    ],
+    [
+     "ohne **Werkzeug**",
+     "without tools"
+    ],
+    [
+     "oder nur mit einem einfachen Schraubendreher",
+     "or with just a simple screwdriver"
+    ],
+    [
+     "herausnehmen kann.",
+     "take it out"
+    ]
+   ]
+  },
+  {
+   "en": "Für den Wechsel dürfen weder **Hitze** noch spezielle Flüssigkeiten nötig sein, die den Kleber im Gerät lösen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für den Wechsel",
+     "For the replacement"
+    ],
+    [
+     "dürfen weder **Hitze**",
+     "neither heat"
+    ],
+    [
+     "noch spezielle Flüssigkeiten",
+     "nor special liquids"
+    ],
+    [
+     "nötig sein,",
+     "may be needed"
+    ],
+    [
+     "die den Kleber",
+     "that the glue"
+    ],
+    [
+     "im Gerät lösen.",
+     "dissolve inside the device"
+    ]
+   ]
+  },
+  {
+   "en": "Bei Smartphones und Tablets gibt es eine **Ausnahme**: Der fest eingebaute Akku darf bleiben, wenn das Gerät wasserdicht und **langlebig** ist.",
+   "b2": false,
+   "chunks": [
+    [
+     "Bei Smartphones und Tablets",
+     "For smartphones and tablets"
+    ],
+    [
+     "gibt es",
+     "there is"
+    ],
+    [
+     "eine **Ausnahme**:",
+     "an exception:"
+    ],
+    [
+     "Der fest eingebaute Akku",
+     "the built-in battery"
+    ],
+    [
+     "darf bleiben,",
+     "may stay"
+    ],
+    [
+     "wenn das Gerät",
+     "if the device"
+    ],
+    [
+     "wasserdicht und **langlebig** ist.",
+     "is waterproof and durable"
+    ]
+   ]
+  },
+  {
+   "en": "Er muss nach 1.000 Ladezyklen noch 80 Prozent seiner Kapazität haben und darf nur in einer **Fachwerkstatt** gewechselt werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Er muss",
+     "It must"
+    ],
+    [
+     "nach 1.000 Ladezyklen",
+     "after 1,000 charging cycles"
+    ],
+    [
+     "noch 80 Prozent seiner Kapazität",
+     "still 80 percent of its capacity"
+    ],
+    [
+     "haben",
+     "have"
+    ],
+    [
+     "und darf nur",
+     "and may only"
+    ],
+    [
+     "in einer **Fachwerkstatt**",
+     "in a specialist repair shop"
+    ],
+    [
+     "gewechselt werden.",
+     "be replaced"
+    ]
+   ]
+  },
+  {
+   "en": "Für die schon gekauften Handys und für Geräte, die noch im **Lager** liegen, ändert sich nichts.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für die schon gekauften Handys",
+     "For phones already bought"
+    ],
+    [
+     "und für Geräte,",
+     "and for devices"
+    ],
+    [
+     "die noch im **Lager** liegen,",
+     "that are still in stock"
+    ],
+    [
+     "ändert sich nichts.",
+     "nothing changes"
+    ]
+   ]
+  },
+  {
+   "en": "Die **Hersteller** müssen Ersatzakkus mindestens fünf Jahre lang anbieten, nachdem das letzte Gerät eines Modells verkauft wurde.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die **Hersteller**",
+     "Manufacturers"
+    ],
+    [
+     "müssen Ersatzakkus",
+     "must replacement batteries"
+    ],
+    [
+     "mindestens fünf Jahre lang",
+     "for at least five years"
+    ],
+    [
+     "anbieten,",
+     "offer"
+    ],
+    [
+     "nachdem das letzte Gerät eines Modells",
+     "after the last device of a model"
+    ],
+    [
+     "verkauft wurde.",
+     "was sold"
+    ]
+   ]
+  },
+  {
+   "en": "Außerdem muss jedem Gerät eine **Anleitung** beiliegen, die auch online steht und erklärt, wie man den Akku sicher wechselt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Außerdem",
+     "Also"
+    ],
+    [
+     "muss jedem Gerät",
+     "with every device"
+    ],
+    [
+     "eine **Anleitung** beiliegen,",
+     "instructions must come"
+    ],
+    [
+     "die auch online steht",
+     "which are also online"
+    ],
+    [
+     "und erklärt,",
+     "and explain"
+    ],
+    [
+     "wie man den Akku",
+     "how you the battery"
+    ],
+    [
+     "sicher wechselt.",
+     "replace safely"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "From 18 February 2027, there are new rules for batteries in the EU.",
+    "Devices should last longer, and there should be less e-waste.",
+    "The rules apply to new smartphones and tablets on the market.",
+    "A battery is replaceable if you can take it out without many tools.",
+    "You need no heat and no special liquids.",
+    "There is an exception for waterproof and durable smartphones and tablets.",
+    "The battery of these devices must stay good for a long time and is replaced in a specialist repair shop.",
+    "Nothing changes for phones already bought or devices in stock.",
+    "Manufacturers must offer new batteries for five years.",
+    "Every device comes with instructions for changing the battery."
+   ],
+   "sentences": [
+    {
+     "en": "Ab dem 18. Februar 2027 gibt es neue Regeln für **Akkus** in der EU.",
+     "chunks": [
+      [
+       "Ab dem 18. Februar 2027",
+       "From 18 February 2027"
+      ],
+      [
+       "gibt es",
+       "there are"
+      ],
+      [
+       "neue Regeln für **Akkus**",
+       "new rules for batteries"
+      ],
+      [
+       "in der EU.",
+       "in the EU"
+      ]
+     ]
+    },
+    {
+     "en": "Geräte sollen länger halten, und es soll weniger **Elektroschrott** geben.",
+     "chunks": [
+      [
+       "Geräte",
+       "Devices"
+      ],
+      [
+       "sollen länger halten,",
+       "should last longer"
+      ],
+      [
+       "und es soll",
+       "and there should be"
+      ],
+      [
+       "weniger **Elektroschrott** geben.",
+       "less e-waste"
+      ]
+     ]
+    },
+    {
+     "en": "Die Regeln gelten für neue Smartphones und Tablets im **Handel**.",
+     "chunks": [
+      [
+       "Die Regeln",
+       "The rules"
+      ],
+      [
+       "gelten",
+       "apply"
+      ],
+      [
+       "für neue Smartphones und Tablets",
+       "to new smartphones and tablets"
+      ],
+      [
+       "im **Handel**.",
+       "on the market"
+      ]
+     ]
+    },
+    {
+     "en": "Der Akku ist **austauschbar**, wenn man ihn ohne viel **Werkzeug** herausnehmen kann.",
+     "chunks": [
+      [
+       "Der Akku",
+       "The battery"
+      ],
+      [
+       "ist **austauschbar**,",
+       "is replaceable"
+      ],
+      [
+       "wenn man ihn",
+       "if you it"
+      ],
+      [
+       "ohne viel **Werkzeug**",
+       "without many tools"
+      ],
+      [
+       "herausnehmen kann.",
+       "can take out"
+      ]
+     ]
+    },
+    {
+     "en": "Man braucht keine **Hitze** und keine speziellen Flüssigkeiten.",
+     "chunks": [
+      [
+       "Man braucht",
+       "You need"
+      ],
+      [
+       "keine **Hitze**",
+       "no heat"
+      ],
+      [
+       "und keine speziellen Flüssigkeiten.",
+       "and no special liquids"
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt eine **Ausnahme** für wasserdichte und **langlebige** Smartphones und Tablets.",
+     "chunks": [
+      [
+       "Es gibt",
+       "There is"
+      ],
+      [
+       "eine **Ausnahme**",
+       "an exception"
+      ],
+      [
+       "für wasserdichte und **langlebige**",
+       "for waterproof and durable"
+      ],
+      [
+       "Smartphones und Tablets.",
+       "smartphones and tablets"
+      ]
+     ]
+    },
+    {
+     "en": "Der Akku dieser Geräte muss lange gut bleiben und wird in einer **Fachwerkstatt** gewechselt.",
+     "chunks": [
+      [
+       "Der Akku dieser Geräte",
+       "The battery of these devices"
+      ],
+      [
+       "muss lange gut bleiben",
+       "must stay good for a long time"
+      ],
+      [
+       "und wird",
+       "and is"
+      ],
+      [
+       "in einer **Fachwerkstatt**",
+       "in a specialist repair shop"
+      ],
+      [
+       "gewechselt.",
+       "replaced"
+      ]
+     ]
+    },
+    {
+     "en": "Für schon gekaufte Handys und Geräte im **Lager** ändert sich nichts.",
+     "chunks": [
+      [
+       "Für schon gekaufte Handys",
+       "For phones already bought"
+      ],
+      [
+       "und Geräte im **Lager**",
+       "and devices in stock"
+      ],
+      [
+       "ändert sich nichts.",
+       "nothing changes"
+      ]
+     ]
+    },
+    {
+     "en": "Die **Hersteller** müssen fünf Jahre lang neue Akkus anbieten.",
+     "chunks": [
+      [
+       "Die **Hersteller**",
+       "Manufacturers"
+      ],
+      [
+       "müssen",
+       "must"
+      ],
+      [
+       "fünf Jahre lang",
+       "for five years"
+      ],
+      [
+       "neue Akkus anbieten.",
+       "offer new batteries"
+      ]
+     ]
+    },
+    {
+     "en": "Jedes Gerät bekommt eine **Anleitung** für den Akkuwechsel.",
+     "chunks": [
+      [
+       "Jedes Gerät",
+       "Every device"
+      ],
+      [
+       "bekommt",
+       "gets"
+      ],
+      [
+       "eine **Anleitung**",
+       "instructions"
+      ],
+      [
+       "für den Akkuwechsel.",
+       "for changing the battery"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
