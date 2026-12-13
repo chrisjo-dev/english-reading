@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "words_total": 1635,
+ "date": "2026-12-14",
+ "words_total": 1647,
  "langs": {
   "en": {
    "count": 72,
@@ -137,70 +137,70 @@
    }
   },
   "de": {
-   "count": 47,
-   "latest": "2026-12-13",
-   "topic": "성탄 쿠키 굽기",
+   "count": 48,
+   "latest": "2026-12-14",
+   "topic": "교체형 배터리",
    "sentences": [
-    "Am dritten Adventssonntag hatte mich meine Kollegin Jana zu sich eingeladen, weil sie nicht allein **Plätzchen** backen wollte.",
-    "Bevor wir die Plätzchen formen konnten, musste der **Teig** aus Mehl, Butter, Zucker und Eiern eine Stunde im Kühlschrank ruhen.",
-    "Während wir warteten, tranken wir Tee und suchten in Janas Schublade nach den alten **Ausstechformen** ihrer Mutter.",
-    "Danach begannen wir, den kalten Teig mit einer Teigrolle dünn **auszurollen**, und stachen Sterne, Herzen und kleine Tannenbäume aus."
+    "Ab dem 18. Februar 2027 gelten in der Europäischen Union neue Regeln für die **Akkus** in vielen elektronischen Geräten.",
+    "Das Ziel ist klar: Die Geräte sollen länger halten, und in Europa soll weniger **Elektroschrott** entstehen.",
+    "Die neuen Pflichten betreffen sowohl Smartphones als auch Tablets, die ab diesem Tag zum ersten Mal in den **Handel** kommen.",
+    "Ein Akku gilt als **austauschbar**, wenn man ihn ohne **Werkzeug** oder nur mit einem einfachen Schraubendreher herausnehmen kann."
    ],
    "chips": [
     "10문장",
     "B1 위주",
-    "B2 3문장",
+    "B2 2문장",
     "약 6분"
    ],
-   "answer": "대림절 세 번째 일요일, 동료 야나가 혼자서 쿠키를 굽고 싶지 않다며 저를 집으로 초대했습니다.",
+   "answer": "2027년 2월 18일부터 유럽연합에서는 많은 전자 기기의 배터리에 새 규칙이 적용됩니다.",
    "words": [
     [
-     "Plätzchen",
-     "쿠키, 과자 (중성 das, 복수 Plätzchen)"
+     "Akku",
+     "배터리, 충전지 (남성 der, 복수 Akkus)"
     ],
     [
-     "Teig",
-     "반죽 (남성 der, 복수 Teige)"
+     "Elektroschrott",
+     "전자 폐기물 (남성 der)"
     ],
     [
-     "Ausstechform",
-     "쿠키 틀 (여성 die, 복수 Ausstechformen)"
+     "Handel",
+     "시장, 판매 (남성 der)"
     ],
     [
-     "ausrollen",
-     "(반죽을) 밀어 펴다"
+     "austauschbar",
+     "교체 가능한"
     ],
     [
-     "Backblech",
-     "오븐 팬 (중성 das, 복수 Backbleche)"
+     "Werkzeug",
+     "공구, 연장 (중성 das, 복수 Werkzeuge)"
     ],
     [
-     "verbrennen",
-     "타다, 태우다"
+     "Hitze",
+     "열, 더위 (여성 die)"
     ],
     [
-     "Geduld",
-     "인내심, 참을성 (여성 die)"
+     "Ausnahme",
+     "예외 (여성 die, 복수 Ausnahmen)"
     ],
     [
-     "duften",
-     "향기가 나다"
+     "langlebig",
+     "오래가는, 수명이 긴"
     ],
     [
-     "Zimt",
-     "계피 (남성 der)"
+     "Fachwerkstatt",
+     "전문 수리점 (여성 die, 복수 Fachwerkstätten)"
     ],
     [
-     "verzieren",
-     "장식하다, 꾸미다"
+     "Lager",
+     "창고, 재고 (중성 das, 복수 Lager)"
     ],
     [
-     "Zuckerguss",
-     "설탕 아이싱 (남성 der)"
+     "Hersteller",
+     "제조사, 생산자 (남성 der, 복수 Hersteller)"
     ],
     [
-     "verschenken",
-     "선물하다, 거저 주다"
+     "Anleitung",
+     "설명서 (여성 die, 복수 Anleitungen)"
     ]
    ],
    "review": {
@@ -211,6 +211,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-14",
+   "topic": "교체형 배터리"
+  },
   {
    "lang": "en",
    "day": "2026-12-13",
@@ -310,14 +315,9 @@
    "lang": "ja",
    "day": "2026-12-07",
    "topic": "한겨울 더위 마라톤"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-07",
-   "topic": "디지털 통행권"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-13/en/"
+  "en": "/de/2026-12-14/en/"
  }
 }

@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-13
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-14
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 72편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 71편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 47편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 48편
 
 ## 최근 지문
 - [영어, 2026-12-13, 연락 끊긴 조원과 나눈 대화](https://dokhaehanip.com/en/2026-12-13/)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-09, 운전사 없는 지하철을 향한 시험](https://dokhaehanip.com/ja/2026-12-09/): 출처 東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も (NHK, 2026-12-08)
 - [일본어, 2026-12-08, 보내는 날이 바뀐 올해 연하장](https://dokhaehanip.com/ja/2026-12-08/): 출처 2027（令和9）年用年賀はがき等の発行概要 (日本郵便)
 - [일본어, 2026-12-07, 12월 더위에 멈춘 오키나와 마라톤](https://dokhaehanip.com/ja/2026-12-07/): 출처 ＮＡＨＡマラソン暑さで途中打ち切り　大会史上初 (琉球朝日放送, 2026-12-06)
+- [독일어, 2026-12-14, 바꾸기 쉬워지는 기기 배터리](https://dokhaehanip.com/de/2026-12-14/): 출처 EU-Akku-Regeln: Neue Smartphones müssen ab Februar 2027 reparierbar sein (Borncity)
 - [독일어, 2026-12-13, 동료 집에서 구운 성탄 쿠키](https://dokhaehanip.com/de/2026-12-13/)
 - [독일어, 2026-12-12, 기울어진 성문과 마르치판의 도시 뤼베크](https://dokhaehanip.com/de/2026-12-12/)
 - [독일어, 2026-12-11, 눈길로 위험을 알리는 비둘기](https://dokhaehanip.com/de/2026-12-11/): 출처 Pigeons warn each other of danger with a glance (EurekAlert!, Max-Planck-Institut für Verhaltensbiologie)
 - [독일어, 2026-12-10, 독일 직장의 수습 기간](https://dokhaehanip.com/de/2026-12-10/): 출처 Kündigungsfristen (Bundesministerium für Arbeit und Soziales)
 - [독일어, 2026-12-09, 처음 나오는 스위스 13번째 연금](https://dokhaehanip.com/de/2026-12-09/): 출처 Zusatzzahlung für Schweizer Senioren: Rentner erhalten erstmals eine 13. Rentenzahlung (Stuttgarter Zeitung)
 - [독일어, 2026-12-08, 광부의 빛을 담은 촛불 아치](https://dokhaehanip.com/de/2026-12-08/): 출처 Herzlich willkommen in der Stadt des Schwibbogens (Bergstadt Johanngeorgenstadt)
-- [독일어, 2026-12-07, 디지털로 바뀐 오스트리아 통행권](https://dokhaehanip.com/de/2026-12-07/): 출처 Maut wird digital: Österreich sagt der Klebevignette endgültig Servus (ADAC)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-13](https://dokhaehanip.com/en/review/2026-12-13/): 그 주 지문의 주요 단어 75개
