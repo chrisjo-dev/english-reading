@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>복을 부르는 아사쿠사 하고이타 장터: 일본어 독해 JLPT N3, 2026년 12월 15일</title>
+    <link>https://dokhaehanip.com/ja/2026-12-15/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-15/</guid>
+    <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
+    <category>일본어</category>
+    <description>JLPT N3 일본어 읽기 — 복을 부르는 아사쿠사 하고이타 장터. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>카메라가 따라간 고래상어의 식사: 영어 독해 B1~B2, 2026년 12월 14일</title>
     <link>https://dokhaehanip.com/en/2026-12-14/</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 로프웨이로 만난 눈 덮인 수빙. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>비 오는 날 걸은 베른의 아케이드: 독일어 독해 B1~B2, 2026년 12월 5일</title>
-    <link>https://dokhaehanip.com/de/2026-12-05/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-05/</guid>
-    <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 비 오는 날 걸은 베른의 아케이드. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
