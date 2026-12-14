@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-15",
+  "category": "culture",
+  "topic": "빈 카페 문화",
+  "title_ko": "문화유산이 된 빈의 카페",
+  "headline": "Kaffee und Zeit in Wien",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 6분"
+  ],
+  "fit": "explain",
+  "grammar": {
+    "b": [
+      "b-relativ-praeposition",
+      "b-nicht-nur"
+    ],
+    "a": [
+      "a-wechsel-dativ"
+    ]
+  },
+  "keywords": [
+    "빈 카페",
+    "멜랑주",
+    "물 한 잔",
+    "문화 설명"
+  ],
+  "summary_ko": "오스트리아 빈의 카페 문화를 다룬 B1~B2 독일어 지문이에요. 빈의 카페 문화는 2011년 오스트리아의 무형 문화유산 목록에 올랐고, 커피와 함께 물 한 잔을 내주는 전통이 있어요.",
+  "photo_scene": "Close-up of a cup of coffee with milk foam on a round white marble table beside a small glass of water with a spoon resting on top, inside a warm old Viennese café, soft afternoon light.",
+  "source": {
+    "title": "Wiener Kaffeehaus: Fun Facts (wien.info)",
+    "url": "https://www.wien.info/de/essen-trinken/cafes/wiener-kaffeehaus-fun-facts-433154"
+  },
+  "sentences": [
+    {
+      "en": "In Wien ist das **Kaffeehaus** nicht nur ein Ort für Kaffee, sondern auch eine Art zweites Wohnzimmer für viele Menschen.",
+      "b2": false,
+      "chunks": [
+        [
+          "In Wien",
+          "빈에서"
+        ],
+        [
+          "ist das **Kaffeehaus**",
+          "카페는 ~이다"
+        ],
+        [
+          "nicht nur ein Ort für Kaffee,",
+          "커피를 위한 장소일 뿐 아니라"
+        ],
+        [
+          "sondern auch eine Art zweites Wohnzimmer",
+          "일종의 두 번째 거실이기도 하다"
+        ],
+        [
+          "für viele Menschen.",
+          "많은 사람에게"
+        ]
+      ]
+    },
+    {
+      "en": "Im Jahr 2011 wurde die Wiener Kaffeehauskultur in Österreich in das Verzeichnis des immateriellen **Kulturerbes** aufgenommen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Im Jahr 2011",
+          "2011년에"
+        ],
+        [
+          "wurde die Wiener Kaffeehauskultur",
+          "빈 카페 문화가 ~되었다"
+        ],
+        [
+          "in Österreich",
+          "오스트리아에서"
+        ],
+        [
+          "in das Verzeichnis des immateriellen **Kulturerbes**",
+          "무형 문화유산 목록에"
+        ],
+        [
+          "aufgenommen.",
+          "올라갔다(등재되었다)"
+        ]
+      ]
+    },
+    {
+      "en": "Die Kultur entwickelte sich seit dem Ende des 17. Jahrhunderts und erlebte ihre **Blütezeit** am Ende des 19. Jahrhunderts.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Kultur",
+          "이 문화는"
+        ],
+        [
+          "entwickelte sich",
+          "발전했다"
+        ],
+        [
+          "seit dem Ende des 17. Jahrhunderts",
+          "17세기 말부터"
+        ],
+        [
+          "und erlebte ihre **Blütezeit**",
+          "그리고 전성기를 맞았다"
+        ],
+        [
+          "am Ende des 19. Jahrhunderts.",
+          "19세기 말에"
+        ]
+      ]
+    },
+    {
+      "en": "Typisch für die **Einrichtung** sind **Marmortische**, bequeme Nischen und ein eigener Tisch, auf dem Zeitungen für alle Gäste liegen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Typisch für die **Einrichtung**",
+          "실내 꾸밈에 전형적인 것은"
+        ],
+        [
+          "sind **Marmortische**, bequeme Nischen",
+          "대리석 탁자, 편안한 칸막이 자리"
+        ],
+        [
+          "und ein eigener Tisch,",
+          "그리고 따로 놓인 탁자다"
+        ],
+        [
+          "auf dem Zeitungen für alle Gäste liegen.",
+          "그 위에 모든 손님을 위한 신문이 놓인"
+        ]
+      ]
+    },
+    {
+      "en": "Eine bekannte Spezialität ist die **Melange**, die aus einem etwas verlängerten Espresso, warmer Milch und einer Haube aus Milchschaum besteht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine bekannte Spezialität",
+          "잘 알려진 특선 메뉴는"
+        ],
+        [
+          "ist die **Melange**,",
+          "멜랑주다"
+        ],
+        [
+          "die aus einem etwas verlängerten Espresso,",
+          "그것은 물을 조금 더한 에스프레소"
+        ],
+        [
+          "warmer Milch",
+          "따뜻한 우유"
+        ],
+        [
+          "und einer Haube aus Milchschaum besteht.",
+          "그리고 우유 거품 모자로 이루어진다"
+        ]
+      ]
+    },
+    {
+      "en": "Wer nur einen Kaffee bestellen würde, hätte es schwer, denn viele Kaffeehäuser bieten mehr als 40 **Sorten** an.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wer nur einen Kaffee bestellen würde,",
+          "그냥 '커피 하나'만 주문하려는 사람은"
+        ],
+        [
+          "hätte es schwer,",
+          "곤란할 것이다"
+        ],
+        [
+          "denn viele Kaffeehäuser",
+          "왜냐하면 많은 카페가"
+        ],
+        [
+          "bieten mehr als 40 **Sorten** an.",
+          "40가지가 넘는 종류를 내놓기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Zum Kaffee wird traditionell ein Glas Wasser serviert, das ursprünglich dazu diente, den benutzten **Löffel** abzulegen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zum Kaffee",
+          "커피에 곁들여"
+        ],
+        [
+          "wird traditionell ein Glas Wasser serviert,",
+          "전통적으로 물 한 잔이 나온다"
+        ],
+        [
+          "das ursprünglich dazu diente,",
+          "그것은 원래 ~하는 데 쓰였다"
+        ],
+        [
+          "den benutzten **Löffel** abzulegen.",
+          "쓴 숟가락을 올려 두는 데"
+        ]
+      ]
+    },
+    {
+      "en": "Mit der Weltausstellung 1873 und der neuen Quellwasserleitung wurde das zum Kaffee gereichte Glas Wasser zu einem Zeichen für **sauberes** Trinkwasser.",
+      "b2": true,
+      "chunks": [
+        [
+          "Mit der Weltausstellung 1873",
+          "1873년 만국박람회와 함께"
+        ],
+        [
+          "und der neuen Quellwasserleitung",
+          "그리고 새 샘물 수도관과 함께"
+        ],
+        [
+          "wurde das zum Kaffee gereichte Glas Wasser",
+          "커피와 함께 나오는 물 한 잔은 ~이 되었다"
+        ],
+        [
+          "zu einem Zeichen",
+          "하나의 상징으로"
+        ],
+        [
+          "für **sauberes** Trinkwasser.",
+          "깨끗한 식수의"
+        ]
+      ]
+    },
+    {
+      "en": "Die UNESCO beschreibt Kaffeehäuser als Orte, an denen Zeit und Raum konsumiert werden, aber nur der Kaffee auf der **Rechnung** steht.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die UNESCO beschreibt",
+          "유네스코는 설명한다"
+        ],
+        [
+          "Kaffeehäuser als Orte,",
+          "카페를 장소로"
+        ],
+        [
+          "an denen Zeit und Raum konsumiert werden,",
+          "그곳에서 시간과 공간이 소비되지만"
+        ],
+        [
+          "aber nur der Kaffee",
+          "커피만"
+        ],
+        [
+          "auf der **Rechnung** steht.",
+          "계산서에 적히는"
+        ]
+      ]
+    },
+    {
+      "en": "Deshalb bleiben viele **Gäste** gern lange bei einer einzigen Tasse sitzen, um zu lesen oder mit Freunden zu **plaudern**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Deshalb",
+          "그래서"
+        ],
+        [
+          "bleiben viele **Gäste** gern lange",
+          "많은 손님이 즐겨 오래 머문다"
+        ],
+        [
+          "bei einer einzigen Tasse sitzen,",
+          "커피 한 잔을 앞에 두고 앉아"
+        ],
+        [
+          "um zu lesen",
+          "책이나 신문을 읽거나"
+        ],
+        [
+          "oder mit Freunden zu **plaudern**.",
+          "친구들과 담소를 나누려고"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Kaffeehaus",
+      "카페, 커피하우스 (중성 das, 복수 Kaffeehäuser)"
+    ],
+    [
+      "Kulturerbe",
+      "문화유산 (중성 das)"
+    ],
+    [
+      "Blütezeit",
+      "전성기 (여성 die)"
+    ],
+    [
+      "Einrichtung",
+      "실내 장식, 가구 (여성 die)"
+    ],
+    [
+      "Marmortisch",
+      "대리석 탁자 (남성 der, 복수 Marmortische)"
+    ],
+    [
+      "Melange",
+      "빈식 밀크커피 (여성 die)"
+    ],
+    [
+      "Sorte",
+      "종류 (여성 die, 복수 Sorten)"
+    ],
+    [
+      "Löffel",
+      "숟가락 (남성 der, 복수 Löffel)"
+    ],
+    [
+      "sauber",
+      "깨끗한"
+    ],
+    [
+      "Rechnung",
+      "계산서 (여성 die, 복수 Rechnungen)"
+    ],
+    [
+      "Gast",
+      "손님 (남성 der, 복수 Gäste)"
+    ],
+    [
+      "plaudern",
+      "담소하다, 수다 떨다"
+    ]
+  ],
+  "forms": {
+    "Kulturerbe": [
+      "Kulturerbes"
+    ],
+    "Marmortisch": [
+      "Marmortische"
+    ],
+    "Sorte": [
+      "Sorten"
+    ],
+    "sauber": [
+      "sauberes"
+    ],
+    "Gast": [
+      "Gäste"
+    ]
+  },
+  "syn": {
+    "Kaffeehaus": [
+      "Café"
+    ],
+    "Blütezeit": [
+      "Glanzzeit"
+    ],
+    "Gast": [
+      "Besucher"
+    ],
+    "plaudern": [
+      "sich unterhalten"
+    ],
+    "Sorte": [
+      "Art"
+    ]
+  },
+  "points": [
+    {
+      "title": "전치사 + 관계대명사 — auf dem, an denen",
+      "body": "4번 문장 `ein eigener Tisch, auf dem Zeitungen ... liegen`에서 `auf dem`은 '그 탁자 위에'라는 뜻입니다. 관계대명사의 성과 수는 앞 명사(`der Tisch`, 남성)를 따르고, 격은 전치사 `auf`(위치, Dativ)가 정해서 `dem`이 됩니다. 9번 문장 `Orte, an denen ...`도 같은 구조로, 복수 Dativ라 `denen`이 쓰였습니다. 동사(`liegen`, `werden`)는 관계절 끝에 옵니다. 1번 문장 `nicht nur ..., sondern auch ...`는 'A일 뿐 아니라 B이기도 하다'입니다."
+    },
+    {
+      "title": "접속법 2식 가정 — bestellen würde, hätte es schwer",
+      "body": "6번 문장 `Wer nur einen Kaffee bestellen würde, hätte es schwer`는 실제 일이 아니라 '만약 커피 하나만 주문한다면 곤란할 것'이라는 가정입니다. `würde + 동사원형`과 `hätte`가 접속법 2식이고, `es schwer haben`은 '어려움을 겪다, 곤란하다'라는 관용 표현입니다."
+    }
+  ],
+  "answers": [
+    "빈에서 카페는 커피를 마시는 곳일 뿐 아니라 많은 사람에게 일종의 두 번째 거실이기도 합니다.",
+    "2011년 빈 카페 문화는 오스트리아의 무형 문화유산 목록에 올랐습니다.",
+    "이 문화는 17세기 말부터 발전했고 19세기 말에 전성기를 맞았습니다.",
+    "실내의 전형적인 모습은 대리석 탁자와 편안한 칸막이 자리, 그리고 모든 손님이 볼 수 있게 신문을 올려 둔 탁자입니다.",
+    "잘 알려진 특선 메뉴는 멜랑주로, 물을 조금 더한 에스프레소에 따뜻한 우유와 우유 거품을 얹어 만듭니다.",
+    "그냥 '커피 하나'만 주문하려 한다면 곤란할 텐데, 많은 카페가 40가지가 넘는 커피를 내놓기 때문입니다.",
+    "커피에는 전통적으로 물 한 잔이 함께 나오는데, 원래는 쓴 숟가락을 올려 두는 용도였습니다.",
+    "1873년 만국박람회와 새 샘물 수도관이 생기면서, 커피와 함께 나오는 물 한 잔은 깨끗한 식수의 상징이 되었습니다.",
+    "유네스코는 카페를 시간과 공간을 소비하지만 계산서에는 커피만 적히는 곳이라고 설명합니다.",
+    "그래서 많은 손님이 커피 한 잔을 앞에 두고 오래 앉아 신문을 읽거나 친구들과 담소를 나눕니다."
+  ],
+  "advanced": [
+    {
+      "word": "Stammgast",
+      "meaning": "단골손님 (남성 der, 복수 Stammgäste)",
+      "confuse": null,
+      "example": "Der alte Herr ist seit dreißig Jahren **Stammgast** in diesem Café.",
+      "example_ko": "그 노신사는 30년째 이 카페의 단골손님입니다."
+    },
+    {
+      "word": "verweilen",
+      "meaning": "머무르다",
+      "confuse": "`bleiben`보다 격식 있는 말로, 즐기며 천천히 머무는 느낌이 있어요.",
+      "example": "Im Kaffeehaus darf man stundenlang **verweilen**.",
+      "example_ko": "카페에서는 몇 시간이고 머물러도 됩니다."
+    },
+    {
+      "word": "anerkennen",
+      "meaning": "인정하다, 승인하다",
+      "confuse": "분리동사라 현재형은 `erkennt ... an`, 과거분사는 `anerkannt`예요. `erkennen`(알아보다)과 구별하세요.",
+      "example": "Die Tradition wurde offiziell als Kulturerbe **anerkannt**.",
+      "example_ko": "그 전통은 공식적으로 문화유산으로 인정받았습니다."
+    },
+    {
+      "word": "ursprünglich",
+      "meaning": "원래, 본래",
+      "confuse": null,
+      "example": "Das Gebäude war **ursprünglich** ein Bahnhof.",
+      "example_ko": "그 건물은 원래 기차역이었습니다."
+    },
+    {
+      "word": "Gepflogenheit",
+      "meaning": "관습, 관례 (여성 die, 복수 Gepflogenheiten)",
+      "confuse": "`Gewohnheit`는 개인의 습관, `Gepflogenheit`는 사회나 장소의 관례예요.",
+      "example": "Jedes Land hat seine eigenen **Gepflogenheiten** beim Essen.",
+      "example_ko": "나라마다 식사할 때 고유한 관례가 있습니다."
+    },
+    {
+      "word": "Aufenthalt",
+      "meaning": "체류, 머묾 (남성 der, 복수 Aufenthalte)",
+      "confuse": null,
+      "example": "Wir wünschen Ihnen einen angenehmen **Aufenthalt** in Wien.",
+      "example_ko": "빈에서 즐겁게 머무르시길 바랍니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇을 설명하나요?",
+      "options": [
+        "빈 카페 문화의 특징과 전통",
+        "빈에서 커피 값이 오르는 이유",
+        "빈 카페 직원들의 하루 일과"
+      ],
+      "answer": 0,
+      "ref": [
+        1,
+        2
+      ],
+      "why": "빈의 카페가 두 번째 거실 같은 곳이고 문화유산이 되었다는 이야기, 그리고 멜랑주와 물 한 잔 같은 전통을 설명하는 글이에요."
+    },
+    {
+      "q": "커피와 함께 나오는 물 한 잔이 깨끗한 식수의 상징이 된 계기는?",
+      "options": [
+        "2011년 문화유산 등재",
+        "1873년 만국박람회와 새 샘물 수도관",
+        "19세기 말 신문 탁자의 등장"
+      ],
+      "answer": 1,
+      "ref": [
+        8
+      ],
+      "why": "8번 문장에 1873년 만국박람회(Weltausstellung)와 새 샘물 수도관(Quellwasserleitung)과 함께 물 한 잔이 깨끗한 식수의 상징이 되었다고 나와요. 2011년은 문화유산에 오른 해예요."
+    },
+    {
+      "q": "9~10번 문장으로 알 수 있는 것은?",
+      "options": [
+        "오래 앉아 있으면 자리값이 계산서에 더해진다",
+        "카페에서는 친구와 이야기하지 않고 조용히 신문만 읽는다",
+        "커피 한 잔만 시키고도 오래 머무는 것이 자연스럽다"
+      ],
+      "answer": 2,
+      "ref": [
+        9,
+        10
+      ],
+      "why": "계산서에는 커피만 적히고 시간과 공간은 적히지 않아서, 손님들이 커피 한 잔으로 오래 앉아 읽거나 친구와 담소를 나눈다고 했어요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "In Wien ist das **Kaffeehaus** wie ein zweites Wohnzimmer.",
+          "chunks": [
+            [
+              "In Wien",
+              "빈에서"
+            ],
+            [
+              "ist das **Kaffeehaus**",
+              "카페는 ~입니다"
+            ],
+            [
+              "wie ein zweites Wohnzimmer.",
+              "두 번째 거실 같은 곳"
+            ]
+          ]
+        },
+        {
+          "en": "Seit 2011 ist die Wiener Kaffeehauskultur ein offizielles **Kulturerbe** in Österreich.",
+          "chunks": [
+            [
+              "Seit 2011",
+              "2011년부터"
+            ],
+            [
+              "ist die Wiener Kaffeehauskultur",
+              "빈 카페 문화는 ~입니다"
+            ],
+            [
+              "ein offizielles **Kulturerbe**",
+              "공식 문화유산"
+            ],
+            [
+              "in Österreich.",
+              "오스트리아의"
+            ]
+          ]
+        },
+        {
+          "en": "Die Kultur ist alt, ihre **Blütezeit** war um 1900.",
+          "chunks": [
+            [
+              "Die Kultur ist alt,",
+              "이 문화는 오래되었고"
+            ],
+            [
+              "ihre **Blütezeit**",
+              "그 전성기는"
+            ],
+            [
+              "war um 1900.",
+              "1900년 무렵이었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Zur **Einrichtung** gehören **Marmortische**, und die Zeitungen liegen auf dem Tisch.",
+          "chunks": [
+            [
+              "Zur **Einrichtung**",
+              "실내 꾸밈에는"
+            ],
+            [
+              "gehören **Marmortische**,",
+              "대리석 탁자가 있고"
+            ],
+            [
+              "und die Zeitungen",
+              "신문은"
+            ],
+            [
+              "liegen auf dem Tisch.",
+              "탁자 위에 놓여 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Sehr bekannt ist die **Melange**: Espresso mit warmer Milch und Milchschaum.",
+          "chunks": [
+            [
+              "Sehr bekannt",
+              "아주 유명한 것은"
+            ],
+            [
+              "ist die **Melange**:",
+              "멜랑주입니다"
+            ],
+            [
+              "Espresso mit warmer Milch",
+              "따뜻한 우유를 넣은 에스프레소"
+            ],
+            [
+              "und Milchschaum.",
+              "그리고 우유 거품"
+            ]
+          ]
+        },
+        {
+          "en": "Es gibt oft mehr als 40 **Sorten** Kaffee.",
+          "chunks": [
+            [
+              "Es gibt",
+              "있습니다"
+            ],
+            [
+              "oft",
+              "흔히"
+            ],
+            [
+              "mehr als 40 **Sorten** Kaffee.",
+              "40가지가 넘는 커피 종류가"
+            ]
+          ]
+        },
+        {
+          "en": "Zum Kaffee gibt es ein Glas Wasser, und früher lag dort der **Löffel**.",
+          "chunks": [
+            [
+              "Zum Kaffee",
+              "커피에 곁들여"
+            ],
+            [
+              "gibt es ein Glas Wasser,",
+              "물 한 잔이 나오고"
+            ],
+            [
+              "und früher",
+              "예전에는"
+            ],
+            [
+              "lag dort der **Löffel**.",
+              "거기에 숟가락을 올려 두었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Ab 1873 zeigte das Wasser: Das Trinkwasser in Wien ist **sauber**.",
+          "chunks": [
+            [
+              "Ab 1873",
+              "1873년부터"
+            ],
+            [
+              "zeigte das Wasser:",
+              "물은 보여 주었습니다"
+            ],
+            [
+              "Das Trinkwasser in Wien",
+              "빈의 식수는"
+            ],
+            [
+              "ist **sauber**.",
+              "깨끗하다는 것을"
+            ]
+          ]
+        },
+        {
+          "en": "Auf der **Rechnung** steht nur der Kaffee, nicht die Zeit.",
+          "chunks": [
+            [
+              "Auf der **Rechnung**",
+              "계산서에는"
+            ],
+            [
+              "steht nur der Kaffee,",
+              "커피만 적혀 있고"
+            ],
+            [
+              "nicht die Zeit.",
+              "시간은 적혀 있지 않습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Darum bleiben viele **Gäste** lange und **plaudern** mit Freunden.",
+          "chunks": [
+            [
+              "Darum",
+              "그래서"
+            ],
+            [
+              "bleiben viele **Gäste** lange",
+              "많은 손님이 오래 머물며"
+            ],
+            [
+              "und **plaudern** mit Freunden.",
+              "친구들과 담소를 나눕니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "빈에서 카페는 두 번째 거실 같은 곳입니다.",
+        "2011년부터 빈 카페 문화는 오스트리아의 공식 문화유산입니다.",
+        "이 문화는 오래되었고, 전성기는 1900년 무렵이었습니다.",
+        "실내에는 대리석 탁자가 있고, 신문은 탁자 위에 놓여 있습니다.",
+        "아주 유명한 것은 멜랑주로, 따뜻한 우유와 우유 거품을 넣은 에스프레소입니다.",
+        "커피 종류가 40가지가 넘는 경우가 많습니다.",
+        "커피에는 물 한 잔이 함께 나오고, 예전에는 거기에 숟가락을 올려 두었습니다.",
+        "1873년부터 물 한 잔은 빈의 식수가 깨끗하다는 것을 보여 주었습니다.",
+        "계산서에는 커피만 적히고 시간은 적히지 않습니다.",
+        "그래서 많은 손님이 오래 머물며 친구들과 담소를 나눕니다."
+      ]
+    }
+  }
+}

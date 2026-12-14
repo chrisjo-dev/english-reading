@@ -1,0 +1,591 @@
+{
+ "title_ko": "Vienna's coffee houses as cultural heritage",
+ "summary_ko": "A B1–B2 German text about the coffee house culture of Vienna, Austria. In 2011 it was added to Austria's list of intangible cultural heritage, and a glass of water is traditionally served with the coffee.",
+ "topic": "Viennese café culture",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "Viennese café",
+  "Melange",
+  "glass of water",
+  "culture explained"
+ ],
+ "words": [
+  [
+   "Kaffeehaus",
+   "coffee house, café (neuter das, plural Kaffeehäuser)"
+  ],
+  [
+   "Kulturerbe",
+   "cultural heritage (neuter das)"
+  ],
+  [
+   "Blütezeit",
+   "heyday, golden age (feminine die)"
+  ],
+  [
+   "Einrichtung",
+   "furnishings, interior (feminine die)"
+  ],
+  [
+   "Marmortisch",
+   "marble table (masculine der, plural Marmortische)"
+  ],
+  [
+   "Melange",
+   "Viennese milk coffee (feminine die)"
+  ],
+  [
+   "Sorte",
+   "kind, variety (feminine die, plural Sorten)"
+  ],
+  [
+   "Löffel",
+   "spoon (masculine der, plural Löffel)"
+  ],
+  [
+   "sauber",
+   "clean"
+  ],
+  [
+   "Rechnung",
+   "bill, check (feminine die, plural Rechnungen)"
+  ],
+  [
+   "Gast",
+   "guest (masculine der, plural Gäste)"
+  ],
+  [
+   "plaudern",
+   "to chat"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Preposition + relative pronoun — auf dem, an denen",
+   "body": "In sentence 4, `ein eigener Tisch, auf dem Zeitungen ... liegen` means 'a table on which newspapers lie'. The relative pronoun takes gender and number from the noun it refers to (`der Tisch`, masculine), and the preposition `auf` (location, dative) sets the case, so it becomes `dem`. Sentence 9, `Orte, an denen ...`, works the same way with the plural dative `denen`. The verb (`liegen`, `werden`) goes to the end of the relative clause. In sentence 1, `nicht nur ..., sondern auch ...` means 'not only ..., but also ...'."
+  },
+  {
+   "title": "Subjunctive II for a hypothesis — bestellen würde, hätte es schwer",
+   "body": "Sentence 6, `Wer nur einen Kaffee bestellen würde, hätte es schwer`, is not a real event but a hypothesis: 'anyone who just ordered \"a coffee\" would have a hard time'. `würde + infinitive` and `hätte` are Subjunctive II forms, and `es schwer haben` is an idiom meaning 'to have a hard time'."
+  }
+ ],
+ "answers": [
+  "In Vienna, the coffee house is not only a place for coffee but also a kind of second living room for many people.",
+  "In 2011, Viennese coffee house culture was added to Austria's list of intangible cultural heritage.",
+  "The culture developed from the end of the 17th century and reached its heyday at the end of the 19th century.",
+  "Typical of the interior are marble tables, comfortable booths and a separate table where newspapers lie for all guests.",
+  "A well-known speciality is the Melange, made of a slightly lengthened espresso, warm milk and a cap of milk foam.",
+  "Anyone who just ordered 'a coffee' would have a hard time, because many coffee houses offer more than 40 kinds.",
+  "A glass of water is traditionally served with the coffee; originally it was used to rest the used spoon on.",
+  "With the 1873 World Exhibition and the new spring-water pipeline, the glass of water served with coffee became a sign of clean drinking water.",
+  "UNESCO describes coffee houses as places where time and space are consumed, but only the coffee appears on the bill.",
+  "That is why many guests like to sit for a long time over a single cup, reading or chatting with friends."
+ ],
+ "advanced": [
+  {
+   "word": "Stammgast",
+   "meaning": "regular customer (masculine der, plural Stammgäste)",
+   "confuse": null,
+   "example": "Der alte Herr ist seit dreißig Jahren **Stammgast** in diesem Café.",
+   "example_ko": "The old gentleman has been a regular customer at this café for thirty years."
+  },
+  {
+   "word": "verweilen",
+   "meaning": "to linger, to stay",
+   "confuse": "A more formal word than `bleiben`, with a sense of staying slowly and enjoying it.",
+   "example": "Im Kaffeehaus darf man stundenlang **verweilen**.",
+   "example_ko": "In a coffee house you may linger for hours."
+  },
+  {
+   "word": "anerkennen",
+   "meaning": "to recognize, to acknowledge",
+   "confuse": "It is a separable verb: present `erkennt ... an`, past participle `anerkannt`. Don't confuse it with `erkennen` (to recognize, identify).",
+   "example": "Die Tradition wurde offiziell als Kulturerbe **anerkannt**.",
+   "example_ko": "The tradition was officially recognized as cultural heritage."
+  },
+  {
+   "word": "ursprünglich",
+   "meaning": "originally",
+   "confuse": null,
+   "example": "Das Gebäude war **ursprünglich** ein Bahnhof.",
+   "example_ko": "The building was originally a train station."
+  },
+  {
+   "word": "Gepflogenheit",
+   "meaning": "custom, convention (feminine die, plural Gepflogenheiten)",
+   "confuse": "`Gewohnheit` is a personal habit; `Gepflogenheit` is a custom of a society or place.",
+   "example": "Jedes Land hat seine eigenen **Gepflogenheiten** beim Essen.",
+   "example_ko": "Every country has its own customs when eating."
+  },
+  {
+   "word": "Aufenthalt",
+   "meaning": "stay (masculine der, plural Aufenthalte)",
+   "confuse": null,
+   "example": "Wir wünschen Ihnen einen angenehmen **Aufenthalt** in Wien.",
+   "example_ko": "We wish you a pleasant stay in Vienna."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In Wien ist das **Kaffeehaus** nicht nur ein Ort für Kaffee, sondern auch eine Art zweites Wohnzimmer für viele Menschen.",
+   "b2": false,
+   "chunks": [
+    [
+     "In Wien",
+     "in Vienna"
+    ],
+    [
+     "ist das **Kaffeehaus**",
+     "the coffee house is"
+    ],
+    [
+     "nicht nur ein Ort für Kaffee,",
+     "not only a place for coffee,"
+    ],
+    [
+     "sondern auch eine Art zweites Wohnzimmer",
+     "but also a kind of second living room"
+    ],
+    [
+     "für viele Menschen.",
+     "for many people."
+    ]
+   ]
+  },
+  {
+   "en": "Im Jahr 2011 wurde die Wiener Kaffeehauskultur in Österreich in das Verzeichnis des immateriellen **Kulturerbes** aufgenommen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im Jahr 2011",
+     "in 2011"
+    ],
+    [
+     "wurde die Wiener Kaffeehauskultur",
+     "Viennese coffee house culture was"
+    ],
+    [
+     "in Österreich",
+     "in Austria"
+    ],
+    [
+     "in das Verzeichnis des immateriellen **Kulturerbes**",
+     "into the list of intangible cultural heritage"
+    ],
+    [
+     "aufgenommen.",
+     "added."
+    ]
+   ]
+  },
+  {
+   "en": "Die Kultur entwickelte sich seit dem Ende des 17. Jahrhunderts und erlebte ihre **Blütezeit** am Ende des 19. Jahrhunderts.",
+   "b2": false,
+   "chunks": [
+    [
+     "Die Kultur",
+     "the culture"
+    ],
+    [
+     "entwickelte sich",
+     "developed"
+    ],
+    [
+     "seit dem Ende des 17. Jahrhunderts",
+     "from the end of the 17th century"
+    ],
+    [
+     "und erlebte ihre **Blütezeit**",
+     "and had its heyday"
+    ],
+    [
+     "am Ende des 19. Jahrhunderts.",
+     "at the end of the 19th century."
+    ]
+   ]
+  },
+  {
+   "en": "Typisch für die **Einrichtung** sind **Marmortische**, bequeme Nischen und ein eigener Tisch, auf dem Zeitungen für alle Gäste liegen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Typisch für die **Einrichtung**",
+     "typical of the interior"
+    ],
+    [
+     "sind **Marmortische**, bequeme Nischen",
+     "are marble tables, comfortable booths"
+    ],
+    [
+     "und ein eigener Tisch,",
+     "and a separate table"
+    ],
+    [
+     "auf dem Zeitungen für alle Gäste liegen.",
+     "on which newspapers lie for all guests."
+    ]
+   ]
+  },
+  {
+   "en": "Eine bekannte Spezialität ist die **Melange**, die aus einem etwas verlängerten Espresso, warmer Milch und einer Haube aus Milchschaum besteht.",
+   "b2": false,
+   "chunks": [
+    [
+     "Eine bekannte Spezialität",
+     "a well-known speciality"
+    ],
+    [
+     "ist die **Melange**,",
+     "is the Melange,"
+    ],
+    [
+     "die aus einem etwas verlängerten Espresso,",
+     "which, of a slightly lengthened espresso,"
+    ],
+    [
+     "warmer Milch",
+     "warm milk"
+    ],
+    [
+     "und einer Haube aus Milchschaum besteht.",
+     "and a cap of milk foam, consists."
+    ]
+   ]
+  },
+  {
+   "en": "Wer nur einen Kaffee bestellen würde, hätte es schwer, denn viele Kaffeehäuser bieten mehr als 40 **Sorten** an.",
+   "b2": true,
+   "chunks": [
+    [
+     "Wer nur einen Kaffee bestellen würde,",
+     "anyone who would just order a coffee"
+    ],
+    [
+     "hätte es schwer,",
+     "would have a hard time,"
+    ],
+    [
+     "denn viele Kaffeehäuser",
+     "because many coffee houses"
+    ],
+    [
+     "bieten mehr als 40 **Sorten** an.",
+     "offer more than 40 kinds."
+    ]
+   ]
+  },
+  {
+   "en": "Zum Kaffee wird traditionell ein Glas Wasser serviert, das ursprünglich dazu diente, den benutzten **Löffel** abzulegen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Zum Kaffee",
+     "with the coffee"
+    ],
+    [
+     "wird traditionell ein Glas Wasser serviert,",
+     "a glass of water is traditionally served,"
+    ],
+    [
+     "das ursprünglich dazu diente,",
+     "which originally served"
+    ],
+    [
+     "den benutzten **Löffel** abzulegen.",
+     "to put down the used spoon."
+    ]
+   ]
+  },
+  {
+   "en": "Mit der Weltausstellung 1873 und der neuen Quellwasserleitung wurde das zum Kaffee gereichte Glas Wasser zu einem Zeichen für **sauberes** Trinkwasser.",
+   "b2": true,
+   "chunks": [
+    [
+     "Mit der Weltausstellung 1873",
+     "with the 1873 World Exhibition"
+    ],
+    [
+     "und der neuen Quellwasserleitung",
+     "and the new spring-water pipeline"
+    ],
+    [
+     "wurde das zum Kaffee gereichte Glas Wasser",
+     "the glass of water served with coffee became"
+    ],
+    [
+     "zu einem Zeichen",
+     "a sign"
+    ],
+    [
+     "für **sauberes** Trinkwasser.",
+     "of clean drinking water."
+    ]
+   ]
+  },
+  {
+   "en": "Die UNESCO beschreibt Kaffeehäuser als Orte, an denen Zeit und Raum konsumiert werden, aber nur der Kaffee auf der **Rechnung** steht.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die UNESCO beschreibt",
+     "UNESCO describes"
+    ],
+    [
+     "Kaffeehäuser als Orte,",
+     "coffee houses as places"
+    ],
+    [
+     "an denen Zeit und Raum konsumiert werden,",
+     "where time and space are consumed,"
+    ],
+    [
+     "aber nur der Kaffee",
+     "but only the coffee"
+    ],
+    [
+     "auf der **Rechnung** steht.",
+     "is on the bill."
+    ]
+   ]
+  },
+  {
+   "en": "Deshalb bleiben viele **Gäste** gern lange bei einer einzigen Tasse sitzen, um zu lesen oder mit Freunden zu **plaudern**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Deshalb",
+     "that's why"
+    ],
+    [
+     "bleiben viele **Gäste** gern lange",
+     "many guests like to stay long"
+    ],
+    [
+     "bei einer einzigen Tasse sitzen,",
+     "sitting over a single cup,"
+    ],
+    [
+     "um zu lesen",
+     "to read"
+    ],
+    [
+     "oder mit Freunden zu **plaudern**.",
+     "or to chat with friends."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Vienna, the coffee house is like a second living room.",
+    "Since 2011, Viennese coffee house culture has been official cultural heritage in Austria.",
+    "The culture is old; its heyday was around 1900.",
+    "The interior includes marble tables, and the newspapers lie on the table.",
+    "Very well known is the Melange: espresso with warm milk and milk foam.",
+    "There are often more than 40 kinds of coffee.",
+    "A glass of water comes with the coffee, and in the past the spoon was put on it.",
+    "From 1873, the water showed that Vienna's drinking water is clean.",
+    "Only the coffee is on the bill, not the time.",
+    "So many guests stay a long time and chat with friends."
+   ],
+   "sentences": [
+    {
+     "en": "In Wien ist das **Kaffeehaus** wie ein zweites Wohnzimmer.",
+     "chunks": [
+      [
+       "In Wien",
+       "in Vienna"
+      ],
+      [
+       "ist das **Kaffeehaus**",
+       "the coffee house is"
+      ],
+      [
+       "wie ein zweites Wohnzimmer.",
+       "like a second living room."
+      ]
+     ]
+    },
+    {
+     "en": "Seit 2011 ist die Wiener Kaffeehauskultur ein offizielles **Kulturerbe** in Österreich.",
+     "chunks": [
+      [
+       "Seit 2011",
+       "since 2011"
+      ],
+      [
+       "ist die Wiener Kaffeehauskultur",
+       "Viennese coffee house culture is"
+      ],
+      [
+       "ein offizielles **Kulturerbe**",
+       "an official cultural heritage"
+      ],
+      [
+       "in Österreich.",
+       "in Austria."
+      ]
+     ]
+    },
+    {
+     "en": "Die Kultur ist alt, ihre **Blütezeit** war um 1900.",
+     "chunks": [
+      [
+       "Die Kultur ist alt,",
+       "the culture is old,"
+      ],
+      [
+       "ihre **Blütezeit**",
+       "its heyday"
+      ],
+      [
+       "war um 1900.",
+       "was around 1900."
+      ]
+     ]
+    },
+    {
+     "en": "Zur **Einrichtung** gehören **Marmortische**, und die Zeitungen liegen auf dem Tisch.",
+     "chunks": [
+      [
+       "Zur **Einrichtung**",
+       "the interior"
+      ],
+      [
+       "gehören **Marmortische**,",
+       "includes marble tables,"
+      ],
+      [
+       "und die Zeitungen",
+       "and the newspapers"
+      ],
+      [
+       "liegen auf dem Tisch.",
+       "lie on the table."
+      ]
+     ]
+    },
+    {
+     "en": "Sehr bekannt ist die **Melange**: Espresso mit warmer Milch und Milchschaum.",
+     "chunks": [
+      [
+       "Sehr bekannt",
+       "very well known"
+      ],
+      [
+       "ist die **Melange**:",
+       "is the Melange:"
+      ],
+      [
+       "Espresso mit warmer Milch",
+       "espresso with warm milk"
+      ],
+      [
+       "und Milchschaum.",
+       "and milk foam."
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt oft mehr als 40 **Sorten** Kaffee.",
+     "chunks": [
+      [
+       "Es gibt",
+       "there are"
+      ],
+      [
+       "oft",
+       "often"
+      ],
+      [
+       "mehr als 40 **Sorten** Kaffee.",
+       "more than 40 kinds of coffee."
+      ]
+     ]
+    },
+    {
+     "en": "Zum Kaffee gibt es ein Glas Wasser, und früher lag dort der **Löffel**.",
+     "chunks": [
+      [
+       "Zum Kaffee",
+       "with the coffee"
+      ],
+      [
+       "gibt es ein Glas Wasser,",
+       "there is a glass of water,"
+      ],
+      [
+       "und früher",
+       "and in the past"
+      ],
+      [
+       "lag dort der **Löffel**.",
+       "the spoon lay there."
+      ]
+     ]
+    },
+    {
+     "en": "Ab 1873 zeigte das Wasser: Das Trinkwasser in Wien ist **sauber**.",
+     "chunks": [
+      [
+       "Ab 1873",
+       "from 1873"
+      ],
+      [
+       "zeigte das Wasser:",
+       "the water showed:"
+      ],
+      [
+       "Das Trinkwasser in Wien",
+       "the drinking water in Vienna"
+      ],
+      [
+       "ist **sauber**.",
+       "is clean."
+      ]
+     ]
+    },
+    {
+     "en": "Auf der **Rechnung** steht nur der Kaffee, nicht die Zeit.",
+     "chunks": [
+      [
+       "Auf der **Rechnung**",
+       "on the bill"
+      ],
+      [
+       "steht nur der Kaffee,",
+       "there is only the coffee,"
+      ],
+      [
+       "nicht die Zeit.",
+       "not the time."
+      ]
+     ]
+    },
+    {
+     "en": "Darum bleiben viele **Gäste** lange und **plaudern** mit Freunden.",
+     "chunks": [
+      [
+       "Darum",
+       "so"
+      ],
+      [
+       "bleiben viele **Gäste** lange",
+       "many guests stay long"
+      ],
+      [
+       "und **plaudern** mit Freunden.",
+       "and chat with friends."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
