@@ -8,18 +8,18 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 73편
+- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 74편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 73편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 49편
 
 ## 최근 지문
+- [영어, 2026-12-15, 반대 소리로 소음을 지우는 헤드폰](https://dokhaehanip.com/en/2026-12-15/): 출처 How noise-cancelling headphones and microphones work (Explain that Stuff, 2023-06-03)
 - [영어, 2026-12-14, 카메라가 따라간 고래상어의 식사](https://dokhaehanip.com/en/2026-12-14/): 출처 Shark-Mounted Cameras Reveal the Secret Lives of the World's Largest Fish (ScienceDaily, 2026-12-12)
 - [영어, 2026-12-13, 연락 끊긴 조원과 나눈 대화](https://dokhaehanip.com/en/2026-12-13/)
 - [영어, 2026-12-12, 이웃에게 배운 자전거 펑크 수리](https://dokhaehanip.com/en/2026-12-12/)
 - [영어, 2026-12-11, 아부다비 건물을 돌보는 로봇 330대](https://dokhaehanip.com/en/2026-12-11/): 출처 Aldar Estates to deploy 330-robot fleet across Abu Dhabi properties (TradeArabia, 2026-12-08)
 - [영어, 2026-12-10, 추운 날 저절로 흐르는 콧물](https://dokhaehanip.com/en/2026-12-10/): 출처 Ask Smithsonian: Why Does My Nose Run When It's Cold? (Smithsonian Magazine)
 - [영어, 2026-12-09, 시카고 동네를 밝힌 성탄 장식](https://dokhaehanip.com/en/2026-12-09/): 출처 'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays (Chicago Sun-Times, 2026-12-05)
-- [영어, 2026-12-08, 열을 밖으로 옮기는 냉장고](https://dokhaehanip.com/en/2026-12-08/): 출처 How Refrigerators Work (iFixit, 2019-07-15)
 - [일본어, 2026-12-15, 복을 부르는 아사쿠사 하고이타 장터](https://dokhaehanip.com/ja/2026-12-15/): 출처 浅草寺歳の市（羽子板市） (GO TOKYO)
 - [일본어, 2026-12-14, 동물원에 등장한 내년 띠 양 패널](https://dokhaehanip.com/ja/2026-12-14/): 출처 来年のえと「ひつじ」の巨大パネル設置 富山市の動物園 (NHK, 2026-12-13)
 - [일본어, 2026-12-13, 처음 맡은 회사 송년회 총무](https://dokhaehanip.com/ja/2026-12-13/)

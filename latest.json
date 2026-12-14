@@ -1,16 +1,16 @@
 {
  "date": "2026-12-15",
- "words_total": 1693,
+ "words_total": 1705,
  "langs": {
   "en": {
-   "count": 73,
-   "latest": "2026-12-14",
-   "topic": "고래상어",
+   "count": 74,
+   "latest": "2026-12-15",
+   "topic": "소음 차단",
    "sentences": [
-    "Whale sharks are the biggest fish in the ocean, yet scientists still know surprisingly little about what they do below the **surface**.",
-    "Researchers in Australia have **attached** small cameras to young whale sharks at Ningaloo Reef, a reef on the country's west coast.",
-    "While swimming beside each shark, the team fixed a tag with a camera and movement sensors onto its back **fin**.",
-    "The tag was set to **fall off** after 24 hours, so the researchers could collect it later without harming the animal."
+    "On a long flight, the steady roar of the engines can make it hard to sleep, read, or even think clearly.",
+    "Noise-cancelling headphones reduce this sound in two different ways, and only one of them needs a **battery**.",
+    "The first way is simple: soft **cushions** press around your ears and physically **block** some of the noise from outside.",
+    "The second way, called active noise cancelling, uses a tiny **microphone** on the outside of each ear cup to listen to the sounds around you."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,55 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "고래상어는 바다에서 가장 큰 물고기지만, 과학자들은 아직도 고래상어가 수면 아래에서 무엇을 하는지 놀랄 만큼 조금밖에 모른다.",
+   "answer": "긴 비행에서는 엔진의 끊임없는 굉음 때문에 잠을 자거나 책을 읽거나, 심지어 또렷하게 생각하기도 어려울 수 있다.",
    "words": [
     [
-     "surface",
-     "수면, 표면"
+     "battery",
+     "배터리, 전지"
     ],
     [
-     "attach",
-     "붙이다, 부착하다"
+     "cushion",
+     "쿠션, 완충재"
     ],
     [
-     "fin",
-     "지느러미"
+     "block",
+     "막다, 차단하다"
     ],
     [
-     "fall off",
-     "떨어지다 (과거 fell off)"
+     "microphone",
+     "마이크"
     ],
     [
-     "identify",
-     "찾아내다, 확인하다"
+     "opposite",
+     "반대, 정반대"
     ],
     [
-     "behavior",
-     "행동"
+     "valley",
+     "골, 골짜기"
     ],
     [
-     "effort",
-     "노력, 힘"
+     "cancel",
+     "상쇄하다, 취소하다"
     ],
     [
-     "seafloor",
-     "해저"
+     "adjust",
+     "조정하다"
     ],
     [
-     "swarm",
-     "떼, 무리"
+     "continuous",
+     "계속되는, 끊임없는"
     ],
     [
-     "prey",
-     "먹이, 먹잇감"
+     "effective",
+     "효과적인"
     ],
     [
-     "strategy",
-     "전략"
+     "patent",
+     "특허"
     ],
     [
-     "survive",
-     "살아남다, 생존하다"
+     "eventually",
+     "결국, 마침내"
     ]
    ],
    "review": {
@@ -220,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-15",
+   "topic": "소음 차단"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-15",
    "topic": "하고이타 시장"
@@ -318,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-09",
    "topic": "13번째 연금"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-08",
-   "topic": "냉장고"
   }
  ],
  "hl": {
