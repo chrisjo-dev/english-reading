@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "words_total": 1681,
+ "words_total": 1693,
  "langs": {
   "en": {
    "count": 73,
@@ -145,70 +145,70 @@
    }
   },
   "de": {
-   "count": 48,
-   "latest": "2026-12-14",
-   "topic": "교체형 배터리",
+   "count": 49,
+   "latest": "2026-12-15",
+   "topic": "빈 카페 문화",
    "sentences": [
-    "Ab dem 18. Februar 2027 gelten in der Europäischen Union neue Regeln für die **Akkus** in vielen elektronischen Geräten.",
-    "Das Ziel ist klar: Die Geräte sollen länger halten, und in Europa soll weniger **Elektroschrott** entstehen.",
-    "Die neuen Pflichten betreffen sowohl Smartphones als auch Tablets, die ab diesem Tag zum ersten Mal in den **Handel** kommen.",
-    "Ein Akku gilt als **austauschbar**, wenn man ihn ohne **Werkzeug** oder nur mit einem einfachen Schraubendreher herausnehmen kann."
+    "In Wien ist das **Kaffeehaus** nicht nur ein Ort für Kaffee, sondern auch eine Art zweites Wohnzimmer für viele Menschen.",
+    "Im Jahr 2011 wurde die Wiener Kaffeehauskultur in Österreich in das Verzeichnis des immateriellen **Kulturerbes** aufgenommen.",
+    "Die Kultur entwickelte sich seit dem Ende des 17. Jahrhunderts und erlebte ihre **Blütezeit** am Ende des 19. Jahrhunderts.",
+    "Typisch für die **Einrichtung** sind **Marmortische**, bequeme Nischen und ein eigener Tisch, auf dem Zeitungen für alle Gäste liegen."
    ],
    "chips": [
     "10문장",
     "B1 위주",
-    "B2 2문장",
+    "B2 3문장",
     "약 6분"
    ],
-   "answer": "2027년 2월 18일부터 유럽연합에서는 많은 전자 기기의 배터리에 새 규칙이 적용됩니다.",
+   "answer": "빈에서 카페는 커피를 마시는 곳일 뿐 아니라 많은 사람에게 일종의 두 번째 거실이기도 합니다.",
    "words": [
     [
-     "Akku",
-     "배터리, 충전지 (남성 der, 복수 Akkus)"
+     "Kaffeehaus",
+     "카페, 커피하우스 (중성 das, 복수 Kaffeehäuser)"
     ],
     [
-     "Elektroschrott",
-     "전자 폐기물 (남성 der)"
+     "Kulturerbe",
+     "문화유산 (중성 das)"
     ],
     [
-     "Handel",
-     "시장, 판매 (남성 der)"
+     "Blütezeit",
+     "전성기 (여성 die)"
     ],
     [
-     "austauschbar",
-     "교체 가능한"
+     "Einrichtung",
+     "실내 장식, 가구 (여성 die)"
     ],
     [
-     "Werkzeug",
-     "공구, 연장 (중성 das, 복수 Werkzeuge)"
+     "Marmortisch",
+     "대리석 탁자 (남성 der, 복수 Marmortische)"
     ],
     [
-     "Hitze",
-     "열, 더위 (여성 die)"
+     "Melange",
+     "빈식 밀크커피 (여성 die)"
     ],
     [
-     "Ausnahme",
-     "예외 (여성 die, 복수 Ausnahmen)"
+     "Sorte",
+     "종류 (여성 die, 복수 Sorten)"
     ],
     [
-     "langlebig",
-     "오래가는, 수명이 긴"
+     "Löffel",
+     "숟가락 (남성 der, 복수 Löffel)"
     ],
     [
-     "Fachwerkstatt",
-     "전문 수리점 (여성 die, 복수 Fachwerkstätten)"
+     "sauber",
+     "깨끗한"
     ],
     [
-     "Lager",
-     "창고, 재고 (중성 das, 복수 Lager)"
+     "Rechnung",
+     "계산서 (여성 die, 복수 Rechnungen)"
     ],
     [
-     "Hersteller",
-     "제조사, 생산자 (남성 der, 복수 Hersteller)"
+     "Gast",
+     "손님 (남성 der, 복수 Gäste)"
     ],
     [
-     "Anleitung",
-     "설명서 (여성 die, 복수 Anleitungen)"
+     "plaudern",
+     "담소하다, 수다 떨다"
     ]
    ],
    "review": {
@@ -223,6 +223,11 @@
    "lang": "ja",
    "day": "2026-12-15",
    "topic": "하고이타 시장"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-15",
+   "topic": "빈 카페 문화"
   },
   {
    "lang": "en",
@@ -318,11 +323,6 @@
    "lang": "en",
    "day": "2026-12-08",
    "topic": "냉장고"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-08",
-   "topic": "슈비보겐"
   }
  ],
  "hl": {
