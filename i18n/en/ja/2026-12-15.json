@@ -1,0 +1,152 @@
+{
+ "title_ko": "Asakusa's Lucky Hagoita Fair",
+ "summary_ko": "A JLPT N3 Japanese reading about the hagoita fair held every year from December 17 to 19 at Sensoji Temple in Asakusa, Tokyo. Because a hagoita widens toward the top, it is seen as lucky and has long been given as a year-end gift and a charm.",
+ "topic": "Hagoita fair",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "4 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "hagoita",
+  "Sensoji",
+  "lucky charms",
+  "culture explainer"
+ ],
+ "words": [
+  [
+   "{伝統|でんとう}",
+   "tradition"
+  ],
+  [
+   "{行事|ぎょうじ}",
+   "event, annual event"
+  ],
+  [
+   "{役者|やくしゃ}",
+   "actor"
+  ],
+  [
+   "{贈|おく}り{物|もの}",
+   "gift, present"
+  ],
+  [
+   "{形|かたち}",
+   "shape, form"
+  ],
+  [
+   "{縁起|えんぎ}",
+   "luck, omen"
+  ],
+  [
+   "{守|まも}る",
+   "to protect"
+  ],
+  [
+   "{飾|かざ}る",
+   "to decorate"
+  ],
+  [
+   "{細|こま}かい",
+   "detailed, fine"
+  ],
+  [
+   "{閉|し}まる",
+   "to close (intransitive)"
+  ],
+  [
+   "{文化財|ぶんかざい}",
+   "cultural property"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Potential form 見られます, 行けます",
+   "body": "`{見|み}られます` is the potential form of `{見|み}る` and means \"can see.\" For a group 1 verb like `{行|い}く`, change the last sound to the e-row: `{行|い}けます` (can go). It is shorter than `～ことができます`, so it is common in conversation and in guides."
+  },
+  {
+   "title": "～ば～ほど (the more ..., the more ...)",
+   "body": "`{見|み}れば{見|み}るほど` means \"the more you look.\" The same verb appears twice, first in the `ば` form and then in the dictionary form, to show that as one thing increases, another grows too. The result follows, as in `{気|き}づきます` (you notice)."
+  }
+ ],
+ "answers": [
+  "Every year, for three days from December 17 to 19, the Hagoita Fair is held at Sensoji Temple in Tokyo.",
+  "Its official name is \"Toshi no Ichi\" (year-end market), and it is a traditional event that has continued for about 360 years.",
+  "Hagoita were first sold in the Edo period, and they are said to have shown the faces of kabuki actors.",
+  "Because they spread as year-end gifts for homes with children, the market came to be called the \"Hagoita Fair.\"",
+  "A hagoita widens toward the top, so it is thought to be a lucky item.",
+  "It is also popular as a charm that wishes for the family to prosper and protects people from bad things.",
+  "At the venue, \"Edo oshie hagoita,\" a traditional craft, are on display, and you can see them up close.",
+  "The more you look at oshie hagoita, the more you notice how carefully even the fine details are made.",
+  "The hours are 9 a.m. to 7:30 p.m., but only on the last day, the 19th, it closes at 7 p.m.",
+  "This year the fair was also chosen as a cultural property of Taito Ward, and you can walk there right from Asakusa Station."
+ ],
+ "advanced": [
+  {
+   "word": "{縁起物|えんぎもの}",
+   "meaning": "lucky charm, good-luck item",
+   "confuse": null,
+   "example": "{羽子板|はごいた}は{年末|ねんまつ}の**{縁起物|えんぎもの}**として{買|か}われています。",
+   "example_ko": "Hagoita are bought as year-end good-luck items."
+  },
+  {
+   "word": "{厄除|やくよ}け",
+   "meaning": "warding off misfortune",
+   "confuse": null,
+   "example": "{羽子板|はごいた}は**{厄除|やくよ}け**のお{守|まも}りとしても{人気|にんき}があります。",
+   "example_ko": "Hagoita are also popular as charms to ward off misfortune."
+  },
+  {
+   "word": "{末広|すえひろ}がり",
+   "meaning": "widening toward the end; growing prosperity",
+   "confuse": null,
+   "example": "{羽子板|はごいた}の**{末広|すえひろ}がり**の{形|かたち}は、{縁起|えんぎ}がいいとされています。",
+   "example_ko": "The widening shape of a hagoita is considered lucky."
+  },
+  {
+   "word": "{伝統工芸|でんとうこうげい}",
+   "meaning": "traditional craft",
+   "confuse": null,
+   "example": "{江戸押絵羽子板|えどおしえはごいた}は{東京|とうきょう}の**{伝統工芸|でんとうこうげい}**です。",
+   "example_ko": "Edo oshie hagoita are a traditional Tokyo craft."
+  },
+  {
+   "word": "{指定|してい}する",
+   "meaning": "to designate",
+   "confuse": "{選|えら}ぶ is a general word for \"choose,\" while {指定|してい}する is used when an official body, such as the government or a ward office, formally designates something.",
+   "example": "{羽子板市|はごいたいち}は{区|く}の{文化財|ぶんかざい}に**{指定|してい}されました**。",
+   "example_ko": "The Hagoita Fair was designated a cultural property of the ward."
+  },
+  {
+   "word": "{境内|けいだい}",
+   "meaning": "temple grounds, shrine grounds",
+   "confuse": null,
+   "example": "{浅草寺|せんそうじ}の**{境内|けいだい}**に、{羽子板|はごいた}を{売|う}る{店|みせ}が{並|なら}びます。",
+   "example_ko": "Shops selling hagoita line the grounds of Sensoji."
+  },
+  {
+   "word": "{職人|しょくにん}",
+   "meaning": "craftsman, artisan",
+   "confuse": null,
+   "example": "**{職人|しょくにん}**が{細|こま}かいところまで{丁寧|ていねい}に{作|つく}った{羽子板|はごいた}です。",
+   "example_ko": "This hagoita was carefully made by an artisan, down to the fine details."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "From December 17 to 19, there is a hagoita fair at Sensoji.",
+    "This traditional event has continued for about 360 years.",
+    "In the Edo period, people sold hagoita with actors' faces.",
+    "They became popular as gifts for homes with children.",
+    "A hagoita is wide at the top, and it is lucky.",
+    "It is also a charm that protects your family from bad things.",
+    "Beautiful \"oshie hagoita\" are displayed at the venue.",
+    "If you look closely, even the small details are beautiful.",
+    "It is open from 9 a.m. to 7:30 p.m., and on the 19th it closes at 7.",
+    "This year it became a ward cultural property, and it is near the station."
+   ]
+  }
+ }
+}
