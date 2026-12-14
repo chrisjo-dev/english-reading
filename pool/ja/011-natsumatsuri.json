@@ -2,6 +2,10 @@
   "date": "",
   "category": "culture",
   "topic": "여름 축제",
+  "months": [
+    7,
+    8
+  ],
   "title_ko": "동생과 간 여름 축제",
   "headline": "{夏|なつ}まつり",
   "chips": [

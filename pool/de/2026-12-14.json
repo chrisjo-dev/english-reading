@@ -1,0 +1,356 @@
+{
+  "date": "",
+  "category": "culture",
+  "topic": "독일 생일",
+  "title_ko": "케이크를 직접 가져오는 독일의 생일",
+  "headline": "Geburtstag in Deutschland",
+  "summary_ko": "독일의 생일 풍습을 다룬 B1 독일어 지문이에요. 생일인 사람이 직장에 케이크를 직접 가져오고, 생일 전에 미리 축하하면 불운을 부른다고 여겨요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "keywords": [
+    "생일",
+    "생일 케이크",
+    "독일 관습",
+    "문화 소개"
+  ],
+  "sentences": [
+    {
+      "en": "In Deutschland bringt das **Geburtstagskind** oft selbst einen Kuchen mit, wenn es seinen Geburtstag bei der Arbeit feiert.",
+      "b2": false,
+      "chunks": [
+        [
+          "In Deutschland",
+          "독일에서는"
+        ],
+        [
+          "bringt das **Geburtstagskind**",
+          "생일을 맞은 사람이 가져옵니다"
+        ],
+        [
+          "oft selbst einen Kuchen mit,",
+          "흔히 직접 케이크를"
+        ],
+        [
+          "wenn es seinen Geburtstag",
+          "자기 생일을"
+        ],
+        [
+          "bei der Arbeit feiert.",
+          "직장에서 축하할 때"
+        ]
+      ]
+    },
+    {
+      "en": "Viele Kolleginnen und Kollegen freuen sich darauf, weil sie in der Pause gemeinsam Kaffee trinken und ein Stück **probieren** können.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele Kolleginnen und Kollegen",
+          "많은 동료들이"
+        ],
+        [
+          "freuen sich darauf,",
+          "그것을 기대합니다"
+        ],
+        [
+          "weil sie in der Pause",
+          "왜냐하면 쉬는 시간에"
+        ],
+        [
+          "gemeinsam Kaffee trinken",
+          "함께 커피를 마시고"
+        ],
+        [
+          "und ein Stück **probieren** können.",
+          "한 조각 맛볼 수 있기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Eine wichtige Regel lautet, dass man niemandem vor seinem Geburtstag **gratulieren** sollte, weil das Unglück bringen soll.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine wichtige Regel lautet,",
+          "중요한 규칙이 하나 있는데"
+        ],
+        [
+          "dass man niemandem",
+          "아무에게도 ~하면 안 된다는 것입니다"
+        ],
+        [
+          "vor seinem Geburtstag **gratulieren** sollte,",
+          "생일 전에 축하해서는"
+        ],
+        [
+          "weil das Unglück bringen soll.",
+          "그것이 불운을 부른다고 하기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Deshalb feiern viele am Vorabend eine Party und stoßen um Mitternacht **gemeinsam** auf das neue Lebensjahr an.",
+      "b2": false,
+      "chunks": [
+        [
+          "Deshalb feiern viele",
+          "그래서 많은 사람이 엽니다"
+        ],
+        [
+          "am Vorabend eine Party",
+          "전날 밤에 파티를"
+        ],
+        [
+          "und stoßen um Mitternacht",
+          "그리고 자정에 건배합니다"
+        ],
+        [
+          "**gemeinsam** auf das neue Lebensjahr an.",
+          "다 함께 새로운 한 해를 위해"
+        ]
+      ]
+    },
+    {
+      "en": "Wer diese Tradition nicht kennt, würde einem Freund vielleicht schon am Vortag gratulieren und sich über die überraschten **Gesichter** wundern.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wer diese Tradition nicht kennt,",
+          "이 전통을 모르는 사람은"
+        ],
+        [
+          "würde einem Freund vielleicht",
+          "친구에게 아마"
+        ],
+        [
+          "schon am Vortag gratulieren",
+          "하루 전에 미리 축하하고"
+        ],
+        [
+          "und sich über die überraschten **Gesichter** wundern.",
+          "놀란 얼굴들에 의아해할 것입니다"
+        ]
+      ]
+    },
+    {
+      "en": "Zu runden Geburtstagen wie dem dreißigsten oder fünfzigsten laden viele ihre Familie und Freunde zu einem größeren **Fest** ein.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zu runden Geburtstagen",
+          "끝자리가 0인 생일에는"
+        ],
+        [
+          "wie dem dreißigsten oder fünfzigsten",
+          "서른 살이나 쉰 살 같은"
+        ],
+        [
+          "laden viele ihre Familie und Freunde",
+          "많은 사람이 가족과 친구를 초대합니다"
+        ],
+        [
+          "zu einem größeren **Fest** ein.",
+          "더 큰 잔치에"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Geburtstagskind",
+      "생일을 맞은 사람 (중성 das)"
+    ],
+    [
+      "probieren",
+      "맛보다"
+    ],
+    [
+      "gratulieren",
+      "축하하다"
+    ],
+    [
+      "gemeinsam",
+      "함께"
+    ],
+    [
+      "Gesicht",
+      "얼굴 (중성 das)"
+    ],
+    [
+      "Fest",
+      "잔치, 축제 (중성 das)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Konjunktiv II: würde ... gratulieren",
+      "body": "`würde einem Freund vielleicht schon am Vortag gratulieren`은 '아마 하루 전에 축하할 것이다'라는 가정이에요. 실제 일이 아니라 그럴 수 있는 상황을 말할 때 `würde`+동사 원형을 써요."
+    },
+    {
+      "title": "분리동사 anstoßen, einladen",
+      "body": "`stoßen ... auf das neue Lebensjahr an`과 `laden ... zu einem größeren Fest ein`에서 전철 `an`, `ein`이 문장 맨 뒤로 가요. 동사와 전철 사이에 내용이 길게 들어가도 끝까지 읽어야 뜻이 완성돼요."
+    }
+  ],
+  "answers": [
+    "독일에서는 직장에서 생일을 축하할 때 생일을 맞은 사람이 흔히 케이크를 직접 가져옵니다.",
+    "많은 동료들은 쉬는 시간에 함께 커피를 마시며 한 조각 맛볼 수 있어서 그것을 기대합니다.",
+    "중요한 규칙 하나는 생일 전에 아무에게도 축하해서는 안 된다는 것인데, 그것이 불운을 부른다고 하기 때문입니다.",
+    "그래서 많은 사람이 전날 밤에 파티를 열고, 자정에 다 함께 새로운 한 해를 위해 건배합니다.",
+    "이 전통을 모르는 사람은 친구에게 하루 전에 미리 축하하고는 놀란 얼굴들에 의아해할지도 모릅니다.",
+    "서른 살이나 쉰 살 같은 끝자리가 0인 생일에는 많은 사람이 가족과 친구를 더 큰 잔치에 초대합니다."
+  ],
+  "advanced": [
+    {
+      "word": "anstoßen",
+      "meaning": "건배하다",
+      "confuse": null,
+      "example": "Um Mitternacht **stoßen** alle auf das Geburtstagskind **an**.",
+      "example_ko": "자정에 모두가 생일을 맞은 사람을 위해 건배합니다."
+    },
+    {
+      "word": "Vorabend",
+      "meaning": "전날 밤 (남성 der)",
+      "confuse": null,
+      "example": "Am **Vorabend** des Geburtstags gibt es oft eine kleine Party.",
+      "example_ko": "생일 전날 밤에는 흔히 작은 파티가 열립니다."
+    },
+    {
+      "word": "Brauch",
+      "meaning": "풍습, 관습 (남성 der)",
+      "confuse": "brauchen(필요하다)와 혼동 주의",
+      "example": "Den Kuchen selbst mitzubringen ist ein deutscher **Brauch**.",
+      "example_ko": "케이크를 직접 가져오는 것은 독일의 풍습입니다."
+    },
+    {
+      "word": "Aberglaube",
+      "meaning": "미신 (남성 der)",
+      "confuse": null,
+      "example": "Nach einem alten **Aberglauben** bringt eine frühe Gratulation Pech.",
+      "example_ko": "오래된 미신에 따르면 미리 하는 축하는 불운을 가져옵니다."
+    },
+    {
+      "word": "überraschen",
+      "meaning": "놀라게 하다",
+      "confuse": null,
+      "example": "Die Kollegen **überraschen** sie mit einer Karte.",
+      "example_ko": "동료들이 카드로 그녀를 놀라게 합니다."
+    },
+    {
+      "word": "Glückwunsch",
+      "meaning": "축하, 축하 인사 (남성 der)",
+      "confuse": null,
+      "example": "Herzlichen **Glückwunsch** zum Geburtstag!",
+      "example_ko": "생일 진심으로 축하합니다!"
+    }
+  ],
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Das **Geburtstagskind** bringt in Deutschland oft selbst Kuchen zur Arbeit mit.",
+          "chunks": [
+            [
+              "Das **Geburtstagskind** bringt",
+              "생일을 맞은 사람이 가져옵니다"
+            ],
+            [
+              "in Deutschland",
+              "독일에서는"
+            ],
+            [
+              "oft selbst Kuchen zur Arbeit mit.",
+              "흔히 직접 케이크를 직장에"
+            ]
+          ]
+        },
+        {
+          "en": "Die Kollegen **probieren** den Kuchen gern in der Pause.",
+          "chunks": [
+            [
+              "Die Kollegen **probieren** den Kuchen gern",
+              "동료들은 케이크를 즐겨 맛봅니다"
+            ],
+            [
+              "in der Pause.",
+              "쉬는 시간에"
+            ]
+          ]
+        },
+        {
+          "en": "Man soll nicht vor dem Geburtstag **gratulieren**, denn das bringt Unglück.",
+          "chunks": [
+            [
+              "Man soll nicht",
+              "~하면 안 됩니다"
+            ],
+            [
+              "vor dem Geburtstag **gratulieren**,",
+              "생일 전에 축하하면"
+            ],
+            [
+              "denn das bringt Unglück.",
+              "그것은 불운을 부르기 때문입니다"
+            ]
+          ]
+        },
+        {
+          "en": "Viele feiern am Abend davor und warten **gemeinsam** auf Mitternacht.",
+          "chunks": [
+            [
+              "Viele feiern am Abend davor",
+              "많은 사람이 전날 저녁에 파티를 하고"
+            ],
+            [
+              "und warten **gemeinsam** auf Mitternacht.",
+              "함께 자정을 기다립니다"
+            ]
+          ]
+        },
+        {
+          "en": "Wer zu früh gratuliert, sieht oft überraschte **Gesichter**.",
+          "chunks": [
+            [
+              "Wer zu früh gratuliert,",
+              "너무 일찍 축하하는 사람은"
+            ],
+            [
+              "sieht oft überraschte **Gesichter**.",
+              "흔히 놀란 얼굴들을 봅니다"
+            ]
+          ]
+        },
+        {
+          "en": "Zu runden Geburtstagen gibt es oft ein großes **Fest** mit der Familie.",
+          "chunks": [
+            [
+              "Zu runden Geburtstagen",
+              "끝자리가 0인 생일에는"
+            ],
+            [
+              "gibt es oft ein großes **Fest**",
+              "흔히 큰 잔치가 있습니다"
+            ],
+            [
+              "mit der Familie.",
+              "가족과 함께"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "독일에서는 생일을 맞은 사람이 흔히 직접 케이크를 직장에 가져옵니다.",
+        "동료들은 쉬는 시간에 케이크를 즐겨 맛봅니다.",
+        "생일 전에 축하하면 안 됩니다. 그것은 불운을 부르기 때문입니다.",
+        "많은 사람이 전날 저녁에 파티를 하고 함께 자정을 기다립니다.",
+        "너무 일찍 축하하는 사람은 흔히 놀란 얼굴들을 봅니다.",
+        "끝자리가 0인 생일에는 흔히 가족과 함께하는 큰 잔치가 있습니다."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of a homemade chocolate cake with a few lit candles on an office desk next to two coffee mugs, bright midday light from a window."
+}

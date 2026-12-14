@@ -1,0 +1,360 @@
+{
+  "date": "",
+  "category": "science",
+  "topic": "빵이 굳는 이유",
+  "title_ko": "하루 만에 딱딱해지는 빵의 비밀",
+  "headline": "Why Bread Goes Stale",
+  "summary_ko": "빵이 하루 만에 딱딱해지는 이유를 다룬 B1 영어 지문이에요. 물이 빠져서가 아니라 빵 속 녹말이 다시 단단한 결정으로 돌아가기 때문이고, 냉장고에서는 이 일이 더 빨리 일어나요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 3분"
+  ],
+  "keywords": [
+    "빵",
+    "녹말",
+    "식감",
+    "주방 과학"
+  ],
+  "sentences": [
+    {
+      "en": "A loaf that felt soft in the morning can turn hard and dry by the next day, even inside a bag.",
+      "b2": false,
+      "chunks": [
+        [
+          "A loaf that felt soft",
+          "부드러웠던 빵 한 덩이가"
+        ],
+        [
+          "in the morning",
+          "아침에"
+        ],
+        [
+          "can turn hard and dry",
+          "딱딱하고 퍽퍽해질 수 있다"
+        ],
+        [
+          "by the next day,",
+          "다음 날이면"
+        ],
+        [
+          "even inside a bag.",
+          "봉지 안에 있어도"
+        ]
+      ]
+    },
+    {
+      "en": "Many people think the bread simply loses water, but the real reason is hidden in the **starch** from the flour.",
+      "b2": false,
+      "chunks": [
+        [
+          "Many people think",
+          "많은 사람이 생각한다"
+        ],
+        [
+          "the bread simply loses water,",
+          "빵이 그저 물기를 잃는다고"
+        ],
+        [
+          "but the real reason is hidden",
+          "하지만 진짜 이유는 숨어 있다"
+        ],
+        [
+          "in the **starch** from the flour.",
+          "밀가루에서 온 녹말 속에"
+        ]
+      ]
+    },
+    {
+      "en": "In flour, starch forms a neat **crystal** structure, and water breaks it up while the dough is baked.",
+      "b2": false,
+      "chunks": [
+        [
+          "In flour,",
+          "밀가루 속에서"
+        ],
+        [
+          "starch forms a neat **crystal** structure,",
+          "녹말은 가지런한 결정 구조를 이룬다"
+        ],
+        [
+          "and water breaks it up",
+          "그리고 물이 그것을 흐트러뜨린다"
+        ],
+        [
+          "while the dough is baked.",
+          "반죽이 구워지는 동안"
+        ]
+      ]
+    },
+    {
+      "en": "This loose structure gives fresh bread its soft, **fluffy** texture, which is what most of us love about it.",
+      "b2": false,
+      "chunks": [
+        [
+          "This loose structure gives fresh bread",
+          "이 느슨한 구조가 갓 구운 빵에 준다"
+        ],
+        [
+          "its soft, **fluffy** texture,",
+          "부드럽고 폭신한 식감을"
+        ],
+        [
+          "which is what most of us love about it.",
+          "그것이 우리 대부분이 빵에서 좋아하는 점이다"
+        ]
+      ]
+    },
+    {
+      "en": "As the bread cools, water moves away from the starch, and the molecules slowly line up again in hard crystals, a process called **recrystallization**.",
+      "b2": true,
+      "chunks": [
+        [
+          "As the bread cools,",
+          "빵이 식으면서"
+        ],
+        [
+          "water moves away from the starch,",
+          "물이 녹말에서 빠져나가고"
+        ],
+        [
+          "and the molecules slowly line up again",
+          "분자들이 천천히 다시 줄을 선다"
+        ],
+        [
+          "in hard crystals,",
+          "단단한 결정으로"
+        ],
+        [
+          "a process called **recrystallization**.",
+          "이를 재결정화라고 부른다"
+        ]
+      ]
+    },
+    {
+      "en": "Because this happens faster in the cold, bread in the **refrigerator** goes **stale** sooner, while the freezer slows it down.",
+      "b2": false,
+      "chunks": [
+        [
+          "Because this happens faster in the cold,",
+          "이 일은 추울수록 빨리 일어나서"
+        ],
+        [
+          "bread in the **refrigerator**",
+          "냉장고 속 빵은"
+        ],
+        [
+          "goes **stale** sooner,",
+          "더 빨리 굳는다"
+        ],
+        [
+          "while the freezer slows it down.",
+          "반면 냉동실은 그것을 늦춘다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "starch",
+      "녹말, 전분"
+    ],
+    [
+      "crystal",
+      "결정"
+    ],
+    [
+      "fluffy",
+      "폭신한"
+    ],
+    [
+      "recrystallization",
+      "재결정화"
+    ],
+    [
+      "refrigerator",
+      "냉장고"
+    ],
+    [
+      "stale",
+      "(빵이) 굳은, 신선하지 않은"
+    ]
+  ],
+  "syn": {
+    "fluffy": [
+      "soft",
+      "light"
+    ],
+    "refrigerator": [
+      "fridge"
+    ]
+  },
+  "points": [
+    {
+      "title": "which is what ~",
+      "body": "`which is what most of us love about it`에서 which는 앞 내용 전체(폭신한 식감)를 받고, what은 '~하는 것'이에요. '그것이 바로 우리가 좋아하는 점'으로 읽으면 돼요."
+    },
+    {
+      "title": "동격 a process called ~",
+      "body": "`..., a process called recrystallization`은 앞 문장 전체를 다시 가리키며 '이런 과정을 재결정화라고 한다'고 이름을 붙여 줘요. called는 '~라고 불리는'이에요."
+    }
+  ],
+  "answers": [
+    "아침에 부드러웠던 빵 한 덩이가 봉지 안에 있어도 다음 날이면 딱딱하고 퍽퍽해질 수 있다.",
+    "많은 사람이 빵이 그저 물기를 잃는다고 생각하지만, 진짜 이유는 밀가루에서 온 녹말 속에 숨어 있다.",
+    "밀가루 속 녹말은 가지런한 결정 구조를 이루는데, 반죽을 굽는 동안 물이 그 구조를 흐트러뜨린다.",
+    "이 느슨한 구조 덕분에 갓 구운 빵은 부드럽고 폭신한 식감을 갖는데, 그것이 우리 대부분이 빵에서 좋아하는 점이다.",
+    "빵이 식으면서 물이 녹말에서 빠져나가고 분자들이 천천히 다시 단단한 결정으로 줄을 서는데, 이 과정을 재결정화라고 한다.",
+    "이 일은 추울수록 빨리 일어나서 냉장고에 둔 빵은 더 빨리 굳고, 반면 냉동실은 이를 늦춘다."
+  ],
+  "advanced": [
+    {
+      "word": "texture",
+      "meaning": "식감, 질감",
+      "confuse": "text(글)와 혼동 주의",
+      "example": "Fresh bread has a soft, light **texture**.",
+      "example_ko": "갓 구운 빵은 부드럽고 가벼운 식감을 가지고 있습니다."
+    },
+    {
+      "word": "molecule",
+      "meaning": "분자",
+      "confuse": null,
+      "example": "Starch **molecules** slowly line up as the bread cools.",
+      "example_ko": "빵이 식으면서 녹말 분자들이 천천히 줄을 섭니다."
+    },
+    {
+      "word": "moisture",
+      "meaning": "수분, 습기",
+      "confuse": null,
+      "example": "Stale bread does not always lose its **moisture**.",
+      "example_ko": "굳은 빵이 언제나 수분을 잃는 것은 아닙니다."
+    },
+    {
+      "word": "accelerate",
+      "meaning": "가속하다, 빠르게 하다",
+      "confuse": null,
+      "example": "Cold temperatures **accelerate** the staling of bread.",
+      "example_ko": "낮은 온도는 빵이 굳는 것을 빠르게 합니다."
+    },
+    {
+      "word": "preserve",
+      "meaning": "보존하다",
+      "confuse": "reserve(예약하다)와 혼동 주의",
+      "example": "Freezing is a good way to **preserve** a loaf.",
+      "example_ko": "얼리는 것은 빵을 보존하는 좋은 방법입니다."
+    },
+    {
+      "word": "crumb",
+      "meaning": "(빵의) 속살, 부스러기",
+      "confuse": "crumble(부서지다)와 혼동 주의",
+      "example": "The soft **crumb** inside the loaf slowly gets firm.",
+      "example_ko": "빵 속의 부드러운 속살이 천천히 단단해집니다."
+    }
+  ],
+  "source": {
+    "title": "Why does bread go stale? (BBC Science Focus Magazine)",
+    "url": "https://www.sciencefocus.com/science/why-does-bread-go-stale/"
+  },
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Soft bread can become hard and dry by the next day.",
+          "chunks": [
+            [
+              "Soft bread can become hard and dry",
+              "부드러운 빵이 딱딱하고 퍽퍽해질 수 있다"
+            ],
+            [
+              "by the next day.",
+              "다음 날이면"
+            ]
+          ]
+        },
+        {
+          "en": "The real reason is not lost water but the **starch** in flour.",
+          "chunks": [
+            [
+              "The real reason is not lost water",
+              "진짜 이유는 빠진 물이 아니라"
+            ],
+            [
+              "but the **starch** in flour.",
+              "밀가루 속 녹말이다"
+            ]
+          ]
+        },
+        {
+          "en": "Starch has a neat **crystal** shape, and baking with water breaks it.",
+          "chunks": [
+            [
+              "Starch has a neat **crystal** shape,",
+              "녹말은 가지런한 결정 모양이고"
+            ],
+            [
+              "and baking with water breaks it.",
+              "물과 함께 구우면 그것이 깨진다"
+            ]
+          ]
+        },
+        {
+          "en": "This makes fresh bread soft and **fluffy**.",
+          "chunks": [
+            [
+              "This makes fresh bread",
+              "이것이 갓 구운 빵을 만든다"
+            ],
+            [
+              "soft and **fluffy**.",
+              "부드럽고 폭신하게"
+            ]
+          ]
+        },
+        {
+          "en": "When bread cools, its starch goes through **recrystallization** and gets hard.",
+          "chunks": [
+            [
+              "When bread cools,",
+              "빵이 식으면"
+            ],
+            [
+              "its starch goes through **recrystallization**",
+              "녹말이 재결정화를 거치고"
+            ],
+            [
+              "and gets hard.",
+              "단단해진다"
+            ]
+          ]
+        },
+        {
+          "en": "Bread goes **stale** faster in the **refrigerator**, but the freezer slows it.",
+          "chunks": [
+            [
+              "Bread goes **stale** faster",
+              "빵은 더 빨리 굳는다"
+            ],
+            [
+              "in the **refrigerator**,",
+              "냉장고에서"
+            ],
+            [
+              "but the freezer slows it.",
+              "하지만 냉동실은 그것을 늦춘다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "부드러운 빵이 다음 날이면 딱딱하고 퍽퍽해질 수 있다.",
+        "진짜 이유는 빠진 물이 아니라 밀가루 속 녹말이다.",
+        "녹말은 가지런한 결정 모양인데, 물과 함께 구우면 그 모양이 깨진다.",
+        "이것이 갓 구운 빵을 부드럽고 폭신하게 만든다.",
+        "빵이 식으면 녹말이 재결정화를 거쳐 단단해진다.",
+        "빵은 냉장고에서 더 빨리 굳지만, 냉동실은 그것을 늦춘다."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of a half-cut loaf of crusty white bread on a wooden cutting board with a few crumbs, a bread knife beside it, soft morning daylight from a kitchen window."
+}

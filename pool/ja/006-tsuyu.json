@@ -2,6 +2,10 @@
   "date": "",
   "category": "culture",
   "topic": "장마",
+  "months": [
+    6,
+    7
+  ],
   "title_ko": "6월의 장마",
   "headline": "{梅雨|つゆ}の{季節|きせつ}",
   "chips": [

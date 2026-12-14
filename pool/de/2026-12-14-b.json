@@ -1,0 +1,352 @@
+{
+  "date": "",
+  "category": "culture",
+  "topic": "독일어 존댓말",
+  "title_ko": "du와 Sie를 가르는 독일어 존댓말",
+  "headline": "Duzen oder siezen?",
+  "summary_ko": "독일어에서 상대를 du와 Sie 중 무엇으로 부를지 다룬 B1 독일어 지문이에요. 가족과 친구에게는 du를 쓰고, 낯선 어른에게는 존중의 뜻으로 Sie를 쓰며, du로 바꾸자는 제안은 보통 윗사람이 해요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "keywords": [
+    "존댓말",
+    "호칭",
+    "말 놓기",
+    "문화 소개"
+  ],
+  "sentences": [
+    {
+      "en": "Wer Deutsch lernt, muss früh entscheiden, ob er eine Person mit „du“ oder mit der **höflichen** Form „Sie“ anspricht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer Deutsch lernt,",
+          "독일어를 배우는 사람은"
+        ],
+        [
+          "muss früh entscheiden,",
+          "일찍 정해야 합니다"
+        ],
+        [
+          "ob er eine Person",
+          "어떤 사람을 ~로 부를지"
+        ],
+        [
+          "mit „du“ oder mit der **höflichen** Form „Sie“",
+          "du로 할지 아니면 공손한 형태인 Sie로 할지"
+        ],
+        [
+          "anspricht.",
+          "부르는지를"
+        ]
+      ]
+    },
+    {
+      "en": "Mit Familie, Freunden und Kindern benutzt man ganz **selbstverständlich** das „du“, und auch unter Studierenden ist es üblich.",
+      "b2": false,
+      "chunks": [
+        [
+          "Mit Familie, Freunden und Kindern",
+          "가족, 친구, 아이들에게는"
+        ],
+        [
+          "benutzt man ganz **selbstverständlich** das „du“,",
+          "아주 당연하게 du를 씁니다"
+        ],
+        [
+          "und auch unter Studierenden",
+          "그리고 대학생들 사이에서도"
+        ],
+        [
+          "ist es üblich.",
+          "그것이 흔합니다"
+        ]
+      ]
+    },
+    {
+      "en": "Bei der Arbeit, in Geschäften und bei Behörden siezt man fremde Erwachsene, um **Respekt** und eine gewisse Distanz zu zeigen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Bei der Arbeit, in Geschäften und bei Behörden",
+          "직장, 가게, 관공서에서는"
+        ],
+        [
+          "siezt man fremde Erwachsene,",
+          "낯선 어른에게 Sie를 씁니다"
+        ],
+        [
+          "um **Respekt** und eine gewisse Distanz",
+          "존중과 어느 정도의 거리를"
+        ],
+        [
+          "zu zeigen.",
+          "보이기 위해"
+        ]
+      ]
+    },
+    {
+      "en": "In vielen jungen Firmen und Start-ups duzen sich die **Mitarbeiter** heute aber oft schon vom ersten Arbeitstag an.",
+      "b2": false,
+      "chunks": [
+        [
+          "In vielen jungen Firmen und Start-ups",
+          "많은 젊은 회사와 스타트업에서는"
+        ],
+        [
+          "duzen sich die **Mitarbeiter**",
+          "직원들이 서로 du를 씁니다"
+        ],
+        [
+          "heute aber oft",
+          "하지만 요즘은 흔히"
+        ],
+        [
+          "schon vom ersten Arbeitstag an.",
+          "첫 출근 날부터 벌써"
+        ]
+      ]
+    },
+    {
+      "en": "Das **Angebot**, sich zu duzen, kommt normalerweise von der älteren oder ranghöheren Person, und es wäre unhöflich, einfach selbst damit anzufangen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Das **Angebot**, sich zu duzen,",
+          "서로 du를 쓰자는 제안은"
+        ],
+        [
+          "kommt normalerweise",
+          "보통 나옵니다"
+        ],
+        [
+          "von der älteren oder ranghöheren Person,",
+          "나이가 많거나 지위가 높은 사람에게서"
+        ],
+        [
+          "und es wäre unhöflich,",
+          "그리고 무례할 것입니다"
+        ],
+        [
+          "einfach selbst damit anzufangen.",
+          "그냥 스스로 먼저 시작하는 것은"
+        ]
+      ]
+    },
+    {
+      "en": "Wer **unsicher** ist, beginnt am besten mit „Sie“ und wartet ab, bis das Gegenüber das „du“ vorschlägt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer **unsicher** ist,",
+          "확신이 없는 사람은"
+        ],
+        [
+          "beginnt am besten mit „Sie“",
+          "Sie로 시작하는 것이 가장 좋고"
+        ],
+        [
+          "und wartet ab,",
+          "그리고 기다립니다"
+        ],
+        [
+          "bis das Gegenüber das „du“ vorschlägt.",
+          "상대가 du를 제안할 때까지"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "höflich",
+      "공손한, 예의 바른"
+    ],
+    [
+      "selbstverständlich",
+      "당연한, 당연히"
+    ],
+    [
+      "Respekt",
+      "존중, 존경 (남성 der)"
+    ],
+    [
+      "Mitarbeiter",
+      "직원 (남성 der)"
+    ],
+    [
+      "Angebot",
+      "제안 (중성 das)"
+    ],
+    [
+      "unsicher",
+      "불확실한"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Konjunktiv II: es wäre unhöflich",
+      "body": "`es wäre unhöflich, einfach selbst damit anzufangen`은 '그냥 먼저 시작하면 무례할 것이다'라는 뜻이에요. 실제로 한 일이 아니라 그렇게 한다면 어떨지를 말해서 `wäre`를 써요."
+    },
+    {
+      "title": "um ... zu (목적)",
+      "body": "`um Respekt und eine gewisse Distanz zu zeigen`은 '존중과 거리를 보이기 위해'라는 뜻이에요. `um`으로 시작해 `zu`+동사 원형으로 끝나며, 그 사이에 목적어가 들어가요."
+    }
+  ],
+  "answers": [
+    "독일어를 배우는 사람은 어떤 사람을 du로 부를지, 공손한 형태인 Sie로 부를지 일찍 정해야 합니다.",
+    "가족, 친구, 아이들에게는 아주 당연하게 du를 쓰고, 대학생들 사이에서도 그것이 흔합니다.",
+    "직장, 가게, 관공서에서는 존중과 어느 정도의 거리를 보이기 위해 낯선 어른에게 Sie를 씁니다.",
+    "하지만 요즘 많은 젊은 회사와 스타트업에서는 직원들이 흔히 첫 출근 날부터 서로 du를 씁니다.",
+    "서로 du를 쓰자는 제안은 보통 나이가 많거나 지위가 높은 사람이 하며, 그냥 스스로 먼저 시작하는 것은 무례할 것입니다.",
+    "확신이 없는 사람은 Sie로 시작하고, 상대가 du를 제안할 때까지 기다리는 것이 가장 좋습니다."
+  ],
+  "advanced": [
+    {
+      "word": "siezen",
+      "meaning": "Sie로 부르다, 존대하다",
+      "confuse": "sitzen(앉다)와 혼동 주의",
+      "example": "Im Büro **siezen** wir unseren Chef.",
+      "example_ko": "사무실에서 우리는 사장님께 존대합니다."
+    },
+    {
+      "word": "duzen",
+      "meaning": "du로 부르다, 말을 놓다",
+      "confuse": null,
+      "example": "Nach ein paar Wochen **duzen** wir uns alle.",
+      "example_ko": "몇 주 뒤에는 우리 모두 서로 말을 놓습니다."
+    },
+    {
+      "word": "Anrede",
+      "meaning": "호칭 (여성 die)",
+      "confuse": null,
+      "example": "Die richtige **Anrede** ist im Deutschen sehr wichtig.",
+      "example_ko": "독일어에서는 올바른 호칭이 아주 중요합니다."
+    },
+    {
+      "word": "Vorgesetzte",
+      "meaning": "상사 (남성 der / 여성 die)",
+      "confuse": null,
+      "example": "Meistens bietet die **Vorgesetzte** das Du an.",
+      "example_ko": "대개 상사가 말을 놓자고 제안합니다."
+    },
+    {
+      "word": "respektvoll",
+      "meaning": "정중한, 존중하는",
+      "confuse": null,
+      "example": "Mit „Sie“ spricht man fremde Menschen **respektvoll** an.",
+      "example_ko": "Sie로 낯선 사람을 정중하게 부릅니다."
+    },
+    {
+      "word": "vertraut",
+      "meaning": "친밀한, 익숙한",
+      "confuse": "vertraulich(기밀의)와 혼동 주의",
+      "example": "Das „du“ klingt viel **vertrauter** als das „Sie“.",
+      "example_ko": "du는 Sie보다 훨씬 친밀하게 들립니다."
+    }
+  ],
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Im Deutschen sagt man „du“ oder die **höfliche** Form „Sie“.",
+          "chunks": [
+            [
+              "Im Deutschen sagt man",
+              "독일어에서는 말합니다"
+            ],
+            [
+              "„du“ oder die **höfliche** Form „Sie“.",
+              "du 또는 공손한 형태인 Sie를"
+            ]
+          ]
+        },
+        {
+          "en": "Mit Familie und Freunden sagt man **selbstverständlich** „du“.",
+          "chunks": [
+            [
+              "Mit Familie und Freunden",
+              "가족과 친구에게는"
+            ],
+            [
+              "sagt man **selbstverständlich** „du“.",
+              "당연히 du라고 말합니다"
+            ]
+          ]
+        },
+        {
+          "en": "Bei der Arbeit und in Geschäften siezt man Fremde aus **Respekt**.",
+          "chunks": [
+            [
+              "Bei der Arbeit und in Geschäften",
+              "직장과 가게에서는"
+            ],
+            [
+              "siezt man Fremde",
+              "낯선 사람에게 Sie를 씁니다"
+            ],
+            [
+              "aus **Respekt**.",
+              "존중하는 마음에서"
+            ]
+          ]
+        },
+        {
+          "en": "In jungen Firmen duzen sich die **Mitarbeiter** oft sofort.",
+          "chunks": [
+            [
+              "In jungen Firmen",
+              "젊은 회사에서는"
+            ],
+            [
+              "duzen sich die **Mitarbeiter** oft sofort.",
+              "직원들이 흔히 바로 서로 du를 씁니다"
+            ]
+          ]
+        },
+        {
+          "en": "Das **Angebot** zum „du“ kommt meistens von der älteren Person.",
+          "chunks": [
+            [
+              "Das **Angebot** zum „du“",
+              "du를 쓰자는 제안은"
+            ],
+            [
+              "kommt meistens von der älteren Person.",
+              "대개 나이 많은 사람에게서 나옵니다"
+            ]
+          ]
+        },
+        {
+          "en": "Wer **unsicher** ist, sagt zuerst „Sie“ und wartet ab.",
+          "chunks": [
+            [
+              "Wer **unsicher** ist,",
+              "확신이 없는 사람은"
+            ],
+            [
+              "sagt zuerst „Sie“",
+              "먼저 Sie라고 말하고"
+            ],
+            [
+              "und wartet ab.",
+              "기다립니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "독일어에서는 du 또는 공손한 형태인 Sie를 씁니다.",
+        "가족과 친구에게는 당연히 du라고 말합니다.",
+        "직장과 가게에서는 존중하는 마음에서 낯선 사람에게 Sie를 씁니다.",
+        "젊은 회사에서는 직원들이 흔히 바로 서로 du를 씁니다.",
+        "du를 쓰자는 제안은 대개 나이 많은 사람에게서 나옵니다.",
+        "확신이 없는 사람은 먼저 Sie라고 말하고 기다립니다."
+      ]
+    }
+  },
+  "photo_scene": "Two colleagues, an older woman and a young man, shaking hands warmly across a desk in a bright modern office, close-up at waist height, soft daylight."
+}
