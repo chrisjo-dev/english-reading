@@ -1,0 +1,148 @@
+{
+ "title_ko": "A Thick Paper Ticket for Passing Exams",
+ "summary_ko": "A JLPT N3 Japanese reading about a ticket-shaped good-luck charm for exam takers, made together by Nose Electric Railway and Nose Myokenzan in Hyogo. The charm plays on the phrase 'passing is certain' and thick hard tickets, and 400 will be handed out free at Kawanishi-Noseguchi Station on January 8, 2027.",
+ "topic": "Exam luck ticket",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "exam luck",
+  "good-luck charm",
+  "train ticket",
+  "local news"
+ ],
+ "words": [
+  [
+   "{受験生|じゅけんせい}",
+   "exam taker, exam candidate"
+  ],
+  [
+   "{硬券|こうけん}",
+   "hard ticket (old thick cardboard train ticket)"
+  ],
+  [
+   "{合格|ごうかく}",
+   "passing (an exam)"
+  ],
+  [
+   "{意志|いし}",
+   "will, determination"
+  ],
+  [
+   "{祈|いの}る",
+   "to pray, to wish for"
+  ],
+  [
+   "{学問|がくもん}",
+   "learning, scholarship"
+  ],
+  [
+   "{配|くば}る",
+   "to hand out, to distribute"
+  ],
+  [
+   "{改札口|かいさつぐち}",
+   "ticket gate"
+  ],
+  [
+   "{先着|せんちゃく}",
+   "first come, first served"
+  ],
+  [
+   "{無料|むりょう}",
+   "free (of charge)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～らしい (guessing from what you heard)",
+   "body": "`{意味|いみ}らしいです` and `{人気|にんき}があるらしいです` mean \"apparently...\" or \"it seems...\". Use it when you did not check something yourself but are speaking from information you heard or read. It attaches directly to nouns (`{意味|いみ}らしい`) and to the plain form of verbs and i-adjectives (`あるらしい`). `～だそうです` in sentence 4 also passes on what you heard, but `らしい` sounds a little more like a guess."
+  },
+  {
+   "title": "1{人|ひとり}1{枚|まい}ずつ (counting people and sheets)",
+   "body": "`1{人|ひとり}` is read ひとり, not いちにん, and two people is ふたり. From three on you add にん, as in `さんにん`. Thin flat things like paper are counted with `{枚|まい}`, and `ずつ` means \"each\", so `1{人|ひとり}1{枚|まい}ずつ` is \"one sheet per person\". `400{人|にん}` is read よんひゃくにん."
+  }
+ ],
+ "answers": [
+  "Nose Electric Railway, which runs in Hyogo Prefecture, and Nose Myokenzan have made a special good-luck charm for exam takers.",
+  "This charm has the shape of a \"hard ticket\", made of thick paper like train tickets of the past.",
+  "Its name is \"Exam-Pass Prayer Hard Ticket: Bound for Your Chosen School\", and it apparently means a ticket to the school you want to go to.",
+  "The name is said to combine the phrase \"passing is certain (katai)\" with the fact that the paper is hard (katai).",
+  "It also carries the wish that people facing their exams with firm determination can keep going to the end without hesitating.",
+  "The charms were prayed over for exam success in a building called Kaiunden at Nose Myokenzan.",
+  "Nose Myokenzan is a temple that holds the North Star in high regard, and it is apparently also popular as a god of learning.",
+  "It has been decided that these charms will be handed out at Kawanishi-Noseguchi Station on Friday, January 8, 2027.",
+  "For about 45 minutes from 3 p.m., a monk and a fukumusume (lucky maiden) will hand them out directly outside the west ticket gate.",
+  "The first 400 people can get one each for free; it goes ahead even if it rains, and it ends when they run out."
+ ],
+ "advanced": [
+  {
+   "word": "{祈願|きがん}",
+   "meaning": "prayer (for something), supplication",
+   "confuse": "{祈念|きねん} also means \"prayer\", but it is mostly used in formal writing such as ceremonies and speeches.",
+   "example": "{受験生|じゅけんせい}のために、{合格|ごうかく}**{祈願|きがん}**のお{守|まも}りが{作|つく}られました。",
+   "example_ko": "A charm praying for exam success was made for exam takers."
+  },
+  {
+   "word": "{志望|しぼう}",
+   "meaning": "aspiration, choice (of school or job)",
+   "confuse": null,
+   "example": "**{志望|しぼう}**する{学校|がっこう}に{行|い}けるように、{毎日|まいにち}{勉強|べんきょう}しています。",
+   "example_ko": "I study every day so that I can go to the school I want to attend."
+  },
+  {
+   "word": "{共同|きょうどう}",
+   "meaning": "joint, cooperative",
+   "confuse": "{協同|きょうどう} sounds the same but means \"cooperation, working together\".",
+   "example": "{電鉄|でんてつ}とお{寺|てら}が**{共同|きょうどう}**でお{守|まも}りを{作|つく}りました。",
+   "example_ko": "The railway company and the temple made the charm jointly."
+  },
+  {
+   "word": "{配付|はいふ}する",
+   "meaning": "to hand out, to distribute",
+   "confuse": "{配布|はいふ} sounds the same and is used for spreading things out widely. {配付|はいふ} is used for handing things to people one by one.",
+   "example": "お{守|まも}りは{駅|えき}の{改札口|かいさつぐち}の{外|そと}で**{配付|はいふ}され**ます。",
+   "example_ko": "The charms will be handed out outside the station's ticket gate."
+  },
+  {
+   "word": "{授|さず}かる",
+   "meaning": "to receive (from the gods or Buddha)",
+   "confuse": null,
+   "example": "{受験生|じゅけんせい}は{駅|えき}でお{守|まも}りを**{授|さず}かる**ことができます。",
+   "example_ko": "Exam takers can receive the charm at the station."
+  },
+  {
+   "word": "{込|こ}める",
+   "meaning": "to put (feelings) into, to fill with",
+   "confuse": "{込|こ}む means \"to be crowded\", so don't mix them up.",
+   "example": "この{切符|きっぷ}には、{最後|さいご}までがんばってほしいという{願|ねが}いが**{込|こ}められて**います。",
+   "example_ko": "This ticket is filled with the wish that you keep going to the end."
+  },
+  {
+   "word": "{由来|ゆらい}",
+   "meaning": "origin (of a name or custom)",
+   "confuse": null,
+   "example": "お{守|まも}りの{名前|なまえ}の**{由来|ゆらい}**は「{合格|ごうかく}はかたい」という{言葉|ことば}です。",
+   "example_ko": "The name of the charm comes from the phrase \"passing is certain\"."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "A train company and a temple in Hyogo Prefecture made a charm for exam takers.",
+    "The charm is a thick paper ticket called a \"hard ticket\".",
+    "Its name is \"Bound for Your Chosen School\", a ticket to the school you want to go to.",
+    "The name combines \"passing is certain\" and \"hard paper\".",
+    "They hope you will try your best on your exams to the end with strong feelings.",
+    "They prayed for exam success in the temple building.",
+    "This temple is famous as a god of learning.",
+    "They will hand it out at the station on Friday, January 8, 2027.",
+    "People from the temple will come to the station at 3 p.m. and hand it out outside the ticket gate.",
+    "The first 400 people get one each, and it is free."
+   ]
+  }
+ }
+}
