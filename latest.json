@@ -1,72 +1,68 @@
 {
  "date": "2026-12-16",
- "words_total": 1726,
+ "words_total": 1737,
  "langs": {
   "en": {
-   "count": 74,
-   "latest": "2026-12-15",
-   "topic": "소음 차단",
+   "count": 75,
+   "latest": "2026-12-16",
+   "topic": "연말 감정 조사",
    "sentences": [
-    "On a long flight, the steady roar of the engines can make it hard to sleep, read, or even think clearly.",
-    "Noise-cancelling headphones reduce this sound in two different ways, and only one of them needs a **battery**.",
-    "The first way is simple: soft **cushions** press around your ears and physically **block** some of the noise from outside.",
-    "The second way, called active noise cancelling, uses a tiny **microphone** on the outside of each ear cup to listen to the sounds around you."
+    "As the end of the year comes closer, many Americans are getting ready for the holiday season, but their feelings about it are not simple.",
+    "In a September **survey** of 5,193 adults, the Pew Research Center asked people which words describe the season for them.",
+    "Almost everyone, 89 percent, called the holidays **joyful**, and 70 percent said they were peaceful.",
+    "At the same time, 59 percent described the season as **stressful**, and 41 percent even called it **wasteful**, while one in four chose the word sad."
    ],
    "chips": [
     "10문장",
     "B1 위주",
-    "B2 3문장",
+    "B2 2문장",
     "약 5분"
    ],
-   "answer": "긴 비행에서는 엔진의 끊임없는 굉음 때문에 잠을 자거나 책을 읽거나, 심지어 또렷하게 생각하기도 어려울 수 있다.",
+   "answer": "한 해의 끝이 가까워지면서 많은 미국인이 연말 연휴를 준비하고 있지만, 연휴에 대한 감정은 단순하지 않다.",
    "words": [
     [
-     "battery",
-     "배터리, 전지"
+     "survey",
+     "설문 조사"
     ],
     [
-     "cushion",
-     "쿠션, 완충재"
+     "joyful",
+     "기쁜, 즐거운"
     ],
     [
-     "block",
-     "막다, 차단하다"
+     "stressful",
+     "스트레스가 많은"
     ],
     [
-     "microphone",
-     "마이크"
+     "wasteful",
+     "낭비하는, 낭비가 심한"
     ],
     [
-     "opposite",
-     "반대, 정반대"
+     "mixed",
+     "뒤섞인, 엇갈린"
     ],
     [
-     "valley",
-     "골, 골짜기"
+     "celebrate",
+     "기념하다, 축하하다"
     ],
     [
-     "cancel",
-     "상쇄하다, 취소하다"
+     "gather",
+     "모이다"
     ],
     [
-     "adjust",
-     "조정하다"
+     "extended",
+     "(가족이) 확대된, 친척까지 포함한"
     ],
     [
-     "continuous",
-     "계속되는, 끊임없는"
+     "in need",
+     "어려움에 처한, 도움이 필요한"
     ],
     [
-     "effective",
-     "효과적인"
+     "religious",
+     "종교의, 종교적인"
     ],
     [
-     "patent",
-     "특허"
-    ],
-    [
-     "eventually",
-     "결국, 마침내"
+     "offer",
+     "(하겠다고) 나서다, 제안하다"
     ]
    ],
    "review": {
@@ -212,6 +208,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-16",
+   "topic": "연말 감정 조사"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-16",
    "topic": "합격 기원 차표"
@@ -310,11 +311,6 @@
    "lang": "de",
    "day": "2026-12-10",
    "topic": "수습 기간"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-09",
-   "topic": "성탄 장식"
   }
  ],
  "hl": {
