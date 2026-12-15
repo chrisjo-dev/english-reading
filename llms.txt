@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 74편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 73편
+- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 74편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 50편
 
 ## 최근 지문
@@ -20,13 +20,13 @@
 - [영어, 2026-12-11, 아부다비 건물을 돌보는 로봇 330대](https://dokhaehanip.com/en/2026-12-11/): 출처 Aldar Estates to deploy 330-robot fleet across Abu Dhabi properties (TradeArabia, 2026-12-08)
 - [영어, 2026-12-10, 추운 날 저절로 흐르는 콧물](https://dokhaehanip.com/en/2026-12-10/): 출처 Ask Smithsonian: Why Does My Nose Run When It's Cold? (Smithsonian Magazine)
 - [영어, 2026-12-09, 시카고 동네를 밝힌 성탄 장식](https://dokhaehanip.com/en/2026-12-09/): 출처 'The city is for everyone': Volunteers help light up Altgeld Gardens for the holidays (Chicago Sun-Times, 2026-12-05)
+- [일본어, 2026-12-16, 합격을 비는 두꺼운 종이 차표](https://dokhaehanip.com/ja/2026-12-16/): 출처 「合格はかたい」祈願硬券400枚、川西能勢口駅で1/8配付 (リセマム, 2026-12-14)
 - [일본어, 2026-12-15, 복을 부르는 아사쿠사 하고이타 장터](https://dokhaehanip.com/ja/2026-12-15/): 출처 浅草寺歳の市（羽子板市） (GO TOKYO)
 - [일본어, 2026-12-14, 동물원에 등장한 내년 띠 양 패널](https://dokhaehanip.com/ja/2026-12-14/): 출처 来年のえと「ひつじ」の巨大パネル設置 富山市の動物園 (NHK, 2026-12-13)
 - [일본어, 2026-12-13, 처음 맡은 회사 송년회 총무](https://dokhaehanip.com/ja/2026-12-13/)
 - [일본어, 2026-12-12, 항구 마을 아침시장의 해산물 덮밥](https://dokhaehanip.com/ja/2026-12-12/)
 - [일본어, 2026-12-11, 12월 밤하늘의 쌍둥이자리 유성군](https://dokhaehanip.com/ja/2026-12-11/): 출처 ふたご座流星群2026 来週14日(月)夜に見頃!三大流星群のひとつ (ウェザーニュース, 2026-12-07)
 - [일본어, 2026-12-10, 일본 회사원의 12월 연말정산](https://dokhaehanip.com/ja/2026-12-10/): 출처 No.2665 年末調整の対象となる人 (国税庁)
-- [일본어, 2026-12-09, 운전사 없는 지하철을 향한 시험](https://dokhaehanip.com/ja/2026-12-09/): 출처 東京メトロ 自動運転実証試験 実現すれば運転士乗務なく運行も (NHK, 2026-12-08)
 - [독일어, 2026-12-16, 주마다 다른 독일의 성탄 방학](https://dokhaehanip.com/de/2026-12-16/): 출처 Weihnachtsferien 2026: Wann die Bundesländer Ferien haben (ADAC)
 - [독일어, 2026-12-15, 문화유산이 된 빈의 카페](https://dokhaehanip.com/de/2026-12-15/): 출처 Wiener Kaffeehaus: Fun Facts (wien.info)
 - [독일어, 2026-12-14, 바꾸기 쉬워지는 기기 배터리](https://dokhaehanip.com/de/2026-12-14/): 출처 EU-Akku-Regeln: Neue Smartphones müssen ab Februar 2027 reparierbar sein (Borncity)
