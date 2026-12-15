@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "words_total": 1705,
+ "date": "2026-12-16",
+ "words_total": 1716,
  "langs": {
   "en": {
    "count": 74,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 49,
-   "latest": "2026-12-15",
-   "topic": "빈 카페 문화",
+   "count": 50,
+   "latest": "2026-12-16",
+   "topic": "성탄 방학",
    "sentences": [
-    "In Wien ist das **Kaffeehaus** nicht nur ein Ort für Kaffee, sondern auch eine Art zweites Wohnzimmer für viele Menschen.",
-    "Im Jahr 2011 wurde die Wiener Kaffeehauskultur in Österreich in das Verzeichnis des immateriellen **Kulturerbes** aufgenommen.",
-    "Die Kultur entwickelte sich seit dem Ende des 17. Jahrhunderts und erlebte ihre **Blütezeit** am Ende des 19. Jahrhunderts.",
-    "Typisch für die **Einrichtung** sind **Marmortische**, bequeme Nischen und ein eigener Tisch, auf dem Zeitungen für alle Gäste liegen."
+    "In Deutschland beginnen die Weihnachtsferien in diesem Jahr nicht überall am selben Tag, denn jedes **Bundesland** legt seine Ferien selbst fest.",
+    "Zuerst haben die Schülerinnen und Schüler in fünf Ländern frei, **darunter** Hamburg und Schleswig-Holstein, nämlich schon ab Montag, dem 21. Dezember.",
+    "Zehn weitere Länder, unter anderem Berlin, Hessen und Nordrhein-Westfalen, **folgen** zwei Tage später am Mittwoch, dem 23. Dezember.",
+    "Bayern startet als letztes Land in die Ferien, und zwar erst an **Heiligabend**, dem 24. Dezember, einem Donnerstag."
    ],
    "chips": [
     "10문장",
@@ -160,55 +160,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "빈에서 카페는 커피를 마시는 곳일 뿐 아니라 많은 사람에게 일종의 두 번째 거실이기도 합니다.",
+   "answer": "독일에서는 올해 성탄 방학이 모든 곳에서 같은 날 시작하지 않아요. 각 주가 방학을 스스로 정하기 때문이에요.",
    "words": [
     [
-     "Kaffeehaus",
-     "카페, 커피하우스 (중성 das, 복수 Kaffeehäuser)"
+     "Bundesland",
+     "(독일의) 주 (중성 das, 복수 Bundesländer)"
     ],
     [
-     "Kulturerbe",
-     "문화유산 (중성 das)"
+     "darunter",
+     "그중에, 그 가운데"
     ],
     [
-     "Blütezeit",
-     "전성기 (여성 die)"
+     "folgen",
+     "뒤따르다"
     ],
     [
-     "Einrichtung",
-     "실내 장식, 가구 (여성 die)"
+     "Heiligabend",
+     "성탄 전야 (남성 der)"
     ],
     [
-     "Marmortisch",
-     "대리석 탁자 (남성 der, 복수 Marmortische)"
+     "unterschiedlich",
+     "서로 다른, 제각각인"
     ],
     [
-     "Melange",
-     "빈식 밀크커피 (여성 die)"
+     "Durchschnitt",
+     "평균 (남성 der, 복수 Durchschnitte)"
     ],
     [
-     "Sorte",
-     "종류 (여성 die, 복수 Sorten)"
+     "rechnen",
+     "예상하다, 계산하다"
     ],
     [
-     "Löffel",
-     "숟가락 (남성 der, 복수 Löffel)"
+     "Abreise",
+     "출발, 떠남 (여성 die)"
     ],
     [
-     "sauber",
-     "깨끗한"
+     "Verkehr",
+     "교통, 교통량 (남성 der)"
     ],
     [
-     "Rechnung",
-     "계산서 (여성 die, 복수 Rechnungen)"
+     "Höhepunkt",
+     "정점, 절정 (남성 der, 복수 Höhepunkte)"
     ],
     [
-     "Gast",
-     "손님 (남성 der, 복수 Gäste)"
-    ],
-    [
-     "plaudern",
-     "담소하다, 수다 떨다"
+     "ausweichen",
+     "피하다, 비키다"
     ]
    ],
    "review": {
@@ -219,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-16",
+   "topic": "성탄 방학"
+  },
   {
    "lang": "en",
    "day": "2026-12-15",
@@ -318,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-09",
    "topic": "지하철 자동운전"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-09",
-   "topic": "13번째 연금"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-15/en/"
+  "en": "/de/2026-12-16/en/"
  }
 }
