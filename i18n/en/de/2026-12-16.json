@@ -1,0 +1,654 @@
+{
+ "title_ko": "Germany's Christmas holidays, state by state",
+ "summary_ko": "A B1-B2 German text about the 2026 Christmas school holidays, which start on different dates in each German state. Five states begin on 21 December, while Bavaria only starts on Christmas Eve, 24 December.",
+ "topic": "Christmas holidays",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "Christmas holidays",
+  "federal states",
+  "holiday traffic",
+  "society news"
+ ],
+ "words": [
+  [
+   "Bundesland",
+   "(German) federal state (neuter das, plural Bundesländer)"
+  ],
+  [
+   "darunter",
+   "among them, including"
+  ],
+  [
+   "folgen",
+   "to follow"
+  ],
+  [
+   "Heiligabend",
+   "Christmas Eve (masculine der)"
+  ],
+  [
+   "unterschiedlich",
+   "different, varying"
+  ],
+  [
+   "Durchschnitt",
+   "average (masculine der, plural Durchschnitte)"
+  ],
+  [
+   "rechnen",
+   "to expect, to calculate"
+  ],
+  [
+   "Abreise",
+   "departure (feminine die)"
+  ],
+  [
+   "Verkehr",
+   "traffic (masculine der)"
+  ],
+  [
+   "Höhepunkt",
+   "peak, high point (masculine der, plural Höhepunkte)"
+  ],
+  [
+   "ausweichen",
+   "to avoid, to dodge"
+  ]
+ ],
+ "points": [
+  {
+   "title": "wegen + genitive — Wegen des Ferienbeginns",
+   "body": "In sentence 7, `Wegen des Ferienbeginns` means 'because of the start of the holidays'. `wegen` takes the genitive, so the masculine noun `der Ferienbeginn` becomes `des Ferienbeginns`: the article changes to `des` and the noun gets an `-s`. With a `weil` clause instead, the verb moves to the end: `weil die Ferien beginnen`."
+  },
+  {
+   "title": "Present participle as modifier — nur elf Tage dauernden Ferien",
+   "body": "In sentence 6, `Die kürzesten, nur elf Tage dauernden Ferien`, the word `dauernd` is the present participle (Partizip I) of `dauern`, meaning 'lasting'. The whole phrase `nur elf Tage dauernden` sits between the article `die` and the noun `Ferien`: 'the holidays lasting only eleven days'. Like an adjective, it takes the ending `-en`."
+  }
+ ],
+ "answers": [
+  "In Germany, the Christmas holidays don't start on the same day everywhere this year, because each federal state sets its own holidays.",
+  "Pupils in five states, including Hamburg and Schleswig-Holstein, are the first to get time off, already from Monday, 21 December.",
+  "Ten more states, among them Berlin, Hesse and North Rhine-Westphalia, follow two days later on Wednesday, 23 December.",
+  "Bavaria is the last state to start its holidays, and only on Christmas Eve, Thursday, 24 December.",
+  "The length of the holidays also varies a lot: on average they last just under two weeks, but in Hesse a full 21 days.",
+  "The shortest holidays, lasting only eleven days, are those of children in Berlin, Brandenburg, Saxony and Thuringia, among others.",
+  "Because the holidays are starting, the ADAC expects very busy motorways across Germany as early as the weekend before Christmas Eve.",
+  "Many families leaving on Friday afternoon, 18 December, and on the following Saturday cause especially heavy traffic.",
+  "On 27 December, traffic heading to the Alps reaches its peak, because the neighbouring countries are on holiday too.",
+  "Anyone who wants to avoid the traffic jams could take the train instead, but trains are often full during the holidays too."
+ ],
+ "advanced": [
+  {
+   "word": "Schulpflicht",
+   "meaning": "compulsory schooling",
+   "confuse": null,
+   "example": "In Deutschland gilt die **Schulpflicht** für alle Kinder.",
+   "example_ko": "Compulsory schooling applies to all children in Germany."
+  },
+  {
+   "word": "festlegen",
+   "meaning": "to set, to fix",
+   "confuse": "Easy to confuse with feststellen (to find out, to notice).",
+   "example": "Die Länder **legen** ihre Ferientermine selbst **fest**.",
+   "example_ko": "The states set their holiday dates themselves."
+  },
+  {
+   "word": "Stau",
+   "meaning": "traffic jam",
+   "confuse": null,
+   "example": "Am Samstag stand die Familie drei Stunden im **Stau**.",
+   "example_ko": "On Saturday the family was stuck in a traffic jam for three hours."
+  },
+  {
+   "word": "Rückreiseverkehr",
+   "meaning": "return traffic",
+   "confuse": null,
+   "example": "Nach Neujahr nimmt der **Rückreiseverkehr** deutlich zu.",
+   "example_ko": "After New Year, return traffic increases noticeably."
+  },
+  {
+   "word": "ausgelastet",
+   "meaning": "fully booked, at capacity",
+   "confuse": "Not the same as ausgelassen (exuberant; left out).",
+   "example": "Die Züge sind über die Feiertage stark **ausgelastet**.",
+   "example_ko": "Trains are very full over the holidays."
+  },
+  {
+   "word": "vorausschauend",
+   "meaning": "forward-looking, planning ahead",
+   "confuse": null,
+   "example": "Wer **vorausschauend** plant, bucht die Fahrkarte früh.",
+   "example_ko": "People who plan ahead book their tickets early."
+  },
+  {
+   "word": "bundesweit",
+   "meaning": "nationwide",
+   "confuse": null,
+   "example": "Die Ferien beginnen nicht **bundesweit** am selben Tag.",
+   "example_ko": "The holidays don't start on the same day nationwide."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In Deutschland beginnen die Weihnachtsferien in diesem Jahr nicht überall am selben Tag, denn jedes **Bundesland** legt seine Ferien selbst fest.",
+   "b2": false,
+   "chunks": [
+    [
+     "In Deutschland",
+     "in Germany"
+    ],
+    [
+     "beginnen",
+     "begin"
+    ],
+    [
+     "die Weihnachtsferien",
+     "the Christmas holidays"
+    ],
+    [
+     "in diesem Jahr",
+     "this year"
+    ],
+    [
+     "nicht überall am selben Tag,",
+     "not everywhere on the same day,"
+    ],
+    [
+     "denn jedes **Bundesland**",
+     "because each federal state"
+    ],
+    [
+     "legt seine Ferien selbst fest.",
+     "sets its own holidays."
+    ]
+   ]
+  },
+  {
+   "en": "Zuerst haben die Schülerinnen und Schüler in fünf Ländern frei, **darunter** Hamburg und Schleswig-Holstein, nämlich schon ab Montag, dem 21. Dezember.",
+   "b2": false,
+   "chunks": [
+    [
+     "Zuerst haben",
+     "First"
+    ],
+    [
+     "die Schülerinnen und Schüler",
+     "the pupils"
+    ],
+    [
+     "in fünf Ländern frei,",
+     "in five states get time off,"
+    ],
+    [
+     "**darunter** Hamburg und Schleswig-Holstein,",
+     "among them Hamburg and Schleswig-Holstein,"
+    ],
+    [
+     "nämlich schon",
+     "namely already"
+    ],
+    [
+     "ab Montag, dem 21. Dezember.",
+     "from Monday, 21 December."
+    ]
+   ]
+  },
+  {
+   "en": "Zehn weitere Länder, unter anderem Berlin, Hessen und Nordrhein-Westfalen, **folgen** zwei Tage später am Mittwoch, dem 23. Dezember.",
+   "b2": false,
+   "chunks": [
+    [
+     "Zehn weitere Länder,",
+     "Ten more states,"
+    ],
+    [
+     "unter anderem Berlin, Hessen und Nordrhein-Westfalen,",
+     "among them Berlin, Hesse and North Rhine-Westphalia,"
+    ],
+    [
+     "**folgen**",
+     "follow"
+    ],
+    [
+     "zwei Tage später",
+     "two days later"
+    ],
+    [
+     "am Mittwoch, dem 23. Dezember.",
+     "on Wednesday, 23 December."
+    ]
+   ]
+  },
+  {
+   "en": "Bayern startet als letztes Land in die Ferien, und zwar erst an **Heiligabend**, dem 24. Dezember, einem Donnerstag.",
+   "b2": false,
+   "chunks": [
+    [
+     "Bayern",
+     "Bavaria"
+    ],
+    [
+     "startet",
+     "starts"
+    ],
+    [
+     "als letztes Land",
+     "as the last state"
+    ],
+    [
+     "in die Ferien,",
+     "its holidays,"
+    ],
+    [
+     "und zwar erst",
+     "and only"
+    ],
+    [
+     "an **Heiligabend**,",
+     "on Christmas Eve,"
+    ],
+    [
+     "dem 24. Dezember, einem Donnerstag.",
+     "24 December, a Thursday."
+    ]
+   ]
+  },
+  {
+   "en": "Auch die Länge der Ferien ist sehr **unterschiedlich**: Im **Durchschnitt** dauern sie knapp zwei Wochen, in Hessen aber ganze 21 Tage.",
+   "b2": false,
+   "chunks": [
+    [
+     "Auch die Länge der Ferien",
+     "The length of the holidays too"
+    ],
+    [
+     "ist sehr **unterschiedlich**:",
+     "varies a lot:"
+    ],
+    [
+     "Im **Durchschnitt**",
+     "On average"
+    ],
+    [
+     "dauern sie",
+     "they last"
+    ],
+    [
+     "knapp zwei Wochen,",
+     "just under two weeks,"
+    ],
+    [
+     "in Hessen aber",
+     "but in Hesse"
+    ],
+    [
+     "ganze 21 Tage.",
+     "a full 21 days."
+    ]
+   ]
+  },
+  {
+   "en": "Die kürzesten, nur elf Tage dauernden Ferien haben unter anderem die Kinder in Berlin, Brandenburg, Sachsen und Thüringen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die kürzesten,",
+     "The shortest,"
+    ],
+    [
+     "nur elf Tage dauernden Ferien",
+     "holidays lasting only eleven days"
+    ],
+    [
+     "haben",
+     "are had by"
+    ],
+    [
+     "unter anderem die Kinder",
+     "among others the children"
+    ],
+    [
+     "in Berlin, Brandenburg, Sachsen und Thüringen.",
+     "in Berlin, Brandenburg, Saxony and Thuringia."
+    ]
+   ]
+  },
+  {
+   "en": "Wegen des Ferienbeginns **rechnet** der ADAC schon am Wochenende vor Heiligabend mit sehr vollen Autobahnen in ganz Deutschland.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wegen des Ferienbeginns",
+     "Because of the start of the holidays"
+    ],
+    [
+     "**rechnet** der ADAC",
+     "the ADAC expects"
+    ],
+    [
+     "schon am Wochenende vor Heiligabend",
+     "already on the weekend before Christmas Eve"
+    ],
+    [
+     "mit sehr vollen Autobahnen",
+     "very busy motorways"
+    ],
+    [
+     "in ganz Deutschland.",
+     "across Germany."
+    ]
+   ]
+  },
+  {
+   "en": "Die **Abreise** vieler Familien am Freitagnachmittag, dem 18. Dezember, und am Samstag danach sorgt dann für besonders viel **Verkehr**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die **Abreise** vieler Familien",
+     "The departure of many families"
+    ],
+    [
+     "am Freitagnachmittag, dem 18. Dezember,",
+     "on Friday afternoon, 18 December,"
+    ],
+    [
+     "und am Samstag danach",
+     "and on the Saturday after"
+    ],
+    [
+     "sorgt dann",
+     "then causes"
+    ],
+    [
+     "für besonders viel **Verkehr**.",
+     "especially heavy traffic."
+    ]
+   ]
+  },
+  {
+   "en": "Am 27. Dezember erreicht dann der Reiseverkehr in die Alpen seinen **Höhepunkt**, weil auch in den Nachbarländern Ferien sind.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am 27. Dezember",
+     "On 27 December"
+    ],
+    [
+     "erreicht dann",
+     "then reaches"
+    ],
+    [
+     "der Reiseverkehr in die Alpen",
+     "the holiday traffic to the Alps"
+    ],
+    [
+     "seinen **Höhepunkt**,",
+     "its peak,"
+    ],
+    [
+     "weil auch in den Nachbarländern",
+     "because in the neighbouring countries too"
+    ],
+    [
+     "Ferien sind.",
+     "there are holidays."
+    ]
+   ]
+  },
+  {
+   "en": "Wer den Staus **ausweichen** möchte, könnte auch mit dem Zug fahren, doch auch die Züge sind in den Ferien oft voll.",
+   "b2": true,
+   "chunks": [
+    [
+     "Wer den Staus",
+     "Anyone who the traffic jams"
+    ],
+    [
+     "**ausweichen** möchte,",
+     "wants to avoid"
+    ],
+    [
+     "könnte auch",
+     "could also"
+    ],
+    [
+     "mit dem Zug fahren,",
+     "go by train,"
+    ],
+    [
+     "doch auch die Züge",
+     "but the trains too"
+    ],
+    [
+     "sind in den Ferien",
+     "during the holidays are"
+    ],
+    [
+     "oft voll.",
+     "often full."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Germany, each federal state sets its own Christmas holidays.",
+    "In five states the holidays start as early as 21 December, including Hamburg.",
+    "Ten other states follow two days later, on 23 December.",
+    "The holidays in Bavaria only start on Christmas Eve, 24 December.",
+    "On average they last two weeks; Hesse has the longest, with 21 days.",
+    "The shortest holidays last only eleven days, for example in Berlin.",
+    "The ADAC expects busy motorways on the weekend before Christmas.",
+    "Then there is a lot of traffic, because many families leave on 18 December.",
+    "On 27 December, traffic to the Alps reaches its peak.",
+    "You can avoid traffic jams by train, but trains are often full."
+   ],
+   "sentences": [
+    {
+     "en": "In Deutschland bestimmt jedes **Bundesland** seine Weihnachtsferien selbst.",
+     "chunks": [
+      [
+       "In Deutschland",
+       "In Germany"
+      ],
+      [
+       "bestimmt jedes **Bundesland**",
+       "each federal state sets"
+      ],
+      [
+       "seine Weihnachtsferien selbst.",
+       "its Christmas holidays itself."
+      ]
+     ]
+    },
+    {
+     "en": "In fünf Ländern beginnen die Ferien schon am 21. Dezember, **darunter** Hamburg.",
+     "chunks": [
+      [
+       "In fünf Ländern",
+       "In five states"
+      ],
+      [
+       "beginnen die Ferien",
+       "the holidays begin"
+      ],
+      [
+       "schon am 21. Dezember,",
+       "already on 21 December,"
+      ],
+      [
+       "**darunter** Hamburg.",
+       "including Hamburg."
+      ]
+     ]
+    },
+    {
+     "en": "Zehn andere Länder **folgen** zwei Tage später, am 23. Dezember.",
+     "chunks": [
+      [
+       "Zehn andere Länder",
+       "Ten other states"
+      ],
+      [
+       "**folgen**",
+       "follow"
+      ],
+      [
+       "zwei Tage später,",
+       "two days later,"
+      ],
+      [
+       "am 23. Dezember.",
+       "on 23 December."
+      ]
+     ]
+    },
+    {
+     "en": "Die Ferien in Bayern beginnen erst an **Heiligabend**, am 24. Dezember.",
+     "chunks": [
+      [
+       "Die Ferien in Bayern",
+       "The holidays in Bavaria"
+      ],
+      [
+       "beginnen erst",
+       "only begin"
+      ],
+      [
+       "an **Heiligabend**,",
+       "on Christmas Eve,"
+      ],
+      [
+       "am 24. Dezember.",
+       "on 24 December."
+      ]
+     ]
+    },
+    {
+     "en": "Im **Durchschnitt** sind es zwei Wochen, in Hessen am längsten mit 21 Tagen.",
+     "chunks": [
+      [
+       "Im **Durchschnitt**",
+       "On average"
+      ],
+      [
+       "sind es zwei Wochen,",
+       "it is two weeks,"
+      ],
+      [
+       "in Hessen am längsten",
+       "longest in Hesse"
+      ],
+      [
+       "mit 21 Tagen.",
+       "with 21 days."
+      ]
+     ]
+    },
+    {
+     "en": "Die kürzesten Ferien dauern nur elf Tage, zum Beispiel in Berlin.",
+     "chunks": [
+      [
+       "Die kürzesten Ferien",
+       "The shortest holidays"
+      ],
+      [
+       "dauern nur elf Tage,",
+       "last only eleven days,"
+      ],
+      [
+       "zum Beispiel in Berlin.",
+       "for example in Berlin."
+      ]
+     ]
+    },
+    {
+     "en": "Der ADAC **rechnet** am Wochenende vor Weihnachten mit vollen Autobahnen.",
+     "chunks": [
+      [
+       "Der ADAC",
+       "The ADAC"
+      ],
+      [
+       "**rechnet**",
+       "expects"
+      ],
+      [
+       "am Wochenende vor Weihnachten",
+       "on the weekend before Christmas"
+      ],
+      [
+       "mit vollen Autobahnen.",
+       "busy motorways."
+      ]
+     ]
+    },
+    {
+     "en": "Dann gibt es viel **Verkehr**, denn viele Familien fahren am 18. Dezember los.",
+     "chunks": [
+      [
+       "Dann gibt es",
+       "Then there is"
+      ],
+      [
+       "viel **Verkehr**,",
+       "a lot of traffic,"
+      ],
+      [
+       "denn viele Familien",
+       "because many families"
+      ],
+      [
+       "fahren am 18. Dezember los.",
+       "leave on 18 December."
+      ]
+     ]
+    },
+    {
+     "en": "Am 27. Dezember ist der **Höhepunkt** des Verkehrs in die Alpen.",
+     "chunks": [
+      [
+       "Am 27. Dezember",
+       "On 27 December"
+      ],
+      [
+       "ist der **Höhepunkt**",
+       "is the peak"
+      ],
+      [
+       "des Verkehrs in die Alpen.",
+       "of traffic to the Alps."
+      ]
+     ]
+    },
+    {
+     "en": "Man kann den Staus mit dem Zug **ausweichen**, aber Züge sind oft voll.",
+     "chunks": [
+      [
+       "Man kann",
+       "You can"
+      ],
+      [
+       "den Staus",
+       "the traffic jams"
+      ],
+      [
+       "mit dem Zug **ausweichen**,",
+       "avoid by train,"
+      ],
+      [
+       "aber Züge sind oft voll.",
+       "but trains are often full."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
