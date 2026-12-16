@@ -1,68 +1,72 @@
 {
  "date": "2026-12-17",
- "words_total": 1761,
+ "words_total": 1773,
  "langs": {
   "en": {
-   "count": 75,
-   "latest": "2026-12-16",
-   "topic": "연말 감정 조사",
+   "count": 76,
+   "latest": "2026-12-17",
+   "topic": "딸꾹질",
    "sentences": [
-    "As the end of the year comes closer, many Americans are getting ready for the holiday season, but their feelings about it are not simple.",
-    "In a September **survey** of 5,193 adults, the Pew Research Center asked people which words describe the season for them.",
-    "Almost everyone, 89 percent, called the holidays **joyful**, and 70 percent said they were peaceful.",
-    "At the same time, 59 percent described the season as **stressful**, and 41 percent even called it **wasteful**, while one in four chose the word sad."
+    "You are sitting quietly in a meeting or a classroom when, suddenly, a loud \"hic\" jumps out of your mouth and everyone turns to look.",
+    "A hiccup may feel like a mystery, but the key part is a thin **muscle** called the **diaphragm**, which sits between your chest and your belly.",
+    "Normally, this muscle moves down smoothly each time you breathe in, so that air can **flow** gently into your lungs.",
+    "During a hiccup, however, the diaphragm suddenly **tightens** in a quick **spasm**, and a rush of air is pulled into your lungs."
    ],
    "chips": [
     "10문장",
     "B1 위주",
-    "B2 2문장",
+    "B2 3문장",
     "약 5분"
    ],
-   "answer": "한 해의 끝이 가까워지면서 많은 미국인이 연말 연휴를 준비하고 있지만, 연휴에 대한 감정은 단순하지 않다.",
+   "answer": "회의실이나 교실에 조용히 앉아 있는데, 갑자기 입에서 큰 '딸꾹' 소리가 튀어나와 모두가 돌아본다.",
    "words": [
     [
-     "survey",
-     "설문 조사"
+     "muscle",
+     "근육"
     ],
     [
-     "joyful",
-     "기쁜, 즐거운"
+     "diaphragm",
+     "횡격막"
     ],
     [
-     "stressful",
-     "스트레스가 많은"
+     "flow",
+     "흐르다"
     ],
     [
-     "wasteful",
-     "낭비하는, 낭비가 심한"
+     "tighten",
+     "조이다, 수축하다"
     ],
     [
-     "mixed",
-     "뒤섞인, 엇갈린"
+     "spasm",
+     "경련"
     ],
     [
-     "celebrate",
-     "기념하다, 축하하다"
+     "vocal cords",
+     "성대"
     ],
     [
-     "gather",
-     "모이다"
+     "trigger",
+     "일으키다, 유발하다"
     ],
     [
-     "extended",
-     "(가족이) 확대된, 친척까지 포함한"
+     "fizzy",
+     "탄산이 든"
     ],
     [
-     "in need",
-     "어려움에 처한, 도움이 필요한"
+     "harmless",
+     "무해한"
     ],
     [
-     "religious",
-     "종교의, 종교적인"
+     "remedy",
+     "요법, 치료법"
     ],
     [
-     "offer",
-     "(하겠다고) 나서다, 제안하다"
+     "bother",
+     "괴롭히다, 귀찮게 하다"
+    ],
+    [
+     "chronic",
+     "만성의"
     ]
    ],
    "review": {
@@ -220,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-17",
+   "topic": "딸꾹질"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-17",
    "topic": "취업 활동 일정"
@@ -318,11 +327,6 @@
    "lang": "de",
    "day": "2026-12-11",
    "topic": "비둘기 시선 경고"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-10",
-   "topic": "겨울 콧물"
   }
  ],
  "hl": {
