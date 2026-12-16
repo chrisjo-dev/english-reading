@@ -1,0 +1,594 @@
+{
+  "title_ko": "Germany's leftover vacation days",
+  "summary_ko": "This B1–B2 German text explains when unused vacation days expire in Germany. Leave should normally be taken within the year, but if the employer does not inform staff in time, the remaining days do not expire and carry over into the new year.",
+  "topic": "Leftover vacation",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "leftover vacation",
+    "annual leave",
+    "expiry of leave",
+    "system explainer"
+  ],
+  "words": [
+    [
+      "Resturlaub",
+      "remaining vacation, leftover leave (masculine der)"
+    ],
+    [
+      "grundsätzlich",
+      "in principle, as a rule"
+    ],
+    [
+      "Kalenderjahr",
+      "calendar year (neuter das, plural Kalenderjahre)"
+    ],
+    [
+      "dringend",
+      "urgent, pressing"
+    ],
+    [
+      "übertragen",
+      "to transfer, to carry over"
+    ],
+    [
+      "verfallen",
+      "to expire, to lapse"
+    ],
+    [
+      "rechtzeitig",
+      "in time, on time"
+    ],
+    [
+      "hinweisen",
+      "to point out, to draw attention to"
+    ],
+    [
+      "Belegschaft",
+      "staff, workforce (feminine die)"
+    ],
+    [
+      "Anspruch",
+      "right, entitlement (masculine der, plural Ansprüche)"
+    ],
+    [
+      "auszahlen",
+      "to pay out"
+    ],
+    [
+      "entstehen",
+      "to arise, to come about"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Purpose with damit and zu-infinitives — damit ... entsteht",
+      "body": "In sentence 10, `damit am Ende weder Stress noch Streit entsteht` is a subordinate clause of purpose ('so that ... not'), so the verb `entsteht` goes to the end. `früh im Jahr zu planen` in the same sentence and `verpflichtet, ... hinzuweisen` in sentence 6 are zu-infinitive phrases. With the separable verb `hinweisen`, `zu` goes between the prefix and the verb: `hinzuweisen`."
+    },
+    {
+      "title": "Conditions starting with the verb — Fehlt dieser Hinweis, ...",
+      "body": "Sentence 8 `Fehlt dieser Hinweis,` and sentence 9 `Verlässt jemand die Firma,` put the verb first instead of using `wenn` to mean 'if'. It means the same as `Wenn dieser Hinweis fehlt`, and the main clause after it starts straight with its verb, like `bleiben` or `muss`."
+    }
+  ],
+  "answers": [
+    "Toward the end of the year, many employees in Germany wonder what actually happens to their leftover vacation.",
+    "Under the Federal Leave Act, vacation must in principle be taken within the current calendar year, that is, by December 31.",
+    "Only if there are urgent business or personal reasons may you carry days off over into the next year.",
+    "These days must then be taken within the first three months, that is, by March 31.",
+    "So many people believe that unused vacation automatically expires after that, but it is not that simple.",
+    "The employer is in fact obliged to tell each employee personally and in good time how many days they still have.",
+    "According to the chamber of commerce (IHK), a general notice sent to the whole staff is not enough.",
+    "If this notice is missing, the days off are kept and are simply added to the new year's entitlement.",
+    "If someone leaves the company before they could take all their days, the employer must pay out the remaining vacation in money.",
+    "So it would be wise to plan your days off early in the year, so that neither stress nor arguments come up at the end."
+  ],
+  "advanced": [
+    {
+      "word": "Urlaubsantrag",
+      "meaning": "vacation request (masculine der, plural Urlaubsanträge)",
+      "confuse": "It is used with the verb `stellen`: `einen Antrag stellen`.",
+      "example": "Sie hat ihren **Urlaubsantrag** schon im Januar gestellt.",
+      "example_ko": "She already submitted her vacation request in January."
+    },
+    {
+      "word": "genehmigen",
+      "meaning": "to approve, to authorize",
+      "confuse": "`genehmigen` means a boss gives permission; `genießen` means to enjoy.",
+      "example": "Der Chef hat den Urlaub sofort **genehmigt**.",
+      "example_ko": "The boss approved the vacation right away."
+    },
+    {
+      "word": "Brückentag",
+      "meaning": "bridge day (masculine der, plural Brückentage)",
+      "confuse": null,
+      "example": "Viele nehmen den Freitag nach dem Feiertag als **Brückentag**.",
+      "example_ko": "Many people take the Friday after the public holiday as a bridge day."
+    },
+    {
+      "word": "Sonderurlaub",
+      "meaning": "special leave (masculine der)",
+      "confuse": "Leave for special events like a wedding or a move; it usually does not count against annual leave.",
+      "example": "Für seinen Umzug bekam er einen Tag **Sonderurlaub**.",
+      "example_ko": "He got one day of special leave for his move."
+    },
+    {
+      "word": "Überstunde",
+      "meaning": "hour of overtime (feminine die, plural Überstunden)",
+      "confuse": "Mostly used in the plural: `Überstunden machen` (to work overtime).",
+      "example": "Im Dezember hat er viele **Überstunden** gemacht.",
+      "example_ko": "He worked a lot of overtime in December."
+    },
+    {
+      "word": "abbauen",
+      "meaning": "to reduce, to use up",
+      "confuse": "`Überstunden abbauen` means turning built-up overtime into time off.",
+      "example": "Im Januar will sie ihre Überstunden **abbauen**.",
+      "example_ko": "In January she wants to use up her overtime hours."
+    },
+    {
+      "word": "Verjährung",
+      "meaning": "statute of limitations (feminine die)",
+      "confuse": "`verfallen` means something lapses after a deadline; `Verjährung` is the legal time limit after which a claim can no longer be enforced.",
+      "example": "Für Ansprüche aus dem Arbeitsvertrag gilt eine **Verjährung** von drei Jahren.",
+      "example_ko": "Claims from the employment contract are subject to a three-year limitation period."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Gegen Ende des Jahres fragen sich viele Beschäftigte in Deutschland, was mit ihrem **Resturlaub** eigentlich passiert.",
+      "b2": false,
+      "chunks": [
+        [
+          "Gegen Ende des Jahres",
+          "Toward the end of the year"
+        ],
+        [
+          "fragen sich",
+          "ask themselves"
+        ],
+        [
+          "viele Beschäftigte in Deutschland,",
+          "many employees in Germany"
+        ],
+        [
+          "was mit ihrem **Resturlaub**",
+          "what with their leftover vacation"
+        ],
+        [
+          "eigentlich passiert.",
+          "actually happens"
+        ]
+      ]
+    },
+    {
+      "en": "Nach dem Bundesurlaubsgesetz muss der Urlaub **grundsätzlich** im laufenden **Kalenderjahr**, also bis zum 31. Dezember, genommen werden.",
+      "b2": true,
+      "chunks": [
+        [
+          "Nach dem Bundesurlaubsgesetz",
+          "according to the Federal Leave Act"
+        ],
+        [
+          "muss der Urlaub",
+          "vacation must"
+        ],
+        [
+          "**grundsätzlich**",
+          "in principle"
+        ],
+        [
+          "im laufenden **Kalenderjahr**,",
+          "in the current calendar year"
+        ],
+        [
+          "also bis zum 31. Dezember,",
+          "that is, by December 31"
+        ],
+        [
+          "genommen werden.",
+          "be taken"
+        ]
+      ]
+    },
+    {
+      "en": "Nur wenn es **dringende** betriebliche oder persönliche Gründe gibt, darf man freie Tage ins nächste Jahr **übertragen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nur wenn es",
+          "only if there are"
+        ],
+        [
+          "**dringende** betriebliche oder persönliche Gründe gibt,",
+          "urgent business or personal reasons"
+        ],
+        [
+          "darf man",
+          "you may"
+        ],
+        [
+          "freie Tage",
+          "days off"
+        ],
+        [
+          "ins nächste Jahr **übertragen**.",
+          "carry over into the next year"
+        ]
+      ]
+    },
+    {
+      "en": "Diese Tage muss man dann in den ersten drei Monaten, also bis zum 31. März, nehmen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Diese Tage",
+          "these days"
+        ],
+        [
+          "muss man dann",
+          "you must then"
+        ],
+        [
+          "in den ersten drei Monaten,",
+          "within the first three months"
+        ],
+        [
+          "also bis zum 31. März,",
+          "that is, by March 31"
+        ],
+        [
+          "nehmen.",
+          "take"
+        ]
+      ]
+    },
+    {
+      "en": "Viele glauben deshalb, dass nicht genommener Urlaub danach automatisch **verfällt**, doch so einfach ist es nicht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele glauben deshalb,",
+          "so many believe"
+        ],
+        [
+          "dass nicht genommener Urlaub",
+          "that unused vacation"
+        ],
+        [
+          "danach automatisch **verfällt**,",
+          "then automatically expires"
+        ],
+        [
+          "doch so einfach ist es nicht.",
+          "but it is not that simple"
+        ]
+      ]
+    },
+    {
+      "en": "Der Arbeitgeber ist nämlich verpflichtet, jeden Mitarbeiter persönlich und **rechtzeitig** auf die Zahl seiner offenen Tage **hinzuweisen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Der Arbeitgeber",
+          "the employer"
+        ],
+        [
+          "ist nämlich verpflichtet,",
+          "is in fact obliged"
+        ],
+        [
+          "jeden Mitarbeiter",
+          "each employee"
+        ],
+        [
+          "persönlich und **rechtzeitig**",
+          "personally and in good time"
+        ],
+        [
+          "auf die Zahl seiner offenen Tage",
+          "about the number of their remaining days"
+        ],
+        [
+          "**hinzuweisen**.",
+          "to inform"
+        ]
+      ]
+    },
+    {
+      "en": "Ein allgemeiner, an die ganze **Belegschaft** verschickter Hinweis reicht dafür nach Angaben der IHK nicht aus.",
+      "b2": true,
+      "chunks": [
+        [
+          "Ein allgemeiner,",
+          "a general"
+        ],
+        [
+          "an die ganze **Belegschaft** verschickter Hinweis",
+          "notice sent to the whole staff"
+        ],
+        [
+          "reicht dafür",
+          "is enough for this"
+        ],
+        [
+          "nach Angaben der IHK",
+          "according to the IHK"
+        ],
+        [
+          "nicht aus.",
+          "not"
+        ]
+      ]
+    },
+    {
+      "en": "Fehlt dieser Hinweis, bleiben die freien Tage erhalten und kommen einfach zum **Anspruch** des neuen Jahres hinzu.",
+      "b2": false,
+      "chunks": [
+        [
+          "Fehlt dieser Hinweis,",
+          "if this notice is missing"
+        ],
+        [
+          "bleiben die freien Tage erhalten",
+          "the days off are kept"
+        ],
+        [
+          "und kommen einfach",
+          "and are simply added"
+        ],
+        [
+          "zum **Anspruch** des neuen Jahres hinzu.",
+          "to the new year's entitlement"
+        ]
+      ]
+    },
+    {
+      "en": "Verlässt jemand die Firma, bevor er alle Tage nehmen konnte, muss der Arbeitgeber den Resturlaub in Geld **auszahlen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Verlässt jemand die Firma,",
+          "if someone leaves the company"
+        ],
+        [
+          "bevor er alle Tage nehmen konnte,",
+          "before they could take all their days"
+        ],
+        [
+          "muss der Arbeitgeber",
+          "the employer must"
+        ],
+        [
+          "den Resturlaub in Geld",
+          "the leftover vacation in money"
+        ],
+        [
+          "**auszahlen**.",
+          "pay out"
+        ]
+      ]
+    },
+    {
+      "en": "Es wäre daher klug, die freien Tage früh im Jahr zu planen, damit am Ende weder Stress noch Streit **entsteht**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Es wäre daher klug,",
+          "it would therefore be wise"
+        ],
+        [
+          "die freien Tage",
+          "the days off"
+        ],
+        [
+          "früh im Jahr zu planen,",
+          "to plan early in the year"
+        ],
+        [
+          "damit am Ende",
+          "so that at the end"
+        ],
+        [
+          "weder Stress noch Streit **entsteht**.",
+          "neither stress nor arguments arise"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "At the end of the year, many people still have leftover vacation.",
+        "In principle, you must take your vacation within the same calendar year.",
+        "Only for urgent reasons may you carry days over into the next year.",
+        "You must then take these days by March 31.",
+        "Many people think that old vacation always expires after that.",
+        "But the boss must point out the remaining days in time.",
+        "A letter to the whole staff is not enough for this.",
+        "If the notice is missing, the old days are added to the new entitlement.",
+        "If you leave the company, the boss must pay out the remaining days.",
+        "It is best to plan your days early; then there is no stress."
+      ],
+      "sentences": [
+        {
+          "en": "Am Ende des Jahres haben viele Menschen noch **Resturlaub**.",
+          "chunks": [
+            [
+              "Am Ende des Jahres",
+              "at the end of the year"
+            ],
+            [
+              "haben viele Menschen",
+              "many people have"
+            ],
+            [
+              "noch **Resturlaub**.",
+              "still leftover vacation"
+            ]
+          ]
+        },
+        {
+          "en": "Man muss den Urlaub **grundsätzlich** im gleichen **Kalenderjahr** nehmen.",
+          "chunks": [
+            [
+              "Man muss den Urlaub",
+              "you must take vacation"
+            ],
+            [
+              "**grundsätzlich**",
+              "in principle"
+            ],
+            [
+              "im gleichen **Kalenderjahr** nehmen.",
+              "within the same calendar year"
+            ]
+          ]
+        },
+        {
+          "en": "Nur bei **dringenden** Gründen darf man Tage ins nächste Jahr **übertragen**.",
+          "chunks": [
+            [
+              "Nur bei **dringenden** Gründen",
+              "only for urgent reasons"
+            ],
+            [
+              "darf man Tage",
+              "may you"
+            ],
+            [
+              "ins nächste Jahr **übertragen**.",
+              "carry days over into the next year"
+            ]
+          ]
+        },
+        {
+          "en": "Diese Tage muss man dann bis zum 31. März nehmen.",
+          "chunks": [
+            [
+              "Diese Tage",
+              "these days"
+            ],
+            [
+              "muss man dann",
+              "you must then"
+            ],
+            [
+              "bis zum 31. März nehmen.",
+              "take by March 31"
+            ]
+          ]
+        },
+        {
+          "en": "Viele denken, dass alter Urlaub danach immer **verfällt**.",
+          "chunks": [
+            [
+              "Viele denken,",
+              "many think"
+            ],
+            [
+              "dass alter Urlaub",
+              "that old vacation"
+            ],
+            [
+              "danach immer **verfällt**.",
+              "then always expires"
+            ]
+          ]
+        },
+        {
+          "en": "Aber der Chef muss **rechtzeitig** auf die offenen Tage **hinweisen**.",
+          "chunks": [
+            [
+              "Aber der Chef muss",
+              "but the boss must"
+            ],
+            [
+              "**rechtzeitig**",
+              "in time"
+            ],
+            [
+              "auf die offenen Tage **hinweisen**.",
+              "point out the remaining days"
+            ]
+          ]
+        },
+        {
+          "en": "Ein Brief an die ganze **Belegschaft** ist dafür nicht genug.",
+          "chunks": [
+            [
+              "Ein Brief",
+              "a letter"
+            ],
+            [
+              "an die ganze **Belegschaft**",
+              "to the whole staff"
+            ],
+            [
+              "ist dafür nicht genug.",
+              "is not enough for this"
+            ]
+          ]
+        },
+        {
+          "en": "Wenn der Hinweis fehlt, kommen die alten Tage zum neuen **Anspruch** dazu.",
+          "chunks": [
+            [
+              "Wenn der Hinweis fehlt,",
+              "if the notice is missing"
+            ],
+            [
+              "kommen die alten Tage",
+              "the old days are added"
+            ],
+            [
+              "zum neuen **Anspruch** dazu.",
+              "to the new entitlement"
+            ]
+          ]
+        },
+        {
+          "en": "Wenn man die Firma verlässt, muss der Chef offene Tage **auszahlen**.",
+          "chunks": [
+            [
+              "Wenn man die Firma verlässt,",
+              "if you leave the company"
+            ],
+            [
+              "muss der Chef",
+              "the boss must"
+            ],
+            [
+              "offene Tage **auszahlen**.",
+              "pay out the remaining days"
+            ]
+          ]
+        },
+        {
+          "en": "Man plant die Tage am besten früh, dann **entsteht** kein Stress.",
+          "chunks": [
+            [
+              "Man plant die Tage",
+              "you should plan the days"
+            ],
+            [
+              "am besten früh,",
+              "as early as possible"
+            ],
+            [
+              "dann **entsteht**",
+              "then there is"
+            ],
+            [
+              "kein Stress.",
+              "no stress"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
