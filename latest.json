@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "words_total": 1737,
+ "date": "2026-12-17",
+ "words_total": 1749,
  "langs": {
   "en": {
    "count": 75,
@@ -137,14 +137,14 @@
    }
   },
   "de": {
-   "count": 50,
-   "latest": "2026-12-16",
-   "topic": "성탄 방학",
+   "count": 51,
+   "latest": "2026-12-17",
+   "topic": "남은 휴가",
    "sentences": [
-    "In Deutschland beginnen die Weihnachtsferien in diesem Jahr nicht überall am selben Tag, denn jedes **Bundesland** legt seine Ferien selbst fest.",
-    "Zuerst haben die Schülerinnen und Schüler in fünf Ländern frei, **darunter** Hamburg und Schleswig-Holstein, nämlich schon ab Montag, dem 21. Dezember.",
-    "Zehn weitere Länder, unter anderem Berlin, Hessen und Nordrhein-Westfalen, **folgen** zwei Tage später am Mittwoch, dem 23. Dezember.",
-    "Bayern startet als letztes Land in die Ferien, und zwar erst an **Heiligabend**, dem 24. Dezember, einem Donnerstag."
+    "Gegen Ende des Jahres fragen sich viele Beschäftigte in Deutschland, was mit ihrem **Resturlaub** eigentlich passiert.",
+    "Nach dem Bundesurlaubsgesetz muss der Urlaub **grundsätzlich** im laufenden **Kalenderjahr**, also bis zum 31. Dezember, genommen werden.",
+    "Nur wenn es **dringende** betriebliche oder persönliche Gründe gibt, darf man freie Tage ins nächste Jahr **übertragen**.",
+    "Diese Tage muss man dann in den ersten drei Monaten, also bis zum 31. März, nehmen."
    ],
    "chips": [
     "10문장",
@@ -152,51 +152,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "독일에서는 올해 성탄 방학이 모든 곳에서 같은 날 시작하지 않아요. 각 주가 방학을 스스로 정하기 때문이에요.",
+   "answer": "한 해가 끝나 갈 무렵 독일의 많은 직장인은 남은 휴가가 도대체 어떻게 되는지 궁금해합니다.",
    "words": [
     [
-     "Bundesland",
-     "(독일의) 주 (중성 das, 복수 Bundesländer)"
+     "Resturlaub",
+     "남은 휴가, 잔여 연차 (남성 der)"
     ],
     [
-     "darunter",
-     "그중에, 그 가운데"
+     "grundsätzlich",
+     "원칙적으로"
     ],
     [
-     "folgen",
-     "뒤따르다"
+     "Kalenderjahr",
+     "역년, 한 해 (중성 das, 복수 Kalenderjahre)"
     ],
     [
-     "Heiligabend",
-     "성탄 전야 (남성 der)"
+     "dringend",
+     "긴급한, 절박한"
     ],
     [
-     "unterschiedlich",
-     "서로 다른, 제각각인"
+     "übertragen",
+     "넘기다, 이월하다"
     ],
     [
-     "Durchschnitt",
-     "평균 (남성 der, 복수 Durchschnitte)"
+     "verfallen",
+     "소멸하다, 효력을 잃다"
     ],
     [
-     "rechnen",
-     "예상하다, 계산하다"
+     "rechtzeitig",
+     "제때, 늦지 않게"
     ],
     [
-     "Abreise",
-     "출발, 떠남 (여성 die)"
+     "hinweisen",
+     "알려 주다, 주의를 환기하다"
     ],
     [
-     "Verkehr",
-     "교통, 교통량 (남성 der)"
+     "Belegschaft",
+     "전 직원 (여성 die)"
     ],
     [
-     "Höhepunkt",
-     "정점, 절정 (남성 der, 복수 Höhepunkte)"
+     "Anspruch",
+     "권리, 청구권 (남성 der, 복수 Ansprüche)"
     ],
     [
-     "ausweichen",
-     "피하다, 비키다"
+     "auszahlen",
+     "지급하다"
+    ],
+    [
+     "entstehen",
+     "생기다, 발생하다"
     ]
    ],
    "review": {
@@ -207,6 +211,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-17",
+   "topic": "남은 휴가"
+  },
   {
    "lang": "en",
    "day": "2026-12-16",
@@ -306,14 +315,9 @@
    "lang": "ja",
    "day": "2026-12-10",
    "topic": "연말정산"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-10",
-   "topic": "수습 기간"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-16/en/"
+  "en": "/de/2026-12-17/en/"
  }
 }

@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 16 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>해를 넘기는 독일의 남은 휴가: 독일어 독해 B1~B2, 2026년 12월 17일</title>
+    <link>https://dokhaehanip.com/de/2026-12-17/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-17/</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 해를 넘기는 독일의 남은 휴가. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>기쁘면서도 지치는 미국인의 연말: 영어 독해 B1~B2, 2026년 12월 16일</title>
     <link>https://dokhaehanip.com/en/2026-12-16/</link>
@@ -238,14 +246,6 @@
     <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 12월 더위에 멈춘 오키나와 마라톤. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>디지털로 바뀐 오스트리아 통행권: 독일어 독해 B1~B2, 2026년 12월 7일</title>
-    <link>https://dokhaehanip.com/de/2026-12-07/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-07/</guid>
-    <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 디지털로 바뀐 오스트리아 통행권. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
