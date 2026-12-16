@@ -1,0 +1,154 @@
+{
+ "title_ko": "Japan's job-hunting calendar that starts in March",
+ "summary_ko": "A JLPT N3 Japanese reading that explains the job-hunting schedule the Japanese government asks companies to follow for university students. For students graduating in March 2028, company publicity starts on March 1, 2027, selection on June 1, and formal job offers on October 1.",
+ "topic": "Job-hunting schedule",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "job hunting",
+  "university students",
+  "recruitment schedule",
+  "system explainer"
+ ],
+ "words": [
+  [
+   "{就職活動|しゅうしょくかつどう}",
+   "job hunting"
+  ],
+  [
+   "{日程|にってい}",
+   "schedule"
+  ],
+  [
+   "{企業|きぎょう}",
+   "company, business"
+  ],
+  [
+   "{卒業|そつぎょう}する",
+   "to graduate"
+  ],
+  [
+   "{面接|めんせつ}",
+   "interview"
+  ],
+  [
+   "{内定|ないてい}",
+   "informal job offer"
+  ],
+  [
+   "{授業|じゅぎょう}",
+   "class, lesson"
+  ],
+  [
+   "{取|と}り{組|く}む",
+   "to work on, to tackle"
+  ],
+  [
+   "{専門|せんもん}",
+   "specialty, field of expertise"
+  ],
+  [
+   "{参加|さんか}する",
+   "to take part"
+  ],
+  [
+   "{呼|よ}びかける",
+   "to call on, to urge"
+  ],
+  [
+   "{進路|しんろ}",
+   "career path, course"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ために (in order to)",
+   "body": "`{取|と}り{組|く}むために` expresses purpose: \"in order to work on, so that they can focus on.\" The verb before `ために` is in dictionary form. It can be used even when the two clauses have different subjects (`{学生|がくせい}が`… `{企業|きぎょう}は`…), but the verb before it should be an intentional action like `{取|と}り{組|く}む` to sound natural."
+  },
+  {
+   "title": "～なら (if you are going to)",
+   "body": "`{始|はじ}めるなら` means \"if you are going to start.\" It picks up someone's plan or situation and is used to give advice, often followed by `～といいでしょう` (it would be good to...). Also remember that the 1st of the month is read `{1日|ついたち}`, not `いちにち`."
+  }
+ ],
+ "answers": [
+  "In Japan, there is a schedule set by the country for \"job hunting,\" when students look for a company to work at before they leave university.",
+  "This schedule is something the government asks companies and others to \"please follow properly.\"",
+  "For example, company information sessions for students graduating in March 2028 start on March 1, 2027.",
+  "Then, selection such as interviews is set to start on June 1, and formal job offers on October 1.",
+  "Companies are asked to keep to this schedule so that students can properly focus on their university classes and research.",
+  "However, students with highly specialized skills can go through selection earlier than June after taking part in a special internship.",
+  "The government also urges companies not to engage in \"owahara,\" pressuring students who have received an offer to give up on other companies.",
+  "This is because students are considered to have the right to choose their own career path freely.",
+  "If you are going to start job hunting, it would be a good idea to first write the date March 1 in your planner."
+ ],
+ "advanced": [
+  {
+   "word": "{採用|さいよう}",
+   "meaning": "recruitment, hiring",
+   "confuse": null,
+   "example": "6{月|がつ}1{日|ついたち}から、**{採用|さいよう}**のための{面接|めんせつ}が{始|はじ}まります。",
+   "example_ko": "Interviews for recruitment start on June 1."
+  },
+  {
+   "word": "{選考|せんこう}",
+   "meaning": "selection, screening",
+   "confuse": "{試験|しけん} is the exam itself; {選考|せんこう} is the whole process of choosing people through documents, interviews and so on.",
+   "example": "{企業|きぎょう}は、6{月|がつ}より{前|まえ}に**{選考|せんこう}**を{始|はじ}めないように{求|もと}められています。",
+   "example_ko": "Companies are asked not to start selection before June."
+  },
+  {
+   "word": "{学業|がくぎょう}",
+   "meaning": "academic studies",
+   "confuse": null,
+   "example": "{政府|せいふ}は、{学生|がくせい}の**{学業|がくぎょう}**に{配慮|はいりょ}するよう{企業|きぎょう}に{伝|つた}えています。",
+   "example_ko": "The government tells companies to be considerate of students' studies."
+  },
+  {
+   "word": "{要請|ようせい}する",
+   "meaning": "to request (officially)",
+   "confuse": "お{願|ねが}いする is everyday language; {要請|ようせい}する is used when a government or organization makes a formal request.",
+   "example": "{政府|せいふ}は、この{日程|にってい}を{守|まも}るよう{企業|きぎょう}に**{要請|ようせい}して**います。",
+   "example_ko": "The government is requesting companies to follow this schedule."
+  },
+  {
+   "word": "{応募|おうぼ}する",
+   "meaning": "to apply (for)",
+   "confuse": null,
+   "example": "{学生|がくせい}は、いくつもの{会社|かいしゃ}に**{応募|おうぼ}する**ことができます。",
+   "example_ko": "Students can apply to many companies."
+  },
+  {
+   "word": "{辞退|じたい}する",
+   "meaning": "to decline (an offer)",
+   "confuse": "やめる is a broad word for stopping something; {辞退|じたい}する is used for turning down a position or right you were given.",
+   "example": "ほかの{会社|かいしゃ}に{決|き}めた{学生|がくせい}は、{内定|ないてい}を**{辞退|じたい}する**こともできます。",
+   "example_ko": "Students who have chosen another company can also decline an offer."
+  },
+  {
+   "word": "{広報|こうほう}",
+   "meaning": "public relations, publicity",
+   "confuse": null,
+   "example": "{会社|かいしゃ}の**{広報|こうほう}**{活動|かつどう}は、3{月|がつ}1{日|ついたち}から{始|はじ}まります。",
+   "example_ko": "Companies' publicity activities start on March 1."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Japan's \"job hunting\" has a schedule.",
+    "The country asks companies to \"please follow it.\"",
+    "Information sessions for students graduating in 2028 start on March 1, 2027.",
+    "When June comes, interviews start, and in October job offers come out.",
+    "Time for students to work hard in class is also important.",
+    "For students with strong specialized skills, it is sometimes earlier.",
+    "The country says, \"Please do not do owahara.\"",
+    "Students can choose their own career path freely.",
+    "People doing job hunting should write March 1 in their planner."
+   ]
+  }
+ }
+}
