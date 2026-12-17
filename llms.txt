@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-17
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-18
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 76편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 75편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 51편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 52편
 
 ## 최근 지문
 - [영어, 2026-12-17, 갑자기 터지는 딸꾹질의 정체](https://dokhaehanip.com/en/2026-12-17/): 출처 Hiccups - causes and how to get rid of hiccups (healthdirect, 2025-07)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-13, 처음 맡은 회사 송년회 총무](https://dokhaehanip.com/ja/2026-12-13/)
 - [일본어, 2026-12-12, 항구 마을 아침시장의 해산물 덮밥](https://dokhaehanip.com/ja/2026-12-12/)
 - [일본어, 2026-12-11, 12월 밤하늘의 쌍둥이자리 유성군](https://dokhaehanip.com/ja/2026-12-11/): 출처 ふたご座流星群2026 来週14日(月)夜に見頃!三大流星群のひとつ (ウェザーニュース, 2026-12-07)
+- [독일어, 2026-12-18, 언 땅의 탄소를 메우는 북극 식물](https://dokhaehanip.com/de/2026-12-18/): 출처 Pflanzenwachstum könnte Kohlenstoff-Emissionen aus tauendem Permafrost größtenteils ausgleichen (Max-Planck-Institut für Meteorologie)
 - [독일어, 2026-12-17, 해를 넘기는 독일의 남은 휴가](https://dokhaehanip.com/de/2026-12-17/): 출처 Resturlaub zum Jahreswechsel: Was Arbeitgeber jetzt beachten sollten (IHK Karlsruhe)
 - [독일어, 2026-12-16, 주마다 다른 독일의 성탄 방학](https://dokhaehanip.com/de/2026-12-16/): 출처 Weihnachtsferien 2026: Wann die Bundesländer Ferien haben (ADAC)
 - [독일어, 2026-12-15, 문화유산이 된 빈의 카페](https://dokhaehanip.com/de/2026-12-15/): 출처 Wiener Kaffeehaus: Fun Facts (wien.info)
 - [독일어, 2026-12-14, 바꾸기 쉬워지는 기기 배터리](https://dokhaehanip.com/de/2026-12-14/): 출처 EU-Akku-Regeln: Neue Smartphones müssen ab Februar 2027 reparierbar sein (Borncity)
 - [독일어, 2026-12-13, 동료 집에서 구운 성탄 쿠키](https://dokhaehanip.com/de/2026-12-13/)
 - [독일어, 2026-12-12, 기울어진 성문과 마르치판의 도시 뤼베크](https://dokhaehanip.com/de/2026-12-12/)
-- [독일어, 2026-12-11, 눈길로 위험을 알리는 비둘기](https://dokhaehanip.com/de/2026-12-11/): 출처 Pigeons warn each other of danger with a glance (EurekAlert!, Max-Planck-Institut für Verhaltensbiologie)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-13](https://dokhaehanip.com/en/review/2026-12-13/): 그 주 지문의 주요 단어 75개
