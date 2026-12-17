@@ -1,0 +1,147 @@
+{
+ "title_ko": "The world's largest two-pronged bristletail, found in a cave",
+ "summary_ko": "A JLPT N3 Japanese reading about a new species of nagakomushi (a small six-legged cave creature) found in the Akiyoshidai caves in Yamaguchi. At up to 13 millimeters long, it is said to be the largest of its group in the world.",
+ "topic": "New cave species",
+ "chips": [
+  "9 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "cave",
+  "new species",
+  "nagakomushi",
+  "science news"
+ ],
+ "words": [
+  [
+   "{洞窟|どうくつ}",
+   "cave"
+  ],
+  [
+   "{種類|しゅるい}",
+   "kind, type"
+  ],
+  [
+   "{似|に}る",
+   "to resemble, to look like"
+  ],
+  [
+   "{地元|じもと}",
+   "local area, hometown"
+  ],
+  [
+   "{遺伝子|いでんし}",
+   "gene"
+  ],
+  [
+   "{最大|さいだい}",
+   "maximum, largest"
+  ],
+  [
+   "{仲間|なかま}",
+   "companion; member of the same group"
+  ],
+  [
+   "{触角|しょっかく}",
+   "antenna (of an insect)"
+  ],
+  [
+   "{毛|け}",
+   "hair, fur"
+  ],
+  [
+   "{生|は}える",
+   "to grow (of hair, plants)"
+  ],
+  [
+   "{名付|なづ}ける",
+   "to name"
+  ],
+  [
+   "{発表|はっぴょう}する",
+   "to announce, to publish"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Passive form ～られる",
+   "body": "`{入|い}れられています` is the passive of `{入|い}れる` (to put in): 'has been placed (in a group)', meaning scientists classified it that way. `{名付|なづ}けられました` (was named) and `{考|かんが}えられています` (is thought) use the same form. News writing uses the passive often when the result matters more than who did it."
+  },
+  {
+   "title": "～しかないのに: only ~, and yet",
+   "body": "In `13ミリしかないのに`, `しか` always pairs with the negative `ない` to mean 'only 13 mm'. The following `のに` means 'even though', linking a surprising result: it is tiny, yet the largest in the world. `6{本|ぽん}` uses the counter for long, thin things and is read 'roppon'."
+  }
+ ],
+ "answers": [
+  "A new kind of creature called a nagakomushi was found in a cave at Akiyoshidai in Yamaguchi Prefecture.",
+  "Nagakomushi look very similar to insects, but they are placed in a separate group from insects.",
+  "The person who found it was a staff member of the local city of Mine, sometime between June and August 2019.",
+  "After that, students at Kyoto University looked inside its body and examined its genes.",
+  "Its body is only 13 millimeters long at most, yet it is said to be the largest member of the nagakomushi group in the world.",
+  "It has six legs, long antennae on its head, and long tails attached to its rear end as well.",
+  "Long, thick hairs grow on its body, and it is thought to feed on things like bat droppings.",
+  "The new kind was named 'Akiyoshi-hora-ana-nagakomushi' after Akiyoshidai.",
+  "The group from Mine City and Kyoto University published this research in an international journal by December 8."
+ ],
+ "advanced": [
+  {
+   "word": "{新種|しんしゅ}",
+   "meaning": "new species",
+   "confuse": null,
+   "example": "{秋吉台|あきよしだい}の{洞窟|どうくつ}で、ナガコムシの**{新種|しんしゅ}**が{見|み}つかりました。",
+   "example_ko": "A new species of nagakomushi was found in a cave at Akiyoshidai."
+  },
+  {
+   "word": "{生息|せいそく}する",
+   "meaning": "to inhabit, to live (of animals and plants)",
+   "confuse": "{住|す}む can be used for people too, but {生息|せいそく}する is used for animals and plants.",
+   "example": "この{生|い}き{物|もの}は、{暗|くら}い{洞窟|どうくつ}に**{生息|せいそく}して**います。",
+   "example_ko": "This creature lives in dark caves."
+  },
+  {
+   "word": "{解剖|かいぼう}",
+   "meaning": "dissection",
+   "confuse": null,
+   "example": "{学生|がくせい}たちは**{解剖|かいぼう}**をして、{体|からだ}のつくりを{調|しら}べました。",
+   "example_ko": "The students did a dissection and studied how its body is built."
+  },
+  {
+   "word": "{分類|ぶんるい}する",
+   "meaning": "to classify",
+   "confuse": null,
+   "example": "ナガコムシは、{昆虫|こんちゅう}とは{別|べつ}のグループに**{分類|ぶんるい}されて**います。",
+   "example_ko": "Nagakomushi are classified in a separate group from insects."
+  },
+  {
+   "word": "{由来|ゆらい}",
+   "meaning": "origin (of a name)",
+   "confuse": null,
+   "example": "{新|あたら}しい{名前|なまえ}は、{見|み}つかった{秋吉台|あきよしだい}に**{由来|ゆらい}**します。",
+   "example_ko": "The new name comes from Akiyoshidai, where it was found."
+  },
+  {
+   "word": "{論文|ろんぶん}",
+   "meaning": "research paper",
+   "confuse": null,
+   "example": "{研究|けんきゅう}グループは、{国際的|こくさいてき}な{雑誌|ざっし}に**{論文|ろんぶん}**を{出|だ}しました。",
+   "example_ko": "The research group submitted a paper to an international journal."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "A new kind of creature was found in a cave in Yamaguchi Prefecture.",
+    "Nagakomushi look like insects, but they are not insects.",
+    "A person from the local city found it in 2019.",
+    "Students at Kyoto University examined its genes and other things.",
+    "It is 13 millimeters long at most, and bigger than others in its group.",
+    "It has six legs and long antennae.",
+    "Thick hairs grow on it, and it seems to eat bat droppings.",
+    "It was named 'Akiyoshi-hora-ana-nagakomushi'.",
+    "The group announced this research in December."
+   ]
+  }
+ }
+}
