@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-18",
+ "category": "tech",
+ "topic": "피겨 채점",
+ "title_ko": "얼음 소리를 듣는 피겨 채점",
+ "headline": "Listening to the Ice to Score Skaters",
+ "summary_ko": "얼음 위 소리로 피겨 스케이팅 기술 점수를 더 공정하게 매기려는 연구를 다룬 B1~B2 영어 지문이에요. 얼음에 깐 광섬유 케이블이 스케이트 날이 미끄러지고 착지할 때 나는 작은 음파를 잡아내요.",
+ "chips": [
+  "10문장",
+  "B1 위주",
+  "B2 3문장",
+  "약 5분"
+ ],
+ "fit": "news",
+ "grammar": {
+  "b": [
+   "b-present-perfect-continuous"
+  ],
+  "a": [
+   "a-because"
+  ]
+ },
+ "keywords": [
+  "피겨 채점",
+  "광섬유",
+  "얼음 소리",
+  "기술 소식"
+ ],
+ "sentences": [
+  {
+   "en": "In figure skating, a jump is over in a moment, and **judges** have to decide very quickly how well it was done.",
+   "b2": false,
+   "chunks": [
+    [
+     "In figure skating,",
+     "피겨 스케이팅에서"
+    ],
+    [
+     "a jump is over in a moment,",
+     "점프는 순식간에 끝난다"
+    ],
+    [
+     "and **judges** have to decide",
+     "그리고 심판들은 결정해야 한다"
+    ],
+    [
+     "very quickly",
+     "아주 빨리"
+    ],
+    [
+     "how well it was done.",
+     "그것이 얼마나 잘 됐는지를"
+    ]
+   ]
+  },
+  {
+   "en": "A skater's final **score** has two parts: one for the performance and one for the **technical** elements, such as jumps, spins and turns.",
+   "b2": false,
+   "chunks": [
+    [
+     "A skater's final **score**",
+     "선수의 최종 점수는"
+    ],
+    [
+     "has two parts:",
+     "두 부분으로 되어 있다"
+    ],
+    [
+     "one for the performance",
+     "하나는 연기에 대한 것"
+    ],
+    [
+     "and one for the **technical** elements,",
+     "그리고 하나는 기술 요소에 대한 것"
+    ],
+    [
+     "such as jumps, spins and turns.",
+     "점프, 스핀, 회전 같은"
+    ]
+   ]
+  },
+  {
+   "en": "Even the technical part depends on human eyes, so two judges may not always see the same jump in the same way.",
+   "b2": false,
+   "chunks": [
+    [
+     "Even the technical part",
+     "기술 부분조차도"
+    ],
+    [
+     "depends on human eyes,",
+     "사람의 눈에 달려 있다"
+    ],
+    [
+     "so two judges may not always see",
+     "그래서 두 심판이 늘 보지는 않을 수 있다"
+    ],
+    [
+     "the same jump in the same way.",
+     "같은 점프를 같은 방식으로"
+    ]
+   ]
+  },
+  {
+   "en": "Stephen Murray, a graduate student at MIT and a champion skater himself, has been working on a way to make technical scoring less **subjective**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Stephen Murray,",
+     "스티븐 머리는"
+    ],
+    [
+     "a graduate student at MIT",
+     "MIT의 대학원생이자"
+    ],
+    [
+     "and a champion skater himself,",
+     "그 자신이 챔피언 스케이터인데"
+    ],
+    [
+     "has been working on a way",
+     "방법을 연구해 오고 있다"
+    ],
+    [
+     "to make technical scoring",
+     "기술 채점을 만드는"
+    ],
+    [
+     "less **subjective**.",
+     "덜 주관적으로"
+    ]
+   ]
+  },
+  {
+   "en": "Instead of only watching videos, his team listens to the ice through thin fiber optic **cables** placed on its surface.",
+   "b2": false,
+   "chunks": [
+    [
+     "Instead of only watching videos,",
+     "영상만 보는 대신"
+    ],
+    [
+     "his team listens to the ice",
+     "그의 팀은 얼음에 귀를 기울인다"
+    ],
+    [
+     "through thin fiber optic **cables**",
+     "얇은 광섬유 케이블을 통해"
+    ],
+    [
+     "placed on its surface.",
+     "얼음 표면에 놓인"
+    ]
+   ]
+  },
+  {
+   "en": "These cables pick up the tiny sound **waves** that a skate's **blade** makes as it slides across the ice and lands after a jump.",
+   "b2": false,
+   "chunks": [
+    [
+     "These cables pick up",
+     "이 케이블들은 잡아낸다"
+    ],
+    [
+     "the tiny sound **waves**",
+     "작은 음파를"
+    ],
+    [
+     "that a skate's **blade** makes",
+     "스케이트 날이 만드는"
+    ],
+    [
+     "as it slides across the ice",
+     "얼음 위를 미끄러질 때"
+    ],
+    [
+     "and lands after a jump.",
+     "그리고 점프 뒤 착지할 때"
+    ]
+   ]
+  },
+  {
+   "en": "He hopes that short, sudden sounds can show a change of **edge**, the number of **rotations** in a spin, or the height of a jump.",
+   "b2": true,
+   "chunks": [
+    [
+     "He hopes",
+     "그는 바란다"
+    ],
+    [
+     "that short, sudden sounds can show",
+     "짧고 갑작스러운 소리가 보여 줄 수 있기를"
+    ],
+    [
+     "a change of **edge**,",
+     "에지의 변화를"
+    ],
+    [
+     "the number of **rotations** in a spin,",
+     "스핀의 회전 수를"
+    ],
+    [
+     "or the height of a jump.",
+     "또는 점프의 높이를"
+    ]
+   ]
+  },
+  {
+   "en": "Murray shared his first results on December 16 at a meeting of sound scientists in Baltimore.",
+   "b2": false,
+   "chunks": [
+    [
+     "Murray shared his first results",
+     "머리는 첫 결과를 발표했다"
+    ],
+    [
+     "on December 16",
+     "12월 16일에"
+    ],
+    [
+     "at a meeting of sound scientists",
+     "음향 과학자들의 모임에서"
+    ],
+    [
+     "in Baltimore.",
+     "볼티모어에서 열린"
+    ]
+   ]
+  },
+  {
+   "en": "In the future, the data could become a new **tool** for skaters that goes beyond video, and comparing it with recordings of top athletes might help with **training**.",
+   "b2": true,
+   "chunks": [
+    [
+     "In the future,",
+     "앞으로"
+    ],
+    [
+     "the data could become a new **tool** for skaters",
+     "그 데이터는 선수들을 위한 새 도구가 될 수 있다"
+    ],
+    [
+     "that goes beyond video,",
+     "영상을 넘어서는"
+    ],
+    [
+     "and comparing it with recordings of top athletes",
+     "그리고 그것을 최고 선수들의 기록과 비교하는 것은"
+    ],
+    [
+     "might help with **training**.",
+     "훈련에 도움이 될지도 모른다"
+    ]
+   ]
+  },
+  {
+   "en": "Still, these are only early results, and the system is meant to help with the technical score, not the **artistic** performance.",
+   "b2": false,
+   "chunks": [
+    [
+     "Still, these are only early results,",
+     "그래도 이것은 초기 결과일 뿐이다"
+    ],
+    [
+     "and the system is meant to help",
+     "그리고 이 시스템은 돕기 위한 것이다"
+    ],
+    [
+     "with the technical score,",
+     "기술 점수를"
+    ],
+    [
+     "not the **artistic** performance.",
+     "예술적인 연기가 아니라"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "judge",
+   "심판"
+  ],
+  [
+   "score",
+   "점수"
+  ],
+  [
+   "technical",
+   "기술적인"
+  ],
+  [
+   "subjective",
+   "주관적인"
+  ],
+  [
+   "cable",
+   "케이블"
+  ],
+  [
+   "wave",
+   "파동, 물결"
+  ],
+  [
+   "blade",
+   "날"
+  ],
+  [
+   "edge",
+   "가장자리, 모서리"
+  ],
+  [
+   "rotation",
+   "회전"
+  ],
+  [
+   "tool",
+   "도구"
+  ],
+  [
+   "training",
+   "훈련"
+  ],
+  [
+   "artistic",
+   "예술적인"
+  ]
+ ],
+ "points": [
+  {
+   "title": "has been working: 현재완료진행",
+   "body": "4번 문장의 `has been working on a way`는 '방법을 연구해 오고 있다'예요. has been + -ing는 과거에 시작한 일이 지금까지 이어지고 있다는 뜻이라, 연구가 끝나지 않고 계속되는 중이라는 느낌을 줘요. `has worked`라고만 하면 '해 본 적이 있다, 해 왔다'로 결과나 경험 쪽이 강해져요."
+  },
+  {
+   "title": "help with A, not B: 끝에 붙는 not",
+   "body": "10번 문장의 `is meant to help with the technical score, not the artistic performance`는 '예술적인 연기가 아니라 기술 점수를 돕기 위한 것'이에요. 문장 끝의 `not B`는 앞의 A와 대조해 '~이 아니라'를 덧붙여요. `be meant to`는 '~하기 위한 것이다, ~하도록 되어 있다'로 목적을 나타내요."
+  }
+ ],
+ "answers": [
+  "피겨 스케이팅에서 점프는 순식간에 끝나고, 심판들은 그것이 얼마나 잘 됐는지 아주 빨리 판단해야 한다.",
+  "선수의 최종 점수는 두 부분으로 되어 있는데, 하나는 연기에 대한 것이고 다른 하나는 점프, 스핀, 턴 같은 기술 요소에 대한 것이다.",
+  "기술 부분조차 사람의 눈에 달려 있어서, 두 심판이 같은 점프를 늘 같은 방식으로 보지는 않을 수 있다.",
+  "MIT 대학원생이자 그 자신도 챔피언 스케이터인 스티븐 머리는 기술 채점을 덜 주관적으로 만드는 방법을 연구해 오고 있다.",
+  "그의 팀은 영상만 보는 대신, 얼음 표면에 깐 얇은 광섬유 케이블을 통해 얼음 소리를 듣는다.",
+  "이 케이블들은 스케이트 날이 얼음 위를 미끄러지거나 점프 뒤 착지할 때 만드는 작은 음파를 잡아낸다.",
+  "그는 짧고 갑작스러운 소리가 에지의 변화, 스핀의 회전 수, 점프의 높이를 보여 줄 수 있기를 바란다.",
+  "머리는 12월 16일 볼티모어에서 열린 음향 과학자들의 모임에서 첫 결과를 발표했다.",
+  "앞으로 이 데이터는 영상을 넘어서는 선수용 새 도구가 될 수 있고, 최고 선수들의 기록과 비교하면 훈련에 도움이 될지도 모른다.",
+  "그래도 이것은 초기 결과일 뿐이고, 이 시스템은 예술적인 연기가 아니라 기술 점수를 돕기 위한 것이다."
+ ],
+ "quiz": [
+  {
+   "q": "이 글의 중심 내용은?",
+   "options": [
+    "카메라로 선수의 표정을 분석하는 연구",
+    "얼음 소리로 기술 채점을 덜 주관적으로 만들려는 연구",
+    "피겨 심판의 수를 늘리자는 제안"
+   ],
+   "answer": 1,
+   "ref": [
+    4,
+    5
+   ],
+   "why": "머리의 팀은 얼음에 깐 케이블로 소리를 들어 기술 채점을 덜 주관적으로 만들려고 해요. 표정 분석이나 심판 수 이야기는 나오지 않아요."
+  },
+  {
+   "q": "연구팀은 얼음 위에 무엇을 두고 소리를 잡아내나요?",
+   "options": [
+    "작은 마이크",
+    "얇은 광섬유 케이블",
+    "고속 카메라"
+   ],
+   "answer": 1,
+   "ref": [
+    5,
+    6
+   ],
+   "why": "5번 문장에서 얼음 표면에 얇은 광섬유 케이블(fiber optic cables)을 깐다고 했어요. 영상만 보는 대신 소리를 듣는 방식이에요."
+  },
+  {
+   "q": "10번 문장으로 보아, 이 시스템에 대해 알 수 있는 것은?",
+   "options": [
+    "예술 점수까지 대신 매길 것이다",
+    "이미 대회에서 쓰이고 있다",
+    "기술 점수를 돕기 위한 것이다"
+   ],
+   "answer": 2,
+   "ref": [
+    10
+   ],
+   "why": "10번 문장은 아직 초기 결과이고, 예술적인 연기가 아니라 기술 점수를 돕기 위한 것이라고 해요."
+  }
+ ],
+ "advanced": [
+  {
+   "word": "objective",
+   "meaning": "객관적인",
+   "confuse": "objection(반대)과 혼동 주의",
+   "example": "Murray wants technical scoring to be more **objective**.",
+   "example_ko": "머리는 기술 채점이 더 객관적이기를 바랍니다."
+  },
+  {
+   "word": "assess",
+   "meaning": "평가하다",
+   "confuse": "access(접근하다)와 혼동 주의",
+   "example": "Judges must **assess** a jump in a moment.",
+   "example_ko": "심판들은 순식간에 점프를 평가해야 합니다."
+  },
+  {
+   "word": "acoustic",
+   "meaning": "음향의",
+   "confuse": null,
+   "example": "The cables record **acoustic** signals from the blades.",
+   "example_ko": "케이블은 스케이트 날에서 나오는 음향 신호를 기록합니다."
+  },
+  {
+   "word": "detect",
+   "meaning": "감지하다, 탐지하다",
+   "confuse": null,
+   "example": "The system may **detect** a change of edge.",
+   "example_ko": "이 시스템은 에지의 변화를 감지할 수 있을지도 모릅니다."
+  },
+  {
+   "word": "bias",
+   "meaning": "편견, 편향",
+   "confuse": null,
+   "example": "Sound data could reduce human **bias** in scoring.",
+   "example_ko": "소리 데이터는 채점에서 사람의 편향을 줄일 수 있을지도 모릅니다."
+  },
+  {
+   "word": "preliminary",
+   "meaning": "예비의, 초기의",
+   "confuse": null,
+   "example": "Murray shared his **preliminary** results at the meeting.",
+   "example_ko": "머리는 모임에서 초기 결과를 발표했습니다."
+  },
+  {
+   "word": "refine",
+   "meaning": "다듬다, 개선하다",
+   "confuse": "define(정의하다)과 혼동 주의",
+   "example": "Skaters could **refine** their jumps by comparing data.",
+   "example_ko": "선수들은 데이터를 비교해 점프를 다듬을 수 있을 것입니다."
+  }
+ ],
+ "source": {
+  "title": "Acoustics can help reduce subjectivity in figure skating #ASA191 (EurekAlert!, 2026-12-16)",
+  "url": "https://www.eurekalert.org/news-releases/1155574"
+ },
+ "photo_scene": "Close-up at ice level of a figure skater's white boot and shiny steel blade carving a curve on smooth ice, fine ice shavings flying, bright arena light from above.",
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "In figure skating, a jump is very fast, and **judges** must decide quickly.",
+     "chunks": [
+      [
+       "In figure skating,",
+       "피겨 스케이팅에서"
+      ],
+      [
+       "a jump is very fast,",
+       "점프는 아주 빠르다"
+      ],
+      [
+       "and **judges** must decide quickly.",
+       "그리고 심판들은 빨리 결정해야 한다"
+      ]
+     ]
+    },
+    {
+     "en": "A skater's **score** has two parts: performance and **technical** elements like jumps.",
+     "chunks": [
+      [
+       "A skater's **score** has two parts:",
+       "선수의 점수는 두 부분이 있다"
+      ],
+      [
+       "performance and **technical** elements",
+       "연기와 기술 요소"
+      ],
+      [
+       "like jumps.",
+       "점프 같은"
+      ]
+     ]
+    },
+    {
+     "en": "Two judges may see a jump differently because they use only their eyes.",
+     "chunks": [
+      [
+       "Two judges may see a jump differently",
+       "두 심판은 점프를 다르게 볼 수 있다"
+      ],
+      [
+       "because they use only their eyes.",
+       "눈만 쓰기 때문에"
+      ]
+     ]
+    },
+    {
+     "en": "Stephen Murray, a student at MIT, wants to make scoring less **subjective**.",
+     "chunks": [
+      [
+       "Stephen Murray, a student at MIT,",
+       "MIT 학생인 스티븐 머리는"
+      ],
+      [
+       "wants to make scoring",
+       "채점을 만들고 싶어 한다"
+      ],
+      [
+       "less **subjective**.",
+       "덜 주관적으로"
+      ]
+     ]
+    },
+    {
+     "en": "His team puts thin **cables** on the ice and listens to it.",
+     "chunks": [
+      [
+       "His team puts thin **cables** on the ice",
+       "그의 팀은 얇은 케이블을 얼음 위에 둔다"
+      ],
+      [
+       "and listens to it.",
+       "그리고 그것에 귀를 기울인다"
+      ]
+     ]
+    },
+    {
+     "en": "The cables catch small sound **waves** from the skate's **blade**.",
+     "chunks": [
+      [
+       "The cables catch small sound **waves**",
+       "케이블은 작은 음파를 잡는다"
+      ],
+      [
+       "from the skate's **blade**.",
+       "스케이트 날에서 나오는"
+      ]
+     ]
+    },
+    {
+     "en": "These sounds may show the **edge**, the number of **rotations**, or a jump's height.",
+     "chunks": [
+      [
+       "These sounds may show the **edge**,",
+       "이 소리는 에지를 보여 줄 수 있다"
+      ],
+      [
+       "the number of **rotations**,",
+       "회전 수를"
+      ],
+      [
+       "or a jump's height.",
+       "또는 점프의 높이를"
+      ]
+     ]
+    },
+    {
+     "en": "Murray shared his first results on December 16 in Baltimore.",
+     "chunks": [
+      [
+       "Murray shared his first results",
+       "머리는 첫 결과를 발표했다"
+      ],
+      [
+       "on December 16 in Baltimore.",
+       "12월 16일 볼티모어에서"
+      ]
+     ]
+    },
+    {
+     "en": "Later, the data may become a new **tool** and help skaters with **training**.",
+     "chunks": [
+      [
+       "Later, the data may become a new **tool**",
+       "나중에 그 데이터는 새 도구가 될 수 있다"
+      ],
+      [
+       "and help skaters with **training**.",
+       "그리고 선수들의 훈련을 도울 수 있다"
+      ]
+     ]
+    },
+    {
+     "en": "These are early results, and the system is not for the **artistic** part.",
+     "chunks": [
+      [
+       "These are early results,",
+       "이것은 초기 결과다"
+      ],
+      [
+       "and the system is not",
+       "그리고 이 시스템은 아니다"
+      ],
+      [
+       "for the **artistic** part.",
+       "예술적인 부분을 위한 것이"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "피겨 스케이팅에서 점프는 아주 빠르고, 심판들은 빨리 결정해야 한다.",
+    "선수의 점수는 연기와 점프 같은 기술 요소, 두 부분으로 되어 있다.",
+    "두 심판은 눈만 쓰기 때문에 점프를 다르게 볼 수 있다.",
+    "MIT 학생인 스티븐 머리는 채점을 덜 주관적으로 만들고 싶어 한다.",
+    "그의 팀은 얼음 위에 얇은 케이블을 두고 얼음 소리를 듣는다.",
+    "케이블은 스케이트 날에서 나오는 작은 음파를 잡는다.",
+    "이 소리는 에지, 회전 수, 또는 점프의 높이를 보여 줄 수 있다.",
+    "머리는 12월 16일 볼티모어에서 첫 결과를 발표했다.",
+    "나중에 그 데이터는 새 도구가 되어 선수들의 훈련을 도울 수 있다.",
+    "이것은 초기 결과이고, 이 시스템은 예술적인 부분을 위한 것이 아니다."
+   ]
+  }
+ }
+}
