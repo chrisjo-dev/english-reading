@@ -1,16 +1,16 @@
 {
  "date": "2026-12-18",
- "words_total": 1797,
+ "words_total": 1809,
  "langs": {
   "en": {
-   "count": 76,
-   "latest": "2026-12-17",
-   "topic": "딸꾹질",
+   "count": 77,
+   "latest": "2026-12-18",
+   "topic": "피겨 채점",
    "sentences": [
-    "You are sitting quietly in a meeting or a classroom when, suddenly, a loud \"hic\" jumps out of your mouth and everyone turns to look.",
-    "A hiccup may feel like a mystery, but the key part is a thin **muscle** called the **diaphragm**, which sits between your chest and your belly.",
-    "Normally, this muscle moves down smoothly each time you breathe in, so that air can **flow** gently into your lungs.",
-    "During a hiccup, however, the diaphragm suddenly **tightens** in a quick **spasm**, and a rush of air is pulled into your lungs."
+    "In figure skating, a jump is over in a moment, and **judges** have to decide very quickly how well it was done.",
+    "A skater's final **score** has two parts: one for the performance and one for the **technical** elements, such as jumps, spins and turns.",
+    "Even the technical part depends on human eyes, so two judges may not always see the same jump in the same way.",
+    "Stephen Murray, a graduate student at MIT and a champion skater himself, has been working on a way to make technical scoring less **subjective**."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,55 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "회의실이나 교실에 조용히 앉아 있는데, 갑자기 입에서 큰 '딸꾹' 소리가 튀어나와 모두가 돌아본다.",
+   "answer": "피겨 스케이팅에서 점프는 순식간에 끝나고, 심판들은 그것이 얼마나 잘 됐는지 아주 빨리 판단해야 한다.",
    "words": [
     [
-     "muscle",
-     "근육"
+     "judge",
+     "심판"
     ],
     [
-     "diaphragm",
-     "횡격막"
+     "score",
+     "점수"
     ],
     [
-     "flow",
-     "흐르다"
+     "technical",
+     "기술적인"
     ],
     [
-     "tighten",
-     "조이다, 수축하다"
+     "subjective",
+     "주관적인"
     ],
     [
-     "spasm",
-     "경련"
+     "cable",
+     "케이블"
     ],
     [
-     "vocal cords",
-     "성대"
+     "wave",
+     "파동, 물결"
     ],
     [
-     "trigger",
-     "일으키다, 유발하다"
+     "blade",
+     "날"
     ],
     [
-     "fizzy",
-     "탄산이 든"
+     "edge",
+     "가장자리, 모서리"
     ],
     [
-     "harmless",
-     "무해한"
+     "rotation",
+     "회전"
     ],
     [
-     "remedy",
-     "요법, 치료법"
+     "tool",
+     "도구"
     ],
     [
-     "bother",
-     "괴롭히다, 귀찮게 하다"
+     "training",
+     "훈련"
     ],
     [
-     "chronic",
-     "만성의"
+     "artistic",
+     "예술적인"
     ]
    ],
    "review": {
@@ -224,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-18",
+   "topic": "피겨 채점"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-18",
    "topic": "동굴 신종"
@@ -322,11 +327,6 @@
    "lang": "de",
    "day": "2026-12-12",
    "topic": "뤼베크 홀스텐 문"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-11",
-   "topic": "서비스 로봇"
   }
  ],
  "hl": {
