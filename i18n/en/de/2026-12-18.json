@@ -1,0 +1,611 @@
+{
+  "title_ko": "Arctic plants that offset carbon from thawing ground",
+  "summary_ko": "A B1–B2 German reading about a study that calculated how far spreading Arctic plants can offset the carbon released when frozen ground thaws. With weak or moderate warming, the plants took up more carbon than the thawing soil released.",
+  "topic": "Permafrost carbon",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "permafrost",
+    "carbon",
+    "Arctic plants",
+    "science news"
+  ],
+  "words": [
+    [
+      "gefroren",
+      "frozen"
+    ],
+    [
+      "Kohlenstoff",
+      "carbon (masculine der)"
+    ],
+    [
+      "speichern",
+      "to store"
+    ],
+    [
+      "auftauen",
+      "to thaw"
+    ],
+    [
+      "verstärken",
+      "to strengthen, to intensify"
+    ],
+    [
+      "Strauch",
+      "shrub, bush (masculine der, plural Sträucher)"
+    ],
+    [
+      "ausgleichen",
+      "to offset, to balance out"
+    ],
+    [
+      "Szenario",
+      "scenario (neuter das, plural Szenarien)"
+    ],
+    [
+      "freisetzen",
+      "to release"
+    ],
+    [
+      "Wachstum",
+      "growth (neuter das)"
+    ],
+    [
+      "verdrängen",
+      "to push out, to displace"
+    ],
+    [
+      "berücksichtigen",
+      "to take into account"
+    ]
+  ],
+  "points": [
+    {
+      "title": "trotz + genitive — Trotz der starken Erwärmung",
+      "body": "In sentence 8, `Trotz der starken Erwärmung` means 'despite the strong warming'. `trotz` takes the genitive, so the feminine noun `die Erwärmung` becomes `der Erwärmung`, and the adjective changes to `starken`. The same idea as a clause would be `Obwohl es stark wärmer wird, ...`, with the verb at the end. In the basic text, sentence 1, `haben ... untersucht` is the present perfect: haben + past participle."
+    },
+    {
+      "title": "Comparisons — so viel ... wie, mehr ..., als",
+      "body": "Sentence 2, `anderthalbmal so viel Kohlenstoff ... wie in der gesamten Atmosphäre`, puts a multiplier (`anderthalbmal`, 1.5 times) in front of 'so + base form + wie': 'one and a half times as much as'. Sentence 7, `mehr Kohlenstoff, als der tauende Boden freisetzt`, uses a comparative + `als`. When a full clause follows `als`, it is a subordinate clause, so the verb `freisetzt` goes to the end."
+    }
+  ],
+  "answers": [
+    "Researchers at the Max Planck Institute for Meteorology in Hamburg have studied what happens to the frozen ground of the Arctic as temperatures rise.",
+    "This ground, known as permafrost, stores about one and a half times as much carbon as the entire atmosphere.",
+    "If the ground thaws, large amounts of it could escape into the air as carbon dioxide or methane and intensify climate change.",
+    "At the same time, satellite images show that the Arctic has been getting greener for years, because more and more shrubs are spreading there.",
+    "Plants take carbon dioxide out of the air, so the team wanted to know whether they can offset the emissions from the ground.",
+    "Using a computer model developed partly at the Hamburg institute, the researchers simulated the period from 2020 to 2300 in three different scenarios.",
+    "The result: with weak and moderate warming, the growing plants take up more carbon than the thawing ground releases.",
+    "Despite the strong warming in the most extreme scenario, most of the emissions are still offset by plant growth.",
+    "Shrubs push out grasses in many regions, and with the strongest warming, trees even grow farther north than today.",
+    "However, the researchers write that their model does not yet take into account a lack of nitrogen, which could slow plant growth."
+  ],
+  "advanced": [
+    {
+      "word": "Rückkopplung",
+      "meaning": "feedback (feminine die, plural Rückkopplungen)",
+      "confuse": "`Rückmeldung` is feedback given to a person (a response or comment)",
+      "example": "Das Auftauen des Bodens ist eine gefährliche **Rückkopplung** im Klimasystem.",
+      "example_ko": "Thawing ground is a dangerous feedback in the climate system."
+    },
+    {
+      "word": "Treibhausgas",
+      "meaning": "greenhouse gas (neuter das, plural Treibhausgase)",
+      "confuse": null,
+      "example": "Methan ist ein stärkeres **Treibhausgas** als Kohlendioxid.",
+      "example_ko": "Methane is a stronger greenhouse gas than carbon dioxide."
+    },
+    {
+      "word": "Photosynthese",
+      "meaning": "photosynthesis (feminine die)",
+      "confuse": null,
+      "example": "Mehr Kohlendioxid in der Luft beschleunigt die **Photosynthese**.",
+      "example_ko": "More carbon dioxide in the air speeds up photosynthesis."
+    },
+    {
+      "word": "Ausmaß",
+      "meaning": "extent, scale (neuter das)",
+      "confuse": "`Maß` means a measure or measurement",
+      "example": "Das genaue **Ausmaß** der Emissionen ist noch unklar.",
+      "example_ko": "The exact scale of the emissions is still unclear."
+    },
+    {
+      "word": "einschränken",
+      "meaning": "to limit, to restrict",
+      "confuse": "`beschränken` is similar but mostly means 'to confine to a range'",
+      "example": "Wenig Stickstoff kann das Wachstum der Pflanzen **einschränken**.",
+      "example_ko": "Little nitrogen can limit plant growth."
+    },
+    {
+      "word": "Vegetation",
+      "meaning": "vegetation (feminine die)",
+      "confuse": null,
+      "example": "Die **Vegetation** in der Tundra verändert sich schnell.",
+      "example_ko": "The vegetation in the tundra is changing quickly."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Forschende des Max-Planck-Instituts für Meteorologie in Hamburg haben untersucht, was mit dem **gefrorenen** Boden der Arktis bei steigenden Temperaturen passiert.",
+      "b2": false,
+      "chunks": [
+        [
+          "Forschende des Max-Planck-Instituts für Meteorologie",
+          "researchers at the Max Planck Institute for Meteorology"
+        ],
+        [
+          "in Hamburg",
+          "in Hamburg"
+        ],
+        [
+          "haben untersucht,",
+          "have studied"
+        ],
+        [
+          "was mit dem **gefrorenen** Boden der Arktis",
+          "what ... to the frozen ground of the Arctic"
+        ],
+        [
+          "bei steigenden Temperaturen passiert.",
+          "happens as temperatures rise"
+        ]
+      ]
+    },
+    {
+      "en": "In diesem Boden, dem sogenannten Permafrost, ist etwa anderthalbmal so viel **Kohlenstoff** **gespeichert** wie in der gesamten Atmosphäre.",
+      "b2": false,
+      "chunks": [
+        [
+          "In diesem Boden,",
+          "in this ground"
+        ],
+        [
+          "dem sogenannten Permafrost,",
+          "the so-called permafrost"
+        ],
+        [
+          "ist etwa anderthalbmal so viel **Kohlenstoff**",
+          "about one and a half times as much carbon"
+        ],
+        [
+          "**gespeichert**",
+          "is stored"
+        ],
+        [
+          "wie in der gesamten Atmosphäre.",
+          "as in the entire atmosphere"
+        ]
+      ]
+    },
+    {
+      "en": "Wenn der Boden **auftaut**, könnten große Mengen davon als Kohlendioxid oder Methan in die Luft gelangen und den Klimawandel **verstärken**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wenn der Boden **auftaut**,",
+          "if the ground thaws"
+        ],
+        [
+          "könnten große Mengen davon",
+          "large amounts of it could"
+        ],
+        [
+          "als Kohlendioxid oder Methan",
+          "as carbon dioxide or methane"
+        ],
+        [
+          "in die Luft gelangen",
+          "escape into the air"
+        ],
+        [
+          "und den Klimawandel **verstärken**.",
+          "and intensify climate change"
+        ]
+      ]
+    },
+    {
+      "en": "Gleichzeitig zeigen Bilder von Satelliten, dass die Arktis seit Jahren grüner wird, weil sich dort immer mehr **Sträucher** ausbreiten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Gleichzeitig zeigen",
+          "at the same time show"
+        ],
+        [
+          "Bilder von Satelliten,",
+          "satellite images"
+        ],
+        [
+          "dass die Arktis",
+          "that the Arctic"
+        ],
+        [
+          "seit Jahren grüner wird,",
+          "has been getting greener for years"
+        ],
+        [
+          "weil sich dort",
+          "because there"
+        ],
+        [
+          "immer mehr **Sträucher** ausbreiten.",
+          "more and more shrubs are spreading"
+        ]
+      ]
+    },
+    {
+      "en": "Pflanzen nehmen Kohlendioxid aus der Luft auf, deshalb wollte das Team wissen, ob sie die Emissionen aus dem Boden **ausgleichen** können.",
+      "b2": false,
+      "chunks": [
+        [
+          "Pflanzen nehmen",
+          "plants take"
+        ],
+        [
+          "Kohlendioxid aus der Luft auf,",
+          "carbon dioxide out of the air"
+        ],
+        [
+          "deshalb wollte das Team wissen,",
+          "so the team wanted to know"
+        ],
+        [
+          "ob sie die Emissionen aus dem Boden",
+          "whether they ... the emissions from the ground"
+        ],
+        [
+          "**ausgleichen** können.",
+          "can offset"
+        ]
+      ]
+    },
+    {
+      "en": "Mit einem auch am Hamburger Institut entwickelten Computermodell simulierten die Forschenden die Zeit von 2020 bis 2300 in drei verschiedenen **Szenarien**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Mit einem auch am Hamburger Institut entwickelten Computermodell",
+          "with a computer model developed partly at the Hamburg institute"
+        ],
+        [
+          "simulierten die Forschenden",
+          "the researchers simulated"
+        ],
+        [
+          "die Zeit von 2020 bis 2300",
+          "the period from 2020 to 2300"
+        ],
+        [
+          "in drei verschiedenen **Szenarien**.",
+          "in three different scenarios"
+        ]
+      ]
+    },
+    {
+      "en": "Das Ergebnis: Bei schwacher und mittlerer Erwärmung binden die wachsenden Pflanzen mehr Kohlenstoff, als der tauende Boden **freisetzt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Das Ergebnis:",
+          "the result"
+        ],
+        [
+          "Bei schwacher und mittlerer Erwärmung",
+          "with weak and moderate warming"
+        ],
+        [
+          "binden die wachsenden Pflanzen",
+          "the growing plants take up"
+        ],
+        [
+          "mehr Kohlenstoff,",
+          "more carbon"
+        ],
+        [
+          "als der tauende Boden **freisetzt**.",
+          "than the thawing ground releases"
+        ]
+      ]
+    },
+    {
+      "en": "Trotz der starken Erwärmung im extremsten Szenario wird der größte Teil der Emissionen noch immer durch das **Wachstum** der Pflanzen ausgeglichen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Trotz der starken Erwärmung",
+          "despite the strong warming"
+        ],
+        [
+          "im extremsten Szenario",
+          "in the most extreme scenario"
+        ],
+        [
+          "wird der größte Teil der Emissionen",
+          "most of the emissions are"
+        ],
+        [
+          "noch immer",
+          "still"
+        ],
+        [
+          "durch das **Wachstum** der Pflanzen",
+          "by plant growth"
+        ],
+        [
+          "ausgeglichen.",
+          "offset"
+        ]
+      ]
+    },
+    {
+      "en": "Dabei **verdrängen** Sträucher in vielen Regionen die Gräser, und bei der stärksten Erwärmung wachsen Bäume sogar weiter im Norden als heute.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dabei **verdrängen** Sträucher",
+          "in doing so, shrubs push out"
+        ],
+        [
+          "in vielen Regionen",
+          "in many regions"
+        ],
+        [
+          "die Gräser,",
+          "the grasses"
+        ],
+        [
+          "und bei der stärksten Erwärmung",
+          "and with the strongest warming"
+        ],
+        [
+          "wachsen Bäume sogar",
+          "trees even grow"
+        ],
+        [
+          "weiter im Norden als heute.",
+          "farther north than today"
+        ]
+      ]
+    },
+    {
+      "en": "Die Forschenden schreiben jedoch, dass ihr Modell den Mangel an Stickstoff noch nicht **berücksichtigt**, der das Wachstum der Pflanzen bremsen könnte.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Forschenden schreiben jedoch,",
+          "however, the researchers write"
+        ],
+        [
+          "dass ihr Modell",
+          "that their model"
+        ],
+        [
+          "den Mangel an Stickstoff",
+          "a lack of nitrogen"
+        ],
+        [
+          "noch nicht **berücksichtigt**,",
+          "does not yet take into account"
+        ],
+        [
+          "der das Wachstum der Pflanzen",
+          "which ... plant growth"
+        ],
+        [
+          "bremsen könnte.",
+          "could slow"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "Researchers from Hamburg have studied the frozen ground of the Arctic.",
+        "Permafrost stores a great deal of carbon, more than all the air.",
+        "If the ground thaws, gases go into the air and intensify climate change.",
+        "At the same time, the Arctic is getting greener, because more shrubs grow there.",
+        "Plants take in carbon dioxide and may be able to offset the gases.",
+        "With a computer model, the team tested three scenarios up to 2300.",
+        "With a little warming, plants take up more carbon than the ground releases.",
+        "Even with very strong warming, plant growth offsets most of it.",
+        "Shrubs often push out the grasses, and trees grow farther north.",
+        "But the model does not yet take everything into account, for example nitrogen."
+      ],
+      "sentences": [
+        {
+          "en": "Forscher aus Hamburg haben den **gefrorenen** Boden der Arktis untersucht.",
+          "chunks": [
+            [
+              "Forscher aus Hamburg",
+              "researchers from Hamburg"
+            ],
+            [
+              "haben",
+              "have"
+            ],
+            [
+              "den **gefrorenen** Boden der Arktis",
+              "the frozen ground of the Arctic"
+            ],
+            [
+              "untersucht.",
+              "studied"
+            ]
+          ]
+        },
+        {
+          "en": "Der Permafrost **speichert** sehr viel **Kohlenstoff**, mehr als die ganze Luft.",
+          "chunks": [
+            [
+              "Der Permafrost",
+              "permafrost"
+            ],
+            [
+              "**speichert**",
+              "stores"
+            ],
+            [
+              "sehr viel **Kohlenstoff**,",
+              "a great deal of carbon"
+            ],
+            [
+              "mehr als die ganze Luft.",
+              "more than all the air"
+            ]
+          ]
+        },
+        {
+          "en": "Wenn der Boden **auftaut**, kommen Gase in die Luft und **verstärken** den Klimawandel.",
+          "chunks": [
+            [
+              "Wenn der Boden **auftaut**,",
+              "if the ground thaws"
+            ],
+            [
+              "kommen Gase in die Luft",
+              "gases go into the air"
+            ],
+            [
+              "und **verstärken** den Klimawandel.",
+              "and intensify climate change"
+            ]
+          ]
+        },
+        {
+          "en": "Gleichzeitig wird die Arktis grüner, denn dort wachsen mehr **Sträucher**.",
+          "chunks": [
+            [
+              "Gleichzeitig",
+              "at the same time"
+            ],
+            [
+              "wird die Arktis grüner,",
+              "the Arctic is getting greener"
+            ],
+            [
+              "denn dort wachsen",
+              "because there grow"
+            ],
+            [
+              "mehr **Sträucher**.",
+              "more shrubs"
+            ]
+          ]
+        },
+        {
+          "en": "Pflanzen nehmen Kohlendioxid auf und können die Gase vielleicht **ausgleichen**.",
+          "chunks": [
+            [
+              "Pflanzen nehmen Kohlendioxid auf",
+              "plants take in carbon dioxide"
+            ],
+            [
+              "und können die Gase",
+              "and can ... the gases"
+            ],
+            [
+              "vielleicht **ausgleichen**.",
+              "perhaps offset"
+            ]
+          ]
+        },
+        {
+          "en": "Das Team hat mit einem Computermodell drei **Szenarien** bis 2300 getestet.",
+          "chunks": [
+            [
+              "Das Team hat",
+              "the team has"
+            ],
+            [
+              "mit einem Computermodell",
+              "with a computer model"
+            ],
+            [
+              "drei **Szenarien** bis 2300",
+              "three scenarios up to 2300"
+            ],
+            [
+              "getestet.",
+              "tested"
+            ]
+          ]
+        },
+        {
+          "en": "Bei wenig Erwärmung binden Pflanzen mehr Kohlenstoff, als der Boden **freisetzt**.",
+          "chunks": [
+            [
+              "Bei wenig Erwärmung",
+              "with a little warming"
+            ],
+            [
+              "binden Pflanzen mehr Kohlenstoff,",
+              "plants take up more carbon"
+            ],
+            [
+              "als der Boden **freisetzt**.",
+              "than the ground releases"
+            ]
+          ]
+        },
+        {
+          "en": "Auch bei sehr starker Erwärmung gleicht das **Wachstum** der Pflanzen das meiste aus.",
+          "chunks": [
+            [
+              "Auch bei sehr starker Erwärmung",
+              "even with very strong warming"
+            ],
+            [
+              "gleicht das **Wachstum** der Pflanzen",
+              "plant growth offsets"
+            ],
+            [
+              "das meiste aus.",
+              "most of it"
+            ]
+          ]
+        },
+        {
+          "en": "Sträucher **verdrängen** oft die Gräser, und Bäume wachsen weiter im Norden.",
+          "chunks": [
+            [
+              "Sträucher **verdrängen** oft die Gräser,",
+              "shrubs often push out the grasses"
+            ],
+            [
+              "und Bäume wachsen",
+              "and trees grow"
+            ],
+            [
+              "weiter im Norden.",
+              "farther north"
+            ]
+          ]
+        },
+        {
+          "en": "Aber das Modell **berücksichtigt** noch nicht alles, zum Beispiel den Stickstoff.",
+          "chunks": [
+            [
+              "Aber das Modell",
+              "but the model"
+            ],
+            [
+              "**berücksichtigt** noch nicht alles,",
+              "does not yet take everything into account"
+            ],
+            [
+              "zum Beispiel den Stickstoff.",
+              "for example nitrogen"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
