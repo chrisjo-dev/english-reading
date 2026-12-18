@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from './index.js';
-import { kakaoToken } from './kakao.js';
+import { kakaoToken, kakaoApp, APP_BACK } from './kakao.js';
 
 const SITE = 'https://dokhaehanip.com';
 const env = { KAKAO_REST_API_KEY: 'k', KAKAO_CLIENT_SECRET: 's' };
@@ -61,4 +61,26 @@ test('카카오가 실패하거나 id_token이 없으면 400', async () => {
 test('다른 경로는 404', async () => {
   const r = await worker.fetch(new Request('https://api.dokhaehanip.com/x'), env);
   assert.equal(r.status, 404);
+});
+
+test('앱 카카오: 코드를 id_token 으로 바꿔 앱 주소로 돌려보낸다', async () => {
+  const st = 'a'.repeat(32);
+  let sent;
+  const r = await kakaoApp(new Request(`${APP_BACK}?code=abc&state=${st}`), env, async (url, init) => { sent = init.body; return new Response(JSON.stringify({ id_token: 'tok' })); });
+  assert.equal(r.status, 302);
+  const loc = new URL(r.headers.get('Location'));
+  assert.equal(loc.protocol, 'dokhaehanip:');
+  assert.equal(loc.searchParams.get('id_token'), 'tok');
+  assert.equal(loc.searchParams.get('state'), st);
+  assert.equal(new URLSearchParams(sent).get('redirect_uri'), APP_BACK);
+});
+
+test('앱 카카오: 틀린 state 는 400, 취소와 실패는 앱에 알린다', async () => {
+  const st = 'b'.repeat(32), no = async () => { throw new Error('should not call'); };
+  assert.equal((await kakaoApp(new Request(`${APP_BACK}?code=abc&state=xyz`), env, no)).status, 400);
+  const c = new URL((await kakaoApp(new Request(`${APP_BACK}?error=access_denied&state=${st}`), env, no)).headers.get('Location'));
+  assert.equal(c.searchParams.get('error'), 'canceled');
+  const f = new URL((await kakaoApp(new Request(`${APP_BACK}?code=abc&state=${st}`), env, async () => new Response('', { status: 400 }))).headers.get('Location'));
+  assert.equal(f.searchParams.get('error'), 'failed'); assert.equal(f.searchParams.get('id_token'), null);
+  assert.equal((await kakaoApp(new Request(`${APP_BACK}?code=abc&state=${st}`, { method: 'POST' }), env, no)).status, 405);
 });
