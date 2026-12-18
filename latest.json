@@ -1,16 +1,16 @@
 {
  "date": "2026-12-19",
- "words_total": 1833,
+ "words_total": 1844,
  "langs": {
   "en": {
-   "count": 77,
-   "latest": "2026-12-18",
-   "topic": "피겨 채점",
+   "count": 78,
+   "latest": "2026-12-19",
+   "topic": "새 미용실",
    "sentences": [
-    "In figure skating, a jump is over in a moment, and **judges** have to decide very quickly how well it was done.",
-    "A skater's final **score** has two parts: one for the performance and one for the **technical** elements, such as jumps, spins and turns.",
-    "Even the technical part depends on human eyes, so two judges may not always see the same jump in the same way.",
-    "Stephen Murray, a graduate student at MIT and a champion skater himself, has been working on a way to make technical scoring less **subjective**."
+    "For almost twelve years, I used to get my hair cut at a tiny shop near my apartment, and I never had to explain anything.",
+    "The **barber**, Mr. Oh, simply nodded when I sat down, and twenty minutes later I looked the same as always.",
+    "Last month, however, he decided to retire, and a paper sign on the door thanked his customers for thirty years of visits.",
+    "So I booked an **appointment** at a bright new salon downtown for this morning, even though I felt a little **nervous** about it."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "피겨 스케이팅에서 점프는 순식간에 끝나고, 심판들은 그것이 얼마나 잘 됐는지 아주 빨리 판단해야 한다.",
+   "answer": "거의 12년 동안 나는 아파트 근처의 작은 가게에서 머리를 자르곤 했고, 무엇 하나 설명할 필요가 없었다.",
    "words": [
     [
-     "judge",
-     "심판"
+     "barber",
+     "이발사"
     ],
     [
-     "score",
-     "점수"
+     "appointment",
+     "예약, 약속"
     ],
     [
-     "technical",
-     "기술적인"
+     "nervous",
+     "긴장한, 초조한"
     ],
     [
-     "subjective",
-     "주관적인"
+     "stylist",
+     "미용사"
     ],
     [
-     "cable",
-     "케이블"
+     "describe",
+     "묘사하다, 설명하다"
     ],
     [
-     "wave",
-     "파동, 물결"
+     "length",
+     "길이"
     ],
     [
-     "blade",
-     "날"
+     "suit",
+     "어울리다"
     ],
     [
-     "edge",
-     "가장자리, 모서리"
+     "wax",
+     "왁스"
     ],
     [
-     "rotation",
-     "회전"
+     "charge",
+     "(요금을) 받다, 청구하다"
     ],
     [
-     "tool",
-     "도구"
+     "compliment",
+     "칭찬하다"
     ],
     [
-     "training",
-     "훈련"
-    ],
-    [
-     "artistic",
-     "예술적인"
+     "trim",
+     "(머리) 다듬기"
     ]
    ],
    "review": {
@@ -224,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-19",
+   "topic": "새 미용실"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-19",
    "topic": "절에서 하룻밤"
@@ -322,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-13",
    "topic": "성탄 쿠키 굽기"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-12",
-   "topic": "자전거 펑크"
   }
  ],
  "hl": {
