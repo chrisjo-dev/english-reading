@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-19",
+  "category": "culture",
+  "topic": "새 미용실",
+  "title_ko": "단골 이발소 대신 찾은 새 미용실",
+  "summary_ko": "12년 다닌 이발소가 문을 닫아 처음으로 새 미용실에 간 날을 담은 B1~B2 영어 지문이에요. 학습용으로 지어낸 이야기로, 나는 원하는 스타일을 설명하지 못해 쩔쩔매다가 미용사의 도움으로 새 머리 모양을 찾아요.",
+  "headline": "My First Visit to a New Salon",
+  "fit": "life",
+  "grammar": {
+    "b": [
+      "b-used-to",
+      "b-going-to"
+    ],
+    "a": [
+      "a-present-perfect-ever"
+    ]
+  },
+  "keywords": [
+    "미용실",
+    "이발소",
+    "머리 모양",
+    "새로운 도전"
+  ],
+  "example": true,
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "sentences": [
+    {
+      "en": "For almost twelve years, I used to get my hair cut at a tiny shop near my apartment, and I never had to explain anything.",
+      "chunks": [
+        [
+          "For almost twelve years,",
+          "거의 12년 동안"
+        ],
+        [
+          "I used to get my hair cut",
+          "나는 머리를 자르곤 했다"
+        ],
+        [
+          "at a tiny shop near my apartment,",
+          "아파트 근처 작은 가게에서"
+        ],
+        [
+          "and I never had to explain anything.",
+          "그리고 무엇도 설명할 필요가 없었다"
+        ]
+      ]
+    },
+    {
+      "en": "The **barber**, Mr. Oh, simply nodded when I sat down, and twenty minutes later I looked the same as always.",
+      "chunks": [
+        [
+          "The **barber**, Mr. Oh,",
+          "이발사 오 씨 아저씨는"
+        ],
+        [
+          "simply nodded when I sat down,",
+          "내가 앉으면 그냥 고개를 끄덕였고"
+        ],
+        [
+          "and twenty minutes later",
+          "20분 뒤면"
+        ],
+        [
+          "I looked the same as always.",
+          "나는 늘 똑같은 모습이었다"
+        ]
+      ]
+    },
+    {
+      "en": "Last month, however, he decided to retire, and a paper sign on the door thanked his customers for thirty years of visits.",
+      "chunks": [
+        [
+          "Last month, however,",
+          "그런데 지난달"
+        ],
+        [
+          "he decided to retire,",
+          "그는 은퇴하기로 했고"
+        ],
+        [
+          "and a paper sign on the door",
+          "문에 붙은 종이 안내문이"
+        ],
+        [
+          "thanked his customers",
+          "손님들에게 고마움을 전했다"
+        ],
+        [
+          "for thirty years of visits.",
+          "30년 동안 찾아 준 것에"
+        ]
+      ]
+    },
+    {
+      "en": "So I booked an **appointment** at a bright new salon downtown for this morning, even though I felt a little **nervous** about it.",
+      "chunks": [
+        [
+          "So I booked an **appointment**",
+          "그래서 나는 예약을 했다"
+        ],
+        [
+          "at a bright new salon downtown",
+          "시내의 밝은 새 미용실에"
+        ],
+        [
+          "for this morning,",
+          "오늘 아침으로"
+        ],
+        [
+          "even though I felt",
+          "비록 느꼈지만"
+        ],
+        [
+          "a little **nervous** about it.",
+          "그 일에 조금 긴장을"
+        ]
+      ]
+    },
+    {
+      "en": "On the bus, I kept telling myself, \"I am going to be brave and try something different this time.\"",
+      "chunks": [
+        [
+          "On the bus,",
+          "버스에서"
+        ],
+        [
+          "I kept telling myself,",
+          "나는 계속 혼잣말을 했다"
+        ],
+        [
+          "\"I am going to be brave",
+          "\"나는 용기를 낼 거야"
+        ],
+        [
+          "and try something different this time.\"",
+          "그리고 이번엔 다른 걸 해 볼 거야\""
+        ]
+      ]
+    },
+    {
+      "en": "The **stylist**, a young woman with a calm voice, asked me to **describe** the style I wanted, but I realized I had never actually thought about it.",
+      "chunks": [
+        [
+          "The **stylist**,",
+          "미용사는"
+        ],
+        [
+          "a young woman with a calm voice,",
+          "차분한 목소리의 젊은 여성인데"
+        ],
+        [
+          "asked me to **describe**",
+          "나에게 설명해 달라고 했다"
+        ],
+        [
+          "the style I wanted,",
+          "내가 원하는 스타일을"
+        ],
+        [
+          "but I realized",
+          "하지만 나는 깨달았다"
+        ],
+        [
+          "I had never actually thought about it.",
+          "그걸 실제로 생각해 본 적이 없다는 걸"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "In the end, she showed me a few photos on her tablet, and we chose a short cut with a little more **length** on top.",
+      "chunks": [
+        [
+          "In the end,",
+          "결국"
+        ],
+        [
+          "she showed me a few photos on her tablet,",
+          "그녀는 태블릿으로 사진 몇 장을 보여 주었고"
+        ],
+        [
+          "and we chose a short cut",
+          "우리는 짧은 머리를 골랐다"
+        ],
+        [
+          "with a little more **length** on top.",
+          "윗부분에 길이를 조금 더 남긴"
+        ]
+      ]
+    },
+    {
+      "en": "While she was working, she explained that slightly shorter sides would **suit** the shape of my face, and she showed me how to use a little **wax**.",
+      "chunks": [
+        [
+          "While she was working,",
+          "그녀는 일하는 동안"
+        ],
+        [
+          "she explained",
+          "설명했다"
+        ],
+        [
+          "that slightly shorter sides",
+          "옆머리를 조금 더 짧게 하면"
+        ],
+        [
+          "would **suit** the shape of my face,",
+          "내 얼굴형에 어울릴 거라고"
+        ],
+        [
+          "and she showed me",
+          "그리고 내게 보여 주었다"
+        ],
+        [
+          "how to use a little **wax**.",
+          "왁스를 조금 쓰는 법을"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "The salon **charged** almost twice as much as Mr. Oh, and to be honest, the first look in the mirror surprised me.",
+      "chunks": [
+        [
+          "The salon **charged** almost twice as much",
+          "그 미용실은 거의 두 배를 받았다"
+        ],
+        [
+          "as Mr. Oh,",
+          "오 씨 아저씨보다"
+        ],
+        [
+          "and to be honest,",
+          "그리고 솔직히"
+        ],
+        [
+          "the first look in the mirror",
+          "거울 속 첫 모습이"
+        ],
+        [
+          "surprised me.",
+          "나를 놀라게 했다"
+        ]
+      ]
+    },
+    {
+      "en": "However, three friends **complimented** my hair at lunch today, so I have already booked my next **trim** for early February, and this time I feel much more confident.",
+      "chunks": [
+        [
+          "However, three friends **complimented** my hair",
+          "하지만 친구 세 명이 내 머리를 칭찬했다"
+        ],
+        [
+          "at lunch today,",
+          "오늘 점심때"
+        ],
+        [
+          "so I have already booked my next **trim**",
+          "그래서 나는 벌써 다음 다듬기를 예약했다"
+        ],
+        [
+          "for early February,",
+          "2월 초로"
+        ],
+        [
+          "and this time",
+          "그리고 이번에는"
+        ],
+        [
+          "I feel much more confident.",
+          "훨씬 더 자신이 있다"
+        ]
+      ],
+      "b2": true
+    }
+  ],
+  "words": [
+    [
+      "barber",
+      "이발사"
+    ],
+    [
+      "appointment",
+      "예약, 약속"
+    ],
+    [
+      "nervous",
+      "긴장한, 초조한"
+    ],
+    [
+      "stylist",
+      "미용사"
+    ],
+    [
+      "describe",
+      "묘사하다, 설명하다"
+    ],
+    [
+      "length",
+      "길이"
+    ],
+    [
+      "suit",
+      "어울리다"
+    ],
+    [
+      "wax",
+      "왁스"
+    ],
+    [
+      "charge",
+      "(요금을) 받다, 청구하다"
+    ],
+    [
+      "compliment",
+      "칭찬하다"
+    ],
+    [
+      "trim",
+      "(머리) 다듬기"
+    ]
+  ],
+  "syn": {
+    "appointment": [
+      "booking",
+      "reservation"
+    ],
+    "nervous": [
+      "anxious",
+      "worried"
+    ],
+    "stylist": [
+      "hairdresser"
+    ],
+    "describe": [
+      "explain"
+    ],
+    "compliment": [
+      "praise"
+    ],
+    "trim": [
+      "haircut",
+      "cut"
+    ]
+  },
+  "points": [
+    {
+      "title": "used to와 am going to: 예전의 습관과 앞으로의 다짐",
+      "body": "1번 문장 `I used to get my hair cut`은 '예전에는 늘 머리를 잘랐다(지금은 아니다)'는 뜻이에요. `used to + 동사원형`은 과거에 반복했지만 지금은 끝난 습관을 말해요. 반대로 5번 문장 `I am going to be brave`는 '용기를 낼 거야'라는 앞으로의 다짐이에요. 한 글 안에서 지난 습관(used to)과 새로 하려는 일(am going to)이 대비되며 이야기가 바뀌는 지점을 보여 줘요."
+    },
+    {
+      "title": "twice as much as: 배수로 비교하기",
+      "body": "9번 문장 `charged almost twice as much as Mr. Oh`는 '오 씨 아저씨보다 거의 두 배를 받았다'는 뜻이에요. `twice/three times + as much as + 비교 대상` 순서로 몇 배인지 말해요. `as Mr. Oh`는 사람 이름이지만 실제로는 '오 씨 아저씨가 받던 값'과 비교하는 거예요. 10번 문장의 `complimented`(칭찬했다)는 철자가 비슷한 complemented(보완했다)와 헷갈리기 쉬우니 i와 e를 구분해 두세요."
+    }
+  ],
+  "answers": [
+    "거의 12년 동안 나는 아파트 근처의 작은 가게에서 머리를 자르곤 했고, 무엇 하나 설명할 필요가 없었다.",
+    "이발사 오 씨 아저씨는 내가 앉으면 그냥 고개를 끄덕였고, 20분 뒤면 나는 늘 똑같은 모습이었다.",
+    "그런데 지난달 그가 은퇴하기로 했고, 문에 붙은 종이 안내문은 30년 동안 찾아 준 손님들에게 고마움을 전했다.",
+    "그래서 나는 조금 긴장되긴 했지만 시내의 밝은 새 미용실에 오늘 아침으로 예약을 했다.",
+    "버스에서 나는 \"이번에는 용기를 내서 다른 걸 해 볼 거야\"라고 계속 혼잣말을 했다.",
+    "차분한 목소리의 젊은 여성 미용사는 내가 원하는 스타일을 설명해 달라고 했지만, 나는 그것을 한 번도 제대로 생각해 본 적이 없다는 걸 깨달았다.",
+    "결국 그녀는 태블릿으로 사진 몇 장을 보여 주었고, 우리는 윗머리를 조금 더 길게 남긴 짧은 머리를 골랐다.",
+    "그녀는 일하면서 옆머리를 조금 더 짧게 하면 내 얼굴형에 어울릴 거라고 설명했고, 왁스를 조금 쓰는 법도 보여 주었다.",
+    "그 미용실은 오 씨 아저씨보다 거의 두 배를 받았고, 솔직히 거울 속 내 모습을 처음 봤을 때 깜짝 놀랐다.",
+    "하지만 오늘 점심때 친구 세 명이 내 머리를 칭찬해서 나는 벌써 2월 초로 다음 다듬기 예약을 했고, 이번에는 훨씬 더 자신이 있다."
+  ],
+  "advanced": [
+    {
+      "word": "loyal",
+      "meaning": "충실한, 단골의",
+      "confuse": "royal(왕실의)과 혼동 주의",
+      "example": "I was a **loyal** customer of Mr. Oh for twelve years.",
+      "example_ko": "나는 12년 동안 오 씨 아저씨 가게의 단골손님이었습니다."
+    },
+    {
+      "word": "hesitant",
+      "meaning": "망설이는, 주저하는",
+      "confuse": null,
+      "example": "I felt **hesitant** about trying a salon downtown.",
+      "example_ko": "나는 시내 미용실에 가 보는 것을 망설였습니다."
+    },
+    {
+      "word": "consultation",
+      "meaning": "상담",
+      "confuse": null,
+      "example": "The **consultation** with the stylist took longer than the cut.",
+      "example_ko": "미용사와의 상담이 머리 자르는 것보다 오래 걸렸습니다."
+    },
+    {
+      "word": "flatter",
+      "meaning": "(외모를) 돋보이게 하다",
+      "confuse": "flutter(펄럭이다)와 혼동 주의",
+      "example": "Shorter sides **flatter** the shape of my face.",
+      "example_ko": "짧은 옆머리가 내 얼굴형을 돋보이게 합니다."
+    },
+    {
+      "word": "pricey",
+      "meaning": "값비싼",
+      "confuse": "priceless(값을 매길 수 없이 귀한)와 혼동 주의",
+      "example": "The new salon was a bit **pricey**.",
+      "example_ko": "새 미용실은 값이 좀 비쌌습니다."
+    },
+    {
+      "word": "makeover",
+      "meaning": "변신, 단장",
+      "confuse": null,
+      "example": "The new haircut felt like a small **makeover**.",
+      "example_ko": "새 머리 모양은 작은 변신처럼 느껴졌습니다."
+    },
+    {
+      "word": "comfort zone",
+      "meaning": "익숙한 영역",
+      "confuse": null,
+      "example": "Visiting a new salon took me out of my **comfort zone**.",
+      "example_ko": "새 미용실에 가면서 나는 익숙한 영역을 벗어났습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용으로 알맞은 것은?",
+      "options": [
+        "단골 이발소가 문을 닫아 처음으로 새 미용실에 가 본 이야기",
+        "오래 다닌 이발사에게 새 머리 모양을 부탁한 이야기",
+        "미용실에서 머리 자르는 일을 배운 이야기"
+      ],
+      "answer": 0,
+      "ref": [
+        3,
+        4,
+        10
+      ],
+      "why": "오 씨 아저씨가 은퇴해서 시내의 새 미용실을 처음 예약해 다녀온 이야기예요. 새 머리는 오 씨 아저씨가 아니라 새 미용사가 해 주었어요."
+    },
+    {
+      "q": "새 미용실의 머리값은 오 씨 아저씨 가게와 비교해 어땠나요?",
+      "options": [
+        "거의 같았다",
+        "절반 정도였다",
+        "거의 두 배였다"
+      ],
+      "answer": 2,
+      "ref": [
+        9
+      ],
+      "why": "`charged almost twice as much as Mr. Oh`는 오 씨 아저씨보다 거의 두 배를 받았다는 뜻이에요."
+    },
+    {
+      "q": "10번 문장을 읽고 알 수 있는 것은?",
+      "options": [
+        "나는 새 미용실에 다시 갈 생각이다",
+        "친구들은 새 머리를 마음에 들어 하지 않았다",
+        "다음 예약은 오 씨 아저씨 가게에 했다"
+      ],
+      "answer": 0,
+      "ref": [
+        10
+      ],
+      "why": "친구들이 칭찬해서 벌써 2월 초로 다음 다듬기(trim)를 예약했으니, 새 미용실에 다시 갈 거예요. 오 씨 아저씨는 은퇴했어요."
+    }
+  ],
+  "photo_scene": "Close-up from the side of a young man with a fresh short haircut while a female hairdresser's hands gently shape the top of his hair with a little wax, in a bright modern salon with soft morning daylight.",
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "For twelve years, I used to get my hair cut at a small shop.",
+          "chunks": [
+            [
+              "For twelve years,",
+              "12년 동안"
+            ],
+            [
+              "I used to get my hair cut",
+              "나는 머리를 자르곤 했다"
+            ],
+            [
+              "at a small shop.",
+              "작은 가게에서"
+            ]
+          ]
+        },
+        {
+          "en": "The **barber**, Mr. Oh, always gave me the same cut.",
+          "chunks": [
+            [
+              "The **barber**, Mr. Oh,",
+              "이발사 오 씨 아저씨는"
+            ],
+            [
+              "always gave me the same cut.",
+              "늘 내게 똑같은 머리를 해 주었다"
+            ]
+          ]
+        },
+        {
+          "en": "Last month, he decided to retire.",
+          "chunks": [
+            [
+              "Last month,",
+              "지난달"
+            ],
+            [
+              "he decided to retire.",
+              "그는 은퇴하기로 했다"
+            ]
+          ]
+        },
+        {
+          "en": "So I made an **appointment** at a new salon, but I felt **nervous**.",
+          "chunks": [
+            [
+              "So I made an **appointment**",
+              "그래서 나는 예약을 했다"
+            ],
+            [
+              "at a new salon,",
+              "새 미용실에"
+            ],
+            [
+              "but I felt **nervous**.",
+              "하지만 긴장되었다"
+            ]
+          ]
+        },
+        {
+          "en": "On the bus, I said to myself, \"Be brave and try something new.\"",
+          "chunks": [
+            [
+              "On the bus, I said to myself,",
+              "버스에서 나는 혼잣말을 했다"
+            ],
+            [
+              "\"Be brave",
+              "\"용기를 내"
+            ],
+            [
+              "and try something new.\"",
+              "그리고 새로운 걸 해 봐\""
+            ]
+          ]
+        },
+        {
+          "en": "The **stylist** asked me to **describe** my style, but I did not know.",
+          "chunks": [
+            [
+              "The **stylist** asked me",
+              "미용사가 내게 부탁했다"
+            ],
+            [
+              "to **describe** my style,",
+              "내 스타일을 설명해 달라고"
+            ],
+            [
+              "but I did not know.",
+              "하지만 나는 몰랐다"
+            ]
+          ]
+        },
+        {
+          "en": "She showed me photos, and we chose a short cut with more **length** on top.",
+          "chunks": [
+            [
+              "She showed me photos,",
+              "그녀는 사진을 보여 주었고"
+            ],
+            [
+              "and we chose a short cut",
+              "우리는 짧은 머리를 골랐다"
+            ],
+            [
+              "with more **length** on top.",
+              "윗부분이 더 긴"
+            ]
+          ]
+        },
+        {
+          "en": "She said shorter sides **suit** my face, and she showed me how to use **wax**.",
+          "chunks": [
+            [
+              "She said",
+              "그녀는 말했다"
+            ],
+            [
+              "shorter sides **suit** my face,",
+              "짧은 옆머리가 내 얼굴에 어울린다고"
+            ],
+            [
+              "and she showed me",
+              "그리고 내게 보여 주었다"
+            ],
+            [
+              "how to use **wax**.",
+              "왁스 쓰는 법을"
+            ]
+          ]
+        },
+        {
+          "en": "The salon **charged** twice Mr. Oh's price, and I have never paid so much.",
+          "chunks": [
+            [
+              "The salon **charged**",
+              "그 미용실은 받았다"
+            ],
+            [
+              "twice Mr. Oh's price,",
+              "오 씨 아저씨 가게의 두 배를"
+            ],
+            [
+              "and I have never paid so much.",
+              "나는 그렇게 많이 내 본 적이 없다"
+            ]
+          ]
+        },
+        {
+          "en": "But three friends **complimented** my hair, so I booked my next **trim** for February.",
+          "chunks": [
+            [
+              "But three friends **complimented** my hair,",
+              "하지만 친구 세 명이 내 머리를 칭찬해서"
+            ],
+            [
+              "so I booked my next **trim**",
+              "나는 다음 다듬기를 예약했다"
+            ],
+            [
+              "for February.",
+              "2월로"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "12년 동안 나는 작은 가게에서 머리를 자르곤 했다.",
+        "이발사 오 씨 아저씨는 늘 내게 똑같은 머리를 해 주었다.",
+        "지난달 그는 은퇴하기로 했다.",
+        "그래서 나는 새 미용실에 예약을 했지만, 긴장되었다.",
+        "버스에서 나는 \"용기를 내서 새로운 걸 해 봐\"라고 혼잣말을 했다.",
+        "미용사가 내 스타일을 설명해 달라고 했지만, 나는 알지 못했다.",
+        "그녀는 사진을 보여 주었고, 우리는 윗부분이 더 긴 짧은 머리를 골랐다.",
+        "그녀는 짧은 옆머리가 내 얼굴에 어울린다고 말하고, 왁스 쓰는 법을 보여 주었다.",
+        "그 미용실은 오 씨 아저씨 가게의 두 배를 받았고, 나는 그렇게 많이 내 본 적이 없다.",
+        "하지만 친구 세 명이 내 머리를 칭찬해서, 나는 2월로 다음 다듬기를 예약했다."
+      ]
+    }
+  }
+}
