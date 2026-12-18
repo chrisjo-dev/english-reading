@@ -1,0 +1,149 @@
+{
+ "title_ko": "A winter night at a mountain temple lodge",
+ "summary_ko": "This JLPT N3 Japanese passage describes a winter night a traveler spends with a friend at a shukubo, a lodge inside a mountain temple. It is a made-up story for learners, covering a meat-free temple dinner and an early-morning sutra session in a cold main hall.",
+ "topic": "Night at a temple",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "shukubo",
+  "temple food",
+  "mountain temple",
+  "night at a temple"
+ ],
+ "words": [
+  [
+   "{鐘|かね}",
+   "bell"
+  ],
+  [
+   "{宿坊|しゅくぼう}",
+   "shukubo (lodging at a Buddhist temple)"
+  ],
+  [
+   "{泊|と}まる",
+   "to stay (overnight)"
+  ],
+  [
+   "{精進料理|しょうじんりょうり}",
+   "Buddhist vegetarian cuisine"
+  ],
+  [
+   "おかわり",
+   "a second helping, refill"
+  ],
+  [
+   "{暖房|だんぼう}",
+   "heating"
+  ],
+  [
+   "{急|いそ}ぐ",
+   "to hurry"
+  ],
+  [
+   "しびれる",
+   "to go numb"
+  ],
+  [
+   "{正座|せいざ}",
+   "sitting formally on one's knees (seiza)"
+  ],
+  [
+   "{崩|くず}す",
+   "to relax (one's posture), to break down"
+  ],
+  [
+   "{澄|す}む",
+   "to be clear"
+  ],
+  [
+   "{紅葉|こうよう}",
+   "autumn leaves"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ながら and ～てしまいました",
+   "body": "`{言|い}いながら` and `{笑|わら}いながら` mean \"while saying\" and \"while laughing\": one person doing two actions at the same time. Drop ます from the ます-form and add `ながら`. In `つらくなってしまいました`, `～てしまう` shows that something unwanted happened, with a feeling of regret."
+  },
+  {
+   "title": "～ているうちに (while ~ing)",
+   "body": "`{聞|き}いているうちに` means \"while I was listening.\" Use it when a change happens without you noticing while you keep doing something. Here, the writer's legs went numb while listening to the sutras."
+  }
+ ],
+ "answers": [
+  "I woke up to the \"gong\" of a bell, and the clock still said 5:30 in the morning.",
+  "Since yesterday afternoon, my friend and I have been staying at a \"shukubo,\" a lodge in a temple on top of a mountain.",
+  "Dinner was Buddhist vegetarian cuisine with no meat or fish, and many kinds of dishes such as tofu and sesame were laid out.",
+  "Even without meat the flavors were rich, and my friend had a second bowl of rice, saying \"This is good.\"",
+  "At night the room's only heating was one small stove, so we got into thick futons and went to bed at 10.",
+  "There was sutra reading in the main hall from 6 in the morning, so we hurried there along the dark corridor.",
+  "The floor of the main hall was cold, and while I was listening to the sutras my legs went numb, and sitting on my knees became painful.",
+  "When it was over, a young monk laughed and told us, \"You can relax your legs, you know.\"",
+  "After eating rice porridge for breakfast, I walked in the garden; there was thin ice on the pond and the air was clear.",
+  "I spent quiet time there and even my heart felt lighter, so I'd like to come again in the autumn-leaf season."
+ ],
+ "advanced": [
+  {
+   "word": "{宿泊|しゅくはく}する",
+   "meaning": "to stay (at a lodging)",
+   "confuse": "It means the same as `{泊|と}まる`, but `{宿泊|しゅくはく}する` is used in formal settings like notices and bookings.",
+   "example": "{山|やま}の{上|うえ}のお{寺|てら}に、{友|とも}だちと{一晩|ひとばん}**{宿泊|しゅくはく}しました**。",
+   "example_ko": "My friend and I stayed one night at a temple on top of a mountain."
+  },
+  {
+   "word": "{修行|しゅぎょう}",
+   "meaning": "religious training, ascetic practice",
+   "confuse": "`{修業|しゅうぎょう}` is learning a trade or skill; `{修行|しゅぎょう}` is Buddhist training or training the mind.",
+   "example": "お{坊|ぼう}さんたちは、{毎朝|まいあさ}お{経|きょう}を{読|よ}む**{修行|しゅぎょう}**をしています。",
+   "example_ko": "The monks practice reading sutras every morning as part of their training."
+  },
+  {
+   "word": "{素朴|そぼく}",
+   "meaning": "simple, plain",
+   "confuse": null,
+   "example": "{精進料理|しょうじんりょうり}は**{素朴|そぼく}**ですが、どれも{味|あじ}がしっかりしていました。",
+   "example_ko": "Temple food is simple, but every dish had a rich flavor."
+  },
+  {
+   "word": "{静寂|せいじゃく}",
+   "meaning": "silence, stillness",
+   "confuse": null,
+   "example": "{朝|あさ}の{本堂|ほんどう}は**{静寂|せいじゃく}**に{包|つつ}まれていました。",
+   "example_ko": "The main hall in the morning was wrapped in silence."
+  },
+  {
+   "word": "{清々|すがすが}しい",
+   "meaning": "refreshing",
+   "confuse": "`{涼|すず}しい` is about a cool temperature; `{清々|すがすが}しい` is about air or a mood that feels clean and refreshing.",
+   "example": "{池|いけ}に{氷|こおり}が{張|は}った{庭|にわ}の{空気|くうき}は、とても**{清々|すがすが}しかった**です。",
+   "example_ko": "The air in the garden, with ice on the pond, was very refreshing."
+  },
+  {
+   "word": "{心身|しんしん}",
+   "meaning": "body and mind",
+   "confuse": null,
+   "example": "お{寺|てら}で{静|しず}かに{過|す}ごして、**{心身|しんしん}**ともに{軽|かる}くなりました。",
+   "example_ko": "After spending quiet time at the temple, I felt lighter in both body and mind."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "I woke up at 5:30 in the morning to the \"gong\" of a bell.",
+    "My friend and I are staying at a temple's shukubo.",
+    "Dinner was Buddhist vegetarian food with no meat.",
+    "My friend had a second bowl of rice.",
+    "The room's only heating was a small stove.",
+    "At 6 in the morning, I hurried to the main hall.",
+    "After sitting on my knees for a long time, my legs went numb.",
+    "The monk said, \"You can relax your legs.\"",
+    "There was ice on the garden pond, and the air was clean.",
+    "Next time I want to come again in the autumn-leaf season."
+   ]
+  }
+ }
+}
