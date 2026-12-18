@@ -2,6 +2,7 @@
 import { kakaoToken, kakaoApp } from './kakao.js';
 import { events } from './events.js';
 import { appStats, prune } from './appstats.js';
+import { appleRevoke } from './apple.js';
 import { scheduled, CRON_PUBLISHED } from './watch.js';
 
 export default {
@@ -11,6 +12,7 @@ export default {
     if (pathname === '/kakao/app') return kakaoApp(request, env);
     if (pathname === '/events') return events(request, env);
     if (pathname === '/app/stats') return appStats(request, env);
+    if (pathname === '/apple/revoke') return appleRevoke(request, env);
     return new Response('Not Found', { status: 404, headers: { 'Cache-Control': 'no-store' } });
   },
   async scheduled(event, env, ctx) {
