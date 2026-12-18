@@ -14,6 +14,6 @@ export default {
   },
   async scheduled(event, env, ctx) {
     ctx.waitUntil(scheduled(event, env));
-    if (event.cron === CRON_PUBLISHED) ctx.waitUntil(prune(env).catch(() => false)); // 하루 한 번: 앱 통계 보관 기간 정리
+    if (event.cron === CRON_PUBLISHED) ctx.waitUntil(prune(env).then((ok) => ok || console.error('app_days prune failed'), (e) => console.error('app_days prune failed', e))); // 하루 한 번: 앱 통계 보관 기간 정리. 실패는 로그로 남긴다(처리방침의 2년 삭제 약속)
   },
 };
