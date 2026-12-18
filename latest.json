@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "words_total": 1809,
+ "date": "2026-12-19",
+ "words_total": 1821,
  "langs": {
   "en": {
    "count": 77,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 52,
-   "latest": "2026-12-18",
-   "topic": "영구동토 탄소",
+   "count": 53,
+   "latest": "2026-12-19",
+   "topic": "하이델베르크 성",
    "sentences": [
-    "Forschende des Max-Planck-Instituts für Meteorologie in Hamburg haben untersucht, was mit dem **gefrorenen** Boden der Arktis bei steigenden Temperaturen passiert.",
-    "In diesem Boden, dem sogenannten Permafrost, ist etwa anderthalbmal so viel **Kohlenstoff** **gespeichert** wie in der gesamten Atmosphäre.",
-    "Wenn der Boden **auftaut**, könnten große Mengen davon als Kohlendioxid oder Methan in die Luft gelangen und den Klimawandel **verstärken**.",
-    "Gleichzeitig zeigen Bilder von Satelliten, dass die Arktis seit Jahren grüner wird, weil sich dort immer mehr **Sträucher** ausbreiten."
+    "Nachdem ich die ganze Woche im Büro gesessen hatte, machte ich am Samstag endlich einen **Ausflug** nach Heidelberg.",
+    "Als ich am Fluss ankam, lag noch dichter **Nebel** über dem Wasser, und die Dächer der Altstadt waren kaum zu sehen.",
+    "Ich ging über die Alte Brücke, wo ein bronzener **Affe** mit einem **Spiegel** in der Hand die Besucher begrüßt.",
+    "Viele Touristen **berühren** seine Finger, weil man angeblich nach Heidelberg zurückkehrt, wenn man das tut."
    ],
    "chips": [
     "10문장",
@@ -164,55 +164,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "함부르크에 있는 막스 플랑크 기상학 연구소의 연구자들은 기온이 오를 때 북극의 얼어붙은 땅에 무슨 일이 일어나는지 조사했습니다.",
+   "answer": "일주일 내내 사무실에 앉아 있던 저는 토요일에 드디어 하이델베르크로 나들이를 갔습니다.",
    "words": [
     [
-     "gefroren",
-     "얼어붙은, 언"
+     "Ausflug",
+     "나들이, 소풍 (남성 der, 복수 Ausflüge)"
     ],
     [
-     "Kohlenstoff",
-     "탄소 (남성 der)"
+     "Nebel",
+     "안개 (남성 der, 복수 Nebel)"
     ],
     [
-     "speichern",
-     "저장하다"
+     "Affe",
+     "원숭이 (남성 der, 복수 Affen)"
     ],
     [
-     "auftauen",
-     "녹다, 해동되다"
+     "Spiegel",
+     "거울 (남성 der, 복수 Spiegel)"
     ],
     [
-     "verstärken",
-     "강화하다, 심화시키다"
+     "berühren",
+     "만지다, 건드리다"
     ],
     [
-     "Strauch",
-     "관목, 덤불 (남성 der, 복수 Sträucher)"
+     "Ruine",
+     "폐허 (여성 die, 복수 Ruinen)"
     ],
     [
-     "ausgleichen",
-     "상쇄하다, 메우다"
+     "Sandstein",
+     "사암 (남성 der, 복수 Sandsteine)"
     ],
     [
-     "Szenario",
-     "시나리오 (중성 das, 복수 Szenarien)"
+     "verschwinden",
+     "사라지다"
     ],
     [
-     "freisetzen",
-     "방출하다"
+     "Ufer",
+     "강가, 물가 (중성 das, 복수 Ufer)"
     ],
     [
-     "Wachstum",
-     "성장 (중성 das)"
+     "anstrengend",
+     "힘든, 고된"
     ],
     [
-     "verdrängen",
-     "밀어내다, 몰아내다"
+     "Thermoskanne",
+     "보온병 (여성 die, 복수 Thermoskannen)"
     ],
     [
-     "berücksichtigen",
-     "고려하다"
+     "fehlen",
+     "그립다, 아쉽다"
     ]
    ],
    "review": {
@@ -223,6 +223,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-19",
+   "topic": "하이델베르크 성"
+  },
   {
    "lang": "en",
    "day": "2026-12-18",
@@ -322,14 +327,9 @@
    "lang": "ja",
    "day": "2026-12-12",
    "topic": "항구 아침시장"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-12",
-   "topic": "뤼베크 홀스텐 문"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-18/en/"
+  "en": "/de/2026-12-19/en/"
  }
 }
