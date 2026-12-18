@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-19",
+  "category": "culture",
+  "topic": "하이델베르크 성",
+  "title_ko": "안개 걷힌 하이델베르크 성",
+  "headline": "Ein Tag in Heidelberg",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 6분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-plusquamperfekt"
+    ],
+    "a": [
+      "a-praeteritum-modal"
+    ]
+  },
+  "keywords": [
+    "옛 다리",
+    "원숭이 조각",
+    "성 폐허",
+    "주말 강변 산책"
+  ],
+  "summary_ko": "한 주 내내 일한 직장인이 토요일에 하이델베르크로 떠난 하루를 지어낸 이야기로 쓴 B1~B2 독일어 지문이에요. 안개 낀 강가에서 시작해 다리 위 원숭이 조각, 붉은 사암으로 된 성 폐허, 강 건너 산책길의 저녁 불빛까지 이어져요.",
+  "photo_scene": "Close-up on a cold misty December morning of a small bronze monkey statue holding a round mirror on an old stone bridge, a river and red sandstone castle ruins softly blurred in the fog behind, pale grey light.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Nachdem ich die ganze Woche im Büro gesessen hatte, machte ich am Samstag endlich einen **Ausflug** nach Heidelberg.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nachdem ich die ganze Woche",
+          "내가 일주일 내내"
+        ],
+        [
+          "im Büro gesessen hatte,",
+          "사무실에 앉아 있었던 뒤라"
+        ],
+        [
+          "machte ich am Samstag",
+          "나는 토요일에 했다"
+        ],
+        [
+          "endlich einen **Ausflug**",
+          "드디어 나들이를"
+        ],
+        [
+          "nach Heidelberg.",
+          "하이델베르크로"
+        ]
+      ]
+    },
+    {
+      "en": "Als ich am Fluss ankam, lag noch dichter **Nebel** über dem Wasser, und die Dächer der Altstadt waren kaum zu sehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich am Fluss ankam,",
+          "내가 강가에 도착했을 때"
+        ],
+        [
+          "lag noch dichter **Nebel**",
+          "아직 짙은 안개가 깔려 있었다"
+        ],
+        [
+          "über dem Wasser,",
+          "물 위에"
+        ],
+        [
+          "und die Dächer der Altstadt",
+          "그리고 구시가지의 지붕들은"
+        ],
+        [
+          "waren kaum zu sehen.",
+          "거의 보이지 않았다"
+        ]
+      ]
+    },
+    {
+      "en": "Ich ging über die Alte Brücke, wo ein bronzener **Affe** mit einem **Spiegel** in der Hand die Besucher begrüßt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich ging",
+          "나는 걸어갔다"
+        ],
+        [
+          "über die Alte Brücke,",
+          "옛 다리를 건너"
+        ],
+        [
+          "wo ein bronzener **Affe**",
+          "그곳에서는 청동 원숭이가"
+        ],
+        [
+          "mit einem **Spiegel** in der Hand",
+          "손에 거울을 들고"
+        ],
+        [
+          "die Besucher begrüßt.",
+          "방문객을 맞이한다"
+        ]
+      ]
+    },
+    {
+      "en": "Viele Touristen **berühren** seine Finger, weil man angeblich nach Heidelberg zurückkehrt, wenn man das tut.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele Touristen",
+          "많은 관광객이"
+        ],
+        [
+          "**berühren** seine Finger,",
+          "그의 손가락을 만진다"
+        ],
+        [
+          "weil man angeblich",
+          "왜냐하면 듣자 하니"
+        ],
+        [
+          "nach Heidelberg zurückkehrt,",
+          "하이델베르크에 다시 오게 되기 때문에"
+        ],
+        [
+          "wenn man das tut.",
+          "그렇게 하면"
+        ]
+      ]
+    },
+    {
+      "en": "Danach stieg ich einen steilen Weg zum Schloss hinauf, einer schon vor langer Zeit zerstörten **Ruine** aus rotem **Sandstein**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Danach stieg ich",
+          "그다음 나는 올라갔다"
+        ],
+        [
+          "einen steilen Weg",
+          "가파른 길을"
+        ],
+        [
+          "zum Schloss hinauf,",
+          "성까지 (올라갔다)"
+        ],
+        [
+          "einer schon vor langer Zeit zerstörten **Ruine**",
+          "오래전에 이미 부서진 폐허인"
+        ],
+        [
+          "aus rotem **Sandstein**.",
+          "붉은 사암으로 된"
+        ]
+      ]
+    },
+    {
+      "en": "Oben war der Nebel inzwischen **verschwunden**, und von der Terrasse hatte ich einen herrlichen Blick auf den Fluss und die Altstadt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Oben war der Nebel",
+          "위에서는 안개가"
+        ],
+        [
+          "inzwischen **verschwunden**,",
+          "그새 사라져 있었다"
+        ],
+        [
+          "und von der Terrasse",
+          "그리고 테라스에서"
+        ],
+        [
+          "hatte ich einen herrlichen Blick",
+          "나는 멋진 전망을 얻었다"
+        ],
+        [
+          "auf den Fluss und die Altstadt.",
+          "강과 구시가지를 바라보는"
+        ]
+      ]
+    },
+    {
+      "en": "Da es im Dezember früh dunkel wird, wollte ich unbedingt noch den Philosophenweg am gegenüberliegenden **Ufer** entlanggehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Da es im Dezember",
+          "12월에는"
+        ],
+        [
+          "früh dunkel wird,",
+          "일찍 어두워지기 때문에"
+        ],
+        [
+          "wollte ich unbedingt noch",
+          "나는 꼭 아직 ~하고 싶었다"
+        ],
+        [
+          "den Philosophenweg",
+          "철학자의 길을"
+        ],
+        [
+          "am gegenüberliegenden **Ufer**",
+          "맞은편 강가에 있는"
+        ],
+        [
+          "entlanggehen.",
+          "따라 걷기를"
+        ]
+      ]
+    },
+    {
+      "en": "Hätte ich bequemere Schuhe angezogen, wäre der steile Aufstieg über die vielen Stufen sicher weniger **anstrengend** gewesen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Hätte ich",
+          "내가 ~했더라면"
+        ],
+        [
+          "bequemere Schuhe angezogen,",
+          "더 편한 신발을 신었더라면"
+        ],
+        [
+          "wäre der steile Aufstieg",
+          "가파른 오르막은"
+        ],
+        [
+          "über die vielen Stufen",
+          "수많은 계단을 지나는"
+        ],
+        [
+          "sicher weniger **anstrengend** gewesen.",
+          "분명 덜 힘들었을 것이다"
+        ]
+      ]
+    },
+    {
+      "en": "Dort setzte ich mich auf eine Bank, trank Tee aus meiner **Thermoskanne** und sah zu, wie die Lichter der Stadt angingen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dort setzte ich mich",
+          "그곳에서 나는 앉았다"
+        ],
+        [
+          "auf eine Bank,",
+          "벤치에"
+        ],
+        [
+          "trank Tee",
+          "차를 마셨다"
+        ],
+        [
+          "aus meiner **Thermoskanne**",
+          "내 보온병에 담긴"
+        ],
+        [
+          "und sah zu,",
+          "그리고 지켜보았다"
+        ],
+        [
+          "wie die Lichter der Stadt angingen.",
+          "도시의 불빛이 켜지는 것을"
+        ]
+      ]
+    },
+    {
+      "en": "Je länger ich auf der Rückfahrt aus dem Fenster sah, desto klarer wurde mir, wie sehr mir die frische Luft **gefehlt** hatte.",
+      "b2": true,
+      "chunks": [
+        [
+          "Je länger ich",
+          "내가 오래 ~할수록"
+        ],
+        [
+          "auf der Rückfahrt",
+          "돌아오는 길에"
+        ],
+        [
+          "aus dem Fenster sah,",
+          "창밖을 볼수록"
+        ],
+        [
+          "desto klarer wurde mir,",
+          "그만큼 더 분명해졌다"
+        ],
+        [
+          "wie sehr mir die frische Luft",
+          "맑은 공기가 얼마나"
+        ],
+        [
+          "**gefehlt** hatte.",
+          "그리웠었는지"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Ausflug",
+      "나들이, 소풍 (남성 der, 복수 Ausflüge)"
+    ],
+    [
+      "Nebel",
+      "안개 (남성 der, 복수 Nebel)"
+    ],
+    [
+      "Affe",
+      "원숭이 (남성 der, 복수 Affen)"
+    ],
+    [
+      "Spiegel",
+      "거울 (남성 der, 복수 Spiegel)"
+    ],
+    [
+      "berühren",
+      "만지다, 건드리다"
+    ],
+    [
+      "Ruine",
+      "폐허 (여성 die, 복수 Ruinen)"
+    ],
+    [
+      "Sandstein",
+      "사암 (남성 der, 복수 Sandsteine)"
+    ],
+    [
+      "verschwinden",
+      "사라지다"
+    ],
+    [
+      "Ufer",
+      "강가, 물가 (중성 das, 복수 Ufer)"
+    ],
+    [
+      "anstrengend",
+      "힘든, 고된"
+    ],
+    [
+      "Thermoskanne",
+      "보온병 (여성 die, 복수 Thermoskannen)"
+    ],
+    [
+      "fehlen",
+      "그립다, 아쉽다"
+    ]
+  ],
+  "forms": {
+    "verschwinden": [
+      "verschwunden"
+    ],
+    "fehlen": [
+      "gefehlt"
+    ]
+  },
+  "syn": {
+    "Ausflug": [
+      "Tagesausflug"
+    ],
+    "Nebel": [
+      "Dunst"
+    ],
+    "berühren": [
+      "anfassen"
+    ],
+    "anstrengend": [
+      "mühsam"
+    ],
+    "Thermoskanne": [
+      "Thermosflasche"
+    ]
+  },
+  "points": [
+    {
+      "title": "Plusquamperfekt — 과거보다 더 앞선 일",
+      "body": "`Nachdem ich die ganze Woche im Büro gesessen hatte`는 토요일 나들이(`machte`, 과거)보다 먼저 끝난 일을 말해요. `hatte/war` + 과거분사가 과거완료(Plusquamperfekt)이고, `nachdem` 부문장에서 자주 씁니다. 부문장이라 `hatte`가 맨 끝에 와요. 마지막 문장의 `wie sehr mir die frische Luft gefehlt hatte`도 깨닫기 전부터 이어진 그리움이라 과거완료를 썼습니다."
+    },
+    {
+      "title": "je ... desto — ~할수록 더 ~하다",
+      "body": "`Je länger ich ... aus dem Fenster sah, desto klarer wurde mir`는 '오래 볼수록 더 분명해졌다'는 뜻이에요. `je` 쪽은 부문장이라 동사 `sah`가 끝에 가고, `desto` 쪽은 `desto klarer` 바로 뒤에 동사 `wurde`가 옵니다. 두 쪽 모두 비교급(`länger`, `klarer`)을 써요."
+    }
+  ],
+  "answers": [
+    "일주일 내내 사무실에 앉아 있던 저는 토요일에 드디어 하이델베르크로 나들이를 갔습니다.",
+    "강가에 도착했을 때는 아직 물 위에 짙은 안개가 깔려 있어서 구시가지 지붕들이 거의 보이지 않았습니다.",
+    "저는 옛 다리를 건넜는데, 그곳에서는 손에 거울을 든 청동 원숭이가 방문객을 맞이합니다.",
+    "많은 관광객이 원숭이의 손가락을 만지는데, 그렇게 하면 하이델베르크에 다시 오게 된다는 말이 있기 때문입니다.",
+    "그다음 저는 가파른 길을 따라 성으로 올라갔는데, 성은 오래전에 부서진 붉은 사암 폐허입니다.",
+    "위에 올라가니 그새 안개가 걷혀 있었고, 테라스에서 강과 구시가지가 멋지게 내려다보였습니다.",
+    "12월에는 일찍 어두워지기 때문에, 저는 맞은편 강가의 철학자의 길도 꼭 걸어 보고 싶었습니다.",
+    "더 편한 신발을 신었더라면 수많은 계단을 오르는 가파른 길이 분명 덜 힘들었을 것입니다.",
+    "그곳에서 저는 벤치에 앉아 보온병에 담아 온 차를 마시며 도시의 불빛이 하나둘 켜지는 것을 지켜보았습니다.",
+    "돌아오는 기차에서 창밖을 오래 볼수록, 맑은 공기가 얼마나 그리웠는지 더 분명하게 느껴졌습니다."
+  ],
+  "advanced": [
+    {
+      "word": "angeblich",
+      "meaning": "듣자 하니, 소문에 따르면",
+      "confuse": "`angeblich`는 남에게서 들은 말이라 확실하지 않을 때, `anscheinend`는 보이는 대로 짐작할 때",
+      "example": "Der Brunnen bringt **angeblich** Glück.",
+      "example_ko": "그 분수는 행운을 가져다준다고 합니다."
+    },
+    {
+      "word": "gegenüberliegend",
+      "meaning": "맞은편의",
+      "confuse": null,
+      "example": "Wir wohnen im **gegenüberliegenden** Haus.",
+      "example_ko": "우리는 맞은편 집에 삽니다."
+    },
+    {
+      "word": "Aufstieg",
+      "meaning": "오르막, 등반 (남성 der, 복수 Aufstiege)",
+      "confuse": "`Abstieg`는 반대로 '내리막, 하산'",
+      "example": "Nach dem **Aufstieg** machten wir eine lange Pause.",
+      "example_ko": "오르막을 다 오른 뒤 우리는 오래 쉬었습니다."
+    },
+    {
+      "word": "zerfallen",
+      "meaning": "허물어지다, 무너지다",
+      "confuse": "`zerfallen`은 오랜 시간에 걸쳐 저절로 허물어지는 것, `zerstören`은 누군가 부수는 것",
+      "example": "Die alte Mauer ist langsam **zerfallen**.",
+      "example_ko": "그 오래된 담은 천천히 허물어졌습니다."
+    },
+    {
+      "word": "Aussicht",
+      "meaning": "전망, 경치 (여성 die, 복수 Aussichten)",
+      "confuse": "`Ansicht`는 '의견, 견해'",
+      "example": "Vom Turm hat man eine tolle **Aussicht**.",
+      "example_ko": "탑에서는 경치가 정말 좋습니다."
+    },
+    {
+      "word": "besichtigen",
+      "meaning": "구경하다, 관람하다",
+      "confuse": "`besuchen`은 사람이나 장소를 찾아가는 것, `besichtigen`은 건물이나 명소를 둘러보는 것",
+      "example": "Am Nachmittag **besichtigten** wir die Kirche.",
+      "example_ko": "오후에 우리는 그 교회를 둘러보았습니다."
+    },
+    {
+      "word": "dämmern",
+      "meaning": "날이 저물다, 어스름해지다",
+      "confuse": null,
+      "example": "Als wir zurückkamen, **dämmerte** es schon.",
+      "example_ko": "우리가 돌아왔을 때는 벌써 날이 저물고 있었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "하이델베르크 성을 다시 짓는 공사 소식",
+        "한 주를 마치고 하이델베르크에 다녀온 하루 나들이",
+        "하이델베르크에서 처음 시작한 회사 생활"
+      ],
+      "answer": 1,
+      "ref": [
+        1,
+        10
+      ],
+      "why": "일주일 내내 사무실에 있던 사람이 토요일에 하이델베르크로 나들이를 가서 다리, 성, 산책길을 둘러본 이야기예요."
+    },
+    {
+      "q": "다리 위 원숭이 조각이 손에 들고 있는 것은?",
+      "options": [
+        "거울",
+        "보온병",
+        "등불"
+      ],
+      "answer": 0,
+      "ref": [
+        3
+      ],
+      "why": "3번 문장에서 청동 원숭이가 손에 거울(Spiegel)을 들고 방문객을 맞이한다고 해요. 보온병은 글쓴이가 가져온 물건이에요."
+    },
+    {
+      "q": "8번 문장에서 알 수 있는 것은?",
+      "options": [
+        "글쓴이는 계단이 무서워서 오르지 않았다",
+        "글쓴이는 새로 산 편한 신발을 신고 갔다",
+        "글쓴이의 신발이 편하지 않아 오르막이 힘들었다"
+      ],
+      "answer": 2,
+      "ref": [
+        8
+      ],
+      "why": "'더 편한 신발을 신었더라면 덜 힘들었을 것'이라는 말은, 실제로는 편하지 않은 신발을 신어서 힘들었다는 뜻이에요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Nach einer langen Arbeitswoche machte ich einen **Ausflug** nach Heidelberg.",
+          "chunks": [
+            [
+              "Nach einer langen Arbeitswoche",
+              "긴 한 주 일을 마치고"
+            ],
+            [
+              "machte ich",
+              "나는 했습니다"
+            ],
+            [
+              "einen **Ausflug**",
+              "나들이를"
+            ],
+            [
+              "nach Heidelberg.",
+              "하이델베르크로"
+            ]
+          ]
+        },
+        {
+          "en": "Am Fluss lag noch dichter **Nebel**, und ich konnte die Altstadt kaum sehen.",
+          "chunks": [
+            [
+              "Am Fluss",
+              "강가에는"
+            ],
+            [
+              "lag noch dichter **Nebel**,",
+              "아직 짙은 안개가 깔려 있었고"
+            ],
+            [
+              "und ich konnte",
+              "나는 ~할 수 있었습니다"
+            ],
+            [
+              "die Altstadt",
+              "구시가지를"
+            ],
+            [
+              "kaum sehen.",
+              "거의 볼 수 없었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Auf der Alten Brücke steht ein **Affe** aus Metall mit einem **Spiegel**.",
+          "chunks": [
+            [
+              "Auf der Alten Brücke",
+              "옛 다리 위에는"
+            ],
+            [
+              "steht",
+              "서 있습니다"
+            ],
+            [
+              "ein **Affe** aus Metall",
+              "금속으로 된 원숭이가"
+            ],
+            [
+              "mit einem **Spiegel**.",
+              "거울을 든"
+            ]
+          ]
+        },
+        {
+          "en": "Viele Touristen **berühren** seine Finger, denn dann kommen sie wieder nach Heidelberg, sagt man.",
+          "chunks": [
+            [
+              "Viele Touristen",
+              "많은 관광객이"
+            ],
+            [
+              "**berühren** seine Finger,",
+              "그의 손가락을 만집니다"
+            ],
+            [
+              "denn dann kommen sie",
+              "그러면 그들이 온다고 하니까요"
+            ],
+            [
+              "wieder nach Heidelberg,",
+              "다시 하이델베르크에"
+            ],
+            [
+              "sagt man.",
+              "사람들이 그렇게 말합니다"
+            ]
+          ]
+        },
+        {
+          "en": "Dann ging ich zum Schloss hinauf, einer alten **Ruine** aus rotem **Sandstein**.",
+          "chunks": [
+            [
+              "Dann ging ich",
+              "그다음 나는 갔습니다"
+            ],
+            [
+              "zum Schloss hinauf,",
+              "성으로 올라"
+            ],
+            [
+              "einer alten **Ruine**",
+              "오래된 폐허인"
+            ],
+            [
+              "aus rotem **Sandstein**.",
+              "붉은 사암으로 된"
+            ]
+          ]
+        },
+        {
+          "en": "Oben war der Nebel **verschwunden**, und ich hatte einen schönen Blick auf die Stadt.",
+          "chunks": [
+            [
+              "Oben war der Nebel",
+              "위에서는 안개가"
+            ],
+            [
+              "**verschwunden**,",
+              "사라졌고"
+            ],
+            [
+              "und ich hatte",
+              "나는 가졌습니다"
+            ],
+            [
+              "einen schönen Blick",
+              "멋진 전망을"
+            ],
+            [
+              "auf die Stadt.",
+              "도시를 바라보는"
+            ]
+          ]
+        },
+        {
+          "en": "Danach wollte ich noch auf den Philosophenweg am anderen **Ufer** gehen.",
+          "chunks": [
+            [
+              "Danach wollte ich",
+              "그다음 나는 ~하고 싶었습니다"
+            ],
+            [
+              "noch auf den Philosophenweg",
+              "철학자의 길에도"
+            ],
+            [
+              "am anderen **Ufer**",
+              "건너편 강가의"
+            ],
+            [
+              "gehen.",
+              "가기를"
+            ]
+          ]
+        },
+        {
+          "en": "Meine Schuhe waren nicht bequem, und der Weg mit den vielen Stufen war **anstrengend**.",
+          "chunks": [
+            [
+              "Meine Schuhe",
+              "내 신발은"
+            ],
+            [
+              "waren nicht bequem,",
+              "편하지 않았고"
+            ],
+            [
+              "und der Weg",
+              "그 길은"
+            ],
+            [
+              "mit den vielen Stufen",
+              "계단이 많은"
+            ],
+            [
+              "war **anstrengend**.",
+              "힘들었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Oben trank ich Tee aus meiner **Thermoskanne** und sah die Lichter der Stadt.",
+          "chunks": [
+            [
+              "Oben trank ich Tee",
+              "위에서 나는 차를 마셨고"
+            ],
+            [
+              "aus meiner **Thermoskanne**",
+              "내 보온병에 든"
+            ],
+            [
+              "und sah",
+              "보았습니다"
+            ],
+            [
+              "die Lichter der Stadt.",
+              "도시의 불빛을"
+            ]
+          ]
+        },
+        {
+          "en": "Auf der Rückfahrt merkte ich: Die frische Luft hat mir sehr **gefehlt**.",
+          "chunks": [
+            [
+              "Auf der Rückfahrt",
+              "돌아오는 길에"
+            ],
+            [
+              "merkte ich:",
+              "나는 깨달았습니다"
+            ],
+            [
+              "Die frische Luft",
+              "맑은 공기가"
+            ],
+            [
+              "hat mir sehr **gefehlt**.",
+              "무척 그리웠다는 것을"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "긴 한 주 일을 마치고 저는 하이델베르크로 나들이를 갔습니다.",
+        "강가에는 아직 짙은 안개가 깔려 있어서 구시가지가 거의 보이지 않았습니다.",
+        "옛 다리 위에는 거울을 든 금속 원숭이가 서 있습니다.",
+        "많은 관광객이 원숭이의 손가락을 만지는데, 그러면 하이델베르크에 다시 온다고들 합니다.",
+        "그다음 저는 붉은 사암으로 된 오래된 폐허인 성으로 올라갔습니다.",
+        "위에서는 안개가 사라졌고, 도시가 멋지게 내려다보였습니다.",
+        "그다음 저는 건너편 강가의 철학자의 길에도 가고 싶었습니다.",
+        "제 신발은 편하지 않았고, 계단이 많은 길은 힘들었습니다.",
+        "위에서 저는 보온병에 담아 온 차를 마시며 도시의 불빛을 보았습니다.",
+        "돌아오는 길에 저는 맑은 공기가 무척 그리웠다는 것을 깨달았습니다."
+      ]
+    }
+  }
+}

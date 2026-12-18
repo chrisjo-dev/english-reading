@@ -1,0 +1,658 @@
+{
+  "title_ko": "Heidelberg Castle after the fog lifts",
+  "summary_ko": "A B1–B2 German reading, written as a made-up story about an office worker's Saturday trip to Heidelberg after a long week. It moves from a foggy riverbank to the monkey statue on the bridge, the red sandstone castle ruins and the evening lights seen from a path across the river.",
+  "topic": "Heidelberg Castle",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "old bridge",
+    "monkey statue",
+    "castle ruins",
+    "weekend riverside walk"
+  ],
+  "words": [
+    [
+      "Ausflug",
+      "trip, outing (masculine der, plural Ausflüge)"
+    ],
+    [
+      "Nebel",
+      "fog, mist (masculine der, plural Nebel)"
+    ],
+    [
+      "Affe",
+      "monkey (masculine der, plural Affen)"
+    ],
+    [
+      "Spiegel",
+      "mirror (masculine der, plural Spiegel)"
+    ],
+    [
+      "berühren",
+      "to touch"
+    ],
+    [
+      "Ruine",
+      "ruin (feminine die, plural Ruinen)"
+    ],
+    [
+      "Sandstein",
+      "sandstone (masculine der, plural Sandsteine)"
+    ],
+    [
+      "verschwinden",
+      "to disappear"
+    ],
+    [
+      "Ufer",
+      "bank, shore (neuter das, plural Ufer)"
+    ],
+    [
+      "anstrengend",
+      "tiring, exhausting"
+    ],
+    [
+      "Thermoskanne",
+      "thermos flask (feminine die, plural Thermoskannen)"
+    ],
+    [
+      "fehlen",
+      "to be missed (mir fehlt X = I miss X)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Plusquamperfekt — something even earlier in the past",
+      "body": "`Nachdem ich die ganze Woche im Büro gesessen hatte` describes something that was finished before the Saturday trip (`machte`, simple past). `hatte/war` + past participle is the past perfect (Plusquamperfekt), and it often appears in `nachdem` clauses. Because it is a subordinate clause, `hatte` goes to the very end. In the last sentence, `wie sehr mir die frische Luft gefehlt hatte` also uses the past perfect, because the missing had been going on before the moment of realising it."
+    },
+    {
+      "title": "je ... desto — the more ..., the more ...",
+      "body": "`Je länger ich ... aus dem Fenster sah, desto klarer wurde mir` means 'the longer I looked, the clearer it became to me'. The `je` part is a subordinate clause, so the verb `sah` goes to the end; in the `desto` part the verb `wurde` comes right after `desto klarer`. Both parts use a comparative (`länger`, `klarer`)."
+    }
+  ],
+  "answers": [
+    "After sitting in the office all week, I finally took a trip to Heidelberg on Saturday.",
+    "When I reached the river, thick fog still lay over the water, and the roofs of the old town could hardly be seen.",
+    "I walked across the Old Bridge, where a bronze monkey holding a mirror greets visitors.",
+    "Many tourists touch its fingers, because supposedly you will come back to Heidelberg if you do.",
+    "Then I climbed a steep path up to the castle, a ruin of red sandstone that was destroyed long ago.",
+    "At the top the fog had disappeared by then, and from the terrace I had a wonderful view of the river and the old town.",
+    "Since it gets dark early in December, I really wanted to walk along the Philosophers' Way on the opposite bank as well.",
+    "If I had worn more comfortable shoes, the steep climb up all those steps would surely have been less tiring.",
+    "There I sat down on a bench, drank tea from my thermos and watched the lights of the city come on.",
+    "The longer I looked out of the window on the way home, the clearer it became how much I had missed the fresh air."
+  ],
+  "advanced": [
+    {
+      "word": "angeblich",
+      "meaning": "supposedly, allegedly",
+      "confuse": "`angeblich` is for something you heard from others and are not sure about; `anscheinend` is for a guess based on what you can see",
+      "example": "Der Brunnen bringt **angeblich** Glück.",
+      "example_ko": "They say the fountain brings luck."
+    },
+    {
+      "word": "gegenüberliegend",
+      "meaning": "opposite",
+      "confuse": null,
+      "example": "Wir wohnen im **gegenüberliegenden** Haus.",
+      "example_ko": "We live in the house opposite."
+    },
+    {
+      "word": "Aufstieg",
+      "meaning": "climb, ascent (masculine der, plural Aufstiege)",
+      "confuse": "`Abstieg` is the opposite: 'descent'",
+      "example": "Nach dem **Aufstieg** machten wir eine lange Pause.",
+      "example_ko": "After the climb we took a long break."
+    },
+    {
+      "word": "zerfallen",
+      "meaning": "to crumble, to fall into ruin",
+      "confuse": "`zerfallen` means falling apart by itself over time; `zerstören` means someone destroys it",
+      "example": "Die alte Mauer ist langsam **zerfallen**.",
+      "example_ko": "The old wall slowly crumbled."
+    },
+    {
+      "word": "Aussicht",
+      "meaning": "view (feminine die, plural Aussichten)",
+      "confuse": "`Ansicht` means 'opinion, view (on a topic)'",
+      "example": "Vom Turm hat man eine tolle **Aussicht**.",
+      "example_ko": "You have a great view from the tower."
+    },
+    {
+      "word": "besichtigen",
+      "meaning": "to visit (a sight), to tour",
+      "confuse": "`besuchen` is visiting a person or a place; `besichtigen` is looking around a building or sight",
+      "example": "Am Nachmittag **besichtigten** wir die Kirche.",
+      "example_ko": "In the afternoon we toured the church."
+    },
+    {
+      "word": "dämmern",
+      "meaning": "to get dark, to dawn",
+      "confuse": null,
+      "example": "Als wir zurückkamen, **dämmerte** es schon.",
+      "example_ko": "When we got back, it was already getting dark."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Nachdem ich die ganze Woche im Büro gesessen hatte, machte ich am Samstag endlich einen **Ausflug** nach Heidelberg.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nachdem ich die ganze Woche",
+          "After I had spent the whole week"
+        ],
+        [
+          "im Büro gesessen hatte,",
+          "sitting in the office,"
+        ],
+        [
+          "machte ich am Samstag",
+          "I made on Saturday"
+        ],
+        [
+          "endlich einen **Ausflug**",
+          "finally a trip"
+        ],
+        [
+          "nach Heidelberg.",
+          "to Heidelberg."
+        ]
+      ]
+    },
+    {
+      "en": "Als ich am Fluss ankam, lag noch dichter **Nebel** über dem Wasser, und die Dächer der Altstadt waren kaum zu sehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich am Fluss ankam,",
+          "When I arrived at the river,"
+        ],
+        [
+          "lag noch dichter **Nebel**",
+          "thick fog still lay"
+        ],
+        [
+          "über dem Wasser,",
+          "over the water,"
+        ],
+        [
+          "und die Dächer der Altstadt",
+          "and the roofs of the old town"
+        ],
+        [
+          "waren kaum zu sehen.",
+          "could hardly be seen."
+        ]
+      ]
+    },
+    {
+      "en": "Ich ging über die Alte Brücke, wo ein bronzener **Affe** mit einem **Spiegel** in der Hand die Besucher begrüßt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich ging",
+          "I walked"
+        ],
+        [
+          "über die Alte Brücke,",
+          "across the Old Bridge,"
+        ],
+        [
+          "wo ein bronzener **Affe**",
+          "where a bronze monkey"
+        ],
+        [
+          "mit einem **Spiegel** in der Hand",
+          "with a mirror in its hand"
+        ],
+        [
+          "die Besucher begrüßt.",
+          "greets the visitors."
+        ]
+      ]
+    },
+    {
+      "en": "Viele Touristen **berühren** seine Finger, weil man angeblich nach Heidelberg zurückkehrt, wenn man das tut.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele Touristen",
+          "Many tourists"
+        ],
+        [
+          "**berühren** seine Finger,",
+          "touch its fingers,"
+        ],
+        [
+          "weil man angeblich",
+          "because supposedly you"
+        ],
+        [
+          "nach Heidelberg zurückkehrt,",
+          "come back to Heidelberg"
+        ],
+        [
+          "wenn man das tut.",
+          "if you do that."
+        ]
+      ]
+    },
+    {
+      "en": "Danach stieg ich einen steilen Weg zum Schloss hinauf, einer schon vor langer Zeit zerstörten **Ruine** aus rotem **Sandstein**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Danach stieg ich",
+          "Then I climbed"
+        ],
+        [
+          "einen steilen Weg",
+          "a steep path"
+        ],
+        [
+          "zum Schloss hinauf,",
+          "up to the castle,"
+        ],
+        [
+          "einer schon vor langer Zeit zerstörten **Ruine**",
+          "a ruin destroyed long ago"
+        ],
+        [
+          "aus rotem **Sandstein**.",
+          "made of red sandstone."
+        ]
+      ]
+    },
+    {
+      "en": "Oben war der Nebel inzwischen **verschwunden**, und von der Terrasse hatte ich einen herrlichen Blick auf den Fluss und die Altstadt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Oben war der Nebel",
+          "At the top the fog"
+        ],
+        [
+          "inzwischen **verschwunden**,",
+          "had disappeared by then,"
+        ],
+        [
+          "und von der Terrasse",
+          "and from the terrace"
+        ],
+        [
+          "hatte ich einen herrlichen Blick",
+          "I had a wonderful view"
+        ],
+        [
+          "auf den Fluss und die Altstadt.",
+          "of the river and the old town."
+        ]
+      ]
+    },
+    {
+      "en": "Da es im Dezember früh dunkel wird, wollte ich unbedingt noch den Philosophenweg am gegenüberliegenden **Ufer** entlanggehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Da es im Dezember",
+          "Since in December"
+        ],
+        [
+          "früh dunkel wird,",
+          "it gets dark early,"
+        ],
+        [
+          "wollte ich unbedingt noch",
+          "I really still wanted"
+        ],
+        [
+          "den Philosophenweg",
+          "the Philosophers' Way"
+        ],
+        [
+          "am gegenüberliegenden **Ufer**",
+          "on the opposite bank"
+        ],
+        [
+          "entlanggehen.",
+          "to walk along."
+        ]
+      ]
+    },
+    {
+      "en": "Hätte ich bequemere Schuhe angezogen, wäre der steile Aufstieg über die vielen Stufen sicher weniger **anstrengend** gewesen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Hätte ich",
+          "If I had"
+        ],
+        [
+          "bequemere Schuhe angezogen,",
+          "put on more comfortable shoes,"
+        ],
+        [
+          "wäre der steile Aufstieg",
+          "the steep climb"
+        ],
+        [
+          "über die vielen Stufen",
+          "up the many steps"
+        ],
+        [
+          "sicher weniger **anstrengend** gewesen.",
+          "would surely have been less tiring."
+        ]
+      ]
+    },
+    {
+      "en": "Dort setzte ich mich auf eine Bank, trank Tee aus meiner **Thermoskanne** und sah zu, wie die Lichter der Stadt angingen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dort setzte ich mich",
+          "There I sat down"
+        ],
+        [
+          "auf eine Bank,",
+          "on a bench,"
+        ],
+        [
+          "trank Tee",
+          "drank tea"
+        ],
+        [
+          "aus meiner **Thermoskanne**",
+          "from my thermos"
+        ],
+        [
+          "und sah zu,",
+          "and watched"
+        ],
+        [
+          "wie die Lichter der Stadt angingen.",
+          "the city lights come on."
+        ]
+      ]
+    },
+    {
+      "en": "Je länger ich auf der Rückfahrt aus dem Fenster sah, desto klarer wurde mir, wie sehr mir die frische Luft **gefehlt** hatte.",
+      "b2": true,
+      "chunks": [
+        [
+          "Je länger ich",
+          "The longer I"
+        ],
+        [
+          "auf der Rückfahrt",
+          "on the way home"
+        ],
+        [
+          "aus dem Fenster sah,",
+          "looked out of the window,"
+        ],
+        [
+          "desto klarer wurde mir,",
+          "the clearer it became to me"
+        ],
+        [
+          "wie sehr mir die frische Luft",
+          "how much the fresh air"
+        ],
+        [
+          "**gefehlt** hatte.",
+          "I had missed."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "After a long working week, I took a trip to Heidelberg.",
+        "Thick fog still lay over the river, and I could hardly see the old town.",
+        "On the Old Bridge stands a metal monkey holding a mirror.",
+        "Many tourists touch its fingers, because then, people say, they will come back to Heidelberg.",
+        "Then I went up to the castle, an old ruin made of red sandstone.",
+        "At the top the fog had disappeared, and I had a lovely view of the city.",
+        "After that I also wanted to go to the Philosophers' Way on the other bank.",
+        "My shoes were not comfortable, and the path with all the steps was tiring.",
+        "At the top I drank tea from my thermos and looked at the city lights.",
+        "On the way home I realised that I had really missed the fresh air."
+      ],
+      "sentences": [
+        {
+          "en": "Nach einer langen Arbeitswoche machte ich einen **Ausflug** nach Heidelberg.",
+          "chunks": [
+            [
+              "Nach einer langen Arbeitswoche",
+              "After a long working week"
+            ],
+            [
+              "machte ich",
+              "I made"
+            ],
+            [
+              "einen **Ausflug**",
+              "a trip"
+            ],
+            [
+              "nach Heidelberg.",
+              "to Heidelberg."
+            ]
+          ]
+        },
+        {
+          "en": "Am Fluss lag noch dichter **Nebel**, und ich konnte die Altstadt kaum sehen.",
+          "chunks": [
+            [
+              "Am Fluss",
+              "At the river"
+            ],
+            [
+              "lag noch dichter **Nebel**,",
+              "thick fog still lay,"
+            ],
+            [
+              "und ich konnte",
+              "and I could"
+            ],
+            [
+              "die Altstadt",
+              "the old town"
+            ],
+            [
+              "kaum sehen.",
+              "hardly see."
+            ]
+          ]
+        },
+        {
+          "en": "Auf der Alten Brücke steht ein **Affe** aus Metall mit einem **Spiegel**.",
+          "chunks": [
+            [
+              "Auf der Alten Brücke",
+              "On the Old Bridge"
+            ],
+            [
+              "steht",
+              "stands"
+            ],
+            [
+              "ein **Affe** aus Metall",
+              "a metal monkey"
+            ],
+            [
+              "mit einem **Spiegel**.",
+              "with a mirror."
+            ]
+          ]
+        },
+        {
+          "en": "Viele Touristen **berühren** seine Finger, denn dann kommen sie wieder nach Heidelberg, sagt man.",
+          "chunks": [
+            [
+              "Viele Touristen",
+              "Many tourists"
+            ],
+            [
+              "**berühren** seine Finger,",
+              "touch its fingers,"
+            ],
+            [
+              "denn dann kommen sie",
+              "because then they come"
+            ],
+            [
+              "wieder nach Heidelberg,",
+              "back to Heidelberg,"
+            ],
+            [
+              "sagt man.",
+              "people say."
+            ]
+          ]
+        },
+        {
+          "en": "Dann ging ich zum Schloss hinauf, einer alten **Ruine** aus rotem **Sandstein**.",
+          "chunks": [
+            [
+              "Dann ging ich",
+              "Then I went"
+            ],
+            [
+              "zum Schloss hinauf,",
+              "up to the castle,"
+            ],
+            [
+              "einer alten **Ruine**",
+              "an old ruin"
+            ],
+            [
+              "aus rotem **Sandstein**.",
+              "made of red sandstone."
+            ]
+          ]
+        },
+        {
+          "en": "Oben war der Nebel **verschwunden**, und ich hatte einen schönen Blick auf die Stadt.",
+          "chunks": [
+            [
+              "Oben war der Nebel",
+              "At the top the fog"
+            ],
+            [
+              "**verschwunden**,",
+              "had disappeared,"
+            ],
+            [
+              "und ich hatte",
+              "and I had"
+            ],
+            [
+              "einen schönen Blick",
+              "a nice view"
+            ],
+            [
+              "auf die Stadt.",
+              "of the city."
+            ]
+          ]
+        },
+        {
+          "en": "Danach wollte ich noch auf den Philosophenweg am anderen **Ufer** gehen.",
+          "chunks": [
+            [
+              "Danach wollte ich",
+              "After that I wanted"
+            ],
+            [
+              "noch auf den Philosophenweg",
+              "to go to the Philosophers' Way too"
+            ],
+            [
+              "am anderen **Ufer**",
+              "on the other bank"
+            ],
+            [
+              "gehen.",
+              "(to go)."
+            ]
+          ]
+        },
+        {
+          "en": "Meine Schuhe waren nicht bequem, und der Weg mit den vielen Stufen war **anstrengend**.",
+          "chunks": [
+            [
+              "Meine Schuhe",
+              "My shoes"
+            ],
+            [
+              "waren nicht bequem,",
+              "were not comfortable,"
+            ],
+            [
+              "und der Weg",
+              "and the path"
+            ],
+            [
+              "mit den vielen Stufen",
+              "with the many steps"
+            ],
+            [
+              "war **anstrengend**.",
+              "was tiring."
+            ]
+          ]
+        },
+        {
+          "en": "Oben trank ich Tee aus meiner **Thermoskanne** und sah die Lichter der Stadt.",
+          "chunks": [
+            [
+              "Oben trank ich Tee",
+              "At the top I drank tea"
+            ],
+            [
+              "aus meiner **Thermoskanne**",
+              "from my thermos"
+            ],
+            [
+              "und sah",
+              "and saw"
+            ],
+            [
+              "die Lichter der Stadt.",
+              "the city lights."
+            ]
+          ]
+        },
+        {
+          "en": "Auf der Rückfahrt merkte ich: Die frische Luft hat mir sehr **gefehlt**.",
+          "chunks": [
+            [
+              "Auf der Rückfahrt",
+              "On the way home"
+            ],
+            [
+              "merkte ich:",
+              "I noticed:"
+            ],
+            [
+              "Die frische Luft",
+              "the fresh air"
+            ],
+            [
+              "hat mir sehr **gefehlt**.",
+              "I had really missed it."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
