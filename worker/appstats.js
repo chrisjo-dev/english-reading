@@ -1,6 +1,6 @@
 // iOS 앱 익명 사용 통계를 Supabase public.app_days 에 쌓는다(supabase/migrations/0010_app_days.sql).
 // 앱(capacitor://localhost)이 하루 한 줄(설치 번호 iid, 날짜)을 text/plain 으로 보내면 같은 줄을 덮어쓴다.
-// 이름, 이메일, IP 는 남기지 않는다. IP 는 횟수 제한(EVENTS_LIMIT)에만 쓴다.
+// 이름, 이메일, IP 는 남기지 않는다. IP 는 횟수 제한(APP_LIMIT)에만 쓴다.
 const TABLE = 'https://kfprgssvigujxphfmlth.supabase.co/rest/v1/app_days';
 const APP = 'capacitor://localhost';
 const MAX_BODY = 1024;
@@ -41,8 +41,9 @@ export function row(o, now = new Date()) {
 export async function appStats(request, env, fetchImpl = fetch, now = new Date()) {
   if (request.method !== 'POST') return reply(405);
   if (request.headers.get('Origin') !== APP) return reply(403);
-  if (env.EVENTS_LIMIT) {
-    const { success } = await env.EVENTS_LIMIT.limit({ key: 'app:' + (request.headers.get('CF-Connecting-IP') || 'none') });
+  // 앱은 하루 몇 번만 보내므로 사이트 반응(EVENTS_LIMIT 120회)보다 훨씬 낮게 막는다. 출처 머리말은 꾸밀 수 있어 이게 주된 방어다
+  if (env.APP_LIMIT) {
+    const { success } = await env.APP_LIMIT.limit({ key: request.headers.get('CF-Connecting-IP') || 'none' });
     if (!success) return reply(429, APP);
   }
   if (!env.SUPABASE_SERVICE_ROLE_KEY) return reply(500, APP);
@@ -55,7 +56,7 @@ export async function appStats(request, env, fetchImpl = fetch, now = new Date()
   try {
     res = await fetchImpl(TABLE + '?on_conflict=iid,day', { method: 'POST',
       headers: headers(env.SUPABASE_SERVICE_ROLE_KEY, 'resolution=merge-duplicates,return=minimal'),
-      body: JSON.stringify({ ...r, at: now.toISOString() }) });
+      body: JSON.stringify({ ...r, at: now.toISOString().slice(0, 13) + ':00:00Z' }) }); // 받은 시각은 시 단위까지만
   } catch { return reply(502, APP); }
   return reply(res.ok ? 204 : 502, APP);
 }

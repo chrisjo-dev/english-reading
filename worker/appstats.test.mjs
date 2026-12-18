@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { appStats, row, prune } from './appstats.js';
 
 const APP = 'capacitor://localhost';
-const NOW = new Date('2026-12-21T03:00:00Z');
+const NOW = new Date('2026-12-21T03:27:41.123Z');
 const env = { SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_x' };
 const ok = { iid: 'b'.repeat(32), day: '2026-12-21', ver: '1.1', lang: 'en', read_ids: ['en/2026-12-21', 'en/2026-12-21'], drilled: true, reviewed: 14, words: 186, reads: 23, streak: 3, remind: true };
 const req = (body, origin = APP, method = 'POST') => new Request('https://api.dokhaehanip.com/app/stats', {
@@ -20,7 +20,7 @@ test('같은 설치, 같은 날이면 덮어쓰도록 보내고 지문 번호 �
   assert.match(calls[0].init.headers.Prefer, /resolution=merge-duplicates/);
   const sent = JSON.parse(calls[0].init.body);
   assert.deepEqual(sent.read_ids, ['en/2026-12-21']);
-  assert.equal(sent.at, NOW.toISOString());
+  assert.equal(sent.at, '2026-12-21T03:00:00Z', '받은 시각은 시 단위까지만');
   assert.deepEqual(Object.keys(sent).sort(), ['at', 'day', 'drilled', 'iid', 'lang', 'read_ids', 'reads', 'remind', 'reviewed', 'streak', 'ver', 'words']);
 });
 
@@ -30,7 +30,7 @@ test('사이트나 다른 출처, GET, 비밀값 없음, 횟수 초과는 DB 를
   assert.equal((await appStats(req(JSON.stringify(ok), null), env, no, NOW)).status, 403);
   assert.equal((await appStats(new Request('https://api.dokhaehanip.com/app/stats', { headers: { Origin: APP } }), env, no, NOW)).status, 405);
   assert.equal((await appStats(req(JSON.stringify(ok)), {}, no, NOW)).status, 500);
-  const limited = { ...env, EVENTS_LIMIT: { limit: async ({ key }) => ({ success: key !== 'app:1.2.3.4' }) } };
+  const limited = { ...env, APP_LIMIT: { limit: async ({ key }) => ({ success: key !== '1.2.3.4' }) } };
   assert.equal((await appStats(req(JSON.stringify(ok)), limited, no, NOW)).status, 429);
   assert.equal((await appStats(req('x'.repeat(1025)), env, no, NOW)).status, 400);
 });
