@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "words_total": 1844,
+ "date": "2026-12-20",
+ "words_total": 1855,
  "langs": {
   "en": {
    "count": 78,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 53,
-   "latest": "2026-12-19",
-   "topic": "하이델베르크 성",
+   "count": 54,
+   "latest": "2026-12-20",
+   "topic": "크리스마스트리",
    "sentences": [
-    "Nachdem ich die ganze Woche im Büro gesessen hatte, machte ich am Samstag endlich einen **Ausflug** nach Heidelberg.",
-    "Als ich am Fluss ankam, lag noch dichter **Nebel** über dem Wasser, und die Dächer der Altstadt waren kaum zu sehen.",
-    "Ich ging über die Alte Brücke, wo ein bronzener **Affe** mit einem **Spiegel** in der Hand die Besucher begrüßt.",
-    "Viele Touristen **berühren** seine Finger, weil man angeblich nach Heidelberg zurückkehrt, wenn man das tut."
+    "Am Samstag vor dem vierten Advent fuhren mein Bruder und ich zu einem Verkaufsplatz am **Stadtrand**, wo frisch geschlagene Bäume verkauft werden.",
+    "Schon am Eingang roch es nach Wald, und zwischen den Reihen standen Hunderte von **Tannen** in allen Größen.",
+    "Ich ging zu einem Verkäufer und sagte: „Wir hätten gern eine Nordmanntanne, die ungefähr zwei Meter hoch ist.“",
+    "Er erklärte uns, dass bei dieser Sorte die **Nadeln** lange halten, und stieß den **Stamm** kurz auf den Boden."
    ],
    "chips": [
     "10문장",
@@ -160,55 +160,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "일주일 내내 사무실에 앉아 있던 저는 토요일에 드디어 하이델베르크로 나들이를 갔습니다.",
+   "answer": "네 번째 대림절을 앞둔 토요일, 동생과 저는 갓 벤 나무를 파는 도시 변두리의 판매장으로 갔습니다.",
    "words": [
     [
-     "Ausflug",
-     "나들이, 소풍 (남성 der, 복수 Ausflüge)"
+     "Stadtrand",
+     "변두리, 교외 (남성 der, 복수 Stadtränder)"
     ],
     [
-     "Nebel",
-     "안개 (남성 der, 복수 Nebel)"
+     "Tanne",
+     "전나무 (여성 die, 복수 Tannen)"
     ],
     [
-     "Affe",
-     "원숭이 (남성 der, 복수 Affen)"
+     "Nadel",
+     "침엽, 바늘잎 (여성 die, 복수 Nadeln)"
     ],
     [
-     "Spiegel",
-     "거울 (남성 der, 복수 Spiegel)"
+     "Stamm",
+     "줄기, 둥치 (남성 der, 복수 Stämme)"
     ],
     [
-     "berühren",
-     "만지다, 건드리다"
+     "Netz",
+     "그물 (중성 das, 복수 Netze)"
     ],
     [
-     "Ruine",
-     "폐허 (여성 die, 복수 Ruinen)"
+     "schleppen",
+     "끌고 가다, 힘겹게 나르다"
     ],
     [
-     "Sandstein",
-     "사암 (남성 der, 복수 Sandsteine)"
+     "Zimmerdecke",
+     "천장 (여성 die, 복수 Zimmerdecken)"
     ],
     [
-     "verschwinden",
-     "사라지다"
+     "messen",
+     "재다, 측정하다"
     ],
     [
-     "Ufer",
-     "강가, 물가 (중성 das, 복수 Ufer)"
+     "Säge",
+     "톱 (여성 die, 복수 Sägen)"
     ],
     [
-     "anstrengend",
-     "힘든, 고된"
+     "Ständer",
+     "받침대, 거치대 (남성 der, 복수 Ständer)"
     ],
     [
-     "Thermoskanne",
-     "보온병 (여성 die, 복수 Thermoskannen)"
-    ],
-    [
-     "fehlen",
-     "그립다, 아쉽다"
+     "schmücken",
+     "장식하다, 꾸미다"
     ]
    ],
    "review": {
@@ -219,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-20",
+   "topic": "크리스마스트리"
+  },
   {
    "lang": "en",
    "day": "2026-12-19",
@@ -318,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-13",
    "topic": "송년회 총무"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-13",
-   "topic": "성탄 쿠키 굽기"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-19/en/"
+  "en": "/de/2026-12-20/en/"
  }
 }
