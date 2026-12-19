@@ -1,0 +1,149 @@
+{
+ "title_ko": "A winter afternoon at a park skating rink",
+ "summary_ko": "A JLPT N3 Japanese passage about a day at a skating rink that opens in a park only in winter, after a friend's invitation. It is a made-up story for learners, following the narrator's first time skating since elementary school, from following a friend's advice to making it all the way around the rink.",
+ "topic": "Outdoor skating",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "skating rink",
+  "park",
+  "winter fun",
+  "skating again after years"
+ ],
+ "words": [
+  [
+   "{誘|さそ}う",
+   "to invite"
+  ],
+  [
+   "スケートリンク",
+   "skating rink"
+  ],
+  [
+   "{借|か}りる",
+   "to borrow, to rent"
+  ],
+  [
+   "どきどき",
+   "pounding (heart), nervous excitement"
+  ],
+  [
+   "{滑|すべ}る",
+   "to slip, to slide"
+  ],
+  [
+   "つかまる",
+   "to hold on to, to grab"
+  ],
+  [
+   "{曲|ま}げる",
+   "to bend"
+  ],
+  [
+   "{安定|あんてい}する",
+   "to become stable"
+  ],
+  [
+   "{離|はな}す",
+   "to let go of, to release"
+  ],
+  [
+   "{転|ころ}ぶ",
+   "to fall down"
+  ],
+  [
+   "{温|あたた}まる",
+   "to warm up"
+  ],
+  [
+   "{約束|やくそく}する",
+   "to promise"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ようにする (to make an effort to)",
+   "body": "`{前|まえ}を{見|み}るようにしました` means \"I made a point of looking ahead.\" Use it for something you do consciously, with effort. In sentence 5, `{進|すす}めるようになりました` uses `～ようになる`, which shows a change that happened naturally, not an effort. In the same sentence, `{言|い}われたとおりに` means \"just as I was told.\""
+  },
+  {
+   "title": "Causative 持たせる, 歩かせる",
+   "body": "`{持|も}たせて` and `{歩|ある}かせていました` are causative forms of `{持|も}つ` and `{歩|ある}く`: \"had him hold\" and \"was having him walk.\" The person who causes the action takes `が`, and the person who does it takes `に` (`お{母|かあ}さんが{男|おとこ}の{子|こ}に`). For group 1 verbs, change the final u-sound to an a-sound and add `せる`."
+  }
+ ],
+ "answers": [
+  "On Sunday afternoon, my friend Misaki invited me, and we went to a skating rink that is set up in the park only in winter.",
+  "I hadn't skated since elementary school, so my heart was already pounding when I rented the skates.",
+  "The moment I stood on the ice, my feet slid forward and back, and I grabbed the railing without thinking.",
+  "Misaki told me, \"Look ahead, not down,\" so I made a point of lifting my head and looking forward.",
+  "Also, when I bent my knees a little just as I was told, my body became steady and I was able to move forward.",
+  "Next to us, a mother had her little boy hold the railing and was walking slowly with him.",
+  "After practicing for about 30 minutes, I was also able to let go of the railing and skate once around the rink.",
+  "But the moment I relaxed because I was happy, I fell, and my pants got wet and cold.",
+  "When I drank hot cocoa at the stand next to the rink, my cold hands finally warmed up.",
+  "On the way home, I promised Misaki that we would come again once more before the new year."
+ ],
+ "advanced": [
+  {
+   "word": "{屋外|おくがい}",
+   "meaning": "outdoors, open-air",
+   "confuse": null,
+   "example": "{冬|ふゆ}になると、{公園|こうえん}に**{屋外|おくがい}**のスケートリンクができます。",
+   "example_ko": "An outdoor skating rink appears in the park when winter comes."
+  },
+  {
+   "word": "{姿勢|しせい}",
+   "meaning": "posture",
+   "confuse": null,
+   "example": "ひざを{少|すこ}し{曲|ま}げると、**{姿勢|しせい}**が{安定|あんてい}しました。",
+   "example_ko": "When I bent my knees a little, my posture became steady."
+  },
+  {
+   "word": "{転倒|てんとう}する",
+   "meaning": "to fall, to take a fall",
+   "confuse": "It means the same as `{転|ころ}ぶ`, but `{転倒|てんとう}する` is used in formal settings such as notices and the news.",
+   "example": "{気|き}を{抜|ぬ}いた{瞬間|しゅんかん}に、{氷|こおり}の{上|うえ}で**{転倒|てんとう}しました**。",
+   "example_ko": "The moment I relaxed, I fell on the ice."
+  },
+  {
+   "word": "{上達|じょうたつ}する",
+   "meaning": "to improve, to get better",
+   "confuse": "It is close to `{上手|じょうず}になる`, but `{上達|じょうたつ}する` says in one word that a skill improves through practice.",
+   "example": "30{分|ぷん}{練習|れんしゅう}しただけで、スケートが**{上達|じょうたつ}しました**。",
+   "example_ko": "After only 30 minutes of practice, my skating improved."
+  },
+  {
+   "word": "{感覚|かんかく}",
+   "meaning": "sense, feeling",
+   "confuse": null,
+   "example": "{小学生|しょうがくせい}のときの**{感覚|かんかく}**が、{少|すこ}しずつ{戻|もど}ってきました。",
+   "example_ko": "The feeling I had in elementary school slowly came back."
+  },
+  {
+   "word": "{冷|ひ}え{込|こ}む",
+   "meaning": "(the weather) to get cold",
+   "confuse": "`{冷|ひ}える` is used when things or your body get cold; `{冷|ひ}え{込|こ}む` is mainly used when the temperature drops sharply in the morning or evening.",
+   "example": "{夕方|ゆうがた}になって**{冷|ひ}え{込|こ}んで**きたので、ココアを{飲|の}みました。",
+   "example_ko": "It got cold in the evening, so I drank cocoa."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On Sunday, Misaki invited me and we went to a skating rink.",
+    "When I rented the skates, my heart was already pounding.",
+    "My feet slipped on the ice, and I grabbed the railing.",
+    "Misaki said, \"Please look ahead.\"",
+    "When I bent my knees, I could stand well.",
+    "A mother said to a boy, \"You can hold the railing.\"",
+    "Thirty minutes later, I let go of the railing.",
+    "But I soon fell, and my pants got wet.",
+    "I drank hot cocoa, and my hands warmed up.",
+    "I promised Misaki that we would come together again."
+   ]
+  }
+ }
+}
