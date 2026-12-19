@@ -1,0 +1,709 @@
+{
+  "date": "2026-12-20",
+  "category": "culture",
+  "topic": "크리스마스트리",
+  "title_ko": "천장에 닿은 크리스마스트리",
+  "headline": "Ein Baum für Weihnachten",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 6분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-konjunktiv-vergangenheit",
+      "b-futur-vermutung"
+    ],
+    "a": [
+      "a-hoeflich"
+    ]
+  },
+  "keywords": [
+    "크리스마스트리",
+    "트리 판매장",
+    "톱질",
+    "동생과 트리 장보기"
+  ],
+  "summary_ko": "남동생과 함께 크리스마스트리를 사서 집까지 옮기고 꾸미는 하루를 지어낸 이야기로 쓴 B1~B2 독일어 지문이에요. 높이를 재지 않고 산 전나무가 천장에 닿아, 둘은 추운 발코니에서 톱으로 줄기를 잘라야 했어요.",
+  "photo_scene": "Close-up of two young men in winter coats carrying a netted green fir tree together along a snowy sidewalk at dusk, warm street lights softly blurred behind them.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Am Samstag vor dem vierten Advent fuhren mein Bruder und ich zu einem Verkaufsplatz am **Stadtrand**, wo frisch geschlagene Bäume verkauft werden.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Samstag vor dem vierten Advent",
+          "네 번째 대림절 전 토요일에"
+        ],
+        [
+          "fuhren mein Bruder und ich",
+          "동생과 나는 갔다"
+        ],
+        [
+          "zu einem Verkaufsplatz am **Stadtrand**,",
+          "변두리의 한 판매장으로"
+        ],
+        [
+          "wo frisch geschlagene Bäume",
+          "그곳에서는 갓 벤 나무들이"
+        ],
+        [
+          "verkauft werden.",
+          "팔린다"
+        ]
+      ]
+    },
+    {
+      "en": "Schon am Eingang roch es nach Wald, und zwischen den Reihen standen Hunderte von **Tannen** in allen Größen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Schon am Eingang",
+          "입구에서부터 벌써"
+        ],
+        [
+          "roch es nach Wald,",
+          "숲 냄새가 났다"
+        ],
+        [
+          "und zwischen den Reihen",
+          "그리고 줄과 줄 사이에"
+        ],
+        [
+          "standen Hunderte von **Tannen**",
+          "수백 그루의 전나무가 서 있었다"
+        ],
+        [
+          "in allen Größen.",
+          "온갖 크기의"
+        ]
+      ]
+    },
+    {
+      "en": "Ich ging zu einem Verkäufer und sagte: „Wir hätten gern eine Nordmanntanne, die ungefähr zwei Meter hoch ist.“",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich ging",
+          "나는 갔다"
+        ],
+        [
+          "zu einem Verkäufer",
+          "한 판매원에게"
+        ],
+        [
+          "und sagte:",
+          "그리고 말했다"
+        ],
+        [
+          "„Wir hätten gern",
+          "우리는 ~을 원합니다"
+        ],
+        [
+          "eine Nordmanntanne,",
+          "노르트만 전나무 한 그루를"
+        ],
+        [
+          "die ungefähr zwei Meter hoch ist.“",
+          "높이가 2미터쯤 되는"
+        ]
+      ]
+    },
+    {
+      "en": "Er erklärte uns, dass bei dieser Sorte die **Nadeln** lange halten, und stieß den **Stamm** kurz auf den Boden.",
+      "b2": false,
+      "chunks": [
+        [
+          "Er erklärte uns,",
+          "그는 우리에게 설명했다"
+        ],
+        [
+          "dass bei dieser Sorte",
+          "이 품종은"
+        ],
+        [
+          "die **Nadeln** lange halten,",
+          "잎이 오래 붙어 있다고"
+        ],
+        [
+          "und stieß den **Stamm**",
+          "그리고 줄기를 부딪쳤다"
+        ],
+        [
+          "kurz auf den Boden.",
+          "바닥에 잠깐"
+        ]
+      ]
+    },
+    {
+      "en": "„Kaum eine Nadel ist heruntergefallen, also wird der Baum wohl bis Anfang Januar frisch bleiben“, meinte er zufrieden.",
+      "b2": false,
+      "chunks": [
+        [
+          "„Kaum eine Nadel",
+          "잎이 거의 하나도"
+        ],
+        [
+          "ist heruntergefallen,",
+          "떨어지지 않았다"
+        ],
+        [
+          "also wird der Baum wohl",
+          "그러니 나무는 아마"
+        ],
+        [
+          "bis Anfang Januar frisch bleiben“,",
+          "1월 초까지 싱싱할 것이다"
+        ],
+        [
+          "meinte er zufrieden.",
+          "그가 흐뭇하게 말했다"
+        ]
+      ]
+    },
+    {
+      "en": "Danach wurde der Baum durch eine Maschine gezogen und in ein enges **Netz** gewickelt, damit wir ihn leichter tragen konnten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Danach wurde der Baum",
+          "그다음 나무는"
+        ],
+        [
+          "durch eine Maschine gezogen",
+          "기계에 통과되어"
+        ],
+        [
+          "und in ein enges **Netz** gewickelt,",
+          "촘촘한 그물에 감싸졌다"
+        ],
+        [
+          "damit wir ihn",
+          "우리가 그것을"
+        ],
+        [
+          "leichter tragen konnten.",
+          "더 쉽게 들고 갈 수 있도록"
+        ]
+      ]
+    },
+    {
+      "en": "Den schweren, nach Wald duftenden Baum **schleppten** wir zu zweit langsam durch den Schnee bis zur Haltestelle.",
+      "b2": true,
+      "chunks": [
+        [
+          "Den schweren, nach Wald duftenden Baum",
+          "무겁고 숲 냄새 나는 나무를"
+        ],
+        [
+          "**schleppten** wir zu zweit",
+          "우리는 둘이서 끌고 갔다"
+        ],
+        [
+          "langsam durch den Schnee",
+          "천천히 눈길을 지나"
+        ],
+        [
+          "bis zur Haltestelle.",
+          "정류장까지"
+        ]
+      ]
+    },
+    {
+      "en": "Zu Hause merkten wir, dass die Spitze an die **Zimmerdecke** stieß, weil wir die Höhe vorher nicht **gemessen** hatten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zu Hause merkten wir,",
+          "집에 와서 우리는 알아챘다"
+        ],
+        [
+          "dass die Spitze",
+          "나무 꼭대기가"
+        ],
+        [
+          "an die **Zimmerdecke** stieß,",
+          "천장에 닿는다는 것을"
+        ],
+        [
+          "weil wir die Höhe vorher",
+          "왜냐하면 우리가 높이를 미리"
+        ],
+        [
+          "nicht **gemessen** hatten.",
+          "재지 않았기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Hätten wir vorher nachgemessen, hätten wir uns die halbe Stunde mit der **Säge** auf dem kalten Balkon gespart.",
+      "b2": true,
+      "chunks": [
+        [
+          "Hätten wir vorher nachgemessen,",
+          "우리가 미리 재 봤더라면"
+        ],
+        [
+          "hätten wir uns die halbe Stunde",
+          "우리는 30분을 덜었을 것이다"
+        ],
+        [
+          "mit der **Säge**",
+          "톱을 들고 보낸"
+        ],
+        [
+          "auf dem kalten Balkon gespart.",
+          "추운 발코니에서"
+        ]
+      ]
+    },
+    {
+      "en": "Am Abend **schmückten** wir den Baum im **Ständer** und überlegten lange, ob er mit weniger Kugeln schöner wäre.",
+      "b2": true,
+      "chunks": [
+        [
+          "Am Abend **schmückten** wir",
+          "저녁에 우리는 장식했다"
+        ],
+        [
+          "den Baum im **Ständer**",
+          "받침대에 세운 나무를"
+        ],
+        [
+          "und überlegten lange,",
+          "그리고 오래 고민했다"
+        ],
+        [
+          "ob er mit weniger Kugeln",
+          "나무가 장식 공이 더 적으면"
+        ],
+        [
+          "schöner wäre.",
+          "더 예쁠지"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Stadtrand",
+      "변두리, 교외 (남성 der, 복수 Stadtränder)"
+    ],
+    [
+      "Tanne",
+      "전나무 (여성 die, 복수 Tannen)"
+    ],
+    [
+      "Nadel",
+      "침엽, 바늘잎 (여성 die, 복수 Nadeln)"
+    ],
+    [
+      "Stamm",
+      "줄기, 둥치 (남성 der, 복수 Stämme)"
+    ],
+    [
+      "Netz",
+      "그물 (중성 das, 복수 Netze)"
+    ],
+    [
+      "schleppen",
+      "끌고 가다, 힘겹게 나르다"
+    ],
+    [
+      "Zimmerdecke",
+      "천장 (여성 die, 복수 Zimmerdecken)"
+    ],
+    [
+      "messen",
+      "재다, 측정하다"
+    ],
+    [
+      "Säge",
+      "톱 (여성 die, 복수 Sägen)"
+    ],
+    [
+      "Ständer",
+      "받침대, 거치대 (남성 der, 복수 Ständer)"
+    ],
+    [
+      "schmücken",
+      "장식하다, 꾸미다"
+    ]
+  ],
+  "forms": {
+    "messen": [
+      "gemessen"
+    ],
+    "schmücken": [
+      "schmückten"
+    ],
+    "schleppen": [
+      "schleppten"
+    ]
+  },
+  "syn": {
+    "Stadtrand": [
+      "Vorort"
+    ],
+    "Stamm": [
+      "Baumstamm"
+    ],
+    "Zimmerdecke": [
+      "Decke"
+    ],
+    "messen": [
+      "abmessen",
+      "nachmessen"
+    ],
+    "Ständer": [
+      "Baumständer",
+      "Christbaumständer"
+    ],
+    "schmücken": [
+      "dekorieren",
+      "verzieren"
+    ],
+    "schleppen": [
+      "tragen"
+    ]
+  },
+  "points": [
+    {
+      "title": "Konjunktiv II 과거 — 하지 않은 일을 아쉬워할 때",
+      "body": "`Hätten wir vorher nachgemessen, hätten wir uns ... gespart`는 '미리 재 봤더라면 ... 아꼈을 텐데'라는 뜻이에요. 실제로는 재지 않아서 톱질을 했다는 말이죠. `hätte/wäre` + 과거분사로 과거에 일어나지 않은 일을 가정합니다. `wenn`을 빼고 `Hätten`을 맨 앞에 두면 그대로 조건절이 되고, 뒤따르는 주절도 동사 `hätten`으로 시작해요."
+    },
+    {
+      "title": "방향은 4격, 위치는 3격 — an die Decke, im Ständer",
+      "body": "`an`, `in`, `auf` 같은 전치사는 움직여 닿는 방향이면 4격, 머물러 있는 자리면 3격을 씁니다. `an die Zimmerdecke stieß`는 꼭대기가 천장 쪽으로 가서 닿은 것이라 4격 `die`, `den Baum im Ständer`는 받침대 안에 서 있는 자리라 3격 `im`(= in dem)이에요. `auf den Boden`(바닥으로 쳤다)도 방향이라 4격입니다."
+    }
+  ],
+  "answers": [
+    "네 번째 대림절을 앞둔 토요일, 동생과 저는 갓 벤 나무를 파는 도시 변두리의 판매장으로 갔습니다.",
+    "입구에서부터 벌써 숲 냄새가 났고, 줄 사이사이에 온갖 크기의 전나무 수백 그루가 서 있었습니다.",
+    "저는 판매원에게 가서 \"높이가 2미터쯤 되는 노르트만 전나무로 한 그루 주세요\"라고 말했습니다.",
+    "그는 이 품종은 잎이 오래 붙어 있다고 설명하고는 줄기를 바닥에 한 번 탁 쳤습니다.",
+    "\"잎이 거의 안 떨어졌으니 이 나무는 아마 1월 초까지 싱싱할 거예요\"라고 그는 흐뭇하게 말했습니다.",
+    "그다음 나무는 기계를 통과하며 촘촘한 그물에 감싸졌는데, 우리가 더 쉽게 들고 갈 수 있게 하려는 것이었습니다.",
+    "무겁고 숲 냄새가 나는 나무를 우리는 둘이서 눈길을 지나 정류장까지 천천히 끌고 갔습니다.",
+    "집에 와서야 우리는 높이를 미리 재 두지 않은 탓에 나무 꼭대기가 천장에 닿는다는 것을 알았습니다.",
+    "미리 재 봤더라면 추운 발코니에서 톱을 들고 보낸 30분을 아낄 수 있었을 텐데요.",
+    "저녁에 우리는 받침대에 세운 나무를 장식하면서, 장식 공을 덜 달면 더 예쁠지 한참 고민했습니다."
+  ],
+  "advanced": [
+    {
+      "word": "nadeln",
+      "meaning": "(침엽수가) 잎을 떨구다",
+      "confuse": "`nadeln`은 침엽수 잎이 떨어지는 것, 활엽수 잎이 지는 것은 `Blätter verlieren`",
+      "example": "Unser Baum hat schon nach einer Woche stark **genadelt**.",
+      "example_ko": "우리 나무는 일주일 만에 벌써 잎이 많이 떨어졌습니다."
+    },
+    {
+      "word": "kürzen",
+      "meaning": "줄이다, 짧게 자르다",
+      "confuse": "`kürzen`은 길이나 양을 줄이는 것, `verkürzen`은 주로 시간이나 거리를 줄이는 것",
+      "example": "Der Schneider hat die Hose um drei Zentimeter **gekürzt**.",
+      "example_ko": "재단사가 바지를 3센티미터 줄였습니다."
+    },
+    {
+      "word": "nachmessen",
+      "meaning": "(다시) 재 보다, 확인하다",
+      "confuse": null,
+      "example": "Bevor du das Regal kaufst, solltest du die Wand **nachmessen**.",
+      "example_ko": "선반을 사기 전에 벽 길이를 재 봐야 해요."
+    },
+    {
+      "word": "sich (Dat.) etwas sparen",
+      "meaning": "(수고를) 덜다, 하지 않아도 되다",
+      "confuse": "`Geld sparen`은 돈을 모으는 것, `sich die Mühe sparen`은 수고를 덜거나 생략하는 것",
+      "example": "Mit der Online-Anmeldung kannst du dir den Weg zum Amt **sparen**.",
+      "example_ko": "온라인으로 신청하면 관청에 가는 수고를 덜 수 있어요."
+    },
+    {
+      "word": "Harz",
+      "meaning": "송진 (중성 das, 복수 Harze)",
+      "confuse": "`der Harz`는 독일의 산지 이름",
+      "example": "An meinen Handschuhen klebte noch **Harz** vom Baum.",
+      "example_ko": "제 장갑에 아직 나무 송진이 묻어 있었습니다."
+    },
+    {
+      "word": "mühsam",
+      "meaning": "힘든, 애써야 하는",
+      "confuse": "`mühsam`은 수고와 시간이 많이 드는 것, `anstrengend`는 몸과 마음이 지치는 것",
+      "example": "Der Weg durch den tiefen Schnee war ziemlich **mühsam**.",
+      "example_ko": "깊은 눈 속을 지나는 길은 꽤 힘들었습니다."
+    },
+    {
+      "word": "aussuchen",
+      "meaning": "고르다, 골라내다",
+      "confuse": "`aussuchen`은 여럿 가운데 마음에 드는 것을 고르는 것, `auswählen`은 기준에 따라 뽑는 느낌이 더 강함",
+      "example": "Die Kinder durften sich den Baum selbst **aussuchen**.",
+      "example_ko": "아이들은 나무를 직접 고를 수 있었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "두 사람이 크리스마스트리를 사서 옮기고 꾸민 하루",
+        "크리스마스트리 판매장에서 일해 본 경험",
+        "숲에 들어가 직접 전나무를 베어 온 이야기"
+      ],
+      "answer": 0,
+      "ref": [
+        1,
+        10
+      ],
+      "why": "동생과 글쓴이가 판매장에서 전나무를 사서 정류장까지 끌고 가고, 집에서 잘라 받침대에 세워 장식한 이야기예요."
+    },
+    {
+      "q": "글쓴이가 판매원에게 원한 나무의 높이는?",
+      "options": [
+        "약 1미터",
+        "약 2미터",
+        "천장에 닿는 3미터"
+      ],
+      "answer": 1,
+      "ref": [
+        3
+      ],
+      "why": "3번 문장에서 'ungefähr zwei Meter hoch', 곧 2미터쯤 되는 나무를 달라고 했어요."
+    },
+    {
+      "q": "9번 문장에서 알 수 있는 것은?",
+      "options": [
+        "두 사람은 나무를 사기 전에 높이를 재 두었다",
+        "톱질은 판매원이 대신 해 주었다",
+        "높이를 재지 않아 발코니에서 톱질을 해야 했다"
+      ],
+      "answer": 2,
+      "ref": [
+        9
+      ],
+      "why": "'미리 재 봤더라면 톱질하는 30분을 아꼈을 것'이라는 말은, 실제로는 재지 않아서 추운 발코니에서 톱질을 했다는 뜻이에요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Am Samstag fuhren mein Bruder und ich zu einem Baumverkauf am **Stadtrand**.",
+          "chunks": [
+            [
+              "Am Samstag",
+              "토요일에"
+            ],
+            [
+              "fuhren mein Bruder und ich",
+              "동생과 나는 갔습니다"
+            ],
+            [
+              "zu einem Baumverkauf",
+              "나무 판매장으로"
+            ],
+            [
+              "am **Stadtrand**.",
+              "변두리에 있는"
+            ]
+          ]
+        },
+        {
+          "en": "Dort standen Hunderte von **Tannen** in allen Größen.",
+          "chunks": [
+            [
+              "Dort standen",
+              "거기에는 서 있었습니다"
+            ],
+            [
+              "Hunderte von **Tannen**",
+              "수백 그루의 전나무가"
+            ],
+            [
+              "in allen Größen.",
+              "온갖 크기의"
+            ]
+          ]
+        },
+        {
+          "en": "Ich sagte zum Verkäufer: „Ich hätte gern eine Tanne, etwa zwei Meter hoch.“",
+          "chunks": [
+            [
+              "Ich sagte",
+              "나는 말했습니다"
+            ],
+            [
+              "zum Verkäufer:",
+              "판매원에게"
+            ],
+            [
+              "„Ich hätte gern",
+              "저는 ~을 원합니다"
+            ],
+            [
+              "eine Tanne,",
+              "전나무 한 그루를"
+            ],
+            [
+              "etwa zwei Meter hoch.“",
+              "2미터쯤 되는"
+            ]
+          ]
+        },
+        {
+          "en": "Er sagte, die **Nadeln** bleiben lange, und stieß den **Stamm** auf den Boden.",
+          "chunks": [
+            [
+              "Er sagte,",
+              "그는 말했습니다"
+            ],
+            [
+              "die **Nadeln** bleiben lange,",
+              "잎이 오래 붙어 있다고"
+            ],
+            [
+              "und stieß den **Stamm**",
+              "그리고 줄기를 부딪쳤습니다"
+            ],
+            [
+              "auf den Boden.",
+              "바닥에"
+            ]
+          ]
+        },
+        {
+          "en": "„Der Baum bleibt bis Januar frisch“, sagte er.",
+          "chunks": [
+            [
+              "„Der Baum",
+              "나무는"
+            ],
+            [
+              "bleibt bis Januar frisch“,",
+              "1월까지 싱싱합니다"
+            ],
+            [
+              "sagte er.",
+              "그가 말했습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Dann kam der Baum in ein enges **Netz**.",
+          "chunks": [
+            [
+              "Dann kam der Baum",
+              "그다음 나무는 들어갔습니다"
+            ],
+            [
+              "in ein enges **Netz**.",
+              "촘촘한 그물 속으로"
+            ]
+          ]
+        },
+        {
+          "en": "Wir **schleppten** den schweren Baum zusammen zur Haltestelle.",
+          "chunks": [
+            [
+              "Wir **schleppten**",
+              "우리는 끌고 갔습니다"
+            ],
+            [
+              "den schweren Baum",
+              "무거운 나무를"
+            ],
+            [
+              "zusammen",
+              "함께"
+            ],
+            [
+              "zur Haltestelle.",
+              "정류장까지"
+            ]
+          ]
+        },
+        {
+          "en": "Zu Hause stieß der Baum an die **Zimmerdecke**, denn wir hatten nicht **gemessen**.",
+          "chunks": [
+            [
+              "Zu Hause",
+              "집에서"
+            ],
+            [
+              "stieß der Baum",
+              "나무가 닿았습니다"
+            ],
+            [
+              "an die **Zimmerdecke**,",
+              "천장에"
+            ],
+            [
+              "denn wir hatten",
+              "왜냐하면 우리가"
+            ],
+            [
+              "nicht **gemessen**.",
+              "재지 않았기 때문입니다"
+            ]
+          ]
+        },
+        {
+          "en": "Wir mussten den Stamm eine halbe Stunde mit der **Säge** kürzen.",
+          "chunks": [
+            [
+              "Wir mussten",
+              "우리는 해야 했습니다"
+            ],
+            [
+              "den Stamm",
+              "줄기를"
+            ],
+            [
+              "eine halbe Stunde",
+              "30분 동안"
+            ],
+            [
+              "mit der **Säge** kürzen.",
+              "톱으로 잘라 줄이기를"
+            ]
+          ]
+        },
+        {
+          "en": "Am Abend **schmückten** wir den Baum im **Ständer** mit Kugeln.",
+          "chunks": [
+            [
+              "Am Abend",
+              "저녁에"
+            ],
+            [
+              "**schmückten** wir",
+              "우리는 장식했습니다"
+            ],
+            [
+              "den Baum im **Ständer**",
+              "받침대에 세운 나무를"
+            ],
+            [
+              "mit Kugeln.",
+              "장식 공으로"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "토요일에 동생과 저는 변두리에 있는 나무 판매장에 갔습니다.",
+        "그곳에는 온갖 크기의 전나무가 수백 그루 서 있었습니다.",
+        "저는 판매원에게 \"2미터쯤 되는 전나무로 한 그루 주세요\"라고 말했습니다.",
+        "그는 잎이 오래간다고 말하고 줄기를 바닥에 탁 쳤습니다.",
+        "\"이 나무는 1월까지 싱싱해요\"라고 그가 말했습니다.",
+        "그다음 나무는 촘촘한 그물에 싸였습니다.",
+        "우리는 무거운 나무를 함께 정류장까지 끌고 갔습니다.",
+        "집에 오니 나무가 천장에 닿았습니다. 높이를 재 보지 않았기 때문입니다.",
+        "우리는 30분 동안 톱으로 줄기를 잘라 내야 했습니다.",
+        "저녁에 우리는 받침대에 세운 나무를 장식 공으로 꾸몄습니다."
+      ]
+    }
+  }
+}

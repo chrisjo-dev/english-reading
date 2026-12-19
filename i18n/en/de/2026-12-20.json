@@ -1,0 +1,614 @@
+{
+  "title_ko": "The Christmas tree that hit the ceiling",
+  "summary_ko": "A made-up story at B1 to B2 level about a day spent buying a Christmas tree with a younger brother, carrying it home and decorating it. The fir was bought without measuring, touched the ceiling, and had to be sawn shorter on a cold balcony.",
+  "topic": "Christmas tree",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "Christmas tree",
+    "tree lot",
+    "sawing",
+    "tree shopping with a brother"
+  ],
+  "words": [
+    [
+      "Stadtrand",
+      "outskirts (masculine der, plural Stadtränder)"
+    ],
+    [
+      "Tanne",
+      "fir tree (feminine die, plural Tannen)"
+    ],
+    [
+      "Nadel",
+      "needle (of a conifer) (feminine die, plural Nadeln)"
+    ],
+    [
+      "Stamm",
+      "trunk (masculine der, plural Stämme)"
+    ],
+    [
+      "Netz",
+      "net (neuter das, plural Netze)"
+    ],
+    [
+      "schleppen",
+      "to drag, to haul"
+    ],
+    [
+      "Zimmerdecke",
+      "ceiling (feminine die, plural Zimmerdecken)"
+    ],
+    [
+      "messen",
+      "to measure"
+    ],
+    [
+      "Säge",
+      "saw (feminine die, plural Sägen)"
+    ],
+    [
+      "Ständer",
+      "stand (masculine der, plural Ständer)"
+    ],
+    [
+      "schmücken",
+      "to decorate"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Konjunktiv II past — regretting what you didn't do",
+      "body": "`Hätten wir vorher nachgemessen, hätten wir uns ... gespart` means 'if we had measured beforehand, we would have saved ourselves ...'. In reality they did not measure, so they had to saw. `hätte/wäre` + past participle describes something that did not happen in the past. If you drop `wenn` and put `Hätten` first, the clause becomes the condition by itself, and the main clause that follows also begins with the verb `hätten`."
+    },
+    {
+      "title": "Direction takes accusative, location takes dative — an die Decke, im Ständer",
+      "body": "Prepositions like `an`, `in` and `auf` take the accusative for movement towards something and the dative for a fixed position. In `an die Zimmerdecke stieß` the top of the tree moves up and hits the ceiling, so it is accusative `die`. In `den Baum im Ständer` the tree is standing in the stand, so it is dative `im` (= in dem). `auf den Boden` (knocked onto the ground) is also a direction, so accusative."
+    }
+  ],
+  "answers": [
+    "On the Saturday before the fourth Sunday of Advent, my brother and I went to a lot on the edge of town where freshly cut trees are sold.",
+    "Even at the entrance it smelled of forest, and between the rows stood hundreds of fir trees in every size.",
+    "I went to a seller and said, \"We'd like a Nordmann fir that's about two metres tall.\"",
+    "He explained that this variety keeps its needles for a long time, and briefly knocked the trunk on the ground.",
+    "\"Hardly a needle has fallen, so the tree will probably stay fresh until early January,\" he said contentedly.",
+    "Then the tree was pulled through a machine and wrapped in a tight net so that we could carry it more easily.",
+    "The two of us slowly hauled the heavy, forest-scented tree through the snow to the stop.",
+    "At home we noticed that the top hit the ceiling, because we hadn't measured the height beforehand.",
+    "If we had measured beforehand, we would have saved ourselves half an hour with the saw on the cold balcony.",
+    "In the evening we decorated the tree in its stand and spent a long time wondering whether it would look nicer with fewer baubles."
+  ],
+  "advanced": [
+    {
+      "word": "nadeln",
+      "meaning": "to shed needles (of a conifer)",
+      "confuse": "`nadeln` is for conifers losing needles; for leaves falling from other trees, say `Blätter verlieren`",
+      "example": "Unser Baum hat schon nach einer Woche stark **genadelt**.",
+      "example_ko": "Our tree already lost a lot of needles after one week."
+    },
+    {
+      "word": "kürzen",
+      "meaning": "to shorten, to cut down",
+      "confuse": "`kürzen` reduces a length or amount; `verkürzen` is used more for time or distance",
+      "example": "Der Schneider hat die Hose um drei Zentimeter **gekürzt**.",
+      "example_ko": "The tailor shortened the trousers by three centimetres."
+    },
+    {
+      "word": "nachmessen",
+      "meaning": "to measure (again), to check the measurements",
+      "confuse": null,
+      "example": "Bevor du das Regal kaufst, solltest du die Wand **nachmessen**.",
+      "example_ko": "Before you buy the shelf, you should measure the wall."
+    },
+    {
+      "word": "sich (Dat.) etwas sparen",
+      "meaning": "to save oneself (the trouble of) something",
+      "confuse": "`Geld sparen` means saving money; `sich die Mühe sparen` means saving yourself the effort or skipping it",
+      "example": "Mit der Online-Anmeldung kannst du dir den Weg zum Amt **sparen**.",
+      "example_ko": "If you register online, you can save yourself the trip to the office."
+    },
+    {
+      "word": "Harz",
+      "meaning": "resin (neuter das, plural Harze)",
+      "confuse": "`der Harz` is the name of a mountain range in Germany",
+      "example": "An meinen Handschuhen klebte noch **Harz** vom Baum.",
+      "example_ko": "There was still resin from the tree stuck to my gloves."
+    },
+    {
+      "word": "mühsam",
+      "meaning": "laborious, tiresome",
+      "confuse": "`mühsam` means it takes a lot of effort and time; `anstrengend` means it wears you out physically or mentally",
+      "example": "Der Weg durch den tiefen Schnee war ziemlich **mühsam**.",
+      "example_ko": "The path through the deep snow was quite laborious."
+    },
+    {
+      "word": "aussuchen",
+      "meaning": "to pick out, to choose",
+      "confuse": "`aussuchen` is picking the one you like from several; `auswählen` sounds more like selecting by criteria",
+      "example": "Die Kinder durften sich den Baum selbst **aussuchen**.",
+      "example_ko": "The children were allowed to pick out the tree themselves."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Am Samstag vor dem vierten Advent fuhren mein Bruder und ich zu einem Verkaufsplatz am **Stadtrand**, wo frisch geschlagene Bäume verkauft werden.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Samstag vor dem vierten Advent",
+          "On the Saturday before the fourth Advent"
+        ],
+        [
+          "fuhren mein Bruder und ich",
+          "my brother and I went"
+        ],
+        [
+          "zu einem Verkaufsplatz am **Stadtrand**,",
+          "to a sales lot on the edge of town,"
+        ],
+        [
+          "wo frisch geschlagene Bäume",
+          "where freshly cut trees"
+        ],
+        [
+          "verkauft werden.",
+          "are sold."
+        ]
+      ]
+    },
+    {
+      "en": "Schon am Eingang roch es nach Wald, und zwischen den Reihen standen Hunderte von **Tannen** in allen Größen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Schon am Eingang",
+          "Even at the entrance"
+        ],
+        [
+          "roch es nach Wald,",
+          "it smelled of forest,"
+        ],
+        [
+          "und zwischen den Reihen",
+          "and between the rows"
+        ],
+        [
+          "standen Hunderte von **Tannen**",
+          "stood hundreds of fir trees"
+        ],
+        [
+          "in allen Größen.",
+          "in all sizes."
+        ]
+      ]
+    },
+    {
+      "en": "Ich ging zu einem Verkäufer und sagte: „Wir hätten gern eine Nordmanntanne, die ungefähr zwei Meter hoch ist.“",
+      "b2": false,
+      "chunks": [
+        [
+          "Ich ging",
+          "I went"
+        ],
+        [
+          "zu einem Verkäufer",
+          "to a seller"
+        ],
+        [
+          "und sagte:",
+          "and said:"
+        ],
+        [
+          "„Wir hätten gern",
+          "\"We'd like"
+        ],
+        [
+          "eine Nordmanntanne,",
+          "a Nordmann fir,"
+        ],
+        [
+          "die ungefähr zwei Meter hoch ist.“",
+          "that is about two metres tall.\""
+        ]
+      ]
+    },
+    {
+      "en": "Er erklärte uns, dass bei dieser Sorte die **Nadeln** lange halten, und stieß den **Stamm** kurz auf den Boden.",
+      "b2": false,
+      "chunks": [
+        [
+          "Er erklärte uns,",
+          "He explained to us"
+        ],
+        [
+          "dass bei dieser Sorte",
+          "that with this variety"
+        ],
+        [
+          "die **Nadeln** lange halten,",
+          "the needles last a long time,"
+        ],
+        [
+          "und stieß den **Stamm**",
+          "and knocked the trunk"
+        ],
+        [
+          "kurz auf den Boden.",
+          "briefly on the ground."
+        ]
+      ]
+    },
+    {
+      "en": "„Kaum eine Nadel ist heruntergefallen, also wird der Baum wohl bis Anfang Januar frisch bleiben“, meinte er zufrieden.",
+      "b2": false,
+      "chunks": [
+        [
+          "„Kaum eine Nadel",
+          "\"Hardly a needle"
+        ],
+        [
+          "ist heruntergefallen,",
+          "has fallen,"
+        ],
+        [
+          "also wird der Baum wohl",
+          "so the tree will probably"
+        ],
+        [
+          "bis Anfang Januar frisch bleiben“,",
+          "stay fresh until early January,\""
+        ],
+        [
+          "meinte er zufrieden.",
+          "he said contentedly."
+        ]
+      ]
+    },
+    {
+      "en": "Danach wurde der Baum durch eine Maschine gezogen und in ein enges **Netz** gewickelt, damit wir ihn leichter tragen konnten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Danach wurde der Baum",
+          "After that the tree was"
+        ],
+        [
+          "durch eine Maschine gezogen",
+          "pulled through a machine"
+        ],
+        [
+          "und in ein enges **Netz** gewickelt,",
+          "and wrapped in a tight net,"
+        ],
+        [
+          "damit wir ihn",
+          "so that we"
+        ],
+        [
+          "leichter tragen konnten.",
+          "could carry it more easily."
+        ]
+      ]
+    },
+    {
+      "en": "Den schweren, nach Wald duftenden Baum **schleppten** wir zu zweit langsam durch den Schnee bis zur Haltestelle.",
+      "b2": true,
+      "chunks": [
+        [
+          "Den schweren, nach Wald duftenden Baum",
+          "The heavy, forest-scented tree"
+        ],
+        [
+          "**schleppten** wir zu zweit",
+          "we hauled, the two of us,"
+        ],
+        [
+          "langsam durch den Schnee",
+          "slowly through the snow"
+        ],
+        [
+          "bis zur Haltestelle.",
+          "to the stop."
+        ]
+      ]
+    },
+    {
+      "en": "Zu Hause merkten wir, dass die Spitze an die **Zimmerdecke** stieß, weil wir die Höhe vorher nicht **gemessen** hatten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zu Hause merkten wir,",
+          "At home we noticed"
+        ],
+        [
+          "dass die Spitze",
+          "that the top"
+        ],
+        [
+          "an die **Zimmerdecke** stieß,",
+          "hit the ceiling,"
+        ],
+        [
+          "weil wir die Höhe vorher",
+          "because we hadn't"
+        ],
+        [
+          "nicht **gemessen** hatten.",
+          "measured the height beforehand."
+        ]
+      ]
+    },
+    {
+      "en": "Hätten wir vorher nachgemessen, hätten wir uns die halbe Stunde mit der **Säge** auf dem kalten Balkon gespart.",
+      "b2": true,
+      "chunks": [
+        [
+          "Hätten wir vorher nachgemessen,",
+          "If we had measured beforehand,"
+        ],
+        [
+          "hätten wir uns die halbe Stunde",
+          "we would have saved ourselves half an hour"
+        ],
+        [
+          "mit der **Säge**",
+          "with the saw"
+        ],
+        [
+          "auf dem kalten Balkon gespart.",
+          "on the cold balcony."
+        ]
+      ]
+    },
+    {
+      "en": "Am Abend **schmückten** wir den Baum im **Ständer** und überlegten lange, ob er mit weniger Kugeln schöner wäre.",
+      "b2": true,
+      "chunks": [
+        [
+          "Am Abend **schmückten** wir",
+          "In the evening we decorated"
+        ],
+        [
+          "den Baum im **Ständer**",
+          "the tree in its stand"
+        ],
+        [
+          "und überlegten lange,",
+          "and wondered for a long time"
+        ],
+        [
+          "ob er mit weniger Kugeln",
+          "whether with fewer baubles"
+        ],
+        [
+          "schöner wäre.",
+          "it would look nicer."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "On Saturday my brother and I went to a tree sale on the edge of town.",
+        "There were hundreds of fir trees in every size.",
+        "I said to the seller, \"I'd like a fir tree, about two metres tall.\"",
+        "He said the needles last a long time, and knocked the trunk on the ground.",
+        "\"The tree will stay fresh until January,\" he said.",
+        "Then the tree went into a tight net.",
+        "We hauled the heavy tree to the stop together.",
+        "At home the tree hit the ceiling, because we hadn't measured.",
+        "We had to shorten the trunk with the saw for half an hour.",
+        "In the evening we decorated the tree in its stand with baubles."
+      ],
+      "sentences": [
+        {
+          "en": "Am Samstag fuhren mein Bruder und ich zu einem Baumverkauf am **Stadtrand**.",
+          "chunks": [
+            [
+              "Am Samstag",
+              "On Saturday"
+            ],
+            [
+              "fuhren mein Bruder und ich",
+              "my brother and I went"
+            ],
+            [
+              "zu einem Baumverkauf",
+              "to a tree sale"
+            ],
+            [
+              "am **Stadtrand**.",
+              "on the edge of town."
+            ]
+          ]
+        },
+        {
+          "en": "Dort standen Hunderte von **Tannen** in allen Größen.",
+          "chunks": [
+            [
+              "Dort standen",
+              "There stood"
+            ],
+            [
+              "Hunderte von **Tannen**",
+              "hundreds of fir trees"
+            ],
+            [
+              "in allen Größen.",
+              "in all sizes."
+            ]
+          ]
+        },
+        {
+          "en": "Ich sagte zum Verkäufer: „Ich hätte gern eine Tanne, etwa zwei Meter hoch.“",
+          "chunks": [
+            [
+              "Ich sagte",
+              "I said"
+            ],
+            [
+              "zum Verkäufer:",
+              "to the seller:"
+            ],
+            [
+              "„Ich hätte gern",
+              "\"I'd like"
+            ],
+            [
+              "eine Tanne,",
+              "a fir tree,"
+            ],
+            [
+              "etwa zwei Meter hoch.“",
+              "about two metres tall.\""
+            ]
+          ]
+        },
+        {
+          "en": "Er sagte, die **Nadeln** bleiben lange, und stieß den **Stamm** auf den Boden.",
+          "chunks": [
+            [
+              "Er sagte,",
+              "He said"
+            ],
+            [
+              "die **Nadeln** bleiben lange,",
+              "the needles last a long time,"
+            ],
+            [
+              "und stieß den **Stamm**",
+              "and knocked the trunk"
+            ],
+            [
+              "auf den Boden.",
+              "on the ground."
+            ]
+          ]
+        },
+        {
+          "en": "„Der Baum bleibt bis Januar frisch“, sagte er.",
+          "chunks": [
+            [
+              "„Der Baum",
+              "\"The tree"
+            ],
+            [
+              "bleibt bis Januar frisch“,",
+              "stays fresh until January,\""
+            ],
+            [
+              "sagte er.",
+              "he said."
+            ]
+          ]
+        },
+        {
+          "en": "Dann kam der Baum in ein enges **Netz**.",
+          "chunks": [
+            [
+              "Dann kam der Baum",
+              "Then the tree went"
+            ],
+            [
+              "in ein enges **Netz**.",
+              "into a tight net."
+            ]
+          ]
+        },
+        {
+          "en": "Wir **schleppten** den schweren Baum zusammen zur Haltestelle.",
+          "chunks": [
+            [
+              "Wir **schleppten**",
+              "We hauled"
+            ],
+            [
+              "den schweren Baum",
+              "the heavy tree"
+            ],
+            [
+              "zusammen",
+              "together"
+            ],
+            [
+              "zur Haltestelle.",
+              "to the stop."
+            ]
+          ]
+        },
+        {
+          "en": "Zu Hause stieß der Baum an die **Zimmerdecke**, denn wir hatten nicht **gemessen**.",
+          "chunks": [
+            [
+              "Zu Hause",
+              "At home"
+            ],
+            [
+              "stieß der Baum",
+              "the tree hit"
+            ],
+            [
+              "an die **Zimmerdecke**,",
+              "the ceiling,"
+            ],
+            [
+              "denn wir hatten",
+              "because we had"
+            ],
+            [
+              "nicht **gemessen**.",
+              "not measured."
+            ]
+          ]
+        },
+        {
+          "en": "Wir mussten den Stamm eine halbe Stunde mit der **Säge** kürzen.",
+          "chunks": [
+            [
+              "Wir mussten",
+              "We had to"
+            ],
+            [
+              "den Stamm",
+              "shorten the trunk"
+            ],
+            [
+              "eine halbe Stunde",
+              "for half an hour"
+            ],
+            [
+              "mit der **Säge** kürzen.",
+              "with the saw."
+            ]
+          ]
+        },
+        {
+          "en": "Am Abend **schmückten** wir den Baum im **Ständer** mit Kugeln.",
+          "chunks": [
+            [
+              "Am Abend",
+              "In the evening"
+            ],
+            [
+              "**schmückten** wir",
+              "we decorated"
+            ],
+            [
+              "den Baum im **Ständer**",
+              "the tree in its stand"
+            ],
+            [
+              "mit Kugeln.",
+              "with baubles."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
