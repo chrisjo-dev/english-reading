@@ -8,18 +8,18 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 78편
+- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 79편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 78편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 54편
 
 ## 최근 지문
+- [영어, 2026-12-20, 선물 교환에서 고른 작은 화분](https://dokhaehanip.com/en/2026-12-20/)
 - [영어, 2026-12-19, 단골 이발소 대신 찾은 새 미용실](https://dokhaehanip.com/en/2026-12-19/)
 - [영어, 2026-12-18, 얼음 소리를 듣는 피겨 채점](https://dokhaehanip.com/en/2026-12-18/): 출처 Acoustics can help reduce subjectivity in figure skating #ASA191 (EurekAlert!, 2026-12-16)
 - [영어, 2026-12-17, 갑자기 터지는 딸꾹질의 정체](https://dokhaehanip.com/en/2026-12-17/): 출처 Hiccups - causes and how to get rid of hiccups (healthdirect, 2025-07)
 - [영어, 2026-12-16, 기쁘면서도 지치는 미국인의 연말](https://dokhaehanip.com/en/2026-12-16/): 출처 How Americans Feel About the Holidays (Pew Research Center, 2026-12-03)
 - [영어, 2026-12-15, 반대 소리로 소음을 지우는 헤드폰](https://dokhaehanip.com/en/2026-12-15/): 출처 How noise-cancelling headphones and microphones work (Explain that Stuff, 2023-06-03)
 - [영어, 2026-12-14, 카메라가 따라간 고래상어의 식사](https://dokhaehanip.com/en/2026-12-14/): 출처 Shark-Mounted Cameras Reveal the Secret Lives of the World's Largest Fish (ScienceDaily, 2026-12-12)
-- [영어, 2026-12-13, 연락 끊긴 조원과 나눈 대화](https://dokhaehanip.com/en/2026-12-13/)
 - [일본어, 2026-12-20, 공원 스케이트장에서 보낸 겨울 오후](https://dokhaehanip.com/ja/2026-12-20/)
 - [일본어, 2026-12-19, 산사 숙소에서 보낸 겨울 하룻밤](https://dokhaehanip.com/ja/2026-12-19/)
 - [일본어, 2026-12-18, 동굴에서 찾은 세계 최대 나가코무시](https://dokhaehanip.com/ja/2026-12-18/): 출처 世界最大の「ナガコムシ」新種 山口・秋吉台の洞窟で発見 (熊本日日新聞/共同通信, 2026-12-08)

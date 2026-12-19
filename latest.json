@@ -1,16 +1,16 @@
 {
  "date": "2026-12-20",
- "words_total": 1867,
+ "words_total": 1878,
  "langs": {
   "en": {
-   "count": 78,
-   "latest": "2026-12-19",
-   "topic": "새 미용실",
+   "count": 79,
+   "latest": "2026-12-20",
+   "topic": "선물 교환",
    "sentences": [
-    "For almost twelve years, I used to get my hair cut at a tiny shop near my apartment, and I never had to explain anything.",
-    "The **barber**, Mr. Oh, simply nodded when I sat down, and twenty minutes later I looked the same as always.",
-    "Last month, however, he decided to retire, and a paper sign on the door thanked his customers for thirty years of visits.",
-    "So I booked an **appointment** at a bright new salon downtown for this morning, even though I felt a little **nervous** about it."
+    "Every December, our office holds a small gift **exchange**, and on Monday we each had to **draw** a name from a paper box.",
+    "The rules were simple: the gift had to stay under a **budget** of twenty dollars, and the giver would stay **anonymous** until the party on Friday.",
+    "When I unfolded my paper, my heart sank a little, because it said \"Mr. Kang,\" the quiet manager from the finance team.",
+    "I had worked near him for two years, but I honestly knew almost nothing about his hobbies or what he liked."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "거의 12년 동안 나는 아파트 근처의 작은 가게에서 머리를 자르곤 했고, 무엇 하나 설명할 필요가 없었다.",
+   "answer": "매년 12월 우리 회사는 작은 선물 교환 행사를 여는데, 월요일에 우리는 각자 종이 상자에서 이름을 하나씩 뽑아야 했다.",
    "words": [
     [
-     "barber",
-     "이발사"
+     "exchange",
+     "교환"
     ],
     [
-     "appointment",
-     "예약, 약속"
+     "draw",
+     "(제비를) 뽑다 (과거 drew)"
     ],
     [
-     "nervous",
-     "긴장한, 초조한"
+     "budget",
+     "예산"
     ],
     [
-     "stylist",
-     "미용사"
+     "anonymous",
+     "익명의"
     ],
     [
-     "describe",
-     "묘사하다, 설명하다"
+     "hint",
+     "힌트, 암시"
     ],
     [
-     "length",
-     "길이"
+     "hesitate",
+     "망설이다"
     ],
     [
-     "suit",
-     "어울리다"
+     "succulent",
+     "다육식물"
     ],
     [
-     "wax",
-     "왁스"
+     "wrap",
+     "포장하다, 싸다"
     ],
     [
-     "charge",
-     "(요금을) 받다, 청구하다"
+     "reveal",
+     "밝히다, 드러내다"
     ],
     [
-     "compliment",
-     "칭찬하다"
+     "thoughtful",
+     "사려 깊은"
     ],
     [
-     "trim",
-     "(머리) 다듬기"
+     "grateful",
+     "고마워하는, 감사하는"
     ]
    ],
    "review": {
@@ -216,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-20",
+   "topic": "선물 교환"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-20",
    "topic": "야외 스케이트"
@@ -314,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-14",
    "topic": "교체형 배터리"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-13",
-   "topic": "조별 과제"
   }
  ],
  "hl": {
