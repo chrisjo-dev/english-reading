@@ -1,0 +1,485 @@
+{
+  "date": "",
+  "category": "science",
+  "topic": "나침반의 원리",
+  "title_ko": "북쪽을 가리키는 나침반의 비밀",
+  "headline": "How a Compass Finds North",
+  "summary_ko": "나침반이 북쪽을 가리키는 원리를 다룬 B1 영어 지문이에요. 나침반 바늘은 지도 위 북극점이 아니라 조금씩 움직이는 자북을 가리켜서, 등산객은 최신 지도로 방향을 고쳐 읽어요.",
+  "chips": [
+    "8문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "keywords": [
+    "나침반",
+    "자북",
+    "방위",
+    "길 찾기 과학"
+  ],
+  "sentences": [
+    {
+      "en": "Long before phones had maps, sailors and travelers trusted a small tool to tell them which way was north.",
+      "b2": false,
+      "chunks": [
+        [
+          "Long before phones had maps,",
+          "휴대폰에 지도가 생기기 훨씬 전에"
+        ],
+        [
+          "sailors and travelers trusted a small tool",
+          "선원과 여행자는 작은 도구를 믿었다"
+        ],
+        [
+          "to tell them which way was north.",
+          "어느 쪽이 북쪽인지 알려 줄"
+        ]
+      ]
+    },
+    {
+      "en": "A **compass** works because its thin **needle** is a tiny magnet that can spin freely on a central point.",
+      "b2": false,
+      "chunks": [
+        [
+          "A **compass** works",
+          "나침반은 작동한다"
+        ],
+        [
+          "because its thin **needle** is a tiny magnet",
+          "가는 바늘이 작은 자석이기 때문에"
+        ],
+        [
+          "that can spin freely",
+          "자유롭게 돌 수 있는"
+        ],
+        [
+          "on a central point.",
+          "가운데 한 점 위에서"
+        ]
+      ]
+    },
+    {
+      "en": "Our planet behaves like a giant magnet too, so it is surrounded by an **invisible** **magnetic** field.",
+      "b2": false,
+      "chunks": [
+        [
+          "Our planet behaves",
+          "우리 행성도 행동한다"
+        ],
+        [
+          "like a giant magnet too,",
+          "거대한 자석처럼"
+        ],
+        [
+          "so it is surrounded",
+          "그래서 둘러싸여 있다"
+        ],
+        [
+          "by an **invisible** **magnetic** field.",
+          "눈에 보이지 않는 자기장에"
+        ]
+      ]
+    },
+    {
+      "en": "The needle turns until it lines up with this field, and one end always ends up pointing roughly north.",
+      "b2": false,
+      "chunks": [
+        [
+          "The needle turns",
+          "바늘은 돈다"
+        ],
+        [
+          "until it lines up with this field,",
+          "이 자기장과 나란해질 때까지"
+        ],
+        [
+          "and one end always ends up",
+          "그리고 한쪽 끝은 늘 결국"
+        ],
+        [
+          "pointing roughly north.",
+          "대략 북쪽을 가리킨다"
+        ]
+      ]
+    },
+    {
+      "en": "However, the needle does not point to the North Pole on a map, but to a different spot called magnetic north.",
+      "b2": false,
+      "chunks": [
+        [
+          "However, the needle does not point",
+          "하지만 바늘은 가리키지 않는다"
+        ],
+        [
+          "to the North Pole on a map,",
+          "지도 위의 북극점을"
+        ],
+        [
+          "but to a different spot",
+          "대신 다른 지점을 가리킨다"
+        ],
+        [
+          "called magnetic north.",
+          "자북이라 불리는"
+        ]
+      ]
+    },
+    {
+      "en": "The angle between true north and the direction your compass shows is called **declination**, and it changes from place to place.",
+      "b2": false,
+      "chunks": [
+        [
+          "The angle between true north",
+          "진북과의 사이 각도는"
+        ],
+        [
+          "and the direction your compass shows",
+          "그리고 나침반이 보여 주는 방향"
+        ],
+        [
+          "is called **declination**,",
+          "편각이라고 불린다"
+        ],
+        [
+          "and it changes from place to place.",
+          "그리고 그것은 장소마다 달라진다"
+        ]
+      ]
+    },
+    {
+      "en": "To make things more complicated, the magnetic pole itself is slowly **drifting**, having moved more than 1,000 kilometers over the last century.",
+      "b2": true,
+      "chunks": [
+        [
+          "To make things more complicated,",
+          "일을 더 복잡하게 만드는 것은"
+        ],
+        [
+          "the magnetic pole itself",
+          "자기 극 자체가"
+        ],
+        [
+          "is slowly **drifting**,",
+          "천천히 떠돌고 있다는 점이다"
+        ],
+        [
+          "having moved more than 1,000 kilometers",
+          "1,000킬로미터 넘게 움직였다"
+        ],
+        [
+          "over the last century.",
+          "지난 한 세기 동안"
+        ]
+      ]
+    },
+    {
+      "en": "That is why careful hikers **adjust** their compass readings with an up-to-date map before setting out on a long walk.",
+      "b2": false,
+      "chunks": [
+        [
+          "That is why careful hikers",
+          "그래서 신중한 등산객은"
+        ],
+        [
+          "**adjust** their compass readings",
+          "나침반 값을 고친다"
+        ],
+        [
+          "with an up-to-date map",
+          "최신 지도로"
+        ],
+        [
+          "before setting out on a long walk.",
+          "먼 길을 나서기 전에"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "compass",
+      "나침반"
+    ],
+    [
+      "needle",
+      "바늘"
+    ],
+    [
+      "invisible",
+      "보이지 않는"
+    ],
+    [
+      "magnetic",
+      "자기의, 자석의"
+    ],
+    [
+      "declination",
+      "편각"
+    ],
+    [
+      "drift",
+      "떠돌다, 표류하다"
+    ],
+    [
+      "adjust",
+      "조정하다, 맞추다"
+    ]
+  ],
+  "syn": {
+    "adjust": [
+      "correct",
+      "fix"
+    ],
+    "invisible": [
+      "unseen"
+    ]
+  },
+  "points": [
+    {
+      "title": "분사구문 having moved",
+      "body": "`having moved more than 1,000 kilometers`는 '이미 1,000킬로미터 넘게 움직인 채로'라는 뜻이에요. having + 과거분사는 앞 내용보다 먼저 일어난 일을 덧붙여요."
+    },
+    {
+      "title": "not A but B",
+      "body": "`does not point to the North Pole ..., but to a different spot`은 'A가 아니라 B를'이라는 구조예요. but 뒤에 진짜 답이 오니 거기에 힘을 주어 읽어요."
+    }
+  ],
+  "answers": [
+    "휴대폰에 지도가 생기기 훨씬 전부터 선원과 여행자는 어느 쪽이 북쪽인지 알려 주는 작은 도구를 믿었다.",
+    "나침반은 가는 바늘이 가운데 한 점 위에서 자유롭게 돌 수 있는 작은 자석이기 때문에 작동한다.",
+    "우리 행성도 거대한 자석처럼 행동해서 눈에 보이지 않는 자기장에 둘러싸여 있다.",
+    "바늘은 이 자기장과 나란해질 때까지 돌고, 한쪽 끝은 늘 결국 대략 북쪽을 가리키게 된다.",
+    "하지만 바늘은 지도 위의 북극점이 아니라 자북이라 불리는 다른 지점을 가리킨다.",
+    "진북과 나침반이 보여 주는 방향 사이의 각도를 편각이라고 하는데, 이 각도는 장소마다 달라진다.",
+    "일을 더 복잡하게 만드는 것은 자기 극 자체가 천천히 움직이고 있다는 점인데, 지난 한 세기 동안 1,000킬로미터 넘게 이동했다.",
+    "그래서 신중한 등산객은 먼 길을 나서기 전에 최신 지도로 나침반 값을 고쳐 읽는다."
+  ],
+  "advanced": [
+    {
+      "word": "align",
+      "meaning": "나란히 하다, 정렬하다",
+      "confuse": "line(줄)과 혼동 주의",
+      "example": "The needle **aligns** with the Earth's field.",
+      "example_ko": "바늘은 지구의 자기장과 나란해집니다."
+    },
+    {
+      "word": "navigate",
+      "meaning": "길을 찾다, 항해하다",
+      "confuse": null,
+      "example": "Sailors used the stars to **navigate** at night.",
+      "example_ko": "선원들은 밤에 별을 보고 길을 찾았습니다."
+    },
+    {
+      "word": "latitude",
+      "meaning": "위도",
+      "confuse": "longitude(경도)와 혼동 주의",
+      "example": "The compass behaves strangely at high **latitudes**.",
+      "example_ko": "나침반은 위도가 높은 곳에서 이상하게 움직입니다."
+    },
+    {
+      "word": "deviate",
+      "meaning": "벗어나다",
+      "confuse": null,
+      "example": "The reading can **deviate** from true north.",
+      "example_ko": "나침반 값은 진북에서 벗어날 수 있습니다."
+    },
+    {
+      "word": "orientation",
+      "meaning": "방향, 방위",
+      "confuse": "orient(동양)와 혼동 주의",
+      "example": "A map helps you check your **orientation**.",
+      "example_ko": "지도는 방향을 확인하는 데 도움이 됩니다."
+    },
+    {
+      "word": "calibrate",
+      "meaning": "눈금을 맞추다, 보정하다",
+      "confuse": null,
+      "example": "Hikers **calibrate** their compass before a trip.",
+      "example_ko": "등산객은 여행 전에 나침반을 보정합니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "나침반은 자기장 때문에 북쪽을 가리키지만 진북과 차이가 있다",
+        "나침반은 휴대폰 지도보다 언제나 더 정확하다",
+        "나침반 바늘은 지도 위의 북극점을 정확히 가리킨다"
+      ],
+      "answer": 0,
+      "ref": [
+        2,
+        5,
+        6
+      ],
+      "why": "나침반은 자석 바늘이 지구 자기장을 따라 도는 원리이고, 바늘은 진북이 아니라 자북을 가리켜요."
+    },
+    {
+      "q": "지난 한 세기 동안 자기 극은 얼마나 움직였나?",
+      "options": [
+        "100킬로미터 정도",
+        "1,000킬로미터 넘게",
+        "거의 움직이지 않았다"
+      ],
+      "answer": 1,
+      "ref": [
+        7
+      ],
+      "why": "7번 문장에 자기 극이 지난 한 세기 동안 1,000킬로미터 넘게 움직였다고 나와요."
+    },
+    {
+      "q": "8번 문장에서 알 수 있는 것은?",
+      "options": [
+        "등산객은 나침반 대신 휴대폰만 쓴다",
+        "오래된 지도만 있으면 충분하다",
+        "편각이 바뀌므로 최신 지도로 확인하는 것이 좋다"
+      ],
+      "answer": 2,
+      "ref": [
+        8
+      ],
+      "why": "자기 극이 움직여 편각도 달라지니, 신중한 등산객은 최신 지도로 나침반 값을 고쳐요."
+    }
+  ],
+  "source": {
+    "title": "How does a compass work? (Live Science)",
+    "url": "https://www.livescience.com/32732-how-does-a-compass-work.html"
+  },
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Before phones had maps, travelers used a small tool to find north.",
+          "chunks": [
+            [
+              "Before phones had maps,",
+              "휴대폰에 지도가 생기기 전에"
+            ],
+            [
+              "travelers used a small tool",
+              "여행자는 작은 도구를 썼다"
+            ],
+            [
+              "to find north.",
+              "북쪽을 찾으려고"
+            ]
+          ]
+        },
+        {
+          "en": "A **compass** has a thin **needle**, and the needle is a tiny magnet.",
+          "chunks": [
+            [
+              "A **compass** has a thin **needle**,",
+              "나침반에는 가는 바늘이 있다"
+            ],
+            [
+              "and the needle is a tiny magnet.",
+              "그리고 그 바늘은 작은 자석이다"
+            ]
+          ]
+        },
+        {
+          "en": "The Earth is like a giant magnet with an **invisible** **magnetic** field.",
+          "chunks": [
+            [
+              "The Earth is like a giant magnet",
+              "지구는 거대한 자석과 같다"
+            ],
+            [
+              "with an **invisible** **magnetic** field.",
+              "보이지 않는 자기장을 가진"
+            ]
+          ]
+        },
+        {
+          "en": "The needle turns with this field, and one end points roughly north.",
+          "chunks": [
+            [
+              "The needle turns with this field,",
+              "바늘은 이 자기장을 따라 돈다"
+            ],
+            [
+              "and one end points roughly north.",
+              "그리고 한쪽 끝이 대략 북쪽을 가리킨다"
+            ]
+          ]
+        },
+        {
+          "en": "It points to magnetic north, not to the North Pole on a map.",
+          "chunks": [
+            [
+              "It points to magnetic north,",
+              "그것은 자북을 가리킨다"
+            ],
+            [
+              "not to the North Pole on a map.",
+              "지도 위의 북극점이 아니라"
+            ]
+          ]
+        },
+        {
+          "en": "The difference between the two is called **declination**, and it changes by place.",
+          "chunks": [
+            [
+              "The difference between the two",
+              "둘 사이의 차이는"
+            ],
+            [
+              "is called **declination**,",
+              "편각이라고 불린다"
+            ],
+            [
+              "and it changes by place.",
+              "그리고 장소에 따라 바뀐다"
+            ]
+          ]
+        },
+        {
+          "en": "The magnetic pole is also **drifting** and moved over 1,000 kilometers in a century.",
+          "chunks": [
+            [
+              "The magnetic pole is also **drifting**",
+              "자기 극도 떠돌고 있다"
+            ],
+            [
+              "and moved over 1,000 kilometers",
+              "그리고 1,000킬로미터 넘게 움직였다"
+            ],
+            [
+              "in a century.",
+              "한 세기 동안"
+            ]
+          ]
+        },
+        {
+          "en": "So careful hikers **adjust** their compass with a new map before a long walk.",
+          "chunks": [
+            [
+              "So careful hikers **adjust** their compass",
+              "그래서 신중한 등산객은 나침반을 맞춘다"
+            ],
+            [
+              "with a new map",
+              "새 지도로"
+            ],
+            [
+              "before a long walk.",
+              "먼 길을 걷기 전에"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "휴대폰에 지도가 생기기 전에 여행자는 북쪽을 찾으려고 작은 도구를 썼다.",
+        "나침반에는 가는 바늘이 있고, 그 바늘은 작은 자석이다.",
+        "지구는 보이지 않는 자기장을 가진 거대한 자석과 같다.",
+        "바늘은 이 자기장을 따라 돌고, 한쪽 끝이 대략 북쪽을 가리킨다.",
+        "바늘은 지도 위의 북극점이 아니라 자북을 가리킨다.",
+        "둘 사이의 차이를 편각이라고 하고, 편각은 장소에 따라 바뀐다.",
+        "자기 극도 떠돌고 있어서 한 세기 동안 1,000킬로미터 넘게 움직였다.",
+        "그래서 신중한 등산객은 먼 길을 걷기 전에 새 지도로 나침반을 맞춘다."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of an open brass hiking compass resting on a folded paper trail map on a wooden table outdoors, its needle clearly visible, soft late-afternoon sunlight."
+}

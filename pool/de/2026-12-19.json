@@ -1,0 +1,514 @@
+{
+  "date": "",
+  "category": "culture",
+  "topic": "저녁 빵 식사",
+  "title_ko": "홈스테이에서 만난 독일의 저녁 식탁",
+  "headline": "Abendbrot bei der Gastfamilie",
+  "summary_ko": "독일 홈스테이 가족과 처음 먹은 저녁 식사를 그린 B1~B2 독일어 지문이에요. 학습용으로 지어낸 이야기로, 빵과 치즈로 차린 간단한 저녁 식탁에서 대화의 즐거움을 알게 되는 경험을 담았어요.",
+  "chips": [
+    "8문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "keywords": [
+    "저녁 식사",
+    "홈스테이",
+    "통밀빵",
+    "첫 경험"
+  ],
+  "example": true,
+  "sentences": [
+    {
+      "en": "Als ich zum ersten Mal bei meiner **Gastfamilie** in Deutschland wohnte, wartete ich am ersten Abend auf ein warmes Essen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Als ich zum ersten Mal",
+          "내가 처음으로"
+        ],
+        [
+          "bei meiner **Gastfamilie** in Deutschland wohnte,",
+          "독일의 홈스테이 가족 집에 살았을 때"
+        ],
+        [
+          "wartete ich",
+          "나는 기다렸다"
+        ],
+        [
+          "am ersten Abend",
+          "첫날 저녁에"
+        ],
+        [
+          "auf ein warmes Essen.",
+          "따뜻한 음식을"
+        ]
+      ]
+    },
+    {
+      "en": "Doch um sieben Uhr stellte die Mutter nur Brot, Käse, Wurst und ein paar Tomaten auf den Tisch.",
+      "b2": false,
+      "chunks": [
+        [
+          "Doch um sieben Uhr",
+          "그런데 7시에"
+        ],
+        [
+          "stellte die Mutter",
+          "어머니는 올려놓았다"
+        ],
+        [
+          "nur Brot, Käse, Wurst und ein paar Tomaten",
+          "빵, 치즈, 소시지와 토마토 몇 개만"
+        ],
+        [
+          "auf den Tisch.",
+          "식탁 위에"
+        ]
+      ]
+    },
+    {
+      "en": "Sie erklärte mir freundlich, dass viele Familien mittags warm essen und am Abend ein einfaches **Abendbrot** genießen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Sie erklärte mir freundlich,",
+          "그녀는 나에게 친절하게 설명했다"
+        ],
+        [
+          "dass viele Familien mittags warm essen",
+          "많은 가족이 점심에 따뜻하게 먹고"
+        ],
+        [
+          "und am Abend ein einfaches **Abendbrot** genießen.",
+          "저녁에는 간단한 저녁 빵 식사를 즐긴다고"
+        ]
+      ]
+    },
+    {
+      "en": "Zuerst war ich ein bisschen **enttäuscht**, weil ich zu Hause in Korea abends fast immer Reis und Suppe esse.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zuerst war ich",
+          "처음에 나는 ~였다"
+        ],
+        [
+          "ein bisschen **enttäuscht**,",
+          "조금 실망한"
+        ],
+        [
+          "weil ich zu Hause in Korea",
+          "왜냐하면 한국 집에서 나는"
+        ],
+        [
+          "abends fast immer Reis und Suppe esse.",
+          "저녁에 거의 늘 밥과 국을 먹기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Ohne ihre Erklärung hätte ich wahrscheinlich gedacht, dass die Familie an diesem Abend einfach keine Zeit zum **Kochen** hatte.",
+      "b2": true,
+      "chunks": [
+        [
+          "Ohne ihre Erklärung",
+          "그녀의 설명이 없었다면"
+        ],
+        [
+          "hätte ich wahrscheinlich gedacht,",
+          "나는 아마 생각했을 것이다"
+        ],
+        [
+          "dass die Familie an diesem Abend",
+          "그 가족이 그날 저녁에"
+        ],
+        [
+          "einfach keine Zeit zum **Kochen** hatte.",
+          "그냥 요리할 시간이 없었다고"
+        ]
+      ]
+    },
+    {
+      "en": "Der Vater zeigte mir, wie man eine Scheibe **Vollkornbrot** mit Butter bestreicht und darauf Käse und Gurken legt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Der Vater zeigte mir,",
+          "아버지는 나에게 보여 주었다"
+        ],
+        [
+          "wie man eine Scheibe **Vollkornbrot**",
+          "통밀빵 한 조각에"
+        ],
+        [
+          "mit Butter bestreicht",
+          "버터를 바르고"
+        ],
+        [
+          "und darauf Käse und Gurken legt.",
+          "그 위에 치즈와 오이를 올리는 법을"
+        ]
+      ]
+    },
+    {
+      "en": "Das von allen gemeinsam vorbereitete Essen dauerte fast eine Stunde, weil jeder von seinem Tag erzählen wollte.",
+      "b2": true,
+      "chunks": [
+        [
+          "Das von allen gemeinsam vorbereitete Essen",
+          "모두가 함께 준비한 식사는"
+        ],
+        [
+          "dauerte fast eine Stunde,",
+          "거의 한 시간이 걸렸다"
+        ],
+        [
+          "weil jeder von seinem Tag",
+          "왜냐하면 모두가 자기 하루에 대해"
+        ],
+        [
+          "erzählen wollte.",
+          "이야기하고 싶어 했기 때문에"
+        ]
+      ]
+    },
+    {
+      "en": "Je länger ich dort wohnte, desto mehr **gefiel** mir diese ruhige Mahlzeit, bei der das **Gespräch** wichtiger war als das Essen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Je länger ich dort wohnte,",
+          "내가 그곳에 오래 살수록"
+        ],
+        [
+          "desto mehr **gefiel** mir",
+          "더 마음에 들었다"
+        ],
+        [
+          "diese ruhige Mahlzeit,",
+          "이 조용한 식사가"
+        ],
+        [
+          "bei der das **Gespräch**",
+          "대화가 ~인"
+        ],
+        [
+          "wichtiger war als das Essen.",
+          "음식보다 더 중요했던"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Gastfamilie",
+      "홈스테이 가족 (여성 die, 복수 Gastfamilien)"
+    ],
+    [
+      "Abendbrot",
+      "저녁 식사 (중성 das)"
+    ],
+    [
+      "enttäuscht",
+      "실망한"
+    ],
+    [
+      "Kochen",
+      "요리 (중성 das)"
+    ],
+    [
+      "Vollkornbrot",
+      "통밀빵 (중성 das)"
+    ],
+    [
+      "gefallen",
+      "마음에 들다"
+    ],
+    [
+      "Gespräch",
+      "대화 (중성 das, 복수 Gespräche)"
+    ]
+  ],
+  "forms": {
+    "gefallen": [
+      "gefiel"
+    ]
+  },
+  "syn": {
+    "Gespräch": [
+      "Unterhaltung"
+    ],
+    "Abendbrot": [
+      "Abendessen"
+    ]
+  },
+  "points": [
+    {
+      "title": "hätte ... gedacht (Konjunktiv II 과거)",
+      "body": "`Ohne ihre Erklärung hätte ich wahrscheinlich gedacht`는 '그녀의 설명이 없었다면 아마 ~라고 생각했을 것이다'라는 뜻이에요. hätte + 과거분사로 실제로는 일어나지 않은 과거를 말해요."
+    },
+    {
+      "title": "je ... desto",
+      "body": "`Je länger ich dort wohnte, desto mehr gefiel mir ...`는 '~할수록 더 ~하다'예요. je 절은 동사가 끝에, desto 뒤에는 동사가 바로 와요."
+    }
+  ],
+  "answers": [
+    "내가 처음으로 독일의 홈스테이 가족 집에 살았을 때, 첫날 저녁에 따뜻한 음식을 기다렸다.",
+    "그런데 7시에 어머니는 빵, 치즈, 소시지와 토마토 몇 개만 식탁에 올려놓았다.",
+    "그녀는 많은 가족이 점심에 따뜻한 음식을 먹고 저녁에는 간단한 저녁 빵 식사를 즐긴다고 친절하게 설명해 주었다.",
+    "한국 집에서는 저녁에 거의 늘 밥과 국을 먹기 때문에 처음에 나는 조금 실망했다.",
+    "그녀의 설명이 없었다면 나는 아마 그 가족이 그날 저녁 그냥 요리할 시간이 없었다고 생각했을 것이다.",
+    "아버지는 통밀빵 한 조각에 버터를 바르고 그 위에 치즈와 오이를 올리는 법을 보여 주었다.",
+    "모두가 함께 준비한 식사는 모두가 자기 하루 이야기를 하고 싶어 해서 거의 한 시간이 걸렸다.",
+    "그곳에 오래 살수록 음식보다 대화가 더 중요한 이 조용한 식사가 점점 더 마음에 들었다."
+  ],
+  "advanced": [
+    {
+      "word": "Gewohnheit",
+      "meaning": "습관 (여성 die)",
+      "confuse": null,
+      "example": "Das kalte Abendessen ist eine alte **Gewohnheit**.",
+      "example_ko": "차가운 저녁 식사는 오래된 습관입니다."
+    },
+    {
+      "word": "bestreichen",
+      "meaning": "바르다",
+      "confuse": "streichen(칠하다, 지우다)와 혼동 주의",
+      "example": "Er **bestreicht** das Brot mit Butter.",
+      "example_ko": "그는 빵에 버터를 바릅니다."
+    },
+    {
+      "word": "Erwartung",
+      "meaning": "기대 (여성 die)",
+      "confuse": null,
+      "example": "Meine **Erwartung** war ganz anders.",
+      "example_ko": "내 기대는 완전히 달랐습니다."
+    },
+    {
+      "word": "gemütlich",
+      "meaning": "아늑한, 편안한",
+      "confuse": null,
+      "example": "Der Abend am Tisch war sehr **gemütlich**.",
+      "example_ko": "식탁에서 보낸 저녁은 아주 편안했습니다."
+    },
+    {
+      "word": "Brauch",
+      "meaning": "풍습 (남성 der)",
+      "confuse": "brauchen(필요하다)와 혼동 주의",
+      "example": "Jedes Land hat seinen eigenen **Brauch** beim Essen.",
+      "example_ko": "나라마다 식사에 관한 고유한 풍습이 있습니다."
+    },
+    {
+      "word": "sich gewöhnen",
+      "meaning": "익숙해지다",
+      "confuse": null,
+      "example": "Nach einer Woche **gewöhnte** ich **mich** an das Abendbrot.",
+      "example_ko": "일주일 뒤 나는 저녁 빵 식사에 익숙해졌습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "독일 가족은 저녁마다 레스토랑에 간다",
+        "간단한 독일식 저녁 식사에 처음엔 실망했지만 점점 좋아하게 되었다",
+        "주인공은 독일에서 매일 밤 밥과 국을 요리했다"
+      ],
+      "answer": 1,
+      "ref": [
+        4,
+        8
+      ],
+      "why": "처음에는 따뜻한 음식이 없어 실망했지만, 대화가 중심인 조용한 식사가 점점 마음에 들었다는 이야기예요."
+    },
+    {
+      "q": "첫날 저녁 식탁에 오르지 않은 것은?",
+      "options": [
+        "치즈",
+        "토마토",
+        "수프"
+      ],
+      "answer": 2,
+      "ref": [
+        2
+      ],
+      "why": "식탁에는 빵, 치즈, 소시지, 토마토가 올랐어요. 밥과 국은 주인공이 한국 집에서 먹는 음식이에요."
+    },
+    {
+      "q": "7번 문장에서 알 수 있는 것은?",
+      "options": [
+        "가족에게 저녁 식사는 하루 이야기를 나누는 시간이다",
+        "식사 준비는 아버지 혼자 했다",
+        "식사는 10분 만에 끝났다"
+      ],
+      "answer": 0,
+      "ref": [
+        7
+      ],
+      "why": "모두가 자기 하루를 이야기하고 싶어 해서 식사가 거의 한 시간이나 걸렸어요."
+    }
+  ],
+  "source": null,
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Ich wohnte zum ersten Mal bei einer **Gastfamilie** in Deutschland.",
+          "chunks": [
+            [
+              "Ich wohnte",
+              "나는 살았다"
+            ],
+            [
+              "zum ersten Mal",
+              "처음으로"
+            ],
+            [
+              "bei einer **Gastfamilie**",
+              "홈스테이 가족 집에"
+            ],
+            [
+              "in Deutschland.",
+              "독일에서"
+            ]
+          ]
+        },
+        {
+          "en": "Am Abend gab es nur Brot, Käse, Wurst und Tomaten.",
+          "chunks": [
+            [
+              "Am Abend",
+              "저녁에"
+            ],
+            [
+              "gab es nur",
+              "~만 있었다"
+            ],
+            [
+              "Brot, Käse, Wurst und Tomaten.",
+              "빵, 치즈, 소시지와 토마토"
+            ]
+          ]
+        },
+        {
+          "en": "Viele Familien essen mittags warm und abends ein einfaches **Abendbrot**.",
+          "chunks": [
+            [
+              "Viele Familien",
+              "많은 가족이"
+            ],
+            [
+              "essen mittags warm",
+              "점심에 따뜻하게 먹는다"
+            ],
+            [
+              "und abends ein einfaches **Abendbrot**.",
+              "그리고 저녁에는 간단한 저녁 빵 식사를"
+            ]
+          ]
+        },
+        {
+          "en": "Zuerst war ich **enttäuscht**, denn zu Hause esse ich abends Reis.",
+          "chunks": [
+            [
+              "Zuerst war ich **enttäuscht**,",
+              "처음에 나는 실망했다"
+            ],
+            [
+              "denn zu Hause",
+              "왜냐하면 집에서"
+            ],
+            [
+              "esse ich abends Reis.",
+              "나는 저녁에 밥을 먹기 때문에"
+            ]
+          ]
+        },
+        {
+          "en": "Ich dachte, die Familie hatte keine Zeit zum **Kochen**.",
+          "chunks": [
+            [
+              "Ich dachte,",
+              "나는 생각했다"
+            ],
+            [
+              "die Familie hatte",
+              "가족에게 없었다고"
+            ],
+            [
+              "keine Zeit zum **Kochen**.",
+              "요리할 시간이"
+            ]
+          ]
+        },
+        {
+          "en": "Der Vater zeigte mir ein **Vollkornbrot** mit Butter, Käse und Gurken.",
+          "chunks": [
+            [
+              "Der Vater zeigte mir",
+              "아버지가 나에게 보여 주었다"
+            ],
+            [
+              "ein **Vollkornbrot**",
+              "통밀빵을"
+            ],
+            [
+              "mit Butter, Käse und Gurken.",
+              "버터, 치즈, 오이를 얹은"
+            ]
+          ]
+        },
+        {
+          "en": "Alle bereiteten das Essen zusammen vor, und es dauerte fast eine Stunde.",
+          "chunks": [
+            [
+              "Alle bereiteten das Essen",
+              "모두가 음식을"
+            ],
+            [
+              "zusammen vor,",
+              "함께 준비했다"
+            ],
+            [
+              "und es dauerte",
+              "그리고 그것은 걸렸다"
+            ],
+            [
+              "fast eine Stunde.",
+              "거의 한 시간"
+            ]
+          ]
+        },
+        {
+          "en": "Später **gefiel** mir das ruhige Essen mit dem langen **Gespräch**.",
+          "chunks": [
+            [
+              "Später **gefiel** mir",
+              "나중에는 마음에 들었다"
+            ],
+            [
+              "das ruhige Essen",
+              "조용한 식사가"
+            ],
+            [
+              "mit dem langen **Gespräch**.",
+              "긴 대화가 있는"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "나는 처음으로 독일의 홈스테이 가족 집에 살았다.",
+        "저녁에는 빵, 치즈, 소시지와 토마토만 있었다.",
+        "많은 가족이 점심에는 따뜻하게 먹고 저녁에는 간단한 저녁 빵 식사를 한다.",
+        "집에서는 저녁에 밥을 먹기 때문에 처음에 나는 실망했다.",
+        "나는 가족에게 요리할 시간이 없었다고 생각했다.",
+        "아버지가 버터, 치즈, 오이를 얹은 통밀빵을 보여 주었다.",
+        "모두가 함께 음식을 준비했고, 식사는 거의 한 시간이 걸렸다.",
+        "나중에는 긴 대화가 있는 조용한 식사가 마음에 들었다."
+      ]
+    }
+  },
+  "photo_scene": "Close-up of a wooden kitchen table set for a simple evening meal, slices of dark whole-grain bread, butter, cheese, sliced cucumbers and tomatoes on a board, warm lamp light in the evening."
+}
