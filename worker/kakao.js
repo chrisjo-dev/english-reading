@@ -41,23 +41,44 @@ export async function kakaoToken(request, env, fetchImpl = fetch) {
   try { code = JSON.parse(text).code; } catch { return json(400, { error: 'bad_request' }, origin); }
   if (typeof code !== 'string' || !CODE_RE.test(code)) return json(400, { error: 'bad_request' }, origin);
 
-  let res;
+  const idToken = await exchange(env, code, origin + '/join/callback/', fetchImpl);
+  return idToken ? json(200, { id_token: idToken }, origin) : json(400, { error: 'exchange_failed' }, origin);
+}
+
+// 인가 코드를 id_token 으로 바꾼다. 실패하면 null
+async function exchange(env, code, redirectUri, fetchImpl) {
   try {
-    res = await fetchImpl(TOKEN_URL, {
+    const res = await fetchImpl(TOKEN_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
       body: new URLSearchParams({
         grant_type: 'authorization_code',
         client_id: env.KAKAO_REST_API_KEY,
         client_secret: env.KAKAO_CLIENT_SECRET,
-        redirect_uri: origin + '/join/callback/',
+        redirect_uri: redirectUri,
         code,
       }),
     });
-  } catch { return json(400, { error: 'exchange_failed' }, origin); }
-  if (!res.ok) return json(400, { error: 'exchange_failed' }, origin);
-  let data;
-  try { data = await res.json(); } catch { return json(400, { error: 'exchange_failed' }, origin); }
-  if (!data || typeof data.id_token !== 'string' || !data.id_token) return json(400, { error: 'exchange_failed' }, origin);
-  return json(200, { id_token: data.id_token }, origin);
+    if (!res.ok) return null;
+    const data = await res.json();
+    return data && typeof data.id_token === 'string' && data.id_token ? data.id_token : null;
+  } catch { return null; }
+}
+
+// iOS 앱 카카오 로그인(1.1). 앱의 시스템 로그인 창(ASWebAuthenticationSession)이 카카오 인가 뒤 여기로 오면
+// 코드를 id_token 으로 바꿔 앱 주소(dokhaehanip://auth)로 돌려보낸다. 그 창만 이 주소를 받는다.
+// id_token 은 앱이 만든 nonce 의 해시를 담고 있어 원래 nonce 를 모르면 Supabase 세션을 만들 수 없다.
+// 카카오 개발자 콘솔의 Redirect URI 에 APP_BACK 을 등록해야 한다.
+export const APP_BACK = 'https://api.dokhaehanip.com/kakao/app';
+const STATE_RE = /^[a-f0-9]{32}$/;
+export async function kakaoApp(request, env, fetchImpl = fetch) {
+  const u = new URL(request.url), state = u.searchParams.get('state') || '';
+  const back = (q) => new Response(null, { status: 302, headers: { Location: 'dokhaehanip://auth?' + new URLSearchParams(q), 'Cache-Control': 'no-store' } });
+  if (request.method !== 'GET') return new Response(null, { status: 405 });
+  if (!STATE_RE.test(state)) return new Response(null, { status: 400 });
+  if (u.searchParams.get('error') === 'access_denied') return back({ error: 'canceled', state });
+  const code = u.searchParams.get('code') || '';
+  if (!CODE_RE.test(code) || !env.KAKAO_REST_API_KEY || !env.KAKAO_CLIENT_SECRET) return back({ error: 'failed', state });
+  const idToken = await exchange(env, code, APP_BACK, fetchImpl);
+  return back(idToken ? { id_token: idToken, state } : { error: 'failed', state });
 }

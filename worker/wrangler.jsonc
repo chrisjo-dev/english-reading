@@ -11,6 +11,7 @@
   "triggers": { "crons": ["*/5 * * * *", "40 23 * * *"] },
   // 감시 상태(다운 여부, 연속 실패 수). 만들기: npx wrangler kv namespace create ALERTS
   // 사이트 반응(/events): IP 마다 1분에 120번까지(지역마다 따로 세는 대략의 제한). 통신사, 학교, 회사는 여러 사람이 IP 하나를 나눠 쓰므로 넉넉히 둔다
-  "ratelimits": [{ "name": "EVENTS_LIMIT", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } }],
+  // 앱 통계(/app/stats, APP_LIMIT): IP 마다 1분에 10번. 앱은 하루 몇 번만 보내고 출처는 꾸밀 수 있어 낮게 둔다
+  "ratelimits": [{ "name": "EVENTS_LIMIT", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } }, { "name": "APP_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }],
   "kv_namespaces": [{ "binding": "ALERTS", "id": "08a1980f153a4df98be709db38dd4b13" }]
 }
