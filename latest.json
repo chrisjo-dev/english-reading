@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "words_total": 1878,
+ "date": "2026-12-21",
+ "words_total": 1889,
  "langs": {
   "en": {
    "count": 79,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 54,
-   "latest": "2026-12-20",
-   "topic": "크리스마스트리",
+   "count": 55,
+   "latest": "2026-12-21",
+   "topic": "내 용기 포장",
    "sentences": [
-    "Am Samstag vor dem vierten Advent fuhren mein Bruder und ich zu einem Verkaufsplatz am **Stadtrand**, wo frisch geschlagene Bäume verkauft werden.",
-    "Schon am Eingang roch es nach Wald, und zwischen den Reihen standen Hunderte von **Tannen** in allen Größen.",
-    "Ich ging zu einem Verkäufer und sagte: „Wir hätten gern eine Nordmanntanne, die ungefähr zwei Meter hoch ist.“",
-    "Er erklärte uns, dass bei dieser Sorte die **Nadeln** lange halten, und stieß den **Stamm** kurz auf den Boden."
+    "Wer sich ein Mittagessen zum Mitnehmen kauft, bekommt es in Deutschland meistens in einer **Verpackung** aus Plastik oder Pappe.",
+    "Ab dem 12. Februar 2027 gilt jedoch eine neue Regel der EU, die solchen **Abfall** verringern soll.",
+    "Dann müssen Restaurants, Imbisse, Cafés und Bäckereien Speisen und Getränke auf Wunsch auch in **Behälter** füllen, die die Kundschaft selbst mitbringt.",
+    "Die Pflicht gilt sowohl für heiße als auch für kalte Gerichte und **unabhängig** von der Größe des Betriebs."
    ],
    "chips": [
     "10문장",
@@ -160,51 +160,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "네 번째 대림절을 앞둔 토요일, 동생과 저는 갓 벤 나무를 파는 도시 변두리의 판매장으로 갔습니다.",
+   "answer": "독일에서 포장 점심을 사면 대개 플라스틱이나 판지로 된 포장 용기에 담아 줘요.",
    "words": [
     [
-     "Stadtrand",
-     "변두리, 교외 (남성 der, 복수 Stadtränder)"
+     "Verpackung",
+     "포장, 포장재 (여성 die, 복수 Verpackungen)"
     ],
     [
-     "Tanne",
-     "전나무 (여성 die, 복수 Tannen)"
+     "Abfall",
+     "쓰레기 (남성 der, 복수 Abfälle)"
     ],
     [
-     "Nadel",
-     "침엽, 바늘잎 (여성 die, 복수 Nadeln)"
+     "Behälter",
+     "용기, 그릇 (남성 der, 복수 Behälter)"
     ],
     [
-     "Stamm",
-     "줄기, 둥치 (남성 der, 복수 Stämme)"
+     "unabhängig",
+     "상관없이, 독립적인"
     ],
     [
-     "Netz",
-     "그물 (중성 das, 복수 Netze)"
+     "Aufpreis",
+     "추가 요금 (남성 der, 복수 Aufpreise)"
     ],
     [
-     "schleppen",
-     "끌고 가다, 힘겹게 나르다"
+     "Hinweis",
+     "안내, 알림 (남성 der, 복수 Hinweise)"
     ],
     [
-     "Zimmerdecke",
-     "천장 (여성 die, 복수 Zimmerdecken)"
+     "ablehnen",
+     "거절하다"
     ],
     [
-     "messen",
-     "재다, 측정하다"
+     "beschädigt",
+     "손상된, 망가진"
     ],
     [
-     "Säge",
-     "톱 (여성 die, 복수 Sägen)"
+     "Theke",
+     "카운터, 계산대 (여성 die, 복수 Theken)"
     ],
     [
-     "Ständer",
-     "받침대, 거치대 (남성 der, 복수 Ständer)"
+     "Mehrwegbehälter",
+     "다회용 용기 (남성 der, 복수 Mehrwegbehälter)"
     ],
     [
-     "schmücken",
-     "장식하다, 꾸미다"
+     "künftig",
+     "앞으로, 장래에"
     ]
    ],
    "review": {
@@ -215,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-21",
+   "topic": "내 용기 포장"
+  },
   {
    "lang": "en",
    "day": "2026-12-20",
@@ -314,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-14",
    "topic": "양띠 해 패널"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-14",
-   "topic": "교체형 배터리"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-20/en/"
+  "en": "/ja/2026-12-21/en/"
  }
 }
