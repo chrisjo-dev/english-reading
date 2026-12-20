@@ -1,0 +1,666 @@
+{
+ "date": "2026-12-21",
+ "category": "science",
+ "topic": "새 땃쥐",
+ "title_ko": "88년 만에 찾은 미국의 새 포유류",
+ "headline": "A Tiny New Mammal in Colorado",
+ "summary_ko": "미국 콜로라도 산지에서 새로 확인된 아주 작은 땃쥐를 다룬 B1~B2 영어 지문이에요. 무게가 1.1~3그램인 이 동물은 거의 90년 만에 미국에서 나온 새 육지 포유류예요.",
+ "chips": [
+  "10문장",
+  "B1 위주",
+  "B2 3문장",
+  "약 5분"
+ ],
+ "fit": "news",
+ "grammar": {
+  "b": [
+   "b-nonrestrictive-relative",
+   "b-reported-speech"
+  ],
+  "a": [
+   "a-passive-simple"
+  ]
+ },
+ "keywords": [
+  "땃쥐",
+  "포유류",
+  "신종",
+  "발견 소식"
+ ],
+ "sentences": [
+  {
+   "en": "Scientists in Colorado have found a new kind of **shrew**, a tiny animal that looks a little like a mouse with a long, pointed nose.",
+   "b2": false,
+   "chunks": [
+    [
+     "Scientists in Colorado",
+     "콜로라도의 과학자들이"
+    ],
+    [
+     "have found",
+     "찾아냈다"
+    ],
+    [
+     "a new kind of **shrew**,",
+     "새로운 종류의 땃쥐를"
+    ],
+    [
+     "a tiny animal",
+     "아주 작은 동물인데"
+    ],
+    [
+     "that looks a little like a mouse",
+     "생쥐와 조금 닮은"
+    ],
+    [
+     "with a long, pointed nose.",
+     "길고 뾰족한 코를 가진"
+    ]
+   ]
+  },
+  {
+   "en": "It is the first new land **mammal** from the United States in nearly 90 years, since a pocket mouse was found in Texas in 1938.",
+   "b2": false,
+   "chunks": [
+    [
+     "It is the first new land **mammal**",
+     "그것은 첫 새로운 육지 포유류다"
+    ],
+    [
+     "from the United States",
+     "미국에서 나온"
+    ],
+    [
+     "in nearly 90 years,",
+     "거의 90년 만에"
+    ],
+    [
+     "since a pocket mouse was found",
+     "주머니쥐 한 종이 발견된 이후로"
+    ],
+    [
+     "in Texas in 1938.",
+     "1938년 텍사스에서"
+    ]
+   ]
+  },
+  {
+   "en": "The new shrew, which weighs only 1.1 to 3 grams, is about as heavy as a penny and is one of the smallest mammals on Earth.",
+   "b2": true,
+   "chunks": [
+    [
+     "The new shrew,",
+     "그 새 땃쥐는"
+    ],
+    [
+     "which weighs only 1.1 to 3 grams,",
+     "무게가 1.1~3그램밖에 안 되는데"
+    ],
+    [
+     "is about as heavy as a penny",
+     "1센트 동전 정도로 가볍고"
+    ],
+    [
+     "and is one of the smallest mammals",
+     "가장 작은 포유류 중 하나다"
+    ],
+    [
+     "on Earth.",
+     "지구에서"
+    ]
+   ]
+  },
+  {
+   "en": "A team led by Christy McCain, a professor at the University of Colorado Boulder, first noticed the animal in 2012 because of its unusually small **skull** and teeth.",
+   "b2": true,
+   "chunks": [
+    [
+     "A team led by Christy McCain,",
+     "크리스티 매케인이 이끄는 팀은"
+    ],
+    [
+     "a professor at the University of Colorado Boulder,",
+     "콜로라도대 볼더 캠퍼스 교수인"
+    ],
+    [
+     "first noticed the animal",
+     "그 동물을 처음 알아챘다"
+    ],
+    [
+     "in 2012",
+     "2012년에"
+    ],
+    [
+     "because of its unusually small **skull** and teeth.",
+     "유난히 작은 두개골과 이빨 때문에"
+    ]
+   ]
+  },
+  {
+   "en": "She went back in 2024 and caught two more, and **genetic** tests and skull scans later showed that it was a new **species**.",
+   "b2": false,
+   "chunks": [
+    [
+     "She went back in 2024",
+     "그녀는 2024년에 다시 가서"
+    ],
+    [
+     "and caught two more,",
+     "두 마리를 더 잡았고"
+    ],
+    [
+     "and **genetic** tests and skull scans",
+     "유전자 검사와 두개골 촬영이"
+    ],
+    [
+     "later showed",
+     "나중에 보여 주었다"
+    ],
+    [
+     "that it was a new **species**.",
+     "그것이 새로운 종이라는 것을"
+    ]
+   ]
+  },
+  {
+   "en": "Across the region, the researchers used **traps** for more than 125,000 nights in total, but they found only nine of these shrews at two sites.",
+   "b2": false,
+   "chunks": [
+    [
+     "Across the region,",
+     "그 지역 곳곳에서"
+    ],
+    [
+     "the researchers used **traps**",
+     "연구자들은 덫을 썼다"
+    ],
+    [
+     "for more than 125,000 nights in total,",
+     "모두 합쳐 12만 5천 밤 넘게"
+    ],
+    [
+     "but they found only nine of these shrews",
+     "하지만 이 땃쥐는 아홉 마리만 찾았다"
+    ],
+    [
+     "at two sites.",
+     "두 곳에서"
+    ]
+   ]
+  },
+  {
+   "en": "This means the shrew is either very **elusive** or very **rare**, and that may explain why scientists missed it for so long.",
+   "b2": false,
+   "chunks": [
+    [
+     "This means",
+     "이것은 뜻한다"
+    ],
+    [
+     "the shrew is either very **elusive**",
+     "그 땃쥐가 아주 잘 숨거나"
+    ],
+    [
+     "or very **rare**,",
+     "아니면 아주 드물다는 것을"
+    ],
+    [
+     "and that may explain",
+     "그리고 그것이 설명해 줄지도 모른다"
+    ],
+    [
+     "why scientists missed it",
+     "왜 과학자들이 그것을 놓쳤는지"
+    ],
+    [
+     "for so long.",
+     "그렇게 오랫동안"
+    ]
+   ]
+  },
+  {
+   "en": "Its scientific name comes from a Ute word that means 'tiny,' to **honor** the Native American people of the area.",
+   "b2": false,
+   "chunks": [
+    [
+     "Its scientific name",
+     "그것의 학명은"
+    ],
+    [
+     "comes from a Ute word",
+     "유트족의 낱말에서 왔다"
+    ],
+    [
+     "that means 'tiny,'",
+     "'아주 작은'이라는 뜻의"
+    ],
+    [
+     "to **honor**",
+     "기리기 위해"
+    ],
+    [
+     "the Native American people of the area.",
+     "그 지역의 아메리카 원주민을"
+    ]
+   ]
+  },
+  {
+   "en": "Because it seems to live only between about 7,600 and 8,500 feet high, the shrew is **vulnerable** to wildfires and rising temperatures.",
+   "b2": false,
+   "chunks": [
+    [
+     "Because it seems to live",
+     "그것은 사는 것으로 보이기 때문에"
+    ],
+    [
+     "only between about 7,600 and 8,500 feet high,",
+     "약 7,600~8,500피트 높이에서만"
+    ],
+    [
+     "the shrew is **vulnerable**",
+     "그 땃쥐는 취약하다"
+    ],
+    [
+     "to wildfires and rising temperatures.",
+     "산불과 오르는 기온에"
+    ]
+   ]
+  },
+  {
+   "en": "McCain said that even a small, local **disturbance** in its home could have a big **impact**, so her team plans more field surveys.",
+   "b2": true,
+   "chunks": [
+    [
+     "McCain said",
+     "매케인은 말했다"
+    ],
+    [
+     "that even a small, local **disturbance**",
+     "작은 지역의 교란조차"
+    ],
+    [
+     "in its home",
+     "그것의 서식지에서 일어나는"
+    ],
+    [
+     "could have a big **impact**,",
+     "큰 영향을 줄 수 있다고"
+    ],
+    [
+     "so her team plans",
+     "그래서 그녀의 팀은 계획하고 있다"
+    ],
+    [
+     "more field surveys.",
+     "더 많은 현장 조사를"
+    ]
+   ]
+  }
+ ],
+ "words": [
+  [
+   "shrew",
+   "땃쥐"
+  ],
+  [
+   "mammal",
+   "포유류"
+  ],
+  [
+   "skull",
+   "두개골"
+  ],
+  [
+   "genetic",
+   "유전의, 유전자의"
+  ],
+  [
+   "species",
+   "종"
+  ],
+  [
+   "trap",
+   "덫"
+  ],
+  [
+   "elusive",
+   "찾기 힘든, 잘 잡히지 않는"
+  ],
+  [
+   "rare",
+   "드문, 희귀한"
+  ],
+  [
+   "honor",
+   "기리다, 존경하다"
+  ],
+  [
+   "vulnerable",
+   "취약한"
+  ],
+  [
+   "disturbance",
+   "교란, 방해"
+  ],
+  [
+   "impact",
+   "영향"
+  ]
+ ],
+ "syn": {
+  "rare": [
+   "uncommon"
+  ],
+  "impact": [
+   "effect",
+   "influence"
+  ],
+  "honor": [
+   "respect"
+  ]
+ },
+ "points": [
+  {
+   "title": ", which ...: 계속 용법 관계절",
+   "body": "3번 문장의 `The new shrew, which weighs only 1.1 to 3 grams, is ...`에서 쉼표 사이의 which 절은 앞의 shrew에 정보를 덧붙여요. '그 새 땃쥐는, 무게가 1.1~3그램밖에 안 되는데, ...'처럼 읽고, 쉼표 뒤 `is about as heavy as`로 다시 큰 문장이 이어진다는 점을 놓치지 마세요. 쉼표가 있는 which 절은 빼도 문장이 성립해요."
+  },
+  {
+   "title": "said that ...: 간접화법",
+   "body": "10번 문장의 `McCain said that even a small, local disturbance ... could have a big impact`는 매케인의 말을 따옴표 없이 옮긴 간접화법이에요. said가 과거라서 원래 말의 can이 `could`로 바뀌었다고 보면 돼요. 그 뒤 `so her team plans`는 말한 내용이 아니라 그 결과로 팀이 하려는 일이에요."
+  }
+ ],
+ "answers": [
+  "콜로라도의 과학자들이 새로운 종류의 땃쥐를 찾아냈는데, 땃쥐는 길고 뾰족한 코를 가진, 생쥐와 조금 닮은 아주 작은 동물이다.",
+  "이것은 1938년 텍사스에서 주머니쥐 한 종이 발견된 이후, 거의 90년 만에 미국에서 나온 첫 새로운 육지 포유류다.",
+  "무게가 1.1~3그램밖에 안 되는 이 새 땃쥐는 1센트 동전 정도로 가벼우며, 지구에서 가장 작은 포유류 가운데 하나다.",
+  "콜로라도대 볼더 캠퍼스의 크리스티 매케인 교수가 이끄는 팀은 2012년, 유난히 작은 두개골과 이빨 때문에 이 동물을 처음 알아챘다.",
+  "그녀는 2024년에 다시 가서 두 마리를 더 잡았고, 이후 유전자 검사와 두개골 촬영으로 이것이 새로운 종이라는 사실이 밝혀졌다.",
+  "연구자들은 그 지역 곳곳에서 모두 합쳐 12만 5천 밤 넘게 덫을 놓았지만, 이 땃쥐는 두 곳에서 아홉 마리만 찾았다.",
+  "이는 이 땃쥐가 아주 잘 숨어 다니거나 아주 드물다는 뜻이고, 과학자들이 그토록 오랫동안 이 동물을 놓친 까닭을 설명해 줄지도 모른다.",
+  "이 동물의 학명은 그 지역의 아메리카 원주민을 기리기 위해 '아주 작은'이라는 뜻의 유트족 낱말에서 따왔다.",
+  "이 땃쥐는 해발 약 7,600~8,500피트 사이에서만 사는 것으로 보이기 때문에 산불과 기온 상승에 취약하다.",
+  "매케인은 서식지에서 일어나는 작은 지역적 교란조차 큰 영향을 줄 수 있다고 말했고, 그래서 그녀의 팀은 현장 조사를 더 할 계획이다."
+ ],
+ "quiz": [
+  {
+   "q": "이 글의 중심 내용은?",
+   "options": [
+    "콜로라도에서 거의 90년 만에 미국의 새 육지 포유류가 확인되었다",
+    "텍사스에서 사라졌던 주머니쥐가 다시 발견되었다",
+    "산불 때문에 땃쥐 수가 크게 줄었다"
+   ],
+   "answer": 0,
+   "ref": [
+    1,
+    2
+   ],
+   "why": "1~2번 문장에서 콜로라도에서 찾은 새 땃쥐가 거의 90년 만의 새 육지 포유류라고 해요. 텍사스 주머니쥐는 1938년에 발견된 이전 사례일 뿐이에요."
+  },
+  {
+   "q": "연구팀이 이 땃쥐를 찾은 수는?",
+   "options": [
+    "두 곳에서 125마리",
+    "두 곳에서 아홉 마리",
+    "한 곳에서 두 마리"
+   ],
+   "answer": 1,
+   "ref": [
+    6
+   ],
+   "why": "6번 문장에서 12만 5천 밤 넘게 덫을 놓았지만 두 곳에서 아홉 마리만 찾았다고 해요. 125,000은 덫을 놓은 밤의 수예요."
+  },
+  {
+   "q": "9번 문장으로 보아, 이 땃쥐가 위험에 약한 까닭은?",
+   "options": [
+    "몸이 너무 커서 숨기 어렵다",
+    "덫에 자주 걸린다",
+    "아주 좁은 높이 범위에서만 산다"
+   ],
+   "answer": 2,
+   "ref": [
+    9
+   ],
+   "why": "9번 문장은 약 7,600~8,500피트 사이에서만 사는 것으로 보이기 때문에 산불과 기온 상승에 취약하다고 해요."
+  }
+ ],
+ "advanced": [
+  {
+   "word": "specimen",
+   "meaning": "표본",
+   "confuse": null,
+   "example": "The team collected only nine **specimens** of the shrew.",
+   "example_ko": "연구팀은 그 땃쥐 표본을 아홉 개만 모았습니다."
+  },
+  {
+   "word": "inhabit",
+   "meaning": "서식하다, 살다",
+   "confuse": "inhibit(억제하다)과 혼동 주의",
+   "example": "The shrew seems to **inhabit** only a narrow band of the mountains.",
+   "example_ko": "그 땃쥐는 산의 좁은 띠 같은 구역에만 사는 것으로 보입니다."
+  },
+  {
+   "word": "evade",
+   "meaning": "피하다, 빠져나가다",
+   "confuse": "invade(침입하다)와 혼동 주의",
+   "example": "The tiny animal **evaded** scientists for generations.",
+   "example_ko": "그 작은 동물은 여러 세대 동안 과학자들의 눈을 피했습니다."
+  },
+  {
+   "word": "elevation",
+   "meaning": "고도, 해발",
+   "confuse": null,
+   "example": "The shrew lives at an **elevation** of 7,600 to 8,500 feet.",
+   "example_ko": "그 땃쥐는 해발 7,600~8,500피트 고도에 삽니다."
+  },
+  {
+   "word": "minuscule",
+   "meaning": "아주 작은, 미세한",
+   "confuse": null,
+   "example": "Its **minuscule** skull caught McCain's attention.",
+   "example_ko": "그것의 아주 작은 두개골이 매케인의 눈길을 끌었습니다."
+  },
+  {
+   "word": "confirm",
+   "meaning": "확인하다, 확증하다",
+   "confuse": null,
+   "example": "Genetic tests **confirmed** that it was a new species.",
+   "example_ko": "유전자 검사가 그것이 새로운 종임을 확인했습니다."
+  },
+  {
+   "word": "conservation",
+   "meaning": "보전, 보호",
+   "confuse": "conversation(대화)과 혼동 주의",
+   "example": "The shrew's small range makes **conservation** important.",
+   "example_ko": "그 땃쥐의 좁은 서식 범위 때문에 보전이 중요해집니다."
+  }
+ ],
+ "source": {
+  "title": "Tiny shrew discovered in Colorado mountains makes scientific history (Axios Boulder, 2026-12-15)",
+  "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
+ },
+ "photo_scene": "Close-up of a tiny brown shrew with a long pointed nose sitting on green moss among pine needles on a mountain forest floor, soft early morning light.",
+ "levels": {
+  "a": {
+   "sentences": [
+    {
+     "en": "Scientists in Colorado found a new kind of tiny animal, a **shrew**.",
+     "chunks": [
+      [
+       "Scientists in Colorado",
+       "콜로라도의 과학자들이"
+      ],
+      [
+       "found a new kind of tiny animal,",
+       "새로운 종류의 작은 동물을 찾았다"
+      ],
+      [
+       "a **shrew**.",
+       "땃쥐를"
+      ]
+     ]
+    },
+    {
+     "en": "It is the first new land **mammal** from the U.S. in almost 90 years.",
+     "chunks": [
+      [
+       "It is the first new land **mammal**",
+       "그것은 첫 새로운 육지 포유류다"
+      ],
+      [
+       "from the U.S.",
+       "미국에서 나온"
+      ],
+      [
+       "in almost 90 years.",
+       "거의 90년 만에"
+      ]
+     ]
+    },
+    {
+     "en": "The shrew weighs only 1.1 to 3 grams, like a penny.",
+     "chunks": [
+      [
+       "The shrew weighs",
+       "그 땃쥐는 무게가 나간다"
+      ],
+      [
+       "only 1.1 to 3 grams,",
+       "겨우 1.1~3그램"
+      ],
+      [
+       "like a penny.",
+       "1센트 동전처럼"
+      ]
+     ]
+    },
+    {
+     "en": "Christy McCain first noticed its very small **skull** in 2012.",
+     "chunks": [
+      [
+       "Christy McCain first noticed",
+       "크리스티 매케인이 처음 알아챘다"
+      ],
+      [
+       "its very small **skull**",
+       "그것의 아주 작은 두개골을"
+      ],
+      [
+       "in 2012.",
+       "2012년에"
+      ]
+     ]
+    },
+    {
+     "en": "Later, **genetic** tests showed that it was a new **species**.",
+     "chunks": [
+      [
+       "Later, **genetic** tests showed",
+       "나중에 유전자 검사가 보여 주었다"
+      ],
+      [
+       "that it was a new **species**.",
+       "그것이 새로운 종이라는 것을"
+      ]
+     ]
+    },
+    {
+     "en": "**Traps** were set for over 125,000 nights, but only nine shrews were found.",
+     "chunks": [
+      [
+       "**Traps** were set",
+       "덫이 놓였다"
+      ],
+      [
+       "for over 125,000 nights,",
+       "12만 5천 밤 넘게"
+      ],
+      [
+       "but only nine shrews were found.",
+       "하지만 땃쥐는 아홉 마리만 발견되었다"
+      ]
+     ]
+    },
+    {
+     "en": "So the animal is very **elusive** or very **rare**.",
+     "chunks": [
+      [
+       "So the animal is",
+       "그래서 그 동물은"
+      ],
+      [
+       "very **elusive**",
+       "아주 잘 숨거나"
+      ],
+      [
+       "or very **rare**.",
+       "아니면 아주 드물다"
+      ]
+     ]
+    },
+    {
+     "en": "Its name comes from a Ute word for 'tiny' to **honor** local people.",
+     "chunks": [
+      [
+       "Its name comes",
+       "그것의 이름은 왔다"
+      ],
+      [
+       "from a Ute word for 'tiny'",
+       "'아주 작은'을 뜻하는 유트족 낱말에서"
+      ],
+      [
+       "to **honor** local people.",
+       "그 지역 사람들을 기리기 위해"
+      ]
+     ]
+    },
+    {
+     "en": "It lives in a small area, so it is **vulnerable** to wildfires and heat.",
+     "chunks": [
+      [
+       "It lives in a small area,",
+       "그것은 좁은 지역에 산다"
+      ],
+      [
+       "so it is **vulnerable**",
+       "그래서 취약하다"
+      ],
+      [
+       "to wildfires and heat.",
+       "산불과 더위에"
+      ]
+     ]
+    },
+    {
+     "en": "McCain said a small **disturbance** could have a big **impact** on it.",
+     "chunks": [
+      [
+       "McCain said",
+       "매케인은 말했다"
+      ],
+      [
+       "a small **disturbance**",
+       "작은 교란이"
+      ],
+      [
+       "could have a big **impact** on it.",
+       "그것에 큰 영향을 줄 수 있다고"
+      ]
+     ]
+    }
+   ],
+   "answers": [
+    "콜로라도의 과학자들이 새로운 종류의 작은 동물, 땃쥐를 찾았다.",
+    "그것은 거의 90년 만에 미국에서 나온 첫 새로운 육지 포유류다.",
+    "그 땃쥐는 1센트 동전처럼 무게가 겨우 1.1~3그램이다.",
+    "크리스티 매케인은 2012년에 그것의 아주 작은 두개골을 처음 알아챘다.",
+    "나중에 유전자 검사로 그것이 새로운 종이라는 것이 밝혀졌다.",
+    "덫을 12만 5천 밤 넘게 놓았지만 땃쥐는 아홉 마리만 발견되었다.",
+    "그래서 그 동물은 아주 잘 숨거나 아주 드물다.",
+    "그 이름은 지역 사람들을 기리기 위해 '아주 작은'을 뜻하는 유트족 낱말에서 왔다.",
+    "그것은 좁은 지역에 살아서 산불과 더위에 취약하다.",
+    "매케인은 작은 교란도 그것에 큰 영향을 줄 수 있다고 말했다."
+   ]
+  }
+ }
+}
