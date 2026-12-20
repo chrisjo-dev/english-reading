@@ -1,0 +1,638 @@
+{
+ "title_ko": "Takeaway food in your own container",
+ "summary_ko": "A B1–B2 German text about a new EU rule that requires restaurants and cafés in Germany to fill customers' own containers. It applies from 12 February 2027, and businesses may not charge extra for using your own container.",
+ "topic": "Own-container takeaway",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "takeaway food",
+  "reusable containers",
+  "single-use waste",
+  "everyday news"
+ ],
+ "words": [
+  [
+   "Verpackung",
+   "packaging (feminine die, plural Verpackungen)"
+  ],
+  [
+   "Abfall",
+   "waste, rubbish (masculine der, plural Abfälle)"
+  ],
+  [
+   "Behälter",
+   "container (masculine der, plural Behälter)"
+  ],
+  [
+   "unabhängig",
+   "regardless, independent"
+  ],
+  [
+   "Aufpreis",
+   "surcharge, extra charge (masculine der, plural Aufpreise)"
+  ],
+  [
+   "Hinweis",
+   "notice, sign (masculine der, plural Hinweise)"
+  ],
+  [
+   "ablehnen",
+   "to refuse, to turn down"
+  ],
+  [
+   "beschädigt",
+   "damaged"
+  ],
+  [
+   "Theke",
+   "counter (feminine die, plural Theken)"
+  ],
+  [
+   "Mehrwegbehälter",
+   "reusable container (masculine der, plural Mehrwegbehälter)"
+  ],
+  [
+   "künftig",
+   "in future, from now on"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Present passive — wird ... angebracht",
+   "body": "Sentence 6, `Außerdem wird an der Verkaufsstelle ein gut sichtbarer Hinweis angebracht`, means 'a clearly visible notice is put up at the point of sale'. The present form `wird` of `werden` sits in second position and the past participle `angebracht` (from anbringen) goes to the end, forming a verb bracket. The passive is used when what happens matters more than who does it. In sentence 9, `müssen ... angeboten werden` adds a modal verb to the same pattern."
+  },
+  {
+   "title": "Relative pronoun plus article — die die Kundschaft",
+   "body": "In sentence 3, `in Behälter füllen, die die Kundschaft selbst mitbringt`, the first `die` is the relative pronoun (accusative) referring to the plural `Behälter`, and the second `die` is the article of `die Kundschaft` (nominative). Because the subject is the singular `die Kundschaft`, the verb is `mitbringt`, and it goes to the end because this is a subordinate clause. The doubled word is not a mistake."
+  }
+ ],
+ "answers": [
+  "In Germany, if you buy a takeaway lunch, you usually get it in packaging made of plastic or cardboard.",
+  "From 12 February 2027, however, a new EU rule applies that is meant to reduce this kind of waste.",
+  "From then on, restaurants, snack bars, cafés and bakeries must, on request, also fill food and drinks into containers that customers bring themselves.",
+  "The obligation applies to both hot and cold dishes, regardless of the size of the business.",
+  "No extra charge may be made for filling your own container, so the food may not cost more than in single-use packaging.",
+  "In addition, a clearly visible notice is put up at the point of sale to tell customers about this option.",
+  "A restaurant may only refuse a container if it is dirty, damaged or not suitable for food.",
+  "To keep everything hygienic, the container brought in should, if possible, not go behind the counter while it is filled.",
+  "A year later, from February 2028, takeaway food and drinks must also be offered in reusable containers.",
+  "So in future, anyone who brings their own box to a snack bar can carry their food home without extra waste."
+ ],
+ "advanced": [
+  {
+   "word": "verringern",
+   "meaning": "to reduce, to decrease",
+   "confuse": "It looks like verlängern (to extend), which means the opposite.",
+   "example": "Die neue Regel soll den Müll **verringern**.",
+   "example_ko": "The new rule is meant to reduce waste."
+  },
+  {
+   "word": "Gefäß",
+   "meaning": "vessel, container",
+   "confuse": null,
+   "example": "Sie bringt ein eigenes **Gefäß** für die Suppe mit.",
+   "example_ko": "She brings her own container for the soup."
+  },
+  {
+   "word": "Einwegverpackung",
+   "meaning": "single-use packaging",
+   "confuse": null,
+   "example": "Viele **Einwegverpackungen** landen nach dem Essen sofort im Müll.",
+   "example_ko": "A lot of single-use packaging ends up in the bin right after the meal."
+  },
+  {
+   "word": "befüllen",
+   "meaning": "to fill",
+   "confuse": "It means almost the same as füllen, but befüllen takes the container as its object (einen Becher befüllen).",
+   "example": "Die Bäckerei **befüllt** auch mitgebrachte Becher.",
+   "example_ko": "The bakery also fills cups that customers bring."
+  },
+  {
+   "word": "Kundschaft",
+   "meaning": "customers, clientele",
+   "confuse": "It is a singular noun but means all the customers together.",
+   "example": "Die **Kundschaft** fragt immer öfter nach Mehrweg.",
+   "example_ko": "Customers are asking for reusable containers more and more often."
+  },
+  {
+   "word": "geeignet",
+   "meaning": "suitable",
+   "confuse": null,
+   "example": "Nicht jede Plastikdose ist für heiße Speisen **geeignet**.",
+   "example_ko": "Not every plastic box is suitable for hot food."
+  },
+  {
+   "word": "Vorschrift",
+   "meaning": "regulation, rule",
+   "confuse": "It is easy to confuse with Vorschlag (suggestion).",
+   "example": "Die Küche muss strenge **Vorschriften** zur Hygiene beachten.",
+   "example_ko": "The kitchen has to follow strict hygiene rules."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Wer sich ein Mittagessen zum Mitnehmen kauft, bekommt es in Deutschland meistens in einer **Verpackung** aus Plastik oder Pappe.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wer sich",
+     "Whoever"
+    ],
+    [
+     "ein Mittagessen zum Mitnehmen kauft,",
+     "buys a takeaway lunch"
+    ],
+    [
+     "bekommt es",
+     "gets it"
+    ],
+    [
+     "in Deutschland",
+     "in Germany"
+    ],
+    [
+     "meistens",
+     "usually"
+    ],
+    [
+     "in einer **Verpackung**",
+     "in packaging"
+    ],
+    [
+     "aus Plastik oder Pappe.",
+     "made of plastic or cardboard."
+    ]
+   ]
+  },
+  {
+   "en": "Ab dem 12. Februar 2027 gilt jedoch eine neue Regel der EU, die solchen **Abfall** verringern soll.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ab dem 12. Februar 2027",
+     "From 12 February 2027"
+    ],
+    [
+     "gilt jedoch",
+     "however, applies"
+    ],
+    [
+     "eine neue Regel der EU,",
+     "a new EU rule"
+    ],
+    [
+     "die solchen **Abfall**",
+     "that this kind of waste"
+    ],
+    [
+     "verringern soll.",
+     "is meant to reduce."
+    ]
+   ]
+  },
+  {
+   "en": "Dann müssen Restaurants, Imbisse, Cafés und Bäckereien Speisen und Getränke auf Wunsch auch in **Behälter** füllen, die die Kundschaft selbst mitbringt.",
+   "b2": false,
+   "chunks": [
+    [
+     "Dann müssen",
+     "Then must"
+    ],
+    [
+     "Restaurants, Imbisse, Cafés und Bäckereien",
+     "restaurants, snack bars, cafés and bakeries"
+    ],
+    [
+     "Speisen und Getränke",
+     "food and drinks"
+    ],
+    [
+     "auf Wunsch",
+     "on request"
+    ],
+    [
+     "auch in **Behälter** füllen,",
+     "also fill into containers"
+    ],
+    [
+     "die die Kundschaft selbst mitbringt.",
+     "that customers bring themselves."
+    ]
+   ]
+  },
+  {
+   "en": "Die Pflicht gilt sowohl für heiße als auch für kalte Gerichte und **unabhängig** von der Größe des Betriebs.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die Pflicht gilt",
+     "The obligation applies"
+    ],
+    [
+     "sowohl für heiße",
+     "both to hot"
+    ],
+    [
+     "als auch für kalte Gerichte",
+     "and to cold dishes"
+    ],
+    [
+     "und **unabhängig**",
+     "and regardless"
+    ],
+    [
+     "von der Größe des Betriebs.",
+     "of the size of the business."
+    ]
+   ]
+  },
+  {
+   "en": "Für das Befüllen des eigenen Behälters darf kein **Aufpreis** verlangt werden, das Essen darf also nicht mehr kosten als in einer Einwegverpackung.",
+   "b2": true,
+   "chunks": [
+    [
+     "Für das Befüllen",
+     "For filling"
+    ],
+    [
+     "des eigenen Behälters",
+     "your own container"
+    ],
+    [
+     "darf kein **Aufpreis**",
+     "no surcharge may"
+    ],
+    [
+     "verlangt werden,",
+     "be charged,"
+    ],
+    [
+     "das Essen",
+     "the food"
+    ],
+    [
+     "darf also nicht mehr kosten",
+     "may therefore not cost more"
+    ],
+    [
+     "als in einer Einwegverpackung.",
+     "than in single-use packaging."
+    ]
+   ]
+  },
+  {
+   "en": "Außerdem wird an der Verkaufsstelle ein gut sichtbarer **Hinweis** angebracht, der die Gäste über diese Möglichkeit informiert.",
+   "b2": false,
+   "chunks": [
+    [
+     "Außerdem",
+     "In addition"
+    ],
+    [
+     "wird an der Verkaufsstelle",
+     "at the point of sale is"
+    ],
+    [
+     "ein gut sichtbarer **Hinweis**",
+     "a clearly visible notice"
+    ],
+    [
+     "angebracht,",
+     "put up,"
+    ],
+    [
+     "der die Gäste",
+     "which customers"
+    ],
+    [
+     "über diese Möglichkeit informiert.",
+     "informs about this option."
+    ]
+   ]
+  },
+  {
+   "en": "Ein Restaurant darf einen Behälter nur dann **ablehnen**, wenn er schmutzig, **beschädigt** oder für Lebensmittel nicht geeignet ist.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ein Restaurant",
+     "A restaurant"
+    ],
+    [
+     "darf einen Behälter",
+     "may a container"
+    ],
+    [
+     "nur dann **ablehnen**,",
+     "only refuse"
+    ],
+    [
+     "wenn er schmutzig, **beschädigt**",
+     "if it is dirty, damaged"
+    ],
+    [
+     "oder für Lebensmittel",
+     "or for food"
+    ],
+    [
+     "nicht geeignet ist.",
+     "is not suitable."
+    ]
+   ]
+  },
+  {
+   "en": "Damit alles hygienisch bleibt, sollte der mitgebrachte Behälter beim Befüllen möglichst nicht hinter die **Theke** gelangen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Damit alles hygienisch bleibt,",
+     "So that everything stays hygienic,"
+    ],
+    [
+     "sollte der mitgebrachte Behälter",
+     "the container brought in should"
+    ],
+    [
+     "beim Befüllen",
+     "while being filled"
+    ],
+    [
+     "möglichst nicht",
+     "if possible not"
+    ],
+    [
+     "hinter die **Theke** gelangen.",
+     "get behind the counter."
+    ]
+   ]
+  },
+  {
+   "en": "Ein Jahr später, ab Februar 2028, müssen Speisen und Getränke zum Mitnehmen außerdem in **Mehrwegbehältern** angeboten werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Ein Jahr später,",
+     "A year later,"
+    ],
+    [
+     "ab Februar 2028,",
+     "from February 2028,"
+    ],
+    [
+     "müssen Speisen und Getränke zum Mitnehmen",
+     "takeaway food and drinks must"
+    ],
+    [
+     "außerdem",
+     "also"
+    ],
+    [
+     "in **Mehrwegbehältern**",
+     "in reusable containers"
+    ],
+    [
+     "angeboten werden.",
+     "be offered."
+    ]
+   ]
+  },
+  {
+   "en": "Wer also **künftig** seine eigene Dose zum Imbiss mitbringt, kann sein Essen ohne zusätzlichen Müll nach Hause tragen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Wer also **künftig**",
+     "So whoever in future"
+    ],
+    [
+     "seine eigene Dose",
+     "their own box"
+    ],
+    [
+     "zum Imbiss mitbringt,",
+     "brings to the snack bar,"
+    ],
+    [
+     "kann sein Essen",
+     "can their food"
+    ],
+    [
+     "ohne zusätzlichen Müll",
+     "without extra waste"
+    ],
+    [
+     "nach Hause tragen.",
+     "carry home."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Takeaway food often comes in plastic packaging.",
+    "From 12 February 2027 there is a new EU rule against waste.",
+    "Then restaurants and cafés must also fill food into the guests' own containers.",
+    "It applies to hot and cold food, regardless of the size of the shop.",
+    "Food in your own box must not cost more; there is no extra charge.",
+    "A clearly visible notice must hang at the till.",
+    "The restaurant may refuse dirty or damaged containers.",
+    "The container should not go behind the counter during filling.",
+    "From February 2028 there must also be reusable containers for takeaway.",
+    "With your own box you will carry less waste home in future."
+   ],
+   "sentences": [
+    {
+     "en": "Essen zum Mitnehmen bekommt man oft in einer **Verpackung** aus Plastik.",
+     "chunks": [
+      [
+       "Essen zum Mitnehmen",
+       "Takeaway food"
+      ],
+      [
+       "bekommt man oft",
+       "you often get"
+      ],
+      [
+       "in einer **Verpackung** aus Plastik.",
+       "in plastic packaging."
+      ]
+     ]
+    },
+    {
+     "en": "Ab dem 12. Februar 2027 gibt es eine neue EU-Regel gegen **Abfall**.",
+     "chunks": [
+      [
+       "Ab dem 12. Februar 2027",
+       "From 12 February 2027"
+      ],
+      [
+       "gibt es",
+       "there is"
+      ],
+      [
+       "eine neue EU-Regel",
+       "a new EU rule"
+      ],
+      [
+       "gegen **Abfall**.",
+       "against waste."
+      ]
+     ]
+    },
+    {
+     "en": "Dann müssen Restaurants und Cafés Essen auch in eigene **Behälter** der Gäste füllen.",
+     "chunks": [
+      [
+       "Dann müssen",
+       "Then must"
+      ],
+      [
+       "Restaurants und Cafés",
+       "restaurants and cafés"
+      ],
+      [
+       "Essen auch",
+       "food also"
+      ],
+      [
+       "in eigene **Behälter** der Gäste füllen.",
+       "fill into the guests' own containers."
+      ]
+     ]
+    },
+    {
+     "en": "Sie gilt für heißes und kaltes Essen, **unabhängig** von der Größe des Ladens.",
+     "chunks": [
+      [
+       "Sie gilt",
+       "It applies"
+      ],
+      [
+       "für heißes und kaltes Essen,",
+       "to hot and cold food,"
+      ],
+      [
+       "**unabhängig** von der Größe des Ladens.",
+       "regardless of the size of the shop."
+      ]
+     ]
+    },
+    {
+     "en": "Das Essen darf in der eigenen Dose nicht mehr kosten, es gibt keinen **Aufpreis**.",
+     "chunks": [
+      [
+       "Das Essen",
+       "The food"
+      ],
+      [
+       "darf in der eigenen Dose",
+       "in your own box may"
+      ],
+      [
+       "nicht mehr kosten,",
+       "not cost more,"
+      ],
+      [
+       "es gibt keinen **Aufpreis**.",
+       "there is no surcharge."
+      ]
+     ]
+    },
+    {
+     "en": "An der Kasse muss ein gut sichtbarer **Hinweis** hängen.",
+     "chunks": [
+      [
+       "An der Kasse",
+       "At the till"
+      ],
+      [
+       "muss ein gut sichtbarer **Hinweis**",
+       "a clearly visible notice must"
+      ],
+      [
+       "hängen.",
+       "hang."
+      ]
+     ]
+    },
+    {
+     "en": "Schmutzige oder **beschädigte** Behälter darf das Restaurant **ablehnen**.",
+     "chunks": [
+      [
+       "Schmutzige oder **beschädigte** Behälter",
+       "Dirty or damaged containers"
+      ],
+      [
+       "darf das Restaurant",
+       "the restaurant may"
+      ],
+      [
+       "**ablehnen**.",
+       "refuse."
+      ]
+     ]
+    },
+    {
+     "en": "Der Behälter soll beim Füllen nicht hinter die **Theke** kommen.",
+     "chunks": [
+      [
+       "Der Behälter",
+       "The container"
+      ],
+      [
+       "soll beim Füllen",
+       "should during filling"
+      ],
+      [
+       "nicht hinter die **Theke** kommen.",
+       "not go behind the counter."
+      ]
+     ]
+    },
+    {
+     "en": "Ab Februar 2028 muss es außerdem **Mehrwegbehälter** zum Mitnehmen geben.",
+     "chunks": [
+      [
+       "Ab Februar 2028",
+       "From February 2028"
+      ],
+      [
+       "muss es außerdem",
+       "there must also be"
+      ],
+      [
+       "**Mehrwegbehälter** zum Mitnehmen geben.",
+       "reusable containers for takeaway."
+      ]
+     ]
+    },
+    {
+     "en": "Mit einer eigenen Dose wird man **künftig** weniger Müll nach Hause tragen.",
+     "chunks": [
+      [
+       "Mit einer eigenen Dose",
+       "With your own box"
+      ],
+      [
+       "wird man **künftig**",
+       "you will in future"
+      ],
+      [
+       "weniger Müll",
+       "less waste"
+      ],
+      [
+       "nach Hause tragen.",
+       "carry home."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
