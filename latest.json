@@ -1,16 +1,16 @@
 {
  "date": "2026-12-21",
- "words_total": 1901,
+ "words_total": 1913,
  "langs": {
   "en": {
-   "count": 79,
-   "latest": "2026-12-20",
-   "topic": "선물 교환",
+   "count": 80,
+   "latest": "2026-12-21",
+   "topic": "새 땃쥐",
    "sentences": [
-    "Every December, our office holds a small gift **exchange**, and on Monday we each had to **draw** a name from a paper box.",
-    "The rules were simple: the gift had to stay under a **budget** of twenty dollars, and the giver would stay **anonymous** until the party on Friday.",
-    "When I unfolded my paper, my heart sank a little, because it said \"Mr. Kang,\" the quiet manager from the finance team.",
-    "I had worked near him for two years, but I honestly knew almost nothing about his hobbies or what he liked."
+    "Scientists in Colorado have found a new kind of **shrew**, a tiny animal that looks a little like a mouse with a long, pointed nose.",
+    "It is the first new land **mammal** from the United States in nearly 90 years, since a pocket mouse was found in Texas in 1938.",
+    "The new shrew, which weighs only 1.1 to 3 grams, is about as heavy as a penny and is one of the smallest mammals on Earth.",
+    "A team led by Christy McCain, a professor at the University of Colorado Boulder, first noticed the animal in 2012 because of its unusually small **skull** and teeth."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,55 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "매년 12월 우리 회사는 작은 선물 교환 행사를 여는데, 월요일에 우리는 각자 종이 상자에서 이름을 하나씩 뽑아야 했다.",
+   "answer": "콜로라도의 과학자들이 새로운 종류의 땃쥐를 찾아냈는데, 땃쥐는 길고 뾰족한 코를 가진, 생쥐와 조금 닮은 아주 작은 동물이다.",
    "words": [
     [
-     "exchange",
-     "교환"
+     "shrew",
+     "땃쥐"
     ],
     [
-     "draw",
-     "(제비를) 뽑다 (과거 drew)"
+     "mammal",
+     "포유류"
     ],
     [
-     "budget",
-     "예산"
+     "skull",
+     "두개골"
     ],
     [
-     "anonymous",
-     "익명의"
+     "genetic",
+     "유전의, 유전자의"
     ],
     [
-     "hint",
-     "힌트, 암시"
+     "species",
+     "종"
     ],
     [
-     "hesitate",
-     "망설이다"
+     "trap",
+     "덫"
     ],
     [
-     "succulent",
-     "다육식물"
+     "elusive",
+     "찾기 힘든, 잘 잡히지 않는"
     ],
     [
-     "wrap",
-     "포장하다, 싸다"
+     "rare",
+     "드문, 희귀한"
     ],
     [
-     "reveal",
-     "밝히다, 드러내다"
+     "honor",
+     "기리다, 존경하다"
     ],
     [
-     "thoughtful",
-     "사려 깊은"
+     "vulnerable",
+     "취약한"
     ],
     [
-     "grateful",
-     "고마워하는, 감사하는"
+     "disturbance",
+     "교란, 방해"
+    ],
+    [
+     "impact",
+     "영향"
     ]
    ],
    "review": {
@@ -216,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-21",
+   "topic": "새 땃쥐"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-21",
    "topic": "도쿄 첫눈"
@@ -314,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-15",
    "topic": "빈 카페 문화"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-14",
-   "topic": "고래상어"
   }
  ],
  "hl": {
