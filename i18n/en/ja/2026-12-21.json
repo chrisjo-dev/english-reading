@@ -1,0 +1,156 @@
+{
+ "title_ko": "Tokyo's first snow, two weeks early",
+ "summary_ko": "A JLPT N3 Japanese reading about this winter's first snow in central Tokyo. The snow, confirmed at 5:32 p.m. on December 20, came 14 days earlier than the average year.",
+ "topic": "Tokyo's first snow",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "first snow",
+  "Tokyo",
+  "icy roads",
+  "weather news"
+ ],
+ "words": [
+  [
+   "{初雪|はつゆき}",
+   "first snow"
+  ],
+  [
+   "{観測|かんそく}する",
+   "to observe"
+  ],
+  [
+   "{平年|へいねん}",
+   "average year, normal year"
+  ],
+  [
+   "{比|くら}べる",
+   "to compare"
+  ],
+  [
+   "{混|ま}ざる",
+   "to mix, to be mixed"
+  ],
+  [
+   "{積|つ}もる",
+   "to pile up (snow)"
+  ],
+  [
+   "{冷|つめ}たい",
+   "cold (to the touch)"
+  ],
+  [
+   "{都心|としん}",
+   "city center"
+  ],
+  [
+   "{明|あ}け{方|がた}",
+   "dawn, daybreak"
+  ],
+  [
+   "{凍|こお}る",
+   "to freeze"
+  ],
+  [
+   "{余裕|よゆう}",
+   "margin, room to spare"
+  ],
+  [
+   "{歩道橋|ほどうきょう}",
+   "pedestrian bridge"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～によると～そうです: passing on what you heard",
+   "body": "`{気象庁|きしょうちょう}によると` means \"according to the Japan Meteorological Agency\" and names the source. `{早|はや}いそうです` at the end means \"it is said to be early\" and reports what you heard. With i-adjectives, attach `そうです` to the dictionary form. Don't confuse it with `{早|はや}そうです` (looks early)."
+  },
+  {
+   "title": "Reading dates: 20日, 14日, 13日",
+   "body": "`20{日|か}` is read 'はつか' and `14{日|か}` is 'じゅうよっか', both special readings. But in `13{日|にち}{早|はや}く`, 13 and 21 are read 'じゅうさんにち' and 'にじゅういちにち'. Only days 1-10, 14, 20 and 24 use the special 'か' readings."
+  }
+ ],
+ "answers": [
+  "On the evening of December 20, the Japan Meteorological Agency announced that it had observed the first snow of this winter, the \"hatsuyuki\", in Tokyo.",
+  "According to the agency, the snow was confirmed at 5:32 p.m., a full 14 days earlier than in an average year.",
+  "It was also 13 days earlier than last winter, and that same afternoon Mito and Maebashi had their first snow too.",
+  "In Tokyo and Osaka, staff still decide by looking at the snow with their own eyes, but other places use machines.",
+  "Because \"mizore\", a mix of rain and snow, also counts as first snow, it is first snow even if nothing piles up on the ground.",
+  "The rain that had been falling since morning gradually turned into snow toward evening because of cold air high in the sky.",
+  "The temperature in central Tokyo was 2.6 degrees at 5 p.m., and it was expected to drop further at night.",
+  "By dawn on the 21st, about 1 centimeter of snow may pile up even in central Tokyo.",
+  "Even a little snow can freeze the roads and make them dangerous, so let's leave with time to spare in the morning.",
+  "Be especially careful on pedestrian bridges and on the white lines of crosswalks, which freeze easily."
+ ],
+ "advanced": [
+  {
+   "word": "{目視|もくし}",
+   "meaning": "visual observation",
+   "confuse": "Easy to confuse with {目線|めせん} (line of sight).",
+   "example": "{東京|とうきょう}の{初雪|はつゆき}は、{職員|しょくいん}の**{目視|もくし}**で{確|たし}かめられました。",
+   "example_ko": "Tokyo's first snow was confirmed by staff through visual observation."
+  },
+  {
+   "word": "{寒気|かんき}",
+   "meaning": "cold air",
+   "confuse": "Read the same as {換気|かんき} (ventilation).",
+   "example": "{上空|じょうくう}に{強|つよ}い**{寒気|かんき}**が{入|はい}って、{雨|あめ}が{雪|ゆき}に{変|か}わりました。",
+   "example_ko": "Strong cold air came in high above, and the rain turned to snow."
+  },
+  {
+   "word": "{低気圧|ていきあつ}",
+   "meaning": "low-pressure system",
+   "confuse": null,
+   "example": "**{低気圧|ていきあつ}**が{本州|ほんしゅう}の{南|みなみ}を{通|とお}って、{関東|かんとう}に{雪|ゆき}が{降|ふ}りました。",
+   "example_ko": "A low-pressure system passed south of Honshu, and snow fell in the Kanto region."
+  },
+  {
+   "word": "{積雪|せきせつ}",
+   "meaning": "snow cover, snowfall on the ground",
+   "confuse": null,
+   "example": "21{日|にち}の{朝|あさ}にかけて、{都心|としん}でも**{積雪|せきせつ}**のおそれがあります。",
+   "example_ko": "Toward the morning of the 21st, snow may pile up even in central Tokyo."
+  },
+  {
+   "word": "{未明|みめい}",
+   "meaning": "early hours before dawn",
+   "confuse": "Earlier than {明|あ}け{方|がた}; the dark hours before daybreak.",
+   "example": "21{日|にち}**{未明|みめい}**にかけて、{雪|ゆき}が{強|つよ}く{降|ふ}る{見込|みこ}みです。",
+   "example_ko": "Snow is expected to fall heavily into the early hours of the 21st."
+  },
+  {
+   "word": "{路面|ろめん}",
+   "meaning": "road surface",
+   "confuse": null,
+   "example": "{雪|ゆき}が{少|すく}なくても、**{路面|ろめん}**が{凍|こお}ることがあります。",
+   "example_ko": "Even with little snow, the road surface can freeze."
+  },
+  {
+   "word": "{凍結|とうけつ}",
+   "meaning": "freezing (over)",
+   "confuse": null,
+   "example": "{歩道橋|ほどうきょう}は{地面|じめん}の{熱|ねつ}がないので、**{凍結|とうけつ}**しやすいです。",
+   "example_ko": "Pedestrian bridges get no heat from the ground, so they freeze over easily."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the evening of December 20, the first snow fell in Tokyo.",
+    "The snow came at 5:32 p.m., 14 days earlier than a usual year.",
+    "Compared with last year it was 13 days earlier, and it also fell in Mito.",
+    "In Tokyo and Osaka, people look at the snow with their eyes.",
+    "\"Mizore\", a mix of rain and snow, is also first snow.",
+    "It was cold high in the sky, so the rain became snow.",
+    "The city center was 2.6 degrees at 5 p.m.",
+    "On the morning of the 21st, about 1 centimeter of snow may pile up.",
+    "The roads will freeze, so let's leave home early in the morning.",
+    "Be especially careful on pedestrian bridges."
+   ]
+  }
+ }
+}
