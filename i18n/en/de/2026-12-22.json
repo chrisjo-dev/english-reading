@@ -1,0 +1,623 @@
+{
+  "title_ko": "The Christkind who brings the presents",
+  "summary_ko": "A B1–B2 German text about the Christkind and the Weihnachtsmann, the figures who bring Christmas presents in Germany. It explains why the Christkind, which came from Protestant areas, now brings presents mainly in the south and west.",
+  "topic": "Christkind",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "Christkind",
+    "Santa Claus",
+    "gift customs",
+    "culture explainer"
+  ],
+  "words": [
+    [
+      "Geschenk",
+      "present, gift (neuter das, plural Geschenke)"
+    ],
+    [
+      "beschenken",
+      "to give presents to"
+    ],
+    [
+      "Verehrung",
+      "veneration, worship (feminine die)"
+    ],
+    [
+      "erfinden",
+      "to invent"
+    ],
+    [
+      "Beleg",
+      "evidence, proof (masculine der, plural Belege)"
+    ],
+    [
+      "engelhaft",
+      "angelic"
+    ],
+    [
+      "heimlich",
+      "secretly"
+    ],
+    [
+      "Bescherung",
+      "Christmas gift-giving (feminine die)"
+    ],
+    [
+      "Gegend",
+      "area, region (feminine die, plural Gegenden)"
+    ],
+    [
+      "Gegenteil",
+      "opposite (neuter das)"
+    ],
+    [
+      "Weihnachtsmann",
+      "Santa Claus, Father Christmas (masculine der, plural Weihnachtsmänner)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Präteritum — beschenkte, lehnte ... ab, verlor",
+      "body": "Because the text explains history, past events are in the Präteritum. Weak verbs add `-te`: `beschenkte` (sentence 2), `verbreitete sich` (sentence 8). Strong verbs change their vowel: `verlieren → verlor`, `geben → gab`. Separable verbs still send their prefix to the end in the past: `lehnte ... ab` (sentence 3). `wurde ... verlegt` in sentence 7 is the past passive."
+    },
+    {
+      "title": "zufolge after the noun, and statt with the genitive",
+      "body": "In sentence 4, `Forschern zufolge` means 'according to researchers': `zufolge` comes after the noun and takes the dative (`Forschern`). In the same sentence, `statt des Nikolaus` means 'instead of St. Nicholas'; `statt` takes the genitive. The `des` in `im Namen des „Heiligen Christ“` ('in the name of the Holy Christ') is also genitive."
+    }
+  ],
+  "answers": [
+    "If you ask in Germany who brings the presents at Christmas, you get very different answers depending on the region.",
+    "Originally St. Nicholas gave children presents, and he did so on December 6 as early as the 12th century.",
+    "Martin Luther, however, rejected the veneration of saints, so St. Nicholas lost importance in Protestant families.",
+    "According to researchers, from 1531 Luther's family gave presents in the name of the 'Holy Christ' instead of St. Nicholas.",
+    "Whether Luther invented the Christkind himself is disputed, though, because there is no clear evidence for it.",
+    "The Christkind is an angelic figure in a white dress with a golden halo who brings the presents secretly.",
+    "Over time, the gift-giving moved from December 6 to the evening of the 24th or to December 25.",
+    "The Christkind, which arose in Protestant areas, later spread to Catholic regions such as Bavaria and the Rhineland too.",
+    "You might now think the Christkind mainly visits Protestant families, but the opposite is true.",
+    "In the south and west the Christkind usually brings the presents, while in the north and east it is Santa Claus, who developed from St. Nicholas."
+  ],
+  "advanced": [
+    {
+      "word": "umstritten",
+      "meaning": "controversial, disputed",
+      "confuse": "`bestritten` (contested) is similar, but `umstritten` describes a matter on which opinions are divided.",
+      "example": "Die Herkunft des Brauchs ist bis heute **umstritten**.",
+      "example_ko": "The origin of the custom is still disputed today."
+    },
+    {
+      "word": "Überlieferung",
+      "meaning": "tradition, handing down (feminine die, plural Überlieferungen)",
+      "confuse": null,
+      "example": "Nach alter **Überlieferung** bringt der Nikolaus Nüsse und Äpfel.",
+      "example_ko": "According to old tradition, St. Nicholas brings nuts and apples."
+    },
+    {
+      "word": "sich durchsetzen",
+      "meaning": "to become established, to prevail",
+      "confuse": "It is separable: `setzte sich ... durch`, with the prefix at the end.",
+      "example": "Der Weihnachtsbaum **setzte sich** im 19. Jahrhundert **durch**.",
+      "example_ko": "The Christmas tree became established in the 19th century."
+    },
+    {
+      "word": "konfessionell",
+      "meaning": "denominational",
+      "confuse": null,
+      "example": "Die Bräuche unterscheiden sich oft **konfessionell**.",
+      "example_ko": "Customs often differ by denomination."
+    },
+    {
+      "word": "ablösen",
+      "meaning": "to replace, to take over from",
+      "confuse": "Unlike `lösen` (to solve, to loosen), it means taking someone's place.",
+      "example": "In vielen Familien **löste** das Christkind den Nikolaus **ab**.",
+      "example_ko": "In many families the Christkind replaced St. Nicholas."
+    },
+    {
+      "word": "Ursprung",
+      "meaning": "origin, source (masculine der, plural Ursprünge)",
+      "confuse": "The adjective `ursprünglich` means 'originally'.",
+      "example": "Der **Ursprung** des Festes liegt im Mittelalter.",
+      "example_ko": "The origin of the festival lies in the Middle Ages."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Wer in Deutschland fragt, wer an Weihnachten die **Geschenke** bringt, bekommt je nach Region ganz unterschiedliche Antworten.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer in Deutschland fragt,",
+          "Whoever asks in Germany"
+        ],
+        [
+          "wer an Weihnachten",
+          "who at Christmas"
+        ],
+        [
+          "die **Geschenke** bringt,",
+          "brings the presents"
+        ],
+        [
+          "bekommt je nach Region",
+          "gets, depending on the region,"
+        ],
+        [
+          "ganz unterschiedliche Antworten.",
+          "quite different answers."
+        ]
+      ]
+    },
+    {
+      "en": "Ursprünglich **beschenkte** der heilige Nikolaus die Kinder, und zwar schon seit dem 12. Jahrhundert am 6. Dezember.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ursprünglich",
+          "Originally"
+        ],
+        [
+          "**beschenkte** der heilige Nikolaus",
+          "St. Nicholas gave presents to"
+        ],
+        [
+          "die Kinder,",
+          "the children,"
+        ],
+        [
+          "und zwar",
+          "and in fact"
+        ],
+        [
+          "schon seit dem 12. Jahrhundert",
+          "since the 12th century"
+        ],
+        [
+          "am 6. Dezember.",
+          "on December 6."
+        ]
+      ]
+    },
+    {
+      "en": "Martin Luther lehnte jedoch die **Verehrung** von Heiligen ab, deshalb verlor der Nikolaus in evangelischen Familien an Bedeutung.",
+      "b2": false,
+      "chunks": [
+        [
+          "Martin Luther lehnte jedoch",
+          "Martin Luther, however, rejected"
+        ],
+        [
+          "die **Verehrung** von Heiligen ab,",
+          "the veneration of saints,"
+        ],
+        [
+          "deshalb verlor der Nikolaus",
+          "so St. Nicholas lost"
+        ],
+        [
+          "in evangelischen Familien",
+          "in Protestant families"
+        ],
+        [
+          "an Bedeutung.",
+          "importance."
+        ]
+      ]
+    },
+    {
+      "en": "Forschern zufolge gab es in Luthers Familie ab 1531 Geschenke im Namen des „Heiligen Christ“ statt des Nikolaus.",
+      "b2": false,
+      "chunks": [
+        [
+          "Forschern zufolge",
+          "According to researchers"
+        ],
+        [
+          "gab es",
+          "there were"
+        ],
+        [
+          "in Luthers Familie",
+          "in Luther's family"
+        ],
+        [
+          "ab 1531",
+          "from 1531"
+        ],
+        [
+          "Geschenke",
+          "presents"
+        ],
+        [
+          "im Namen des „Heiligen Christ“",
+          "in the name of the 'Holy Christ'"
+        ],
+        [
+          "statt des Nikolaus.",
+          "instead of St. Nicholas."
+        ]
+      ]
+    },
+    {
+      "en": "Ob Luther das Christkind selbst **erfunden** hat, ist allerdings umstritten, denn es fehlen eindeutige **Belege** dafür.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ob Luther das Christkind",
+          "Whether Luther the Christkind"
+        ],
+        [
+          "selbst **erfunden** hat,",
+          "invented himself"
+        ],
+        [
+          "ist allerdings umstritten,",
+          "is disputed, however,"
+        ],
+        [
+          "denn es fehlen",
+          "because there is no"
+        ],
+        [
+          "eindeutige **Belege** dafür.",
+          "clear evidence for it."
+        ]
+      ]
+    },
+    {
+      "en": "Das Christkind ist eine **engelhafte** Figur mit weißem Kleid und goldenem Heiligenschein, die die Geschenke **heimlich** bringt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Das Christkind ist",
+          "The Christkind is"
+        ],
+        [
+          "eine **engelhafte** Figur",
+          "an angelic figure"
+        ],
+        [
+          "mit weißem Kleid",
+          "with a white dress"
+        ],
+        [
+          "und goldenem Heiligenschein,",
+          "and a golden halo,"
+        ],
+        [
+          "die die Geschenke **heimlich** bringt.",
+          "who brings the presents secretly."
+        ]
+      ]
+    },
+    {
+      "en": "Mit der Zeit wurde die **Bescherung** vom 6. Dezember auf den Abend des 24. oder auf den 25. Dezember verlegt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Mit der Zeit",
+          "Over time"
+        ],
+        [
+          "wurde die **Bescherung**",
+          "the gift-giving was"
+        ],
+        [
+          "vom 6. Dezember",
+          "from December 6"
+        ],
+        [
+          "auf den Abend des 24.",
+          "to the evening of the 24th"
+        ],
+        [
+          "oder auf den 25. Dezember",
+          "or to December 25"
+        ],
+        [
+          "verlegt.",
+          "moved."
+        ]
+      ]
+    },
+    {
+      "en": "Das in evangelischen **Gegenden** entstandene Christkind verbreitete sich später auch in katholischen Regionen wie Bayern und dem Rheinland.",
+      "b2": true,
+      "chunks": [
+        [
+          "Das in evangelischen **Gegenden** entstandene Christkind",
+          "The Christkind that arose in Protestant areas"
+        ],
+        [
+          "verbreitete sich später",
+          "later spread"
+        ],
+        [
+          "auch in katholischen Regionen",
+          "to Catholic regions too"
+        ],
+        [
+          "wie Bayern und dem Rheinland.",
+          "such as Bavaria and the Rhineland."
+        ]
+      ]
+    },
+    {
+      "en": "Man könnte nun meinen, das Christkind komme vor allem zu evangelischen Familien, doch das **Gegenteil** ist der Fall.",
+      "b2": true,
+      "chunks": [
+        [
+          "Man könnte nun meinen,",
+          "One might now think"
+        ],
+        [
+          "das Christkind komme",
+          "the Christkind comes"
+        ],
+        [
+          "vor allem zu evangelischen Familien,",
+          "mainly to Protestant families,"
+        ],
+        [
+          "doch das **Gegenteil**",
+          "but the opposite"
+        ],
+        [
+          "ist der Fall.",
+          "is the case."
+        ]
+      ]
+    },
+    {
+      "en": "Im Süden und Westen bringt meist das Christkind die Geschenke, im Norden und Osten dagegen der aus dem Nikolaus entstandene **Weihnachtsmann**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Im Süden und Westen",
+          "In the south and west"
+        ],
+        [
+          "bringt meist das Christkind",
+          "usually the Christkind brings"
+        ],
+        [
+          "die Geschenke,",
+          "the presents,"
+        ],
+        [
+          "im Norden und Osten dagegen",
+          "in the north and east, by contrast,"
+        ],
+        [
+          "der aus dem Nikolaus entstandene **Weihnachtsmann**.",
+          "Santa Claus, who developed from St. Nicholas."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "In Germany, it is not the same figure that brings the presents everywhere.",
+        "In the past, St. Nicholas gave children presents on December 6.",
+        "Martin Luther did not like the veneration of saints.",
+        "From 1531, his family had presents from the 'Holy Christ'.",
+        "Did Luther invent the Christkind? There is no clear evidence for it.",
+        "The Christkind looks angelic and brings the presents secretly.",
+        "Later, people exchanged presents on December 24 or 25.",
+        "Although the Christkind comes from Protestant areas, it also reached Bavaria.",
+        "You may think of Protestant families, but the opposite is true.",
+        "In the south and west the Christkind usually comes, in the north and east Santa Claus."
+      ],
+      "sentences": [
+        {
+          "en": "In Deutschland bringt nicht überall dieselbe Figur die **Geschenke**.",
+          "chunks": [
+            [
+              "In Deutschland",
+              "In Germany"
+            ],
+            [
+              "bringt nicht überall",
+              "does not bring everywhere"
+            ],
+            [
+              "dieselbe Figur",
+              "the same figure"
+            ],
+            [
+              "die **Geschenke**.",
+              "the presents."
+            ]
+          ]
+        },
+        {
+          "en": "Früher **beschenkte** der heilige Nikolaus die Kinder am 6. Dezember.",
+          "chunks": [
+            [
+              "Früher",
+              "In the past"
+            ],
+            [
+              "**beschenkte** der heilige Nikolaus",
+              "St. Nicholas gave presents to"
+            ],
+            [
+              "die Kinder",
+              "the children"
+            ],
+            [
+              "am 6. Dezember.",
+              "on December 6."
+            ]
+          ]
+        },
+        {
+          "en": "Martin Luther mochte die **Verehrung** von Heiligen nicht.",
+          "chunks": [
+            [
+              "Martin Luther mochte",
+              "Martin Luther liked"
+            ],
+            [
+              "die **Verehrung** von Heiligen",
+              "the veneration of saints"
+            ],
+            [
+              "nicht.",
+              "not."
+            ]
+          ]
+        },
+        {
+          "en": "In seiner Familie gab es ab 1531 Geschenke vom „Heiligen Christ“.",
+          "chunks": [
+            [
+              "In seiner Familie",
+              "In his family"
+            ],
+            [
+              "gab es",
+              "there were"
+            ],
+            [
+              "ab 1531",
+              "from 1531"
+            ],
+            [
+              "Geschenke vom „Heiligen Christ“.",
+              "presents from the 'Holy Christ'."
+            ]
+          ]
+        },
+        {
+          "en": "Hat Luther das Christkind **erfunden**? Dafür gibt es keine klaren **Belege**.",
+          "chunks": [
+            [
+              "Hat Luther",
+              "Did Luther"
+            ],
+            [
+              "das Christkind **erfunden**?",
+              "invent the Christkind?"
+            ],
+            [
+              "Dafür gibt es",
+              "For that there are"
+            ],
+            [
+              "keine klaren **Belege**.",
+              "no clear proofs."
+            ]
+          ]
+        },
+        {
+          "en": "Das Christkind sieht **engelhaft** aus und bringt die Geschenke **heimlich**.",
+          "chunks": [
+            [
+              "Das Christkind",
+              "The Christkind"
+            ],
+            [
+              "sieht **engelhaft** aus",
+              "looks angelic"
+            ],
+            [
+              "und bringt die Geschenke",
+              "and brings the presents"
+            ],
+            [
+              "**heimlich**.",
+              "secretly."
+            ]
+          ]
+        },
+        {
+          "en": "Später feierte man die **Bescherung** am 24. oder 25. Dezember.",
+          "chunks": [
+            [
+              "Später",
+              "Later"
+            ],
+            [
+              "feierte man die **Bescherung**",
+              "people held the gift-giving"
+            ],
+            [
+              "am 24. oder 25. Dezember.",
+              "on December 24 or 25."
+            ]
+          ]
+        },
+        {
+          "en": "Obwohl das Christkind aus evangelischen **Gegenden** kommt, kam es auch nach Bayern.",
+          "chunks": [
+            [
+              "Obwohl das Christkind",
+              "Although the Christkind"
+            ],
+            [
+              "aus evangelischen **Gegenden** kommt,",
+              "comes from Protestant areas,"
+            ],
+            [
+              "kam es auch",
+              "it also came"
+            ],
+            [
+              "nach Bayern.",
+              "to Bavaria."
+            ]
+          ]
+        },
+        {
+          "en": "Man denkt vielleicht an evangelische Familien, aber das **Gegenteil** ist richtig.",
+          "chunks": [
+            [
+              "Man denkt vielleicht",
+              "People may think"
+            ],
+            [
+              "an evangelische Familien,",
+              "of Protestant families,"
+            ],
+            [
+              "aber das **Gegenteil**",
+              "but the opposite"
+            ],
+            [
+              "ist richtig.",
+              "is right."
+            ]
+          ]
+        },
+        {
+          "en": "Im Süden und Westen kommt meist das Christkind, im Norden und Osten der **Weihnachtsmann**.",
+          "chunks": [
+            [
+              "Im Süden und Westen",
+              "In the south and west"
+            ],
+            [
+              "kommt meist das Christkind,",
+              "usually the Christkind comes,"
+            ],
+            [
+              "im Norden und Osten",
+              "in the north and east"
+            ],
+            [
+              "der **Weihnachtsmann**.",
+              "Santa Claus."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
