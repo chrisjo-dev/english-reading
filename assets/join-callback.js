@@ -83,7 +83,7 @@
       // 가입 화면에서 필수 동의를 했으면 서버에 남긴다(agree_terms, 0009). 동의 기록이 없는 계정은 동의 화면(K33)을 거친다
       var agree = saved.agreed === true ? c.rpc("agree_terms").then(function (a) {
         // 가입 화면에서 고른 광고성 정보(선택, 시안 K34)를 남긴다. 못 남기면 아래에서 한 번 더 묻는다
-        if (!a.error) return c.rpc("set_marketing", { agree: saved.ad === true, src: "web" });
+        if (!a.error) return c.rpc("set_marketing", { agree: saved.ad === true, src: "web", via: "signup", text_version: "m1" });
       }).then(function () {}, function () {}) : Promise.resolve();
       var nick = agree.then(function () {
         return c.from("profiles").select("nickname, email, agreed_at").eq("user_id", uid).maybeSingle();

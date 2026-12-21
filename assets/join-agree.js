@@ -24,7 +24,7 @@
     c.rpc("agree_terms").then(function (r) {
       if (r.error) throw r.error;
       // 광고성 정보(선택, 0012)는 가입을 막지 않는다. 못 남기면 다음 로그인 때 한 번 묻는다
-      return c.rpc("set_marketing", { agree: ad.checked, src: "web" }).then(function () {}, function () {});
+      return c.rpc("set_marketing", { agree: ad.checked, src: "web", via: "signup", text_version: "m1" }).then(function () {}, function () {});
     }).then(function () {
       location.replace(next);
     }).catch(function () { $("agreeGo").disabled = false; say("동의를 저장하지 못했어요. 잠시 뒤에 다시 해 주세요.", true); });

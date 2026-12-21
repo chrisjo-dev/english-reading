@@ -171,7 +171,7 @@
     if (!uid || !c) return;
     var b = $("adTg"), on = b.getAttribute("aria-checked") !== "true", m = $("adMsg");
     b.disabled = true;
-    c.rpc("set_marketing", { agree: on, src: "web" }).then(function (r) {
+    c.rpc("set_marketing", { agree: on, src: "web", via: "settings", text_version: "m1" }).then(function (r) {
       if (r.error) throw r.error;
       b.setAttribute("aria-checked", String(on));
       m.textContent = "광고성 정보 수신 " + (on ? "동의" : "철회") + "(" + day(r.data) + ")"; m.classList.remove("err"); m.hidden = false;

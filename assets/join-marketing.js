@@ -15,7 +15,7 @@
   function pick(on, b) {
     if (!c) return;
     b.disabled = true;
-    c.rpc("set_marketing", { agree: on, src: "web" }).then(function (r) {
+    c.rpc("set_marketing", { agree: on, src: "web", via: "ask", text_version: "m1" }).then(function (r) {
       if (r.error) throw r.error;
       if (!on) { location.replace(next); return; }
       // 동의 처리 결과(날짜와 결과)를 알린 뒤 돌아간다(정보통신망법 제50조)
