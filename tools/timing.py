@@ -154,10 +154,11 @@ def day(lang, d, force=False):
             if not mp3.exists():
                 continue
             text = plain(s["en"]).strip()
-            h = _hash(text)
+            h, size = _hash(text), mp3.stat().st_size
             if js.exists() and not force:
-                try:
-                    if json.loads(js.read_text(encoding="utf-8")).get("h") == h:
+                try:  # 글과 음성 파일 크기가 같으면 그대로 둔다(n 이 없는 첫 판 파일은 글만 본다)
+                    old = json.loads(js.read_text(encoding="utf-8"))
+                    if old.get("h") == h and old.get("n", size) == size:
                         continue
                 except ValueError:
                     pass
@@ -165,7 +166,7 @@ def day(lang, d, force=False):
             if not w:
                 print(f"  시각 못 뽑음: {lang} {d} {key}{i}")
                 continue
-            js.write_text(json.dumps({"v": 1, "h": h, "w": w}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            js.write_text(json.dumps({"v": 1, "h": h, "n": size, "w": w}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             n += 1
     return n
 

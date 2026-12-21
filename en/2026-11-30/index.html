@@ -675,7 +675,7 @@
   .pbar .mid { flex: 1; min-width: 0; }
   .pbar .t { font-size: 13px; font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   /* karaoke-css */
-  #passage .sent.playing .kon { color: var(--ink); }
+  #passage .sent.playing .kon, #passage .sent.playing .kon .ck .e { color: var(--ink); }
   #passage .kw { border-radius: 5px; transition: background-color .12s, box-shadow .12s; }
   #passage .sent.playing .kw.kr { color: var(--blue); }
   #passage .sent.playing .kw.kc { color: var(--blue); background: var(--blue-soft); box-shadow: 0 0 0 2px var(--blue-soft); }
@@ -1176,12 +1176,16 @@
   pbarUpdateSpeed();
   // karaoke-js
   var _kCache = {}, _kRow = -1, _kEl = null, _kUnits = null, _kCur = -2, _kRaf = 0;
-  // 강조할 본문: 기초 수준이면 .en-a, 아니면 .en. 후리가나(rt, rp)와 배지는 건너뛴다
-  function kEl(r) { return (isLevelA() && r.querySelector('.en-a')) || r.querySelector('.en'); }
+  // 강조할 본문: 지금 보이는 것(끊어 읽기면 .chunks, 기초 수준이면 -a). 후리가나(rt, rp), 배지, 끊어 읽기의 / 와 덩어리 뜻은 건너뛴다
+  function kEl(r) {
+    var sel = isLevelA() ? ['.chunks-a', '.en-a', '.chunks', '.en'] : ['.chunks', '.en'];
+    for (var x = 0; x < sel.length; x++) { var el = r.querySelector(sel[x]); if (el && el.getClientRects().length) return el; }
+    return (isLevelA() && r.querySelector('.en-a')) || r.querySelector('.en');
+  }
   function kNodes(el) {
     var out = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
       for (var p = n.parentNode; p && p !== el; p = p.parentNode) {
-        if (p.nodeName === 'RT' || p.nodeName === 'RP' || (p.classList && p.classList.contains('badge'))) return NodeFilter.FILTER_REJECT;
+        if (p.nodeName === 'RT' || p.nodeName === 'RP' || (p.classList && (p.classList.contains('badge') || p.classList.contains('s') || p.classList.contains('k')))) return NodeFilter.FILTER_REJECT;
       }
       return NodeFilter.FILTER_ACCEPT;
     } });
@@ -1249,6 +1253,7 @@
   function kTick() {
     _kRaf = 0;
     if (!_kEl || !_kUnits) return;
+    if (kEl(rows[_kRow]) !== _kEl) { kMark(_kRow); return; }  // 듣는 중에 수준이나 끊어 읽기를 바꿨다
     var t = player.currentTime, d = player.duration, w = _kUnits.w, k = -1;
     if (_kUnits.rel) { if (!d || !isFinite(d)) { kLoop(); return; } t = t / d; }
     else t += 0.05;  // 칠하는 데 걸리는 틈만큼 조금 앞서

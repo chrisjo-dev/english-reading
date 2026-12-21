@@ -5,6 +5,7 @@
 <base href="../">
 <script id="hl-auto">try{(function(){var s=localStorage;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-hl]');if(a)try{s.setItem('hl',a.getAttribute('data-hl'))}catch(x){}});})()}catch(e){}</script>
 
+
 <script id="mig">try{(function(){var h=location.hash;if(h.slice(0,5)!=='#mig=')return;var s=h.slice(5).replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var j=0;j<b.length;j++)u[j]=b.charCodeAt(j);var d=JSON.parse(new TextDecoder().decode(u)),K=['drill:v1','drill:pref','read_speed','read_level','lily.justListen'],P=['read_level:','vote:'];for(var k in d){if(!Object.prototype.hasOwnProperty.call(d,k)||typeof d[k]!=='string')continue;var ok=K.indexOf(k)>=0;for(var i=0;i<P.length;i++)if(k.indexOf(P[i])===0)ok=true;if(ok&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k]);}})()}catch(e){}try{if(location.hash.slice(0,5)==='#mig=')history.replaceState(null,'',location.pathname+location.search)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
@@ -388,7 +389,7 @@
   .pbar .mid { flex: 1; min-width: 0; }
   .pbar .t { font-size: 13px; font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   /* karaoke-css */
-  #passage .sent.playing .kon { color: var(--ink); }
+  #passage .sent.playing .kon, #passage .sent.playing .kon .ck .e { color: var(--ink); }
   #passage .kw { border-radius: 5px; transition: background-color .12s, box-shadow .12s; }
   #passage .sent.playing .kw.kr { color: var(--blue); }
   #passage .sent.playing .kw.kc { color: var(--blue); background: var(--blue-soft); box-shadow: 0 0 0 2px var(--blue-soft); }
@@ -456,6 +457,7 @@
     </div>
     <p class="sum-b">A B1–B2 German text about a new EU rule that requires restaurants and cafés in Germany to fill customers' own containers. It applies from 12 February 2027, and businesses may not charge extra for using your own container.</p>
     <p class="intro">A new B1~B2 German reading every morning. Source: Tageskarte. Listen, translate, and get feedback from AI.</p>
+    <div class="lvl" id="level-link"><span class="lb">Reading level</span><nav class="lvl-seg" aria-label="Reading level"><a href="?level=a" id="to-level-a">Basic</a><a href="?level=b" id="to-level-b">Standard</a></nav></div>
     <div class="lvl" id="level-link"><span class="lb">Reading level</span><nav class="lvl-seg" aria-label="Reading level"><a href="?level=a" id="to-level-a">Basic</a><a href="?level=b" id="to-level-b">Standard</a></nav></div>
     <div class="lvl" id="level-link"><span class="lb">Reading level</span><nav class="lvl-seg" aria-label="Reading level"><a href="?level=a" id="to-level-a">Basic</a><a href="?level=b" id="to-level-b">Standard</a></nav></div>
   </div>
@@ -803,12 +805,16 @@
   pbarUpdateSpeed();
   // karaoke-js
   var _kCache = {}, _kRow = -1, _kEl = null, _kUnits = null, _kCur = -2, _kRaf = 0;
-  // 강조할 본문: 기초 수준이면 .en-a, 아니면 .en. 후리가나(rt, rp)와 배지는 건너뛴다
-  function kEl(r) { return (isLevelA() && r.querySelector('.en-a')) || r.querySelector('.en'); }
+  // 강조할 본문: 지금 보이는 것(Chunk reading면 .chunks, 기초 수준이면 -a). 후리가나(rt, rp), 배지, Chunk reading의 / 와 덩어리 뜻은 건너뛴다
+  function kEl(r) {
+    var sel = isLevelA() ? ['.chunks-a', '.en-a', '.chunks', '.en'] : ['.chunks', '.en'];
+    for (var x = 0; x < sel.length; x++) { var el = r.querySelector(sel[x]); if (el && el.getClientRects().length) return el; }
+    return (isLevelA() && r.querySelector('.en-a')) || r.querySelector('.en');
+  }
   function kNodes(el) {
     var out = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
       for (var p = n.parentNode; p && p !== el; p = p.parentNode) {
-        if (p.nodeName === 'RT' || p.nodeName === 'RP' || (p.classList && p.classList.contains('badge'))) return NodeFilter.FILTER_REJECT;
+        if (p.nodeName === 'RT' || p.nodeName === 'RP' || (p.classList && (p.classList.contains('badge') || p.classList.contains('s') || p.classList.contains('k')))) return NodeFilter.FILTER_REJECT;
       }
       return NodeFilter.FILTER_ACCEPT;
     } });
@@ -876,6 +882,7 @@
   function kTick() {
     _kRaf = 0;
     if (!_kEl || !_kUnits) return;
+    if (kEl(rows[_kRow]) !== _kEl) { kMark(_kRow); return; }  // 듣는 중에 수준이나 Chunk reading를 바꿨다
     var t = player.currentTime, d = player.duration, w = _kUnits.w, k = -1;
     if (_kUnits.rel) { if (!d || !isFinite(d)) { kLoop(); return; } t = t / d; }
     else t += 0.05;  // 칠하는 데 걸리는 틈만큼 조금 앞서
@@ -1112,6 +1119,21 @@
     gaEvent('furigana_toggle', {on: !off});
   });
 </script>
+<script id="hl-menu">(function(){var r=document.documentElement,s=document.getElementById('gnb-scrim'),cur=null,btn=null;
+if(!s)return;
+function f(){return [].slice.call(cur.querySelectorAll('a[href],button'));}
+function key(e){if(e.key==='Escape'){e.preventDefault();c();return;}if(e.key!=='Tab')return;var l=f(),a=l[0],z=l[l.length-1];if(!a)return;
+if(document.activeElement===cur){e.preventDefault();(e.shiftKey?z:a).focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}
+else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}else if(!cur.contains(document.activeElement)){e.preventDefault();a.focus();}}
+function shut(){cur.hidden=true;s.hidden=true;btn.setAttribute('aria-expanded','false');r.classList.remove('gnb-lock');document.removeEventListener('keydown',key);}
+function o(b,p){if(cur)shut();cur=p;btn=b;p.hidden=false;s.hidden=false;b.setAttribute('aria-expanded','true');r.classList.add('gnb-lock');p.focus();document.addEventListener('keydown',key);}
+function c(){if(!cur)return;var b=btn;shut();cur=null;btn=null;b.focus();}
+[['gnb-chip','gnb-sheet'],['gnb-burger','gnb-menu']].forEach(function(x){var b=document.getElementById(x[0]),p=document.getElementById(x[1]);
+if(b&&p)b.addEventListener('click',function(){cur===p?c():o(b,p);});});
+var x=document.getElementById('gnb-menu-x');if(x)x.addEventListener('click',c);s.addEventListener('click',c);
+addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});
+var gh=document.querySelector('header.gnb');if(gh&&document.getElementById('passage')){var ly=scrollY;addEventListener('scroll',function(){var y=scrollY,dy=y-ly;if(Math.abs(dy)<4)return;
+gh.classList.toggle('gnb-up',dy>0&&y>80&&!cur&&!gh.querySelector(':focus-visible'));ly=y;},{passive:true});}})();</script>
 <script id="hl-menu">(function(){var r=document.documentElement,s=document.getElementById('gnb-scrim'),cur=null,btn=null;
 if(!s)return;
 function f(){return [].slice.call(cur.querySelectorAll('a[href],button'));}
