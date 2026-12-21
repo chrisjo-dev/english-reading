@@ -5,7 +5,11 @@
   var A = window.dkhAuth;
   function $(id) { return document.getElementById(id); }
   var next = A.safeNext(new URLSearchParams(location.search).get("next") || "/");
-  var age = $("agreeAge"), priv = $("agreePriv"), c = null;
+  var age = $("agreeAge"), priv = $("agreePriv"), ad = $("agreeAd"), all = $("agreeAll"), c = null;
+  // 모두 동의: 필수 두 개와 광고성 정보(선택)를 한 번에
+  var boxes = [age, priv, ad];
+  all.addEventListener("change", function () { boxes.forEach(function (x) { if (x.checked !== all.checked) { x.checked = all.checked; x.dispatchEvent(new Event("change")); } }); });
+  boxes.forEach(function (x) { x.addEventListener("change", function () { all.checked = boxes.every(function (y) { return y.checked; }); }); });
   function say(t, err) { var m = $("msg"); m.textContent = t; m.classList.toggle("err", !!err); m.hidden = !t; }
   function both() { return age.checked && priv.checked; }
   [age, priv].forEach(function (x) { x.addEventListener("change", function () { if (both()) { document.querySelector(".agree").classList.remove("need"); $("needMsg").hidden = true; } }); });
@@ -19,6 +23,9 @@
     $("agreeGo").disabled = true;
     c.rpc("agree_terms").then(function (r) {
       if (r.error) throw r.error;
+      // 광고성 정보(선택, 0012)는 가입을 막지 않는다. 못 남기면 다음 로그인 때 한 번 묻는다
+      return c.rpc("set_marketing", { agree: ad.checked, src: "web" }).then(function () {}, function () {});
+    }).then(function () {
       location.replace(next);
     }).catch(function () { $("agreeGo").disabled = false; say("동의를 저장하지 못했어요. 잠시 뒤에 다시 해 주세요.", true); });
   });

@@ -146,6 +146,8 @@
   .seat { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--coral-soft); color: var(--coral); font-size: 12px; font-weight: 700; vertical-align: 1px; }
   .waitbox { margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: #fff3c4; font-size: 14px; line-height: 1.6; }
   .chk em.op { color: var(--sub); }
+  .chk.all { font-size: 15px; font-weight: 800; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .optbox .chk.ad { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
   .flabel { display: block; font-size: 13px; font-weight: 700; color: var(--sub); margin-top: 8px; }
   .field { display: block; box-sizing: border-box; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #e2e6ea; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
   .field:focus { outline: none; border-color: var(--blue); }
@@ -344,7 +346,7 @@
 </div>
 <!-- /gnb -->
 <main>
-<section class="card" id="agreeBox"><div class="step">거의 다 됐어요</div><h1>처음 오셨네요. 동의만 해 주세요</h1><p class="lead">이 계정은 처음이에요. 아래 두 가지에 동의하면 가입이 끝나요.</p><div class="agree"><label class="chk"><input type="checkbox" id="agreeAge"><span><em>필수</em>만 14세 이상이에요</span></label><label class="chk"><input type="checkbox" id="agreePriv"><span><em>필수</em><a href="/privacy/#account" target="_blank">개인정보 수집과 이용</a>에 동의해요<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label></div><p class="need-msg" id="needMsg" hidden><i>!</i>필수 항목 두 개에 동의해 주세요</p><button class="btn" type="button" id="agreeGo">동의하고 시작하기</button><button class="later" type="button" id="agreeNo">동의하지 않음(계정을 만들지 않아요)</button><p class="msg" id="msg" role="status" hidden></p></section>
+<section class="card" id="agreeBox"><div class="step">거의 다 됐어요</div><h1>처음 오셨네요. 동의만 해 주세요</h1><p class="lead">이 계정은 처음이에요. 필수 항목에 동의하면 가입이 끝나요.</p><div class="agree"><label class="chk all"><input type="checkbox" id="agreeAll"><span>모두 동의해요</span></label><label class="chk"><input type="checkbox" id="agreeAge"><span><em>필수</em>만 14세 이상이에요</span></label><label class="chk"><input type="checkbox" id="agreePriv"><span><em>필수</em><a href="/privacy/#account" target="_blank">개인정보 수집과 이용</a>에 동의해요<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label><label class="chk"><input type="checkbox" id="agreeAd"><span><em class="op">선택</em>광고성 정보를 받을게요<small>이메일, 앱 알림으로 소식을 보내요</small></span></label></div><p class="need-msg" id="needMsg" hidden><i>!</i>필수 항목 두 개에 동의해 주세요</p><button class="btn" type="button" id="agreeGo">동의하고 시작하기</button><button class="later" type="button" id="agreeNo">동의하지 않음(계정을 만들지 않아요)</button><p class="msg" id="msg" role="status" hidden></p></section>
 </main>
 <footer class="site-footer"><a href="/about/">소개</a><a href="/privacy/">개인정보처리방침</a><a href="/contact/">연락처</a></footer>
 <script id="gnb-js">(function(){
@@ -459,5 +461,5 @@
   }).catch(function(){});
 })();</script>
 <script src="/assets/auth.js?v=3" defer></script>
-<script src="/assets/join-agree.js?v=16" defer></script>
+<script src="/assets/join-agree.js?v=17" defer></script>
 </body></html>
