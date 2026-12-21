@@ -674,6 +674,12 @@
   .pbar .pp svg { width: 18px; height: 18px; }
   .pbar .mid { flex: 1; min-width: 0; }
   .pbar .t { font-size: 13px; font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* karaoke-css */
+  #passage .sent.playing .kon, #passage .sent.playing .kon .ck .e { color: var(--ink); }
+  #passage .kw { border-radius: 5px; transition: background-color .12s, box-shadow .12s; }
+  #passage .sent.playing .kw.kr { color: var(--blue); }
+  #passage .sent.playing .kw.kc { color: var(--blue); background: var(--blue-soft); box-shadow: 0 0 0 2px var(--blue-soft); }
+  /* /karaoke-css */
   /* seek-css */
   .pbar .seek { position: relative; height: 18px; margin-top: 2px; display: flex; align-items: center; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; outline: 0; }
   .pbar .seek::before { content: ''; position: absolute; left: 0; right: 0; top: -13px; bottom: -13px; }
@@ -726,7 +732,7 @@
   <p class="gm-sec">학습</p>
   <a class="gm-row" data-today="en" href="/en/"><span>오늘 지문<small class="gm-d" data-ds-today="en">영어</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <a class="gm-row" id="gnb-due" href="/me/" hidden><span>오늘 복습할 단어</span><b class="gm-n" id="gnb-due-n"></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-  <a class="gm-row" id="gnb-review" data-lang="en" href="/en/review/2026-11-29/"><span>이번 주 단어 모아 보기<small class="gm-d" id="gnb-review-ds">영어 단어 81개를 다시 봐요</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  <a class="gm-row" id="gnb-review" data-lang="en" href="/en/review/2026-12-20/"><span>이번 주 단어 모아 보기<small class="gm-d" id="gnb-review-ds">영어 단어 81개를 다시 봐요</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <a class="gm-row" href="/en/archive/">지난 지문<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <a class="gm-row" href="/me/notes/">내 해석 노트<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <div class="gm-hl" id="gnb-hl" hidden><p class="gm-sec"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>화면 언어 (Language)</p><nav class="gm-lang" aria-label="Language"><a data-hl="ko" lang="ko" aria-current="true">한국어<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a data-hl="en" lang="en">English<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a></nav></div>
@@ -1091,7 +1097,7 @@
     [].forEach.call(c.querySelectorAll('.badge, rt, rp'), function (x) { x.parentNode.removeChild(x); });
     return c.textContent.trim();
   }
-  function mark(i) { rows.forEach(function (r, k) { r.classList.toggle('playing', k === i); }); }
+  function mark(i) { rows.forEach(function (r, k) { r.classList.toggle('playing', k === i); }); if (typeof kMark === 'function') kMark(i); }
   var _PBTN_PLAY = '<svg viewBox="0 0 20 20" fill="currentColor"><path d="M6 4.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 6 4.5z"/></svg><span>전체 듣기</span>';
   var _PBTN_PAUSE = '<svg viewBox="0 0 20 20" fill="currentColor"><rect x="5" y="4" width="3.5" height="12" rx="1.5"/><rect x="11.5" y="4" width="3.5" height="12" rx="1.5"/></svg><span>멈추기</span>';
   function playBtnSetPlaying(playing) {
@@ -1158,6 +1164,104 @@
   }
   function pbarUpdateSpeed() { pbarSp.textContent = SPEEDS[rateIdx].toFixed(1) + 'x'; }
   pbarUpdateSpeed();
+  // karaoke-js
+  var _kCache = {}, _kRow = -1, _kEl = null, _kUnits = null, _kCur = -2, _kRaf = 0;
+  // 강조할 본문: 지금 보이는 것(끊어 읽기면 .chunks, 기초 수준이면 -a). 후리가나(rt, rp), 배지, 끊어 읽기의 / 와 덩어리 뜻은 건너뛴다
+  function kEl(r) {
+    var sel = isLevelA() ? ['.chunks-a', '.en-a', '.chunks', '.en'] : ['.chunks', '.en'];
+    for (var x = 0; x < sel.length; x++) { var el = r.querySelector(sel[x]); if (el && el.getClientRects().length) return el; }
+    return (isLevelA() && r.querySelector('.en-a')) || r.querySelector('.en');
+  }
+  function kNodes(el) {
+    var out = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      for (var p = n.parentNode; p && p !== el; p = p.parentNode) {
+        if (p.nodeName === 'RT' || p.nodeName === 'RP' || (p.classList && (p.classList.contains('badge') || p.classList.contains('s') || p.classList.contains('k')))) return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    } });
+    while (w.nextNode()) out.push(w.currentNode);
+    return out;
+  }
+  // 단어 글자 범위를 <span class="kw" data-k> 로 감싼다(태그를 넘나드는 단어는 조각마다). 한 본문에 한 번만
+  function kWrap(el, words) {
+    if (el._kw) return el._kw;
+    var nodes = kNodes(el), full = '', at = [];
+    nodes.forEach(function (n) { at.push(full.length); full += n.nodeValue; });
+    var ranges = [], cur = 0;
+    words.forEach(function (w, k) {
+      var a = full.indexOf(w, cur);
+      if (a < 0) return;
+      ranges.push([a, a + w.length, k]); cur = a + w.length;
+    });
+    for (var x = ranges.length - 1; x >= 0; x--) {
+      var r = ranges[x];
+      for (var j = nodes.length - 1; j >= 0; j--) {
+        var n = nodes[j], s = at[j], e = s + n.nodeValue.length;
+        if (e <= r[0] || s >= r[1]) continue;
+        var a = Math.max(r[0], s) - s, b = Math.min(r[1], e) - s;
+        if (b < n.nodeValue.length) n.splitText(b);
+        var mid = a ? n.splitText(a) : n;
+        var sp = document.createElement('span');
+        sp.className = 'kw'; sp.setAttribute('data-k', r[2]);
+        mid.parentNode.insertBefore(sp, mid); sp.appendChild(mid);
+      }
+    }
+    el._kw = true;
+    return true;
+  }
+  // 시각 파일이 없을 때: 글자 수 비율로 추정(일본어는 문장부호로 끊는다). 시각은 길이 비율(0~1)
+  function kGuess(el) {
+    var text = kNodes(el).map(function (n) { return n.nodeValue; }).join('');
+    var parts = 'en' === 'ja' ? text.match(/[^、。！？「」]+[、。！？」]*/g) : text.match(/\S+/g);
+    parts = (parts || []).map(function (p) { return p.trim(); }).filter(Boolean);
+    var total = parts.reduce(function (s, p) { return s + p.length; }, 0) || 1, run = 0;
+    return { rel: true, w: parts.map(function (p) { var a = run / total; run += p.length; return [p, a, run / total]; }) };
+  }
+  function kClear() {
+    if (_kEl) { _kEl.classList.remove('kon'); [].forEach.call(_kEl.querySelectorAll('.kw'), function (s) { s.classList.remove('kr', 'kc'); }); }
+    _kCur = -2;
+  }
+  function kMark(i) {
+    kClear(); _kRow = i; _kEl = null; _kUnits = null;
+    if (i < 0 || window.DKH_NO_KARAOKE) return;
+    var src = isLevelA() ? (AUDIO_A[i] || null) : (AUDIO[i] || null);
+    if (!src) return;  // 내장 음성은 단어 시각을 알 수 없다
+    var el = kEl(rows[i]), url = src.replace(/\.mp3(\?.*)?$/, '.json'), row = i;
+    function use(d) {
+      if (_kRow !== row) return;
+      d = d || kGuess(el);
+      kWrap(el, d.w.map(function (w) { return w[0]; }));
+      _kEl = el; _kUnits = d; el.classList.add('kon'); kLoop();
+    }
+    if (!(url in _kCache) && window.DKH_KW) {  // 앱이 오프라인으로 남겨 둔 시각 파일
+      try { var kept = window.DKH_KW(new URL(url, document.baseURI).href); if (kept && kept.w) _kCache[url] = kept; } catch (e) {}
+    }
+    if (url in _kCache) { use(_kCache[url]); return; }
+    fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      .then(function (d) { _kCache[url] = d && d.w && d.w.length ? d : null; use(_kCache[url]); });
+  }
+  function kTick() {
+    _kRaf = 0;
+    if (!_kEl || !_kUnits) return;
+    if (kEl(rows[_kRow]) !== _kEl) { kMark(_kRow); return; }  // 듣는 중에 수준이나 끊어 읽기를 바꿨다
+    var t = player.currentTime, d = player.duration, w = _kUnits.w, k = -1;
+    if (_kUnits.rel) { if (!d || !isFinite(d)) { kLoop(); return; } t = t / d; }
+    else t += 0.05;  // 칠하는 데 걸리는 틈만큼 조금 앞서
+    for (var x = 0; x < w.length; x++) { if (w[x][1] <= t) k = x; else break; }
+    if (player.ended) k = w.length;
+    if (k !== _kCur) {
+      _kCur = k;
+      [].forEach.call(_kEl.querySelectorAll('.kw'), function (s) {
+        var n = +s.getAttribute('data-k');
+        s.classList.toggle('kr', n < k); s.classList.toggle('kc', n === k);
+      });
+    }
+    kLoop();
+  }
+  function kLoop() { if (!_kRaf && !player.paused && _kEl) _kRaf = requestAnimationFrame(kTick); }
+  player.addEventListener('play', kLoop);
+  player.addEventListener('seeked', function () { _kCur = -2; if (!_kRaf && _kEl) _kRaf = requestAnimationFrame(kTick); });
+  // /karaoke-js
   // seek-js
   var _seekI = 0, _seekOn = false, _seekDrag = false, _seekPos = 0, _seekFrom = 0;
   var seekEl = document.getElementById('pbar-seek'), seekTrack = document.getElementById('pbar-track');

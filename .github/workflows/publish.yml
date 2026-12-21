@@ -106,6 +106,12 @@ jobs:
           path: models
           key: kokoro-v1.0
 
+      - uses: actions/cache@v4
+        id: whispercache
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-small-v1  # 단어 시각(tools/timing.py)이 쓰는 faster-whisper 모델
+
       - name: Check content
         # 화면에 그대로 보일 마크다운 기호와 출처 없는 수치를 주석으로 드러낸다. 발행은 막지 않는다.
         continue-on-error: true
@@ -177,6 +183,21 @@ jobs:
           for pair in ${{ steps.pick.outputs.pairs }}; do
             lang=${pair%%:*}; day=${pair#*:}
             python tools/audio.py $lang $day models --level a || echo "::warning::level a audio failed for $pair"
+          done
+
+      - name: Word timing
+        # 노래방 강조(docs/KARAOKE_PLAN.md)용 단어 시각(audio/s1.json). 실패해도 화면은 글자 수 추정으로 동작하니 경고만 남긴다.
+        continue-on-error: true
+        timeout-minutes: 10  # 모델 받기가 늘어져도 발행과 메일을 막지 않게
+        run: |
+          pip install -q faster-whisper || exit 0
+          # 캐시는 키가 맞으면 다시 저장하지 않으니, 처음 저장할 때 두 모델(base, small)을 다 받아 둔다
+          if [ "${{ steps.whispercache.outputs.cache-hit }}" != "true" ]; then
+            python -c "from faster_whisper import WhisperModel as W; W('base', compute_type='int8'); W('small', compute_type='int8')" || true
+          fi
+          for pair in ${{ steps.pick.outputs.pairs }}; do
+            lang=${pair%%:*}; day=${pair#*:}
+            python tools/timing.py $lang $day || echo "::warning::word timing failed for $pair"
           done
 
       - name: Audio (word pronunciation)

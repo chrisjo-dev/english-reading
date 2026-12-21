@@ -86,6 +86,7 @@ jobs:
           for day in ${{ steps.pick.outputs.days }}; do
             echo "=== de $day 오디오 생성 ==="
             python tools/audio.py de "$day"
+            python tools/timing.py de "$day" || echo "::warning::de $day 단어 시각 실패(화면은 추정으로 동작)"
           done
           echo "audio_sec=$(( $(date +%s) - t0 ))" | tee -a "$GITHUB_STEP_SUMMARY"
 
@@ -106,7 +107,7 @@ jobs:
             if git rebase origin/main; then continue; fi
             # rebase 충돌: de/*/audio/ 하위 생성 파일만 허용 (rebase 에서는 다시 얹는 우리 커밋이 theirs, 즉 방금 생성한 것)
             bad=$(git diff --name-only --diff-filter=U \
-              | grep -vxE "de/[0-9]{4}-[0-9]{2}-[0-9]{2}/audio/.*\.mp3" || true)
+              | grep -vxE "de/[0-9]{4}-[0-9]{2}-[0-9]{2}/audio/.*\.(mp3|json)" || true)
             if [ -n "$bad" ]; then
               git rebase --abort
               echo "::error::생성 파일 외 rebase 충돌: $bad — 수동 해결 필요"
