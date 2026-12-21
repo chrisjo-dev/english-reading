@@ -1,0 +1,41 @@
+# 에이전트 공장의 병합 문. 공장 계정이 PR 에 단 댓글(/factory merge <SHA>, /factory promote <SHA>)을 받아
+# 조건을 모두 확인한 뒤에만 develop 병합과 release 올리기를 한다. main 은 건드리지 않는다.
+# 공장 계정은 이 저장소에 쓰기 권한이 없다. 쓰는 것은 이 워크플로의 GITHUB_TOKEN 뿐이다.
+# 끄기: gh variable set FACTORY_ENABLED --body false
+name: factory-merge
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+
+concurrency:
+  group: factory-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: >-
+      github.event.issue.pull_request &&
+      github.event.comment.user.login == vars.FACTORY_LOGIN &&
+      startsWith(github.event.comment.body, '/factory ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # 기본 브랜치(main)를 받는다. PR 의 코드는 받지 않는다.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Merge or promote
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.comment.body }}
+          FACTORY_LOGIN: ${{ vars.FACTORY_LOGIN }}
+          ENABLED: ${{ vars.FACTORY_ENABLED }}
+        run: bash .github/factory/merge.sh

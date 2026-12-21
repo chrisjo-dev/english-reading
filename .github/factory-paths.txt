@@ -1,0 +1,12 @@
+# 에이전트 공장이 고칠 수 있는 경로. 이 밖의 변경은 관문과 병합 워크플로가 모두 거부한다.
+# 관문(gate.sh)과 factory-merge 는 main 에 있는 이 파일만 읽는다. PR 이나 develop 의 사본은 쓰지 않는다.
+# 형식: allow <경로>  (끝이 /** 이면 그 폴더 아래 전부, 아니면 그 파일 하나)
+#       warn <경로>   (고칠 수는 있지만 보고에 경고 줄이 꼭 붙는 파일)
+allow tests/**
+allow worker/**
+allow tools/cf/**
+allow tools/check_content.py
+allow tools/check_de_audio.py
+allow docs/**
+# 아침 발행에 쓰인다: publish.yml 지문 검사와 --overlap, fallback.py import
+warn tools/check_content.py

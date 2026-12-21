@@ -7,6 +7,9 @@ on:
   push:
     branches: [main]
     paths: ["tools/**", "tests/**", "content/**", "pool/**", "assets/**", "landing/src/**", "worker/**", ".githooks/**", ".github/workflows/**"]
+  # 에이전트 공장의 PR(develop, release 대상). 병합 워크플로가 이 결과를 보므로 paths 로 거르지 않는다
+  pull_request:
+    branches: [develop, release]
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,48 @@
+# main 에 들어온 커밋(매일 발행, 사람이 올린 변경)을 develop 으로 받아 온다. 공장은 develop 위에서 일한다.
+# main 에 워크플로 파일 변경이 들어온 날은 GITHUB_TOKEN 으로 push 가 거부될 수 있다.
+# 그때는 #공장 채널로 손 받아오기 두 단계를 안내한다. task 는 계속 공장 promote 로만 release 에 오른다.
+# 비밀값: gh secret set FACTORY_SLACK_WEBHOOK_URL (없으면 알림을 건너뛴다)
+name: sync-develop
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-develop
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Merge main into develop
+        id: sync
+        run: |
+          git fetch -q origin main develop || { echo "develop 브랜치가 아직 없습니다"; exit 0; }
+          if git merge-base --is-ancestor origin/main origin/develop; then echo "이미 최신"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -B develop origin/develop
+          git merge -q --no-ff origin/main -m "sync: main 받아오기"
+          git push -q origin develop
+      - name: Tell the factory channel
+        if: failure()
+        env:
+          HOOK: ${{ secrets.FACTORY_SLACK_WEBHOOK_URL }}
+        run: |
+          [ -n "$HOOK" ] || exit 0
+          TEXT=$(printf '%s\n' \
+            "[공장] develop/release 받아오기 막힘 (워크플로 변경이 섞였거나 충돌)" \
+            "1) main → develop:  git checkout develop && git merge origin/main && git push" \
+            "2) main → release:  git checkout release && git merge origin/main && git push" \
+            "끝나면 공장이 다음 주기에 이어 갑니다.")
+          jq -n --arg text "$TEXT" '{text: $text}' | curl -sS -X POST -H 'Content-Type: application/json' -d @- "$HOOK"
