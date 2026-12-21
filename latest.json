@@ -1,16 +1,16 @@
 {
  "date": "2026-12-22",
- "words_total": 1935,
+ "words_total": 1946,
  "langs": {
   "en": {
-   "count": 80,
-   "latest": "2026-12-21",
-   "topic": "새 땃쥐",
+   "count": 81,
+   "latest": "2026-12-22",
+   "topic": "전자레인지",
    "sentences": [
-    "Scientists in Colorado have found a new kind of **shrew**, a tiny animal that looks a little like a mouse with a long, pointed nose.",
-    "It is the first new land **mammal** from the United States in nearly 90 years, since a pocket mouse was found in Texas in 1938.",
-    "The new shrew, which weighs only 1.1 to 3 grams, is about as heavy as a penny and is one of the smallest mammals on Earth.",
-    "A team led by Christy McCain, a professor at the University of Colorado Boulder, first noticed the animal in 2012 because of its unusually small **skull** and teeth."
+    "Most people use a microwave oven to warm up **leftovers** in a minute or two, but few stop to ask how it actually works.",
+    "Inside the box, a small part called a **magnetron** turns electricity into microwaves, an **invisible** form of energy.",
+    "The waves travel into the food and work mainly on water, which is found in almost everything we eat.",
+    "Each water **molecule** has a slightly positive end and a slightly negative end, a bit like a tiny magnet."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "콜로라도의 과학자들이 새로운 종류의 땃쥐를 찾아냈는데, 땃쥐는 길고 뾰족한 코를 가진, 생쥐와 조금 닮은 아주 작은 동물이다.",
+   "answer": "대부분의 사람들은 남은 음식을 1~2분 만에 데우려고 전자레인지를 쓰지만, 그것이 실제로 어떻게 작동하는지 멈춰서 묻는 사람은 드물다.",
    "words": [
     [
-     "shrew",
-     "땃쥐"
+     "leftovers",
+     "남은 음식"
     ],
     [
-     "mammal",
-     "포유류"
+     "magnetron",
+     "마그네트론"
     ],
     [
-     "skull",
-     "두개골"
+     "invisible",
+     "보이지 않는"
     ],
     [
-     "genetic",
-     "유전의, 유전자의"
+     "molecule",
+     "분자"
     ],
     [
-     "species",
-     "종"
+     "rotate",
+     "회전하다"
     ],
     [
-     "trap",
-     "덫"
+     "bump",
+     "부딪치다"
     ],
     [
-     "elusive",
-     "찾기 힘든, 잘 잡히지 않는"
+     "spread",
+     "퍼지다"
     ],
     [
-     "rare",
-     "드문, 희귀한"
+     "bond",
+     "(화학) 결합"
     ],
     [
-     "honor",
-     "기리다, 존경하다"
+     "accident",
+     "우연, 사고"
     ],
     [
-     "vulnerable",
-     "취약한"
+     "engineer",
+     "기술자, 공학자"
     ],
     [
-     "disturbance",
-     "교란, 방해"
-    ],
-    [
-     "impact",
-     "영향"
+     "melt",
+     "녹다"
     ]
    ],
    "review": {
@@ -216,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-22",
+   "topic": "전자레인지"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-22",
    "topic": "해넘이 소바"
@@ -314,11 +315,6 @@
    "lang": "de",
    "day": "2026-12-16",
    "topic": "성탄 방학"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-15",
-   "topic": "소음 차단"
   }
  ],
  "hl": {
