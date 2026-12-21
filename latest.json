@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "words_total": 1913,
+ "date": "2026-12-22",
+ "words_total": 1924,
  "langs": {
   "en": {
    "count": 80,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 55,
-   "latest": "2026-12-21",
-   "topic": "내 용기 포장",
+   "count": 56,
+   "latest": "2026-12-22",
+   "topic": "크리스트킨트",
    "sentences": [
-    "Wer sich ein Mittagessen zum Mitnehmen kauft, bekommt es in Deutschland meistens in einer **Verpackung** aus Plastik oder Pappe.",
-    "Ab dem 12. Februar 2027 gilt jedoch eine neue Regel der EU, die solchen **Abfall** verringern soll.",
-    "Dann müssen Restaurants, Imbisse, Cafés und Bäckereien Speisen und Getränke auf Wunsch auch in **Behälter** füllen, die die Kundschaft selbst mitbringt.",
-    "Die Pflicht gilt sowohl für heiße als auch für kalte Gerichte und **unabhängig** von der Größe des Betriebs."
+    "Wer in Deutschland fragt, wer an Weihnachten die **Geschenke** bringt, bekommt je nach Region ganz unterschiedliche Antworten.",
+    "Ursprünglich **beschenkte** der heilige Nikolaus die Kinder, und zwar schon seit dem 12. Jahrhundert am 6. Dezember.",
+    "Martin Luther lehnte jedoch die **Verehrung** von Heiligen ab, deshalb verlor der Nikolaus in evangelischen Familien an Bedeutung.",
+    "Forschern zufolge gab es in Luthers Familie ab 1531 Geschenke im Namen des „Heiligen Christ“ statt des Nikolaus."
    ],
    "chips": [
     "10문장",
@@ -164,51 +164,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "독일에서 포장 점심을 사면 대개 플라스틱이나 판지로 된 포장 용기에 담아 줘요.",
+   "answer": "독일에서 크리스마스에 누가 선물을 가져오는지 물으면, 지역에 따라 아주 다른 대답을 듣게 됩니다.",
    "words": [
     [
-     "Verpackung",
-     "포장, 포장재 (여성 die, 복수 Verpackungen)"
+     "Geschenk",
+     "선물 (중성 das, 복수 Geschenke)"
     ],
     [
-     "Abfall",
-     "쓰레기 (남성 der, 복수 Abfälle)"
+     "beschenken",
+     "선물하다"
     ],
     [
-     "Behälter",
-     "용기, 그릇 (남성 der, 복수 Behälter)"
+     "Verehrung",
+     "숭배, 공경 (여성 die)"
     ],
     [
-     "unabhängig",
-     "상관없이, 독립적인"
+     "erfinden",
+     "발명하다, 만들어 내다"
     ],
     [
-     "Aufpreis",
-     "추가 요금 (남성 der, 복수 Aufpreise)"
+     "Beleg",
+     "증거, 근거 (남성 der, 복수 Belege)"
     ],
     [
-     "Hinweis",
-     "안내, 알림 (남성 der, 복수 Hinweise)"
+     "engelhaft",
+     "천사 같은"
     ],
     [
-     "ablehnen",
-     "거절하다"
+     "heimlich",
+     "몰래, 남모르게"
     ],
     [
-     "beschädigt",
-     "손상된, 망가진"
+     "Bescherung",
+     "(크리스마스) 선물 나누기 (여성 die)"
     ],
     [
-     "Theke",
-     "카운터, 계산대 (여성 die, 복수 Theken)"
+     "Gegend",
+     "지역, 지방 (여성 die, 복수 Gegenden)"
     ],
     [
-     "Mehrwegbehälter",
-     "다회용 용기 (남성 der, 복수 Mehrwegbehälter)"
+     "Gegenteil",
+     "반대 (중성 das)"
     ],
     [
-     "künftig",
-     "앞으로, 장래에"
+     "Weihnachtsmann",
+     "산타클로스 (남성 der, 복수 Weihnachtsmänner)"
     ]
    ],
    "review": {
@@ -219,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-22",
+   "topic": "크리스트킨트"
+  },
   {
    "lang": "en",
    "day": "2026-12-21",
@@ -318,14 +323,9 @@
    "lang": "ja",
    "day": "2026-12-15",
    "topic": "하고이타 시장"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-15",
-   "topic": "빈 카페 문화"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-21/en/"
+  "en": "/de/2026-12-22/en/"
  }
 }

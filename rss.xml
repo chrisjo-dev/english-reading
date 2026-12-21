@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>선물을 가져오는 크리스트킨트: 독일어 독해 B1~B2, 2026년 12월 22일</title>
+    <link>https://dokhaehanip.com/de/2026-12-22/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-22/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 선물을 가져오는 크리스트킨트. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>88년 만에 찾은 미국의 새 포유류: 영어 독해 B1~B2, 2026년 12월 21일</title>
     <link>https://dokhaehanip.com/en/2026-12-21/</link>
@@ -238,14 +246,6 @@
     <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 항구 마을 아침시장의 해산물 덮밥. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>기울어진 성문과 마르치판의 도시 뤼베크: 독일어 독해 B1~B2, 2026년 12월 12일</title>
-    <link>https://dokhaehanip.com/de/2026-12-12/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-12/</guid>
-    <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 기울어진 성문과 마르치판의 도시 뤼베크. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
