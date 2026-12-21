@@ -21,6 +21,7 @@ import gnb  # noqa: E402
 import feedback  # noqa: E402
 import late3p  # noqa: E402
 import track  # noqa: E402
+import karaoke  # noqa: E402
 import seek  # noqa: E402
 import linewrite  # noqa: E402
 import quiz  # noqa: E402
@@ -684,6 +685,8 @@ def patch_page(lang, day, hl="ko"):
     page = track.apply(page)
     # 재생바 이동(이슈 #26)
     page = seek.apply(page)
+    # 노래방 강조(docs/KARAOKE_PLAN.md, 시안 design/karaoke H02): 듣는 동안 단어를 따라 칠한다
+    page = karaoke.apply(page, lang)
     # 문장마다 내 해석 쓰기(시안 design/mine-notes)
     if ko:
         page = linewrite.apply(page)
