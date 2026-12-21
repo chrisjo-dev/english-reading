@@ -4,7 +4,7 @@
 //   새 주소의 머리 스크립트(tools/migrate.py)가 #mig= 를 받아 없는 키만 넣고 # 을 지운다.
 // - 그 밖(봇, 이미지, 음성, xml, json, HEAD 등): 301 로 새 주소 + 경로 + 쿼리.
 const NEW = "https://dokhaehanip.com";
-// 받는 쪽 tools/migrate.py 의 KEYS, PREFIXES 와 같아야 한다(tools/cf/read-redirect.test.mjs 가 확인)
+// 받는 쪽 tools/migrate.py 의 KEYS, PREFIXES 와 같아야 한다(tests/test_migrate.py 가 확인)
 export const KEYS = ["drill:v1", "drill:pref", "read_speed", "read_level", "lily.justListen"];
 export const PREFIXES = ["read_level:", "vote:"];
 // 인코딩한 길이가 이보다 크면 가장 큰 drill:v1 은 빼고 나머지만 넘긴다(주소 길이 한도 대비)
