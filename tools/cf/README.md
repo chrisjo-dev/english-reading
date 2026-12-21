@@ -1,7 +1,7 @@
 # 예전 주소 read.wspace.ai.kr 넘기기 (Cloudflare)
 
 독해한입은 2026-11 에 `read.wspace.ai.kr` 에서 `dokhaehanip.com` 으로 옮겼다. 예전 주소로 오는 요청은 Cloudflare 에서 받아 새 주소로 보낸다.
-전제는 wspace.ai.kr 네임서버가 Cloudflare 에 있고, `read` 레코드가 Proxied(주황 구름)인 상태다(docs 의 전환 계획 Phase 1, 2).
+전제는 wspace.ai.kr 네임서버가 Cloudflare 에 있고, `read` 레코드가 Proxied(주황 구름)인 상태다.
 
 ## 1. Worker (학습 기록까지 옮김, 2~4주 유지)
 
