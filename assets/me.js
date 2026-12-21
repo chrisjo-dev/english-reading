@@ -68,6 +68,11 @@
       $("mailTg").disabled = false; $("mailEdit").disabled = false;
       if (want) turnOn(row);
     }, function () { loadFail("메일 설정을 불러오지 못했어요."); });
+    // 광고성 정보 받기(시안 K36, 0012). 따로 읽어서 실패하면(0012 전 등) 카드를 숨긴 채 둔다
+    c.from("profiles").select("marketing_at").eq("user_id", uid).maybeSingle().then(function (m) {
+      if (m.error || !m.data) return;
+      $("adTg").setAttribute("aria-checked", String(!!m.data.marketing_at)); $("adcard").hidden = false;
+    }, function () {});
     A.sync().then(function (merged) { if (merged) { db = merged; repaint(); } }, function () {});
   }).catch(function () {
     loadFail("서버에 연결하지 못했어요. 이 기기의 기록만 보여 드려요.");
@@ -159,6 +164,19 @@
     save({ mail_opt_in: on }).then(function () { mailSay(on ? "아침 지문 메일을 켰어요." : "아침 지문 메일을 껐어요."); },
       function () { mailSay("바꾸지 못했어요. 잠시 뒤에 다시 해 주세요.", true); })
       .then(function () { $("mailTg").disabled = false; });
+  });
+  // 동의와 철회의 처리 결과(날짜와 결과)를 알린다(정보통신망법 제50조)
+  function day(t) { var d = new Date(t); return d.getFullYear() + "." + (d.getMonth() + 1) + "." + d.getDate(); }
+  $("adTg").addEventListener("click", function () {
+    if (!uid || !c) return;
+    var b = $("adTg"), on = b.getAttribute("aria-checked") !== "true", m = $("adMsg");
+    b.disabled = true;
+    c.rpc("set_marketing", { agree: on, src: "web", via: "settings", text_version: "m1" }).then(function (r) {
+      if (r.error) throw r.error;
+      b.setAttribute("aria-checked", String(on));
+      m.textContent = "광고성 정보 수신 " + (on ? "동의" : "철회") + "(" + day(r.data) + ")"; m.classList.remove("err"); m.hidden = false;
+    }).catch(function () { m.textContent = "바꾸지 못했어요. 잠시 뒤에 다시 해 주세요."; m.classList.add("err"); m.hidden = false; })
+      .then(function () { b.disabled = false; });
   });
   var RANGE = { en: ["A2~B1", "B1~B2"], ja: ["N4~N5", "N3"], de: ["A2~B1", "B1~B2"] };
   function pick(field) {

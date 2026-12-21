@@ -53,7 +53,7 @@
     return;
   }
 
-  var needEmail = false, mailDone = false, mailRetry = false, needAgree = false;
+  var needEmail = false, mailDone = false, mailRetry = false, needAgree = false, needMarketing = false;
   var n = count();
   if (n) $("status").textContent = "이 기기의 단어 기록 " + n + "개를 함께 옮기고 있어요.";
 
@@ -81,25 +81,33 @@
       var uid = r.data.user.id;
       // 위 메뉴의 마이페이지 동그라미가 쓰는 닉네임(첫 글자)을 이 기기에 둔다
       // 가입 화면에서 필수 동의를 했으면 서버에 남긴다(agree_terms, 0009). 동의 기록이 없는 계정은 동의 화면(K33)을 거친다
-      var agree = saved.agreed === true ? c.rpc("agree_terms").then(function () {}, function () {}) : Promise.resolve();
+      var agree = saved.agreed === true ? c.rpc("agree_terms").then(function (a) {
+        // 가입 화면에서 고른 광고성 정보(선택, 시안 K34)를 남긴다. 못 남기면 아래에서 한 번 더 묻는다
+        if (!a.error) return c.rpc("set_marketing", { agree: saved.ad === true, src: "web", via: "signup", text_version: "m1" });
+      }).then(function () {}, function () {}) : Promise.resolve();
       var nick = agree.then(function () {
         return c.from("profiles").select("nickname, email, agreed_at").eq("user_id", uid).maybeSingle();
       }).then(function (p) {
         if (p.error) throw p.error;
         if (!(p.data && p.data.agreed_at)) { needAgree = true; return; }
+        // 광고성 정보를 아직 묻지 않은 기존 회원은 한 번 묻는다(시안 K35). 따로 읽어서, 실패해도(0012 전 등) 로그인 흐름은 그대로 간다
+        var asked = c.from("profiles").select("marketing_asked_at").eq("user_id", uid).maybeSingle().then(function (m) {
+          if (!m.error && m.data && !m.data.marketing_asked_at) needMarketing = true;
+        }, function () {});
         try { localStorage.setItem("dkh-me", JSON.stringify({ n: (p.data && p.data.nickname) || "" })); } catch (e) {}
         // 가입 화면에서 메일 받기를 골랐으면 고른 언어, 수준과 함께 켠다(시안 K21).
         // 주소가 없으면(카카오) 주소 적는 화면(K17), 있으면(Google) 가입 완료 화면(K24)으로 보낸다.
         if (saved.mail === true) {
           if (!(p.data && p.data.email)) needEmail = true; else mailDone = true;
-          return c.from("profiles").update({
+          return Promise.all([asked, c.from("profiles").update({
             mail_opt_in: true,
             mail_lang: ["en", "ja", "de"].indexOf(saved.lang) >= 0 ? saved.lang : "en",
             mail_level: saved.level === "a" ? "a" : "b"
           }).eq("user_id", uid).select("user_id").maybeSingle().then(function (u) {
             if (u.error || !u.data) throw u.error || new Error("profile not updated");
-          });
+          })]);
         }
+        return asked;
       }).catch(function () {
         if (saved.agreed !== true) needAgree = true;  // 동의 기록을 읽지 못했으면 로그인 화면에서 온 사람은 동의 화면에서 다시 확인한다
         // 메일 설정을 저장하지 못했으면 메일이 간다고 말하지 않고, 마이페이지가 고른 설정으로 한 번 더 켜게 한다(me.js)
@@ -113,6 +121,7 @@
     var nq = "?" + new URLSearchParams({ next: next }).toString();
     var mq = "?" + new URLSearchParams({ mail: "1", lang: saved.lang || "en", level: saved.level || "b" }).toString();
     if (needAgree) { location.replace("/join/agree/" + nq); return; }
+    if (needMarketing && !needEmail && !mailDone && !mailRetry) { location.replace("/join/marketing/" + nq); return; }
     location.replace(mailRetry ? "/me/" + mq + "#mailcard" : needEmail ? "/join/email/" + nq : mailDone ? "/join/done/" + nq : next);
   }).catch(function (e) {
     if (e && e.kakaoDown) fail("로그인 서버에 요청이 몰렸거나 연결이 끊겼어요. Google로 로그인하거나 잠시 뒤에 다시 해 주세요. 이 기기의 기록과 고른 메일 설정은 그대로 남아 있어요.", true);

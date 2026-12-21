@@ -1164,7 +1164,7 @@ def write_sitemap():
 
 # 안내 페이지(/about/, /privacy/, /contact/, 시안 design/own-pages O06, O07, O08). 지문 페이지 카드 결과 같은 위 메뉴를 쓴다.
 # 시행일(개인정보처리방침)과 사이트맵 lastmod. 문구를 바꾸면 이 날짜도 바꾼다(매번 오늘 날짜로 쓰지 않아 다시 만들어도 같다)
-INFO_DATE = "2026-11-24"
+INFO_DATE = "2026-12-21"
 NUM = '<span class="num">{}</span>'
 INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; --blue-soft: #eff3fd; --edge: #e5e8eb;
            --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); }
@@ -1262,6 +1262,7 @@ def info_pages():
         '<div class="row" id="mail"><h3>아침 지문 메일 (선택)</h3><p>가입할 때나 마이페이지에서 메일 받기를 켜면 <b>이메일 주소</b>와 <b>수신에 동의한 시각</b>을 저장해요. Google 가입자는 로그인한 이메일을, 카카오 가입자는 직접 적은 주소를 써요. '
         '매일 아침 지문 메일과 주간 복습 메일을 보내는 데만 쓰고, 마이페이지에서 언제든 끄면 보내지 않아요.</p><span class="who">맡긴 곳: Supabase (주소 저장)</span></div>'
         '<div class="row"><h3>방문 통계</h3><p>방문 수, 유입 경로, 페이지 이용 흐름, 버튼 사용(주제 반응, 단어 외우기, 의견 보내기 등)을 익명 통계로 봐요. IP 주소는 익명 처리하고 이름이나 이메일과 연결하지 않아요. 주제 반응, 언어 요청, 의견 버튼은 무작위 방문 번호와 함께 우리 통계에도 남겨요.</p><span class="who">맡긴 곳: Google Analytics 4, Microsoft Clarity, Cloudflare와 Supabase(반응 통계)</span></div>'
+        '<div class="row" id="marketing"><h3>광고성 정보 수신 (선택)</h3><p>가입할 때, 처음 로그인할 때, 마이페이지에서 동의하면 <b>동의 여부와 동의, 철회한 시각</b>을 저장해요. 새 기능, 이벤트, 할인 소식을 이메일(계정에 이메일이 있을 때)과 앱 알림으로 보내는 데 쓰고, 동의하지 않아도 모든 기능을 쓸 수 있어요. 마이페이지와 앱 계정 화면에서 언제든 철회할 수 있고, 동의와 철회 결과를 날짜와 함께 알려 드려요.</p><span class="who">맡긴 곳: Supabase (동의 기록 저장)</span></div>'
         '<div class="row"><h3>광고</h3><p>Google AdSense 광고를 보여 줄 수 있어요. 아래 3번을 봐 주세요.</p><span class="who">맡긴 곳: Google AdSense</span></div>'
         '<div class="row"><h3>의견 메일</h3><p>기능 건의나 버그 제보 버튼은 메일 앱을 열어요. 버그 제보에는 누른 페이지 주소, 기기와 브라우저 이름, 화면 크기가 미리 채워지고, 보내기 전에 지울 수 있어요. 받은 메일은 답장과 수정에만 써요.</p></div>'
         '<div class="row"><h3>접속 기록</h3><p>사이트는 GitHub Pages로 제공돼요. GitHub는 보안과 운영을 위해 접속 IP 등을 기록할 수 있어요. 글꼴(cdnjs, 일본어 화면과 릴리 그림책 화면은 Google Fonts도)을 불러올 때도 그 제공자에게 접속 정보가 전달될 수 있어요.</p><span class="who">제공: GitHub Pages, cdnjs, Google Fonts</span></div></section>\n'
@@ -1357,7 +1358,7 @@ def rebuild_info_pages():
 
 # 로그인 페이지(/join/, /join/callback/, /me/, 시안 design/kakao-login K02, K03, K04, K06). 검색에는 내보내지 않는다.
 # 스크립트: assets/auth.js(설정과 Supabase 연결) 다음에 화면별 스크립트. 콜백 페이지는 광고와 통계를 부르지 않는다.
-ACCOUNT_V = "16"
+ACCOUNT_V = "17"
 ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, .gbtn 처럼 display 를 정한 요소도 hidden 이면 숨긴다 */
   :root { --blue: #2a52d4; --blue-soft: #eff3fd; --green: #0f9d6b; --green-soft: #e8f7f1; --coral: #f04452; --coral-soft: #ffeeee; --opt: #f4f6f8; --line: #eef0f3; }
   .step { font-size: 13px; font-weight: 700; color: var(--blue); }
@@ -1449,6 +1450,8 @@ ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, 
   .seat { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--coral-soft); color: var(--coral); font-size: 12px; font-weight: 700; vertical-align: 1px; }
   .waitbox { margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: #fff3c4; font-size: 14px; line-height: 1.6; }
   .chk em.op { color: var(--sub); }
+  .chk.all { font-size: 15px; font-weight: 800; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .optbox .chk.ad { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
   .flabel { display: block; font-size: 13px; font-weight: 700; color: var(--sub); margin-top: 8px; }
   .field { display: block; box-sizing: border-box; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #e2e6ea; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
   .field:focus { outline: none; border-color: var(--blue); }
@@ -1496,13 +1499,14 @@ def account_pages():
         + perk.format(2, "연속 학습일", "하루 한 지문, 며칠째 이어 가는지 보여 드려요.")
         + perk.format(3, "이 기기의 기록도 함께", "로그인 전에 푼 기록은 첫 로그인 때 그대로 옮겨 드려요.").replace('<div class="perk">', '<div class="perk" id="perk3">')
         + '</div><div class="agree">'
+        '<label class="chk all"><input type="checkbox" id="agreeAll"><span>모두 동의해요</span></label>'  # 모두 동의(시안 K34, 2026-12-21)
         '<label class="chk"><input type="checkbox" id="agreeAge"><span><em>필수</em>만 14세 이상이에요</span></label>'
         '<label class="chk"><input type="checkbox" id="agreePriv"><span><em>필수</em><a href="/privacy/#account" target="_blank">개인정보 수집과 이용</a>에 동의해요'
         '<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label></div>'
         '<p class="need-msg" id="needMsg" hidden><i>!</i>필수 항목 두 개에 동의하면 로그인할 수 있어요</p>'
         '<div class="optbox"><label class="chk"><input type="checkbox" id="agreeMail"><span><em class="op">선택</em><b id="mailLabel" style="font-weight:400">매일 아침 지문 메일도 받을래요</b>'
         '<small>Google은 로그인한 이메일로 보내요. 카카오는 다음 화면에서 받을 주소를 적어 주세요. 언제든 끌 수 있어요.</small></span></label>'
-        + PICK + '</div>'
+        + PICK + '<label class="chk ad"><input type="checkbox" id="agreeAd"><span><em class="op">선택</em>광고성 정보를 받을게요<small>이메일, 앱 알림으로 소식을 보내요</small></span></label></div>'  # 광고성 정보 수신(선택, 시안 K34, 0012)
         '<div class="inapp" id="inApp" hidden><b>Google 로그인은 브라우저에서 열어 주세요</b>'
         '<p>스레드, 인스타그램, 카카오톡 같은 앱 안 화면에서는 Google이 로그인을 막아요. 카카오 로그인은 여기서 바로 돼요.</p>'
         '<div class="acts"><button type="button" class="pri" id="openOut" hidden>브라우저로 열기</button><button type="button" class="sec" id="copyLink">링크 복사</button></div>'
@@ -1529,13 +1533,22 @@ def account_pages():
         '<p class="msg" id="msg" role="status" hidden></p>'
         '<p class="sw">처음이세요? <a id="toJoin" href="/join/">가입하기</a></p></section>\n'
     )
+    # 광고성 정보 한 번 묻기(시안 K35): 아직 묻지 않은 기존 회원을 콜백이 보낸다(join-marketing.js)
+    marketing = (
+        '<section class="card" id="mkBox"><div class="step">한 번만 여쭤볼게요</div><h1>소식을 받아 보시겠어요?</h1>'
+        '<p class="lead">이메일, 앱 알림으로 새 소식을 보내 드려요.</p>'
+        '<button class="btn" type="button" id="mkYes">받을게요</button><button class="later" type="button" id="mkNo">받지 않을게요</button>'
+        '<p class="msg" id="msg" role="status" hidden></p></section>\n'
+    )
     # 동의 화면(시안 K33): 로그인 화면에서 처음 만든 계정. 동의하지 않으면 계정을 지운다(join-agree.js)
     agree = (
         '<section class="card" id="agreeBox"><div class="step">거의 다 됐어요</div><h1>처음 오셨네요. 동의만 해 주세요</h1>'
-        '<p class="lead">이 계정은 처음이에요. 아래 두 가지에 동의하면 가입이 끝나요.</p><div class="agree">'
+        '<p class="lead">이 계정은 처음이에요. 필수 항목에 동의하면 가입이 끝나요.</p><div class="agree">'
+        '<label class="chk all"><input type="checkbox" id="agreeAll"><span>모두 동의해요</span></label>'
         '<label class="chk"><input type="checkbox" id="agreeAge"><span><em>필수</em>만 14세 이상이에요</span></label>'
         '<label class="chk"><input type="checkbox" id="agreePriv"><span><em>필수</em><a href="/privacy/#account" target="_blank">개인정보 수집과 이용</a>에 동의해요'
-        '<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label></div>'
+        '<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label>'
+        '<label class="chk"><input type="checkbox" id="agreeAd"><span><em class="op">선택</em>광고성 정보를 받을게요<small>이메일, 앱 알림으로 소식을 보내요</small></span></label></div>'
         '<p class="need-msg" id="needMsg" hidden><i>!</i>필수 항목 두 개에 동의해 주세요</p>'
         '<button class="btn" type="button" id="agreeGo">동의하고 시작하기</button>'
         '<button class="later" type="button" id="agreeNo">동의하지 않음(계정을 만들지 않아요)</button>'
@@ -1567,6 +1580,8 @@ def account_pages():
         '<form id="mailForm" hidden novalidate><input class="field" id="mail" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@example.com">'
         '<button class="btn" type="submit">저장</button></form>'
         '<button class="btn line" type="button" id="mailEdit">주소 바꾸기</button><p class="msg" id="mailMsg" role="status" hidden></p></section>'
+        '<section class="card" id="adcard" hidden><div class="mailrow"><div><b>광고성 정보 받기</b><span>이메일, 앱 알림</span></div>'  # 시안 K36, 0012
+        '<button class="tg" type="button" id="adTg" role="switch" aria-checked="false" aria-label="광고성 정보 받기"></button></div><p class="msg" id="adMsg" role="status" hidden></p></section>'
         '<section class="card rows"><button type="button" id="logout">로그아웃</button><button type="button" class="danger" id="del">탈퇴하고 기록 지우기</button>'
         '<p class="msg" id="msg" role="status" hidden></p></section></div>\n'
     )
@@ -1599,6 +1614,7 @@ def account_pages():
             ("join/callback", "로그인", callback, "join-callback.js", False),
             ("login", "로그인", login, "join.js", True),
             ("join/agree", "가입 동의", agree, "join-agree.js", True),
+            ("join/marketing", "소식 받기", marketing, "join-marketing.js", True),
             ("me", "마이페이지", me, "me.js", True),
             ("me/notes", "내 해석 노트", '<div id="mn"></div>\n', "notes.js", True)]
 

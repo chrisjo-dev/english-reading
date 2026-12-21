@@ -13,7 +13,7 @@
   var AUTHORIZE = "https://kauth.kakao.com/oauth/authorize";
   var CALLBACK = location.origin + "/join/callback/";
   function $(id) { return document.getElementById(id); }
-  var age = $("agreeAge"), priv = $("agreePriv"), mailOpt = $("agreeMail"), kakao = $("kakao"), google = $("google"), msg = $("msg");
+  var age = $("agreeAge"), priv = $("agreePriv"), mailOpt = $("agreeMail"), adOpt = $("agreeAd"), all = $("agreeAll"), kakao = $("kakao"), google = $("google"), msg = $("msg");
   var login = !age;  // 로그인 화면: 동의는 콜백이 처음인 계정에만 받는다
   var q = new URLSearchParams(location.search);
   var next = A.safeNext(q.get("next") || "/");
@@ -40,6 +40,14 @@
     $("pickLang").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { mailLang = b.dataset.v; paintPick(); } });
     $("pickLevel").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { mailLevel = b.dataset.v; paintPick(); } });
     mailOpt.addEventListener("change", paintPick);
+    // 모두 동의(시안 K34): 필수 두 개와 선택(메일, 광고성 정보)을 한 번에. 하나라도 풀면 모두 동의도 풀린다
+    var boxes = [age, priv, mailOpt, adOpt].filter(Boolean);
+    if (all) {
+      all.addEventListener("change", function () {
+        boxes.forEach(function (x) { if (x.checked !== all.checked) { x.checked = all.checked; x.dispatchEvent(new Event("change")); } });
+      });
+      boxes.forEach(function (x) { x.addEventListener("change", function () { all.checked = boxes.every(function (y) { return y.checked; }); }); });
+    }
   } else {
     $("alreadyNext").href = next;
     $("toJoin").href = "/join/?" + new URLSearchParams({ next: next }).toString();
@@ -83,7 +91,7 @@
     return location.origin + (login ? "/login/?" : "/join/?") + new URLSearchParams(rq).toString();
   }
   function remember(p) {
-    try { localStorage.setItem(NEXT_KEY, JSON.stringify({ next: next, mail: !!(mailOpt && mailOpt.checked), lang: mailLang, level: mailLevel, agreed: !login, at: Date.now() })); } catch (e) {}
+    try { localStorage.setItem(NEXT_KEY, JSON.stringify({ next: next, mail: !!(mailOpt && mailOpt.checked), ad: !!(adOpt && adOpt.checked), lang: mailLang, level: mailLevel, agreed: !login, at: Date.now() })); } catch (e) {}
     try { localStorage.setItem(OIDC_KEY, JSON.stringify(p)); } catch (e) {}
   }
   function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (x) { return ("0" + x.toString(16)).slice(-2); }).join(""); }
