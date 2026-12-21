@@ -51,7 +51,8 @@ if [ "$CMD" = merge ]; then
     done <<< "$ALLOW"
     [ $ok = 1 ] || reply violation "허용 경로 밖: $f"
     # 검수자나 git의 동작을 바꾸는 파일은 허용 경로 안에서도 받지 않는다.
-    [[ "/$f" =~ /(CLAUDE(\.local)?\.md|AGENTS\.md|\.claude|\.mcp\.json|\.gitattributes|\.gitmodules|\.gitignore)(/|$) ]] && reply violation "받지 않는 파일: $f"
+    fl=$(printf '%s' "/$f" | tr '[:upper:]' '[:lower:]')   # 대소문자를 가리지 않는다
+    [[ "$fl" =~ /(claude(\.local)?\.md|agents\.md|\.claude|\.mcp\.json|\.gitattributes|\.gitmodules|\.gitignore)(/|$) ]] && reply violation "받지 않는 파일: $f"
   done <<< "$FILES"
 
   # 그 SHA 의 ci / test 가 성공이어야 한다. 없거나 진행 중이면 거부한다.
