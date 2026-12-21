@@ -1,0 +1,152 @@
+{
+ "title_ko": "Toshikoshi Soba for the Year's Last Night",
+ "summary_ko": "A JLPT N3 Japanese reading about toshikoshi soba, the buckwheat noodles eaten in Japan on New Year's Eve, December 31. The custom began in the Edo period, and the long, thin noodles carry a wish for a long life and lasting happiness.",
+ "topic": "Toshikoshi soba",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "soba noodles",
+  "New Year's Eve",
+  "long life",
+  "year-end custom"
+ ],
+ "words": [
+  [
+   "{大|おお}みそか",
+   "New Year's Eve"
+  ],
+  [
+   "{習慣|しゅうかん}",
+   "custom, habit"
+  ],
+  [
+   "{細|ほそ}い",
+   "thin"
+  ],
+  [
+   "{長生|ながい}き",
+   "long life"
+  ],
+  [
+   "{切|き}れる",
+   "to break, to snap (intransitive)"
+  ],
+  [
+   "{苦労|くろう}",
+   "hardship, trouble"
+  ],
+  [
+   "{家庭|かてい}",
+   "household, family"
+  ],
+  [
+   "{決|き}まり",
+   "rule, set practice"
+  ],
+  [
+   "{早|はや}め",
+   "a little early"
+  ],
+  [
+   "{割合|わりあい}",
+   "ratio, proportion"
+  ],
+  [
+   "{茹|ゆ}でる",
+   "to boil"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ておく (do in advance)",
+   "body": "`{食|た}べ{終|お}えておきたい` means \"want to have finished eating (before the new year).\" `～ておく` shows something done ahead of a certain time. Add `～たい` (want to) and it becomes `～ておきたい`."
+  },
+  {
+   "title": "～とおりに (just as, following)",
+   "body": "`{作|つく}り{方|かた}のとおりにすれば` means \"if you follow the recipe.\" After a noun use `のとおり`; after a verb attach it directly, as in `{言|い}ったとおり`. The `はずです` at the end means \"it should be so.\""
+  }
+ ],
+ "answers": [
+  "In Japan, the soba eaten on New Year's Eve, December 31, is called \"toshikoshi soba,\" and many homes prepare it.",
+  "Toshikoshi soba is a custom that began in the Edo period, and it is said it was originally a celebration dish for New Year's Eve night.",
+  "Because soba is thin and long, it is said people eat it wishing for a long life and lasting happiness.",
+  "Also, because it breaks more easily than other noodles, it is thought to mean cutting off the year's hardships.",
+  "Today, it is said that over 60% of Japanese households eat toshikoshi soba on New Year's Eve.",
+  "There is no rule about when to eat it; you can have it for dinner or just before the year changes.",
+  "However, people want to finish eating before the year changes, so some homes make the soba a little before midnight.",
+  "The broth for hot soba is said to be basically \"kaeshi\" and \"dashi\" mixed at a ratio of 1 to 7.",
+  "Boil the soba in plenty of water, 1 liter per serving, and when it is done, rinse it in cold water.",
+  "If you follow the recipe that was introduced, you should be able to enjoy tasty toshikoshi soba at home too."
+ ],
+ "advanced": [
+  {
+   "word": "{断|た}ち{切|き}る",
+   "meaning": "to cut off, to sever",
+   "confuse": "{切|き}れる means something breaks by itself; {断|た}ち{切|き}る means cutting something off on purpose.",
+   "example": "そばを{食|た}べて、{一年|いちねん}の{苦労|くろう}を**{断|た}ち{切|き}ります**。",
+   "example_ko": "Eating soba cuts off the year's hardships."
+  },
+  {
+   "word": "{長寿|ちょうじゅ}",
+   "meaning": "longevity",
+   "confuse": null,
+   "example": "{細|ほそ}く{長|なが}いそばには**{長寿|ちょうじゅ}**の{願|ねが}いが{込|こ}められています。",
+   "example_ko": "Thin, long soba carries a wish for longevity."
+  },
+  {
+   "word": "{由来|ゆらい}",
+   "meaning": "origin",
+   "confuse": null,
+   "example": "{年越|としこ}しそばの**{由来|ゆらい}**は{江戸時代|えどじだい}にあります。",
+   "example_ko": "Toshikoshi soba has its origin in the Edo period."
+  },
+  {
+   "word": "{風習|ふうしゅう}",
+   "meaning": "custom, tradition",
+   "confuse": "{習慣|しゅうかん} can be a personal habit, but {風習|ふうしゅう} is only used for customs passed down in a region or society.",
+   "example": "{大|おお}みそかにそばを{食|た}べる**{風習|ふうしゅう}**が{今|いま}も{残|のこ}っています。",
+   "example_ko": "The custom of eating soba on New Year's Eve still remains today."
+  },
+  {
+   "word": "{厄|やく}",
+   "meaning": "bad luck, misfortune",
+   "confuse": null,
+   "example": "そばを{食|た}べて{一年|いちねん}の**{厄|やく}**を{落|お}とします。",
+   "example_ko": "People eat soba to shake off the year's bad luck."
+  },
+  {
+   "word": "{吹|ふ}きこぼれる",
+   "meaning": "to boil over",
+   "confuse": null,
+   "example": "そばを{茹|ゆ}でるとき、お{湯|ゆ}が**{吹|ふ}きこぼれ**ないように{気|き}をつけます。",
+   "example_ko": "When boiling soba, be careful the water does not boil over."
+  },
+  {
+   "word": "{縁起|えんぎ}を{担|かつ}ぐ",
+   "meaning": "to be superstitious, to go by omens",
+   "confuse": null,
+   "example": "**{縁起|えんぎ}を{担|かつ}いで**、{大|おお}みそかに{年越|としこ}しそばを{食|た}べます。",
+   "example_ko": "For good luck, people eat toshikoshi soba on New Year's Eve."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Japan, people eat soba on New Year's Eve, December 31.",
+    "This is a custom from the Edo period.",
+    "Soba is thin and long, so it means long life.",
+    "Soba breaks easily, so it also means cutting off hard things.",
+    "Over 60% of Japanese households eat this soba.",
+    "There is no rule about the time to eat it.",
+    "But people eat a little early and finish before the year changes.",
+    "Hot broth is a ratio of 1 \"kaeshi\" to 7 \"dashi.\"",
+    "If you boil it in a lot of water, it tastes good.",
+    "You can make tasty soba at home too."
+   ]
+  }
+ }
+}
