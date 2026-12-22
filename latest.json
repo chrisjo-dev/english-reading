@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "words_total": 1957,
+ "words_total": 1968,
  "langs": {
   "en": {
-   "count": 81,
-   "latest": "2026-12-22",
-   "topic": "전자레인지",
+   "count": 82,
+   "latest": "2026-12-23",
+   "topic": "제설차 이름",
    "sentences": [
-    "Most people use a microwave oven to warm up **leftovers** in a minute or two, but few stop to ask how it actually works.",
-    "Inside the box, a small part called a **magnetron** turns electricity into microwaves, an **invisible** form of energy.",
-    "The waves travel into the food and work mainly on water, which is found in almost everything we eat.",
-    "Each water **molecule** has a slightly positive end and a slightly negative end, a bit like a tiny magnet."
+    "Every winter, St. Louis sends out **snowplows** to clear its roads, and this year some of them will get fun new names.",
+    "Earlier this month, the city's street department asked residents to **suggest** names for eight vehicles in its snow-fighting fleet.",
+    "The rules were simple: each person could send only one name, and it had to be 30 **characters** or fewer, including spaces.",
+    "Names that were rude, political, or based on real people or brands were not **allowed**."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "대부분의 사람들은 남은 음식을 1~2분 만에 데우려고 전자레인지를 쓰지만, 그것이 실제로 어떻게 작동하는지 멈춰서 묻는 사람은 드물다.",
+   "answer": "매년 겨울 세인트루이스는 도로를 치우려고 제설차를 내보내는데, 올해는 그중 몇 대가 재미있는 새 이름을 얻게 된다.",
    "words": [
     [
-     "leftovers",
-     "남은 음식"
+     "snowplow",
+     "제설차"
     ],
     [
-     "magnetron",
-     "마그네트론"
+     "suggest",
+     "제안하다"
     ],
     [
-     "invisible",
-     "보이지 않는"
+     "character",
+     "글자, 문자"
     ],
     [
-     "molecule",
-     "분자"
+     "allow",
+     "허용하다"
     ],
     [
-     "rotate",
-     "회전하다"
+     "committee",
+     "위원회"
     ],
     [
-     "bump",
-     "부딪치다"
+     "shortlist",
+     "최종 후보 명단"
     ],
     [
-     "spread",
-     "퍼지다"
+     "vote",
+     "투표하다"
     ],
     [
-     "bond",
-     "(화학) 결합"
+     "announce",
+     "발표하다"
     ],
     [
-     "accident",
-     "우연, 사고"
+     "crew",
+     "작업반, 작업자들"
     ],
     [
-     "engineer",
-     "기술자, 공학자"
+     "pride",
+     "자부심"
     ],
     [
-     "melt",
-     "녹다"
+     "come up with",
+     "생각해 내다 (과거 came up with)"
     ]
    ],
    "review": {
@@ -212,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-23",
+   "topic": "제설차 이름"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-23",
    "topic": "M-1 그랑프리"
@@ -305,11 +310,6 @@
    "lang": "de",
    "day": "2026-12-17",
    "topic": "남은 휴가"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-16",
-   "topic": "연말 감정 조사"
   },
   {
    "lang": "de",
