@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "words_total": 1968,
+ "words_total": 1980,
  "langs": {
   "en": {
    "count": 82,
@@ -141,14 +141,14 @@
    }
   },
   "de": {
-   "count": 56,
-   "latest": "2026-12-22",
-   "topic": "크리스트킨트",
+   "count": 57,
+   "latest": "2026-12-23",
+   "topic": "일요일 영업",
    "sentences": [
-    "Wer in Deutschland fragt, wer an Weihnachten die **Geschenke** bringt, bekommt je nach Region ganz unterschiedliche Antworten.",
-    "Ursprünglich **beschenkte** der heilige Nikolaus die Kinder, und zwar schon seit dem 12. Jahrhundert am 6. Dezember.",
-    "Martin Luther lehnte jedoch die **Verehrung** von Heiligen ab, deshalb verlor der Nikolaus in evangelischen Familien an Bedeutung.",
-    "Forschern zufolge gab es in Luthers Familie ab 1531 Geschenke im Namen des „Heiligen Christ“ statt des Nikolaus."
+    "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
+    "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
+    "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
+    "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent."
    ],
    "chips": [
     "10문장",
@@ -156,51 +156,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "독일에서 크리스마스에 누가 선물을 가져오는지 물으면, 지역에 따라 아주 다른 대답을 듣게 됩니다.",
+   "answer": "대림절이 되면 오스트리아에서는 성탄절 전 일요일에도 가게가 문을 열어야 하는지라는 질문이 나옵니다.",
    "words": [
     [
-     "Geschenk",
-     "선물 (중성 das, 복수 Geschenke)"
+     "Geschäft",
+     "가게, 상점 (중성 das, 복수 Geschäfte)"
     ],
     [
-     "beschenken",
-     "선물하다"
+     "Umfrage",
+     "설문 조사 (여성 die, 복수 Umfragen)"
     ],
     [
-     "Verehrung",
-     "숭배, 공경 (여성 die)"
+     "Zustimmung",
+     "찬성, 동의 (여성 die)"
     ],
     [
-     "erfinden",
-     "발명하다, 만들어 내다"
+     "befragen",
+     "묻다, 조사하다"
     ],
     [
-     "Beleg",
-     "증거, 근거 (남성 der, 복수 Belege)"
+     "Mehrheit",
+     "다수, 과반수 (여성 die, 복수 Mehrheiten)"
     ],
     [
-     "engelhaft",
-     "천사 같은"
+     "Unterschied",
+     "차이 (남성 der, 복수 Unterschiede)"
     ],
     [
-     "heimlich",
-     "몰래, 남모르게"
+     "Alter",
+     "나이 (중성 das)"
     ],
     [
-     "Bescherung",
-     "(크리스마스) 선물 나누기 (여성 die)"
+     "tatsächlich",
+     "실제로"
     ],
     [
-     "Gegend",
-     "지역, 지방 (여성 die, 복수 Gegenden)"
+     "gesellschaftlich",
+     "사회적인"
     ],
     [
-     "Gegenteil",
-     "반대 (중성 das)"
+     "verweisen",
+     "가리키다, 언급하다"
     ],
     [
-     "Weihnachtsmann",
-     "산타클로스 (남성 der, 복수 Weihnachtsmänner)"
+     "verschieben",
+     "옮기다, 미루다"
+    ],
+    [
+     "Gewinn",
+     "이익, 수익 (남성 der, 복수 Gewinne)"
     ]
    ],
    "review": {
@@ -220,6 +224,11 @@
    "lang": "ja",
    "day": "2026-12-23",
    "topic": "M-1 그랑프리"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-23",
+   "topic": "일요일 영업"
   },
   {
    "lang": "en",
@@ -310,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-17",
    "topic": "남은 휴가"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-16",
-   "topic": "성탄 방학"
   }
  ],
  "hl": {
