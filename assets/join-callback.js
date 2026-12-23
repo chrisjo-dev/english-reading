@@ -65,6 +65,21 @@
     return;
   }
 
+  // 운영 화면 로그인(admin/admin.js): 사이트 세션을 만들지 않고 id_token 과 nonce 를 이 탭(sessionStorage)으로만 넘긴다.
+  // 운영 화면이 메모리 세션으로 바꾸고 바로 지운다. 이 페이지는 외부 스크립트를 부르지 않는다
+  if (oidc.admin === true) {
+    if (oidc.p !== "kakao") { fail("운영자 로그인은 카카오만 돼요."); return; }
+    fetch(A.api + "/kakao/token", { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: code }) })
+      .then(function (r) { if (!r.ok) throw new Error("exchange " + r.status); return r.json(); })
+      .then(function (t) {
+        if (!t || typeof t.id_token !== "string") throw new Error("no id_token");
+        sessionStorage.setItem("dkh-admin-tok", JSON.stringify({ t: t.id_token, n: oidc.nonce, at: Date.now() }));
+        location.replace("/admin/");
+      })
+      .catch(function () { fail("운영자 로그인을 마치지 못했어요. 운영 화면에서 다시 해 주세요."); });
+    return;
+  }
+
   var needEmail = false, mailDone = false, mailRetry = false, needAgree = false, needMarketing = false;
   var n = count();
   if (n) $("status").textContent = "이 기기의 단어 기록 " + n + "개를 함께 옮기고 있어요.";
