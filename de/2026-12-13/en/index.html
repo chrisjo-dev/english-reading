@@ -416,7 +416,7 @@
 </style>
 <script>try{var _lc=location.pathname.split('/')[1]||'en';var _ql=new URLSearchParams(location.search).get('level');if(!_ql){_ql=localStorage.getItem('read_level:'+_lc);if(!_ql&&_lc==='en'){var _old=localStorage.getItem('read_level');if(_old){_ql=_old;localStorage.setItem('read_level:en',_old);localStorage.removeItem('read_level');}}}if(_ql==='a')document.documentElement.classList.add('level-a')}catch(e){}</script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-43L9WRDB2N',{anonymize_ip:true});</script>
-<script id="late-3p">addEventListener('load',function(){setTimeout(function(){function a(s,x){var e=document.createElement('script');e.async=true;e.src=s;if(x)e.crossOrigin='anonymous';document.head.appendChild(e)}a('https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N');a('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097',1);(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yxuphaowch")},0)});</script>
+<script id="late-3p">(function(){var o;try{var v=localStorage.getItem('dkh-track-off');o=v==='1'||(v===null&&navigator.globalPrivacyControl===true)}catch(e){}if(o)window['ga-disable-G-43L9WRDB2N']=true;var t=document.createElement('script');t.src='/assets/track.js';t.async=true;document.head.appendChild(t);addEventListener('load',function(){setTimeout(function(){function a(s,x){var e=document.createElement('script');e.async=true;e.src=s;if(x)e.crossOrigin='anonymous';document.head.appendChild(e)}if(!o){a('https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N');(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yxuphaowch")};if(o)(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;a('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2339195232447097',1)},0)})})();</script>
 </head>
 <body>
 <!-- gnb -->
@@ -1165,39 +1165,5 @@ var x=document.getElementById('gnb-menu-x');if(x)x.addEventListener('click',c);s
 addEventListener('pageshow',function(){if(cur){shut();cur=null;btn=null;}});
 var gh=document.querySelector('header.gnb');if(gh&&document.getElementById('passage')){var ly=scrollY;addEventListener('scroll',function(){var y=scrollY,dy=y-ly;if(Math.abs(dy)<4)return;
 gh.classList.toggle('gnb-up',dy>0&&y>80&&!cur&&!gh.querySelector(':focus-visible'));ly=y;},{passive:true});}})();</script>
-<script id="track-js">
-(function () {
-  if (!('IntersectionObserver' in window)) return;
-  var p = location.pathname.split('/'), base = { lang: p[1] || '', day: p[2] || '' };
-  function ga(name, extra) {
-    var o = {}, k;
-    for (k in base) o[k] = base[k];
-    for (k in extra) o[k] = extra[k];
-    try { if (typeof gtag === 'function') gtag('event', name, o); } catch (e) {}
-  }
-  function card(sel) { var e = document.querySelector(sel); return e && (e.closest('.card') || e); }
-  var parts = [['passage', '#passage'], ['words', '#step-words'], ['points', '#step-points'], ['guide', '.card.guide'], ['subscribe', '#subscribe']];
-  var seen = {}, pts = card('#step-points'), ms = 0, since = 0, read = false, inView = false;
-  // 긴 카드는 절반이 한 화면에 안 들어오므로, 카드 절반과 화면 40% 중 작은 쪽만큼 보이면 본 것으로 친다
-  function enough(en) { return en.isIntersecting && en.intersectionRect.height >= Math.min(en.boundingClientRect.height * 0.5, innerHeight * 0.4); }
-  // 체크 포인트가 보이는 동안의 시간을 더한다. 다른 탭으로 가 있는 동안은 세지 않는다
-  function tick() {
-    var now = Date.now();
-    if (since) ms += now - since;
-    since = inView && !document.hidden ? now : 0;
-    if (!read && ms >= 8000) { read = true; ga('points_read', {}); }
-  }
-  var io = new IntersectionObserver(function (list) {
-    list.forEach(function (en) {
-      var name = en.target.getAttribute('data-track');
-      if (enough(en) && !seen[name]) { seen[name] = 1; ga('section_view', { section: name }); }
-      if (en.target === pts) { inView = enough(en); tick(); }
-    });
-  }, { threshold: [0, 0.1, 0.25, 0.5, 0.75, 1] });
-  parts.forEach(function (x) { var e = card(x[1]); if (e) { e.setAttribute('data-track', x[0]); io.observe(e); } });
-  setInterval(function () { if (since) tick(); }, 1000);
-  document.addEventListener('visibilitychange', tick);
-})();
-</script>
 </body>
 </html>

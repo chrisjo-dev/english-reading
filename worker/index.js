@@ -4,6 +4,7 @@ import { events } from './events.js';
 import { mascot } from './mascot.js';
 import { appStats, prune } from './appstats.js';
 import { appleRevoke } from './apple.js';
+import { track, forget } from './track.js';
 import { scheduled, CRON_PUBLISHED } from './watch.js';
 
 export default {
@@ -15,6 +16,8 @@ export default {
     if (pathname === '/mascot') return mascot(request, env);
     if (pathname === '/app/stats') return appStats(request, env);
     if (pathname === '/apple/revoke') return appleRevoke(request, env);
+    if (pathname === '/track') return track(request, env);
+    if (pathname === '/track/forget') return forget(request, env);
     return new Response('Not Found', { status: 404, headers: { 'Cache-Control': 'no-store' } });
   },
   async scheduled(event, env, ctx) {
