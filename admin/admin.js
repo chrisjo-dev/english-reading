@@ -13,7 +13,7 @@
   var FROM = { gate_entry: '단어 잠금: 들어갈 때', gate_pick: '단어 잠금: 문제 고르기', gate_result: '단어 잠금: 결과 화면', gnb_login: '위 메뉴 로그인',
     subscribe_card: '구독 카드', me: '내 정보(비로그인)', app_welcome: '앱 첫 화면', app_sheet: '앱 로그인 시트' };
   var S = { days: 7, surface: '', src: '', lang: '', level: '' };
-  var timer = 0, last = {};
+  var timer = 0, liveT = 0, last = {};
 
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function num(n) { return n == null ? '' : Number(n).toLocaleString('ko-KR'); }
@@ -97,7 +97,7 @@
         rpc('admin_funnel_by', { p_kind: 'web', p_dim: 'inapp', p_from: r.p_from, p_to: r.p_to, p_f: f })]).then(function (x) {
         var steps = fill(x[0], 7);
         function by(rows, label, map) { return T([label, '들어옴', '읽음', '가입'], rows.map(function (b) { return [map ? map[b.val] || b.val : b.val, num(b.entered), pct(b.read, b.entered) + '%', (Math.round(1000 * b.last / (b.entered || 1)) / 10) + '%']; }), 1); }
-        return lead(steps, WEB, '권유는 단어 잠금, 구독 카드, 내 정보에서 본 것만 셉니다(위 메뉴 로그인 단추는 뺌)')
+        return '<div class="live" id="live"><span class="dot"></span><strong>지금 들어와 있는 사람 <b>-</b>명</strong></div>' + lead(steps, WEB, '권유는 단어 잠금, 구독 카드, 내 정보에서 본 것만 셉니다(위 메뉴 로그인 단추는 뺌)')
           + P('단계별로 남은 사람', '같은 기기(회원은 묶인 기기)가 앞 단계를 한 뒤에 다음 단계를 해야 셉니다. 오른쪽 아래는 앞 단계에서 걸린 시간 중간값',
             { html: funnelSvg(steps, WEB, 'web'), csv: csvOf(['단계', '사람', '앞 단계에서 걸린 시간(초)'], steps.map(function (s, i) { return [WEB[i], s.n, s.med_sec]; })) })
           + '<div class="grid3">' + P('유입별', '들어온 사람 중 지문 읽음, 가입 완료 비율', by(x[1], '유입', SRC))
@@ -276,12 +276,23 @@
       + '<main class="main"><div class="top"><h1>' + title + '</h1><span class="note">기기 기준(회원은 묶은 기기), 운영자와 시험과 봇 뺌</span>' + picks + '</div><div id="view" class="loading"></div></main></div>';
   }
 
+  // 홈(A01) 위 실시간 줄: 최근 5분 들어와 있는 사람(admin_realtime). 30초마다 이 줄만 새로 고친다
+  function live() {
+    clearTimeout(liveT);
+    if (!document.getElementById('live')) return;
+    rpc('admin_realtime', {}).then(function (x) {
+      var el = document.getElementById('live'), b = x.by_surface || {};
+      if (el) el.innerHTML = '<span class="dot"></span><strong>지금 들어와 있는 사람 <b>' + num(x.now) + '</b>명</strong><span>웹 ' + num(b.web || 0) + ', iOS ' + num(b.ios || 0)
+        + ', 안드로이드 ' + num(b.android || 0) + ' (최근 5분, 30초마다 새로 고침)</span><a href="#A10">실시간 보기</a>';
+    }, function () {}).then(function () { if (document.getElementById('live')) liveT = setTimeout(live, 30000); });
+  }
+
   function show() {
     var id = (location.hash.match(/^#(A\d\d)/) || [])[1] || 'A01';
     clearTimeout(timer);
     shell(id); CSV = {}; csvN = 0;
     var v = document.getElementById('view');
-    VIEW[id]().then(function (html) { v.innerHTML = html; v.classList.remove('loading'); last.id = id; },
+    VIEW[id]().then(function (html) { v.innerHTML = html; v.classList.remove('loading'); last.id = id; live(); },
       function (e) { v.classList.remove('loading'); v.innerHTML = '<p class="empty">숫자를 불러오지 못했어요: ' + esc(e && (e.message || e.code)) + '</p>'; });
     if (id === 'A10') timer = setTimeout(function () { if (location.hash.indexOf('A10') === 1) show(); }, 30000);
   }
