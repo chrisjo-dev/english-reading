@@ -1,0 +1,670 @@
+{
+  "title_ko": "Christmas Eve: not a public holiday in Germany",
+  "summary_ko": "A B1-B2 German text about whether people in Germany have to work on Christmas Eve, 24 December. Christmas Eve is not a public holiday, so it is normally a working day, but collective agreements or a long company custom can give employees time off.",
+  "topic": "Working on Christmas Eve",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "Christmas Eve",
+    "working day",
+    "collective agreement",
+    "system explained"
+  ],
+  "words": [
+    [
+      "rechtlich",
+      "legally"
+    ],
+    [
+      "Feiertag",
+      "public holiday (masculine der, plural Feiertage)"
+    ],
+    [
+      "beantragen",
+      "to apply for, to request"
+    ],
+    [
+      "Tarifvertrag",
+      "collective (wage) agreement (masculine der, plural Tarifverträge)"
+    ],
+    [
+      "Betriebsvereinbarung",
+      "works agreement (feminine die, plural Betriebsvereinbarungen)"
+    ],
+    [
+      "verkürzen",
+      "to shorten, to reduce"
+    ],
+    [
+      "halbtags",
+      "half-day, part-time for half a day"
+    ],
+    [
+      "hintereinander",
+      "in a row, consecutively"
+    ],
+    [
+      "Vorbehalt",
+      "reservation, condition (masculine der, plural Vorbehalte)"
+    ],
+    [
+      "Ankündigung",
+      "announcement, notice (feminine die, plural Ankündigungen)"
+    ],
+    [
+      "abschaffen",
+      "to abolish, to do away with"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Modal verb + passive — muss ... genommen werden",
+      "body": "In sentence 7 `Dann muss ... nur ein halber Urlaubstag genommen werden.` and sentence 9 `Diese Regel kann ... abgeschafft werden`, the modal verb takes second position, while the past participle (`genommen`, `abgeschafft`) and `werden` go to the end. Read them as 'must be taken' and 'can be abolished'. The person doing the action is shown with von + dative, as in `von den Beschäftigten` in sentence 7."
+    },
+    {
+      "title": "Separable verb vorsehen — sehen ... vor",
+      "body": "In sentence 5 `Viele Tarifverträge sehen ... eine verkürzte Arbeitszeit vor.`, `vorsehen` (to provide for) splits in a main clause: `sehen` is in second position and the prefix `vor` goes to the very end. In a subordinate clause like sentence 8 `Wenn ... ab zwölf Uhr freigibt`, the verb moves to the end and joins its prefix again as one word."
+    }
+  ],
+  "answers": [
+    "For many people in Germany, 24 December is the most important evening of the year, but legally it counts as a completely normal working day.",
+    "The public holidays only start with the two Christmas days on 25 and 26 December, while New Year's Eve also remains a normal working day.",
+    "Anyone who wants to stay at home on this day has no automatic right to a day off and normally has to apply for leave.",
+    "However, a different rule can come from the employment contract, a collective agreement or a works agreement.",
+    "Many collective agreements, for example, provide for shorter working hours on Christmas Eve and New Year's Eve.",
+    "The law does not actually have half days of leave, but the employer can decide that people only work half a day on this day.",
+    "Then employees often only need to take half a day of leave to have the whole day off.",
+    "If a company lets its employees go home from twelve o'clock three years in a row without any reservation, this is called a 'company practice'.",
+    "This rule can then no longer be abolished with a short announcement, but only with an amended contract or a notice of change.",
+    "So anyone who wants Christmas Eve off would do well to look at their own contract first."
+  ],
+  "advanced": [
+    {
+      "word": "Betriebsferien",
+      "meaning": "company-wide holiday, plant shutdown (plural die)",
+      "confuse": "Only used in the plural: the company decides that all staff take leave at the same time.",
+      "example": "Zwischen den Jahren macht die Firma zwei Wochen **Betriebsferien**.",
+      "example_ko": "The company has a two-week shutdown between Christmas and New Year."
+    },
+    {
+      "word": "Betriebsrat",
+      "meaning": "works council (masculine der, plural Betriebsräte)",
+      "confuse": "A `Gewerkschaft` (trade union) is outside the company; a `Betriebsrat` is elected by the staff inside one workplace.",
+      "example": "Der **Betriebsrat** muss den Betriebsferien zustimmen.",
+      "example_ko": "The works council has to agree to the company-wide holiday."
+    },
+    {
+      "word": "anordnen",
+      "meaning": "to order, to instruct",
+      "confuse": "`ordnen` means to sort or arrange; `anordnen` means to give an order from above.",
+      "example": "Der Chef hat Überstunden für Samstag **angeordnet**.",
+      "example_ko": "The boss ordered overtime for Saturday."
+    },
+    {
+      "word": "Änderungskündigung",
+      "meaning": "notice of change, termination with an offer of new terms (feminine die, plural Änderungskündigungen)",
+      "confuse": "It ends the contract but offers a new one with changed terms, so it is not simply a dismissal (`Kündigung`).",
+      "example": "Mit einer **Änderungskündigung** wollte die Firma die Arbeitszeit ändern.",
+      "example_ko": "The company wanted to change working hours with a notice of change."
+    },
+    {
+      "word": "Zuschlag",
+      "meaning": "surcharge, extra pay (masculine der, plural Zuschläge)",
+      "confuse": "A `Zuschlag` is extra money you receive; a `Rabatt` is money taken off a price.",
+      "example": "Für die Arbeit am Feiertag bekommt sie einen **Zuschlag**.",
+      "example_ko": "She gets extra pay for working on the public holiday."
+    },
+    {
+      "word": "verbindlich",
+      "meaning": "binding, obligatory",
+      "confuse": "Easy to confuse with `verbunden` (connected).",
+      "example": "Die Regeln im Tarifvertrag sind für beide Seiten **verbindlich**.",
+      "example_ko": "The rules in the collective agreement are binding for both sides."
+    },
+    {
+      "word": "freistellen",
+      "meaning": "to release from work, to give time off",
+      "confuse": "`freistellen` means the employer releases you from work; `einstellen` means to hire.",
+      "example": "Die Firma hat alle Mitarbeiter am Nachmittag **freigestellt**.",
+      "example_ko": "The company gave all employees the afternoon off."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Der 24. Dezember ist für viele Menschen in Deutschland der wichtigste Abend des Jahres, aber **rechtlich** gilt er als ganz normaler Arbeitstag.",
+      "b2": false,
+      "chunks": [
+        [
+          "Der 24. Dezember ist",
+          "December 24 is"
+        ],
+        [
+          "für viele Menschen in Deutschland",
+          "for many people in Germany"
+        ],
+        [
+          "der wichtigste Abend des Jahres,",
+          "the most important evening of the year,"
+        ],
+        [
+          "aber **rechtlich**",
+          "but legally"
+        ],
+        [
+          "gilt er",
+          "it counts"
+        ],
+        [
+          "als ganz normaler Arbeitstag.",
+          "as a completely normal working day."
+        ]
+      ]
+    },
+    {
+      "en": "Gesetzliche **Feiertage** sind erst die beiden Weihnachtstage am 25. und 26. Dezember, während Silvester ebenfalls ein normaler Arbeitstag bleibt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Gesetzliche **Feiertage** sind",
+          "Public holidays are"
+        ],
+        [
+          "erst die beiden Weihnachtstage",
+          "only the two Christmas days"
+        ],
+        [
+          "am 25. und 26. Dezember,",
+          "on 25 and 26 December,"
+        ],
+        [
+          "während Silvester",
+          "while New Year's Eve"
+        ],
+        [
+          "ebenfalls ein normaler Arbeitstag bleibt.",
+          "also remains a normal working day."
+        ]
+      ]
+    },
+    {
+      "en": "Wer an diesem Tag zu Hause bleiben möchte, hat kein automatisches Recht auf einen freien Tag und muss normalerweise Urlaub **beantragen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer an diesem Tag",
+          "Anyone who on this day"
+        ],
+        [
+          "zu Hause bleiben möchte,",
+          "wants to stay at home"
+        ],
+        [
+          "hat",
+          "has"
+        ],
+        [
+          "kein automatisches Recht",
+          "no automatic right"
+        ],
+        [
+          "auf einen freien Tag",
+          "to a day off"
+        ],
+        [
+          "und muss normalerweise",
+          "and normally has to"
+        ],
+        [
+          "Urlaub **beantragen**.",
+          "apply for leave."
+        ]
+      ]
+    },
+    {
+      "en": "Eine andere Regel kann sich allerdings aus dem Arbeitsvertrag, einem **Tarifvertrag** oder einer **Betriebsvereinbarung** ergeben.",
+      "b2": false,
+      "chunks": [
+        [
+          "Eine andere Regel",
+          "A different rule"
+        ],
+        [
+          "kann sich allerdings",
+          "can, however,"
+        ],
+        [
+          "aus dem Arbeitsvertrag,",
+          "from the employment contract,"
+        ],
+        [
+          "einem **Tarifvertrag**",
+          "a collective agreement"
+        ],
+        [
+          "oder einer **Betriebsvereinbarung**",
+          "or a works agreement"
+        ],
+        [
+          "ergeben.",
+          "result."
+        ]
+      ]
+    },
+    {
+      "en": "Viele Tarifverträge sehen für die beiden Tage Heiligabend und Silvester zum Beispiel eine **verkürzte** Arbeitszeit vor.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele Tarifverträge",
+          "Many collective agreements"
+        ],
+        [
+          "sehen",
+          "provide"
+        ],
+        [
+          "für die beiden Tage",
+          "for the two days"
+        ],
+        [
+          "Heiligabend und Silvester",
+          "Christmas Eve and New Year's Eve"
+        ],
+        [
+          "zum Beispiel",
+          "for example"
+        ],
+        [
+          "eine **verkürzte** Arbeitszeit",
+          "shorter working hours"
+        ],
+        [
+          "vor.",
+          "(provide for)."
+        ]
+      ]
+    },
+    {
+      "en": "Halbe Urlaubstage kennt das Gesetz zwar nicht, aber der Arbeitgeber kann bestimmen, dass an diesem Tag nur **halbtags** gearbeitet wird.",
+      "b2": false,
+      "chunks": [
+        [
+          "Halbe Urlaubstage",
+          "Half days of leave"
+        ],
+        [
+          "kennt das Gesetz",
+          "the law does not know"
+        ],
+        [
+          "zwar nicht,",
+          "as such,"
+        ],
+        [
+          "aber der Arbeitgeber",
+          "but the employer"
+        ],
+        [
+          "kann bestimmen,",
+          "can decide"
+        ],
+        [
+          "dass an diesem Tag",
+          "that on this day"
+        ],
+        [
+          "nur **halbtags** gearbeitet wird.",
+          "people only work half a day."
+        ]
+      ]
+    },
+    {
+      "en": "Dann muss von den Beschäftigten für einen ganz freien Tag oft nur ein halber Urlaubstag genommen werden.",
+      "b2": true,
+      "chunks": [
+        [
+          "Dann muss",
+          "Then"
+        ],
+        [
+          "von den Beschäftigten",
+          "by the employees"
+        ],
+        [
+          "für einen ganz freien Tag",
+          "for a whole day off"
+        ],
+        [
+          "oft nur ein halber Urlaubstag",
+          "often only half a day of leave"
+        ],
+        [
+          "genommen werden.",
+          "needs to be taken."
+        ]
+      ]
+    },
+    {
+      "en": "Wenn ein Unternehmen ihren Beschäftigten drei Jahre **hintereinander** ohne **Vorbehalt** ab zwölf Uhr freigibt, spricht man von einer sogenannten betrieblichen Übung.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wenn ein Unternehmen",
+          "If a company"
+        ],
+        [
+          "ihren Beschäftigten",
+          "its employees"
+        ],
+        [
+          "drei Jahre **hintereinander**",
+          "three years in a row"
+        ],
+        [
+          "ohne **Vorbehalt**",
+          "without reservation"
+        ],
+        [
+          "ab zwölf Uhr freigibt,",
+          "lets go from twelve o'clock,"
+        ],
+        [
+          "spricht man",
+          "people speak"
+        ],
+        [
+          "von einer sogenannten betrieblichen Übung.",
+          "of a so-called company practice."
+        ]
+      ]
+    },
+    {
+      "en": "Diese Regel kann dann nicht mehr durch eine kurze **Ankündigung** **abgeschafft** werden, sondern nur durch einen Änderungsvertrag oder eine Änderungskündigung.",
+      "b2": true,
+      "chunks": [
+        [
+          "Diese Regel",
+          "This rule"
+        ],
+        [
+          "kann dann nicht mehr",
+          "can then no longer"
+        ],
+        [
+          "durch eine kurze **Ankündigung**",
+          "by a short announcement"
+        ],
+        [
+          "**abgeschafft** werden,",
+          "be abolished,"
+        ],
+        [
+          "sondern nur",
+          "but only"
+        ],
+        [
+          "durch einen Änderungsvertrag",
+          "by an amended contract"
+        ],
+        [
+          "oder eine Änderungskündigung.",
+          "or a notice of change."
+        ]
+      ]
+    },
+    {
+      "en": "Wer an Heiligabend frei haben möchte, würde also gut daran tun, zuerst einen Blick in den eigenen Vertrag zu werfen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wer an Heiligabend",
+          "Anyone who on Christmas Eve"
+        ],
+        [
+          "frei haben möchte,",
+          "wants to be off"
+        ],
+        [
+          "würde also gut daran tun,",
+          "would do well"
+        ],
+        [
+          "zuerst einen Blick",
+          "to take a look first"
+        ],
+        [
+          "in den eigenen Vertrag",
+          "at their own contract"
+        ],
+        [
+          "zu werfen.",
+          "(to take a look)"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "December 24 is an important evening, but legally it is a normal working day.",
+        "Only 25 and 26 December are public holidays; New Year's Eve is not one.",
+        "Anyone who wants to stay at home normally has to apply for leave.",
+        "But there are other rules that are written in the collective agreement or in a works agreement.",
+        "Many collective agreements have shorter working hours on these days.",
+        "The employer can also say: on this day everyone works only half a day.",
+        "Then you often need only half a day of leave for a day off.",
+        "Some companies give time off from twelve o'clock three years in a row without reservation.",
+        "The company cannot simply abolish this rule with an announcement.",
+        "So it is best to look at your own contract first."
+      ],
+      "sentences": [
+        {
+          "en": "Der 24. Dezember ist ein wichtiger Abend, aber **rechtlich** ist er ein normaler Arbeitstag.",
+          "chunks": [
+            [
+              "Der 24. Dezember",
+              "December 24"
+            ],
+            [
+              "ist ein wichtiger Abend,",
+              "is an important evening,"
+            ],
+            [
+              "aber **rechtlich**",
+              "but legally"
+            ],
+            [
+              "ist er",
+              "it is"
+            ],
+            [
+              "ein normaler Arbeitstag.",
+              "a normal working day."
+            ]
+          ]
+        },
+        {
+          "en": "Nur der 25. und der 26. Dezember sind **Feiertage**, Silvester ist keiner.",
+          "chunks": [
+            [
+              "Nur der 25. und der 26. Dezember",
+              "Only 25 and 26 December"
+            ],
+            [
+              "sind **Feiertage**,",
+              "are public holidays,"
+            ],
+            [
+              "Silvester ist keiner.",
+              "New Year's Eve is not one."
+            ]
+          ]
+        },
+        {
+          "en": "Wer zu Hause bleiben will, muss normalerweise Urlaub **beantragen**.",
+          "chunks": [
+            [
+              "Wer zu Hause bleiben will,",
+              "Anyone who wants to stay at home"
+            ],
+            [
+              "muss normalerweise",
+              "normally has to"
+            ],
+            [
+              "Urlaub **beantragen**.",
+              "apply for leave."
+            ]
+          ]
+        },
+        {
+          "en": "Es gibt aber andere Regeln, die im **Tarifvertrag** oder in einer **Betriebsvereinbarung** stehen.",
+          "chunks": [
+            [
+              "Es gibt aber andere Regeln,",
+              "But there are other rules"
+            ],
+            [
+              "die im **Tarifvertrag**",
+              "in the collective agreement"
+            ],
+            [
+              "oder in einer **Betriebsvereinbarung** stehen.",
+              "or in a works agreement (that are written there)."
+            ]
+          ]
+        },
+        {
+          "en": "Viele Tarifverträge haben an diesen Tagen eine **verkürzte** Arbeitszeit.",
+          "chunks": [
+            [
+              "Viele Tarifverträge",
+              "Many collective agreements"
+            ],
+            [
+              "haben an diesen Tagen",
+              "have on these days"
+            ],
+            [
+              "eine **verkürzte** Arbeitszeit.",
+              "shorter working hours."
+            ]
+          ]
+        },
+        {
+          "en": "Der Arbeitgeber kann auch sagen: An diesem Tag arbeiten alle nur **halbtags**.",
+          "chunks": [
+            [
+              "Der Arbeitgeber",
+              "The employer"
+            ],
+            [
+              "kann auch sagen:",
+              "can also say:"
+            ],
+            [
+              "An diesem Tag",
+              "On this day"
+            ],
+            [
+              "arbeiten alle",
+              "everyone works"
+            ],
+            [
+              "nur **halbtags**.",
+              "only half a day."
+            ]
+          ]
+        },
+        {
+          "en": "Dann braucht man für einen freien Tag oft nur einen halben Urlaubstag.",
+          "chunks": [
+            [
+              "Dann braucht man",
+              "Then you need"
+            ],
+            [
+              "für einen freien Tag",
+              "for a day off"
+            ],
+            [
+              "oft nur einen halben Urlaubstag.",
+              "often only half a day of leave."
+            ]
+          ]
+        },
+        {
+          "en": "Manche Firmen geben drei Jahre **hintereinander** ohne **Vorbehalt** ab zwölf Uhr frei.",
+          "chunks": [
+            [
+              "Manche Firmen",
+              "Some companies"
+            ],
+            [
+              "geben",
+              "give"
+            ],
+            [
+              "drei Jahre **hintereinander**",
+              "three years in a row"
+            ],
+            [
+              "ohne **Vorbehalt**",
+              "without reservation"
+            ],
+            [
+              "ab zwölf Uhr frei.",
+              "time off from twelve o'clock."
+            ]
+          ]
+        },
+        {
+          "en": "Diese Regel kann die Firma nicht einfach mit einer **Ankündigung** **abschaffen**.",
+          "chunks": [
+            [
+              "Diese Regel",
+              "This rule"
+            ],
+            [
+              "kann die Firma",
+              "the company cannot"
+            ],
+            [
+              "nicht einfach",
+              "simply"
+            ],
+            [
+              "mit einer **Ankündigung**",
+              "with an announcement"
+            ],
+            [
+              "**abschaffen**.",
+              "abolish."
+            ]
+          ]
+        },
+        {
+          "en": "Man schaut also am besten zuerst in den eigenen Vertrag.",
+          "chunks": [
+            [
+              "Man schaut also",
+              "So it is best to look"
+            ],
+            [
+              "am besten zuerst",
+              "first of all"
+            ],
+            [
+              "in den eigenen Vertrag.",
+              "at your own contract."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
