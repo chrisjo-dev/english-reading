@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "words_total": 1980,
+ "date": "2026-12-24",
+ "words_total": 1991,
  "langs": {
   "en": {
    "count": 82,
@@ -141,14 +141,14 @@
    }
   },
   "de": {
-   "count": 57,
-   "latest": "2026-12-23",
-   "topic": "일요일 영업",
+   "count": 58,
+   "latest": "2026-12-24",
+   "topic": "성탄 전야 근무",
    "sentences": [
-    "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
-    "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
-    "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
-    "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent."
+    "Der 24. Dezember ist für viele Menschen in Deutschland der wichtigste Abend des Jahres, aber **rechtlich** gilt er als ganz normaler Arbeitstag.",
+    "Gesetzliche **Feiertage** sind erst die beiden Weihnachtstage am 25. und 26. Dezember, während Silvester ebenfalls ein normaler Arbeitstag bleibt.",
+    "Wer an diesem Tag zu Hause bleiben möchte, hat kein automatisches Recht auf einen freien Tag und muss normalerweise Urlaub **beantragen**.",
+    "Eine andere Regel kann sich allerdings aus dem Arbeitsvertrag, einem **Tarifvertrag** oder einer **Betriebsvereinbarung** ergeben."
    ],
    "chips": [
     "10문장",
@@ -156,55 +156,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "대림절이 되면 오스트리아에서는 성탄절 전 일요일에도 가게가 문을 열어야 하는지라는 질문이 나옵니다.",
+   "answer": "12월 24일은 독일의 많은 사람에게 한 해의 가장 중요한 저녁이지만, 법적으로는 아주 평범한 근무일로 여겨집니다.",
    "words": [
     [
-     "Geschäft",
-     "가게, 상점 (중성 das, 복수 Geschäfte)"
+     "rechtlich",
+     "법적으로"
     ],
     [
-     "Umfrage",
-     "설문 조사 (여성 die, 복수 Umfragen)"
+     "Feiertag",
+     "공휴일 (남성 der, 복수 Feiertage)"
     ],
     [
-     "Zustimmung",
-     "찬성, 동의 (여성 die)"
+     "beantragen",
+     "신청하다"
     ],
     [
-     "befragen",
-     "묻다, 조사하다"
+     "Tarifvertrag",
+     "단체 협약 (남성 der, 복수 Tarifverträge)"
     ],
     [
-     "Mehrheit",
-     "다수, 과반수 (여성 die, 복수 Mehrheiten)"
+     "Betriebsvereinbarung",
+     "사업장 협정 (여성 die, 복수 Betriebsvereinbarungen)"
     ],
     [
-     "Unterschied",
-     "차이 (남성 der, 복수 Unterschiede)"
+     "verkürzen",
+     "줄이다, 단축하다"
     ],
     [
-     "Alter",
-     "나이 (중성 das)"
+     "halbtags",
+     "반나절, 반일"
     ],
     [
-     "tatsächlich",
-     "실제로"
+     "hintereinander",
+     "연달아, 잇따라"
     ],
     [
-     "gesellschaftlich",
-     "사회적인"
+     "Vorbehalt",
+     "단서, 유보 (남성 der, 복수 Vorbehalte)"
     ],
     [
-     "verweisen",
-     "가리키다, 언급하다"
+     "Ankündigung",
+     "공지, 예고 (여성 die, 복수 Ankündigungen)"
     ],
     [
-     "verschieben",
-     "옮기다, 미루다"
-    ],
-    [
-     "Gewinn",
-     "이익, 수익 (남성 der, 복수 Gewinne)"
+     "abschaffen",
+     "폐지하다, 없애다"
     ]
    ],
    "review": {
@@ -215,6 +211,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-24",
+   "topic": "성탄 전야 근무"
+  },
   {
    "lang": "en",
    "day": "2026-12-23",
@@ -314,14 +315,9 @@
    "lang": "ja",
    "day": "2026-12-17",
    "topic": "취업 활동 일정"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-17",
-   "topic": "남은 휴가"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-23/en/"
+  "en": "/de/2026-12-24/en/"
  }
 }

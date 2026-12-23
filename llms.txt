@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-23
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-24
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 82편
 - [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 81편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 57편
+- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 58편
 
 ## 최근 지문
 - [영어, 2026-12-23, 시민이 이름 짓는 제설차](https://dokhaehanip.com/en/2026-12-23/): 출처 City of St. Louis Street Department Invites Residents to Vote on Favorite Snowplow Names (City of St. Louis, 2026-12-22)
@@ -27,13 +27,13 @@
 - [일본어, 2026-12-19, 산사 숙소에서 보낸 겨울 하룻밤](https://dokhaehanip.com/ja/2026-12-19/)
 - [일본어, 2026-12-18, 동굴에서 찾은 세계 최대 나가코무시](https://dokhaehanip.com/ja/2026-12-18/): 출처 世界最大の「ナガコムシ」新種 山口・秋吉台の洞窟で発見 (熊本日日新聞/共同通信, 2026-12-08)
 - [일본어, 2026-12-17, 3월에 시작하는 일본의 취업 활동 일정](https://dokhaehanip.com/ja/2026-12-17/): 출처 大学等卒業・修了予定者の就職・採用活動時期について (厚生労働省)
+- [독일어, 2026-12-24, 공휴일이 아닌 독일의 성탄 전야](https://dokhaehanip.com/de/2026-12-24/): 출처 Arbeiten an Heiligabend und Silvester: Was gilt? (Allianz Rechtsschutz)
 - [독일어, 2026-12-23, 오스트리아 대림절 일요일 영업](https://dokhaehanip.com/de/2026-12-23/): 출처 Österreichweite Umfrage: Zustimmung zur Sonntagsöffnung im Advent sinkt deutlich (Leadersnet)
 - [독일어, 2026-12-22, 선물을 가져오는 크리스트킨트](https://dokhaehanip.com/de/2026-12-22/): 출처 Wer ist eigentlich das Christkind? (Universität Hamburg)
 - [독일어, 2026-12-21, 내 그릇에 담아 가는 포장 음식](https://dokhaehanip.com/de/2026-12-21/): 출처 Außer-Haus-Verkauf – Gastronomen müssen ab Februar 2027 mitgebrachte Behälter befüllen (Tageskarte)
 - [독일어, 2026-12-20, 천장에 닿은 크리스마스트리](https://dokhaehanip.com/de/2026-12-20/)
 - [독일어, 2026-12-19, 안개 걷힌 하이델베르크 성](https://dokhaehanip.com/de/2026-12-19/)
 - [독일어, 2026-12-18, 언 땅의 탄소를 메우는 북극 식물](https://dokhaehanip.com/de/2026-12-18/): 출처 Pflanzenwachstum könnte Kohlenstoff-Emissionen aus tauendem Permafrost größtenteils ausgleichen (Max-Planck-Institut für Meteorologie)
-- [독일어, 2026-12-17, 해를 넘기는 독일의 남은 휴가](https://dokhaehanip.com/de/2026-12-17/): 출처 Resturlaub zum Jahreswechsel: Was Arbeitgeber jetzt beachten sollten (IHK Karlsruhe)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-20](https://dokhaehanip.com/en/review/2026-12-20/): 그 주 지문의 주요 단어 81개
