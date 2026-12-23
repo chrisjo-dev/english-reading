@@ -60,7 +60,8 @@
         + '<text x="' + (210 + bw) + '" y="' + (y + 20) + '" font-size="14" font-weight="800" fill="var(--ink)">' + num(s.n) + '</text>');
       if (i) {
         var p = steps[i - 1] ? steps[i - 1].n : 0, cl = i === worst ? 'var(--coral)' : 'var(--sub)';
-        out.push('<a href="#A09" data-drop="' + kind + ':' + i + '"><text x="840" y="' + (y + 20) + '" font-size="12" font-weight="600" fill="var(--blue)">떠난 사람 보기</text></a>'
+        // 가입 안 단계(A04)는 퍼널 단계 정의가 없어 떠난 사람 목록을 두지 않는다
+        out.push((kind === 'join' ? '' : '<a href="#A09" data-drop="' + kind + ':' + i + '"><text x="840" y="' + (y + 20) + '" font-size="12" font-weight="600" fill="var(--blue)">떠난 사람 보기</text></a>')
           + '<text x="' + w + '" y="' + (y + 13) + '" font-size="13" text-anchor="end" fill="' + cl + '" font-weight="' + (i === worst ? 700 : 500) + '">' + pct(s.n, p) + '% 남음, ' + num(p - s.n) + '명 떠남</text>'
           + '<text x="' + w + '" y="' + (y + 29) + '" font-size="12" text-anchor="end" fill="var(--muted)">앞 단계에서 ' + sec(s.med_sec) + '</text>');
       }

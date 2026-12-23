@@ -237,6 +237,7 @@ function trackFetch(s, funnel = []) {
     return new Response(null, { status: 200 });
   } };
 }
+const ENV2 = () => TENV();
 const TENV = () => ({ SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_x', SLACK_WEBHOOK_URL: 'https://hooks.slack/x', ALERTS: kvt() });
 const TAT = (kst) => Date.parse(`2026-12-23T${String(kst).padStart(2, '0')}:00:30+09:00`) + 3600e3;  // kst 시 한 시간이 지난 뒤
 
@@ -258,7 +259,12 @@ test('checkTrack: 오류 비율 2배, 기록 끊김', async () => {
   assert.deepEqual(await checkTrack(TENV(), r.f, TAT(3)), [], '새벽은 견주지 않는다');
   const env = TENV(); await env.ALERTS.put('late:2026-12-23', '1');
   r = trackFetch(stats({ rows: 100 }));
-  assert.deepEqual(await checkTrack(env, r.f, TAT(7)), [], '발행이 늦은 날 메일 시간은 건너뛴다');
+  r = trackFetch(stats({ rows: 100 }));
+  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(7)), [], '7시는 그 시간에 판정하지 않는다');
+  r = trackFetch(stats({ rows: 100 }));
+  assert.deepEqual(await checkTrack(env, r.f, TAT(9)), ['rows'], '발행이 늦은 날은 9시 판정에서 7시를 건너뛴다');
+  r = trackFetch(stats({ rows: 100 }));
+  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(9)), ['rows', 'rows7'], '발행이 제때면 9시 판정에서 7시도 본다');
 });
 
 test('funnelDrops: 방문 100 이상인 날, 앞 7일 평균의 70% 미만인 단계만', () => {

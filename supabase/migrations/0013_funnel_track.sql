@@ -114,13 +114,13 @@ as $$
                                               else array['visit', 'app_first_open', 'app_open'] end))
      order by person, at),
   l as (
-    select distinct on (person) person, props->>'level' level
+    select distinct on (person) person, props->>'level' level, lang
       from public.dkh_ev where name = 'passage_open' and at >= p_from and at < p_to order by person, at),
   a as (
     select distinct on (person) person, app_ver from public.dkh_ev
      where app_ver is not null and at >= p_from and at < p_to order by person, at desc)
   select v.person, coalesce(v.src, case when v.surface = 'web' then 'direct' else 'app' end), v.campaign, v.kind,
-         coalesce(v.inapp, 'none'), l.level, v.lang, v.surface, a.app_ver
+         coalesce(v.inapp, 'none'), l.level, coalesce(l.lang, v.lang), v.surface, a.app_ver
     from v left join l using (person) left join a using (person);
 $$;
 revoke all on function public.dkh_people(timestamptz, timestamptz, text) from public, anon, authenticated;

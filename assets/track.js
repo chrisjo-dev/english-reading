@@ -182,7 +182,7 @@
     line_compare: function () { return null; },  // 문장 번호가 필요해 아래 누름에서 남긴다
     subscribe: function (p) { return ['subscribe_submit', { level: p.level }]; },
     feedback_copy: function () { return ['ask_copy', {}]; },
-    login_view: function (p) { return ['join_view', { from: p.from }]; },
+    login_view: function () { return null; },  // join_view 는 start() 가 직접 남긴다(이 파일이 join.js 보다 늦게 돌 수 있다)
     login_start: function (p) { return ['join_method', { method: p.provider }]; },
     sign_up: function (p) { setTimeout(identify, 500); return ['signup', { method: p.method }]; },
     login: function (p) { setTimeout(identify, 500); return ['login', { method: p.method }]; },
@@ -330,6 +330,7 @@
   // 가입 안(3절 D): 가입 뒤 화면 단계, 동의 칸 켬과 끔(전체 동의가 바꾼 칸도), 이메일 칸 상태(값은 모으지 않는다)
   var STEP = { '/join/agree/': 'agree', '/join/marketing/': 'marketing', '/join/email/': 'email', '/join/done/': 'done' }[location.pathname];
   if (STEP) T('join_step', { step: STEP });
+  if (location.pathname === '/join/' || location.pathname === '/login/') T('join_view', { from: new URLSearchParams(location.search).get('from') || (location.pathname === '/login/' ? 'login' : 'direct') });
   var AGREE = { agreeAge: 'agree_age', agreePriv: 'agree_priv', agreeMail: 'agree_mail', agreeAd: 'agree_ad' }, agreeWas = {};
   Object.keys(AGREE).forEach(function (k) { var x = D.getElementById(k); if (x) agreeWas[k] = x.checked; });
   D.addEventListener('change', function (e) {

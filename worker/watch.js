@@ -137,9 +137,14 @@ export async function checkTrack(env, fetchImpl = fetch, now = Date.now()) {
     if (await once(env, 'errrate', `🟠 오류를 겪은 사람 비율이 ${Math.round(rate * 100)}%예요(지난주 같은 시간 ${Math.round(before * 100)}%). ${ADMIN}#A08`, fetchImpl)) sent.push('errrate');
   }
   // 4) 8~23시 한 시간 줄 수가 지난주 같은 시간의 70% 미만. 메일 시간(7시)은 지난주와만 견주고, 발행이 늦은 날은 건너뛴다
-  const late = await env.ALERTS.get('late:' + kstDate(hour.getTime())).catch(() => null);
-  if (kh >= 7 && kh <= 23 && !(kh === 7 && late) && s.rows_week >= 50 && s.rows < 0.7 * s.rows_week) {
+  const drop = (x) => x.rows_week >= 50 && x.rows < 0.7 * x.rows_week;
+  if (kh >= 8 && kh <= 23 && drop(s)) {
     if (await once(env, 'rows', `🔴 행동 기록이 줄었어요: ${kh}시 ${s.rows}줄(지난주 같은 시간 ${s.rows_week}줄). 수집 스크립트나 Worker /track 을 봐 주세요.`, fetchImpl)) sent.push('rows');
+  }
+  if (kh === 9) {
+    const late = await env.ALERTS.get('late:' + kstDate(hour.getTime())).catch(() => null);
+    const s7 = late ? null : await rpc(env, 'dkh_alert_stats', { p_hour: new Date(hour.getTime() - 2 * 3600e3).toISOString() }, fetchImpl);
+    if (s7 && drop(s7) && await once(env, 'rows7', `🔴 메일 시간(7시) 행동 기록이 줄었어요: ${s7.rows}줄(지난주 같은 시간 ${s7.rows_week}줄). 메일 발송과 수집을 봐 주세요.`, fetchImpl)) sent.push('rows7');
   }
   // 3) 퍼널 한 단계 비율이 7일 평균보다 30% 넘게 떨어짐(그날 방문 100 이상). 한국 시간 9시에 어제 하루를 본다
   if (kh === 9) {
