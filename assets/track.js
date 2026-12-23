@@ -142,7 +142,7 @@
       origFetch(API + '/track/forget', { method: 'POST', body: JSON.stringify({ device: device, secret: secret }), headers: { 'Content-Type': 'text/plain' } }).catch(function () {});
     }
   }
-  W.dkhTrack = { isOff: isOff, setOff: setOff, device: function () { return device; }, nameOf: nameOf, flush: function () { flush(true); } };
+  W.dkhTrack = { isOff: isOff, setOff: setOff, device: function () { return device; }, flush: function () { flush(true); } };
   W.dkhT = T;
 
   // 이전에 못 보낸 줄
