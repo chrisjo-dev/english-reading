@@ -1,0 +1,690 @@
+{
+ "title_ko": "Sunday shopping in Advent in Austria",
+ "summary_ko": "A B1–B2 German text about a survey showing that fewer people in Austria support opening shops on Advent Sundays. Now 56 percent want shops closed on all Advent Sundays, up from 47 percent in 2024.",
+ "topic": "Sunday shopping",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "Sunday shopping",
+  "opening hours",
+  "Austrian opinion",
+  "society news"
+ ],
+ "words": [
+  [
+   "Geschäft",
+   "shop, store (neuter das, plural Geschäfte)"
+  ],
+  [
+   "Umfrage",
+   "survey, poll (feminine die, plural Umfragen)"
+  ],
+  [
+   "Zustimmung",
+   "approval, support (feminine die)"
+  ],
+  [
+   "befragen",
+   "to survey, to question"
+  ],
+  [
+   "Mehrheit",
+   "majority (feminine die, plural Mehrheiten)"
+  ],
+  [
+   "Unterschied",
+   "difference (masculine der, plural Unterschiede)"
+  ],
+  [
+   "Alter",
+   "age (neuter das)"
+  ],
+  [
+   "tatsächlich",
+   "actually, really"
+  ],
+  [
+   "gesellschaftlich",
+   "social, societal"
+  ],
+  [
+   "verweisen",
+   "to point to, to refer to"
+  ],
+  [
+   "verschieben",
+   "to shift, to postpone"
+  ],
+  [
+   "Gewinn",
+   "profit (masculine der, plural Gewinne)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Konjunktiv I for reported speech — sagte, ... sei",
+   "body": "In sentence 8, `Ernst Gittenberger sagte, die Sonntagsöffnung sei auch und vor allem ein gesellschaftliches Thema`, `sei` is the Konjunktiv I form of `sein`. News texts use `sei` instead of `ist` to mark that this is someone else's statement. Without `dass`, the verb `sei` stays in second position. The basic text says the same thing with a dass clause: `sagt, dass es ... ein gesellschaftliches Thema ist`."
+  },
+  {
+   "title": "A long participle phrase before the noun — Eine ... durchgeführte Umfrage",
+   "body": "In sentence 2, `Eine im November 2026 von der Universität Linz durchgeführte Umfrage`, a whole description ('carried out by the University of Linz in November 2026') sits between the article `Eine` and the noun `Umfrage`. The key is the past participle `durchgeführt` (from durchführen, to carry out) with the adjective ending `-e`. When you see an article, hold on until the noun appears, then read the block in between as 'a survey that was carried out ...'."
+  }
+ ],
+ "answers": [
+  "In Advent, the question comes up in Austria of whether shops should also open on the Sundays before Christmas.",
+  "A survey carried out by the University of Linz in November 2026 now shows that support for this has clearly fallen.",
+  "For the study, around 1,000 people aged 16 to 74 were surveyed online, just as two years earlier.",
+  "A majority of 56 percent now want shops to stay closed on all Advent Sundays; in 2024 it was only 47 percent.",
+  "There are big differences between Vienna, where 57 percent are in favor of open Sundays, and the other federal states at 40 percent.",
+  "Age plays a role: 68 percent of 16- to 24-year-olds are in favor, but only 30 percent of 65- to 74-year-olds.",
+  "Only 36 percent of respondents would actually go shopping on an Advent Sunday; two years ago it was still 40 percent.",
+  "Retail researcher Ernst Gittenberger said that Sunday opening is also, and above all, a social issue.",
+  "For Vienna, he points to tourism: in December 2025 alone, the city counted around 910,000 guest arrivals.",
+  "Institute head Christoph Teller says: if customers merely shifted their shopping to Sunday, the extra costs could quickly eat up the profit."
+ ],
+ "advanced": [
+  {
+   "meaning": "respondent",
+   "confuse": "It changes like an adjective: der Befragte, ein Befragter, die Befragten.",
+   "example_ko": "Half of the respondents prefer to shop on Saturday.",
+   "word": "Befragte",
+   "example": "Die Hälfte der **Befragten** kauft lieber am Samstag ein."
+  },
+  {
+   "meaning": "opening hours",
+   "confuse": null,
+   "example_ko": "The opening hours are on the shop's website.",
+   "word": "Öffnungszeit",
+   "example": "Die **Öffnungszeiten** stehen auf der Website des Geschäfts."
+  },
+  {
+   "meaning": "retail trade",
+   "confuse": "Its opposite is Großhandel (wholesale trade).",
+   "example_ko": "Retail makes the most sales in December.",
+   "word": "Einzelhandel",
+   "example": "Der **Einzelhandel** macht im Dezember den meisten Umsatz."
+  },
+  {
+   "meaning": "sales, turnover",
+   "confuse": "Gewinn (profit) is what is left after costs are subtracted from sales.",
+   "example_ko": "High sales don't always mean high profit.",
+   "word": "Umsatz",
+   "example": "Ein hoher **Umsatz** bedeutet nicht immer einen hohen Gewinn."
+  },
+  {
+   "meaning": "rural",
+   "confuse": "Its opposite is städtisch (urban).",
+   "example_ko": "In rural areas, many shops close early.",
+   "word": "ländlich",
+   "example": "In **ländlichen** Gegenden sind viele Läden früh geschlossen."
+  },
+  {
+   "meaning": "closing day, day off",
+   "confuse": null,
+   "example_ko": "Monday is the closing day at our bakery.",
+   "word": "Ruhetag",
+   "example": "Montag ist bei unserem Bäcker **Ruhetag**."
+  },
+  {
+   "meaning": "to support, to be in favor of",
+   "confuse": "Its opposite is ablehnen (to reject, to oppose).",
+   "example_ko": "Many young people support longer opening hours.",
+   "word": "befürworten",
+   "example": "Viele junge Leute **befürworten** längere Öffnungszeiten."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im Advent",
+     "In Advent"
+    ],
+    [
+     "stellt sich",
+     "stands"
+    ],
+    [
+     "in Österreich",
+     "in Austria"
+    ],
+    [
+     "die Frage,",
+     "the question"
+    ],
+    [
+     "ob **Geschäfte**",
+     "whether shops"
+    ],
+    [
+     "auch an den Sonntagen",
+     "on Sundays too"
+    ],
+    [
+     "vor Weihnachten",
+     "before Christmas"
+    ],
+    [
+     "öffnen sollen.",
+     "should open"
+    ]
+   ]
+  },
+  {
+   "en": "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
+   "b2": true,
+   "chunks": [
+    [
+     "Eine im November 2026",
+     "A ... in November 2026"
+    ],
+    [
+     "von der Universität Linz",
+     "by the University of Linz"
+    ],
+    [
+     "durchgeführte **Umfrage**",
+     "carried out survey"
+    ],
+    [
+     "zeigt nun,",
+     "now shows"
+    ],
+    [
+     "dass die **Zustimmung** dazu",
+     "that the approval for it"
+    ],
+    [
+     "deutlich gesunken ist.",
+     "has clearly fallen"
+    ]
+   ]
+  },
+  {
+   "en": "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für die Studie",
+     "For the study"
+    ],
+    [
+     "wurden rund 1.000 Menschen",
+     "around 1,000 people were"
+    ],
+    [
+     "zwischen 16 und 74 Jahren",
+     "aged 16 to 74"
+    ],
+    [
+     "online **befragt**,",
+     "surveyed online"
+    ],
+    [
+     "genau wie schon",
+     "just as"
+    ],
+    [
+     "zwei Jahre zuvor.",
+     "two years earlier"
+    ]
+   ]
+  },
+  {
+   "en": "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent.",
+   "b2": false,
+   "chunks": [
+    [
+     "Inzwischen wünscht sich",
+     "Now ... wish"
+    ],
+    [
+     "eine **Mehrheit** von 56 Prozent,",
+     "a majority of 56 percent"
+    ],
+    [
+     "dass die Läden",
+     "that the shops"
+    ],
+    [
+     "an allen Adventsonntagen",
+     "on all Advent Sundays"
+    ],
+    [
+     "geschlossen bleiben;",
+     "stay closed"
+    ],
+    [
+     "2024 waren es",
+     "in 2024 it was"
+    ],
+    [
+     "nur 47 Prozent.",
+     "only 47 percent"
+    ]
+   ]
+  },
+  {
+   "en": "Große **Unterschiede** gibt es zwischen Wien, wo 57 Prozent für offene Sonntage sind, und den übrigen Bundesländern mit 40 Prozent.",
+   "b2": false,
+   "chunks": [
+    [
+     "Große **Unterschiede**",
+     "Big differences"
+    ],
+    [
+     "gibt es",
+     "there are"
+    ],
+    [
+     "zwischen Wien,",
+     "between Vienna"
+    ],
+    [
+     "wo 57 Prozent",
+     "where 57 percent"
+    ],
+    [
+     "für offene Sonntage sind,",
+     "are for open Sundays"
+    ],
+    [
+     "und den übrigen Bundesländern",
+     "and the other federal states"
+    ],
+    [
+     "mit 40 Prozent.",
+     "at 40 percent"
+    ]
+   ]
+  },
+  {
+   "en": "Das **Alter** spielt eine Rolle: Von den 16- bis 24-Jährigen sind 68 Prozent dafür, von den 65- bis 74-Jährigen nur 30 Prozent.",
+   "b2": false,
+   "chunks": [
+    [
+     "Das **Alter**",
+     "Age"
+    ],
+    [
+     "spielt eine Rolle:",
+     "plays a role"
+    ],
+    [
+     "Von den 16- bis 24-Jährigen",
+     "Of the 16- to 24-year-olds"
+    ],
+    [
+     "sind 68 Prozent dafür,",
+     "68 percent are in favor"
+    ],
+    [
+     "von den 65- bis 74-Jährigen",
+     "of the 65- to 74-year-olds"
+    ],
+    [
+     "nur 30 Prozent.",
+     "only 30 percent"
+    ]
+   ]
+  },
+  {
+   "en": "Nur 36 Prozent der Befragten würden an einem Adventsonntag **tatsächlich** einkaufen gehen, vor zwei Jahren waren es noch 40 Prozent.",
+   "b2": true,
+   "chunks": [
+    [
+     "Nur 36 Prozent",
+     "Only 36 percent"
+    ],
+    [
+     "der Befragten",
+     "of the respondents"
+    ],
+    [
+     "würden an einem Adventsonntag",
+     "would on an Advent Sunday"
+    ],
+    [
+     "**tatsächlich** einkaufen gehen,",
+     "actually go shopping"
+    ],
+    [
+     "vor zwei Jahren",
+     "two years ago"
+    ],
+    [
+     "waren es noch 40 Prozent.",
+     "it was still 40 percent"
+    ]
+   ]
+  },
+  {
+   "en": "Der Handelsforscher Ernst Gittenberger sagte, die Sonntagsöffnung sei auch und vor allem ein **gesellschaftliches** Thema.",
+   "b2": false,
+   "chunks": [
+    [
+     "Der Handelsforscher",
+     "The retail researcher"
+    ],
+    [
+     "Ernst Gittenberger sagte,",
+     "Ernst Gittenberger said"
+    ],
+    [
+     "die Sonntagsöffnung sei",
+     "Sunday opening is"
+    ],
+    [
+     "auch und vor allem",
+     "also and above all"
+    ],
+    [
+     "ein **gesellschaftliches** Thema.",
+     "a social issue"
+    ]
+   ]
+  },
+  {
+   "en": "Für Wien **verweist** er auf den Tourismus, denn allein im Dezember 2025 zählte die Stadt rund 910.000 Ankünfte von Gästen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Für Wien",
+     "For Vienna"
+    ],
+    [
+     "**verweist** er",
+     "he points"
+    ],
+    [
+     "auf den Tourismus,",
+     "to tourism"
+    ],
+    [
+     "denn allein im Dezember 2025",
+     "because in December 2025 alone"
+    ],
+    [
+     "zählte die Stadt",
+     "the city counted"
+    ],
+    [
+     "rund 910.000 Ankünfte von Gästen.",
+     "around 910,000 guest arrivals"
+    ]
+   ]
+  },
+  {
+   "en": "Institutsleiter Christoph Teller meint: Wenn Kunden ihre Einkäufe nur auf den Sonntag **verschieben** würden, könnten die Zusatzkosten den **Gewinn** schnell auffressen.",
+   "b2": true,
+   "chunks": [
+    [
+     "Institutsleiter Christoph Teller meint:",
+     "Institute head Christoph Teller says"
+    ],
+    [
+     "Wenn Kunden",
+     "If customers"
+    ],
+    [
+     "ihre Einkäufe nur",
+     "their shopping only"
+    ],
+    [
+     "auf den Sonntag **verschieben** würden,",
+     "shifted to Sunday"
+    ],
+    [
+     "könnten die Zusatzkosten",
+     "the extra costs could"
+    ],
+    [
+     "den **Gewinn**",
+     "the profit"
+    ],
+    [
+     "schnell auffressen.",
+     "quickly eat up"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In Austria, people ask in Advent: should shops open on Sunday?",
+    "A survey from Linz shows that approval has fallen.",
+    "The researchers surveyed around 1,000 people online.",
+    "Now the majority is against it: 56 percent; in 2024 it was 47 percent.",
+    "There is a big difference: in Vienna 57 percent are in favor, elsewhere 40.",
+    "Age matters too: young people are in favor much more often.",
+    "Only 36 percent want to actually go shopping on an Advent Sunday.",
+    "A researcher says that it is above all a social issue.",
+    "He points to the many tourists in Vienna in December.",
+    "The institute head says: if customers only shift their shopping, there may be no profit."
+   ],
+   "sentences": [
+    {
+     "en": "In Österreich fragt man im Advent: Sollen **Geschäfte** am Sonntag öffnen?",
+     "chunks": [
+      [
+       "In Österreich",
+       "In Austria"
+      ],
+      [
+       "fragt man",
+       "people ask"
+      ],
+      [
+       "im Advent:",
+       "in Advent"
+      ],
+      [
+       "Sollen **Geschäfte**",
+       "Should shops"
+      ],
+      [
+       "am Sonntag öffnen?",
+       "open on Sunday?"
+      ]
+     ]
+    },
+    {
+     "en": "Eine **Umfrage** aus Linz zeigt, dass die **Zustimmung** gesunken ist.",
+     "chunks": [
+      [
+       "Eine **Umfrage** aus Linz",
+       "A survey from Linz"
+      ],
+      [
+       "zeigt,",
+       "shows"
+      ],
+      [
+       "dass die **Zustimmung**",
+       "that approval"
+      ],
+      [
+       "gesunken ist.",
+       "has fallen"
+      ]
+     ]
+    },
+    {
+     "en": "Die Forscher haben rund 1.000 Menschen online **befragt**.",
+     "chunks": [
+      [
+       "Die Forscher",
+       "The researchers"
+      ],
+      [
+       "haben rund 1.000 Menschen",
+       "surveyed around 1,000 people"
+      ],
+      [
+       "online **befragt**.",
+       "online"
+      ]
+     ]
+    },
+    {
+     "en": "Jetzt ist die **Mehrheit** dagegen: 56 Prozent, im Jahr 2024 waren es 47 Prozent.",
+     "chunks": [
+      [
+       "Jetzt ist die **Mehrheit**",
+       "Now the majority is"
+      ],
+      [
+       "dagegen:",
+       "against it"
+      ],
+      [
+       "56 Prozent,",
+       "56 percent"
+      ],
+      [
+       "im Jahr 2024",
+       "in 2024"
+      ],
+      [
+       "waren es 47 Prozent.",
+       "it was 47 percent"
+      ]
+     ]
+    },
+    {
+     "en": "Es gibt einen großen **Unterschied**: In Wien sind 57 Prozent dafür, sonst 40.",
+     "chunks": [
+      [
+       "Es gibt",
+       "There is"
+      ],
+      [
+       "einen großen **Unterschied**:",
+       "a big difference"
+      ],
+      [
+       "In Wien",
+       "In Vienna"
+      ],
+      [
+       "sind 57 Prozent dafür,",
+       "57 percent are in favor"
+      ],
+      [
+       "sonst 40.",
+       "elsewhere 40"
+      ]
+     ]
+    },
+    {
+     "en": "Auch das **Alter** ist wichtig: Junge Menschen sind viel öfter dafür.",
+     "chunks": [
+      [
+       "Auch das **Alter**",
+       "Age, too,"
+      ],
+      [
+       "ist wichtig:",
+       "matters"
+      ],
+      [
+       "Junge Menschen",
+       "Young people"
+      ],
+      [
+       "sind viel öfter dafür.",
+       "are in favor much more often"
+      ]
+     ]
+    },
+    {
+     "en": "Nur 36 Prozent wollen am Adventsonntag **tatsächlich** einkaufen gehen.",
+     "chunks": [
+      [
+       "Nur 36 Prozent",
+       "Only 36 percent"
+      ],
+      [
+       "wollen am Adventsonntag",
+       "want on an Advent Sunday"
+      ],
+      [
+       "**tatsächlich** einkaufen gehen.",
+       "to actually go shopping"
+      ]
+     ]
+    },
+    {
+     "en": "Ein Forscher sagt, dass es vor allem ein **gesellschaftliches** Thema ist.",
+     "chunks": [
+      [
+       "Ein Forscher sagt,",
+       "A researcher says"
+      ],
+      [
+       "dass es vor allem",
+       "that it is above all"
+      ],
+      [
+       "ein **gesellschaftliches** Thema ist.",
+       "a social issue"
+      ]
+     ]
+    },
+    {
+     "en": "Er **verweist** auf die vielen Touristen in Wien im Dezember.",
+     "chunks": [
+      [
+       "Er **verweist**",
+       "He points"
+      ],
+      [
+       "auf die vielen Touristen",
+       "to the many tourists"
+      ],
+      [
+       "in Wien",
+       "in Vienna"
+      ],
+      [
+       "im Dezember.",
+       "in December"
+      ]
+     ]
+    },
+    {
+     "en": "Der Institutsleiter meint: Wenn Kunden nur ihre Einkäufe **verschieben**, gibt es vielleicht keinen **Gewinn**.",
+     "chunks": [
+      [
+       "Der Institutsleiter meint:",
+       "The institute head says"
+      ],
+      [
+       "Wenn Kunden",
+       "If customers"
+      ],
+      [
+       "nur ihre Einkäufe **verschieben**,",
+       "only shift their shopping"
+      ],
+      [
+       "gibt es vielleicht",
+       "there may be"
+      ],
+      [
+       "keinen **Gewinn**.",
+       "no profit"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

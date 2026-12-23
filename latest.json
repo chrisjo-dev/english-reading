@@ -1,16 +1,16 @@
 {
- "date": "2026-12-22",
- "words_total": 1946,
+ "date": "2026-12-23",
+ "words_total": 1980,
  "langs": {
   "en": {
-   "count": 81,
-   "latest": "2026-12-22",
-   "topic": "전자레인지",
+   "count": 82,
+   "latest": "2026-12-23",
+   "topic": "제설차 이름",
    "sentences": [
-    "Most people use a microwave oven to warm up **leftovers** in a minute or two, but few stop to ask how it actually works.",
-    "Inside the box, a small part called a **magnetron** turns electricity into microwaves, an **invisible** form of energy.",
-    "The waves travel into the food and work mainly on water, which is found in almost everything we eat.",
-    "Each water **molecule** has a slightly positive end and a slightly negative end, a bit like a tiny magnet."
+    "Every winter, St. Louis sends out **snowplows** to clear its roads, and this year some of them will get fun new names.",
+    "Earlier this month, the city's street department asked residents to **suggest** names for eight vehicles in its snow-fighting fleet.",
+    "The rules were simple: each person could send only one name, and it had to be 30 **characters** or fewer, including spaces.",
+    "Names that were rude, political, or based on real people or brands were not **allowed**."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "대부분의 사람들은 남은 음식을 1~2분 만에 데우려고 전자레인지를 쓰지만, 그것이 실제로 어떻게 작동하는지 멈춰서 묻는 사람은 드물다.",
+   "answer": "매년 겨울 세인트루이스는 도로를 치우려고 제설차를 내보내는데, 올해는 그중 몇 대가 재미있는 새 이름을 얻게 된다.",
    "words": [
     [
-     "leftovers",
-     "남은 음식"
+     "snowplow",
+     "제설차"
     ],
     [
-     "magnetron",
-     "마그네트론"
+     "suggest",
+     "제안하다"
     ],
     [
-     "invisible",
-     "보이지 않는"
+     "character",
+     "글자, 문자"
     ],
     [
-     "molecule",
-     "분자"
+     "allow",
+     "허용하다"
     ],
     [
-     "rotate",
-     "회전하다"
+     "committee",
+     "위원회"
     ],
     [
-     "bump",
-     "부딪치다"
+     "shortlist",
+     "최종 후보 명단"
     ],
     [
-     "spread",
-     "퍼지다"
+     "vote",
+     "투표하다"
     ],
     [
-     "bond",
-     "(화학) 결합"
+     "announce",
+     "발표하다"
     ],
     [
-     "accident",
-     "우연, 사고"
+     "crew",
+     "작업반, 작업자들"
     ],
     [
-     "engineer",
-     "기술자, 공학자"
+     "pride",
+     "자부심"
     ],
     [
-     "melt",
-     "녹다"
+     "come up with",
+     "생각해 내다 (과거 came up with)"
     ]
    ],
    "review": {
@@ -72,14 +72,14 @@
    }
   },
   "ja": {
-   "count": 80,
-   "latest": "2026-12-22",
-   "topic": "해넘이 소바",
+   "count": 81,
+   "latest": "2026-12-23",
+   "topic": "M-1 그랑프리",
    "sentences": [
-    "{日本|にほん}では12{月|がつ}31{日|にち}の**{大|おお}みそか**に{食|た}べるそばを「{年越|としこ}しそば」と{呼|よ}び、{多|おお}くの{家|いえ}で{用意|ようい}します。",
-    "{年越|としこ}しそばは{江戸時代|えどじだい}に{始|はじ}まった**{習慣|しゅうかん}**で、もとは{大|おお}みそかの{夜|よる}のお{祝|いわ}いの{料理|りょうり}だったそうです。",
-    "そばは**{細|ほそ}く**て{長|なが}いので、**{長生|ながい}き**や{幸|しあわ}せが{長|なが}く{続|つづ}くことを{願|ねが}って{食|た}べると{言|い}われています。",
-    "また、ほかの{麺|めん}より**{切|き}れ**やすいことから、{一年|いちねん}の**{苦労|くろう}**を{断|た}ち{切|き}るという{意味|いみ}もあると{考|かんが}えられています。"
+    "12{月|がつ}20{日|はつか}の{夜|よる}、**{漫才|まんざい}**の{日本一|にっぽんいち}を{決|き}める「M-1グランプリ」の**{決勝|けっしょう}**が{行|おこな}われました。",
+    "{会場|かいじょう}は{東京|とうきょう}の{六本木|ろっぽんぎ}にあるテレビ{朝日|あさひ}で、10{組|くみ}のコンビが{最後|さいご}の{舞台|ぶたい}に{立|た}ちました。",
+    "{漫才|まんざい}は、ふつう2{人|ふたり}が{舞台|ぶたい}の{上|うえ}で{面白|おもしろ}い{会話|かいわ}をして、{客|きゃく}を**{笑|わら}わせる**{芸|げい}です。",
+    "{今年|ことし}は、プロとアマチュアを{合|あ}わせて、これまでで{一番|いちばん}{多|おお}い1{万|まん}2663{組|くみ}が**{申|もう}し{込|こ}み**ました。"
    ],
    "chips": [
     "10문장",
@@ -87,51 +87,51 @@
     "N3 문법 3문장",
     "약 7분"
    ],
-   "answer": "일본에서는 12월 31일 섣달그믐에 먹는 메밀국수를 '도시코시소바'라고 부르며, 많은 집에서 준비합니다.",
+   "answer": "12월 20일 밤, 만담 일본 1위를 가리는 'M-1 그랑프리' 결승이 열렸습니다.",
    "words": [
     [
-     "{大|おお}みそか",
-     "섣달그믐"
+     "{漫才|まんざい}",
+     "만담, 만자이"
     ],
     [
-     "{習慣|しゅうかん}",
-     "습관, 풍습"
+     "{決勝|けっしょう}",
+     "결승"
     ],
     [
-     "{細|ほそ}い",
-     "가늘다"
+     "{笑|わら}わせる",
+     "웃기다"
     ],
     [
-     "{長生|ながい}き",
-     "장수"
+     "{申|もう}し{込|こ}む",
+     "신청하다"
     ],
     [
-     "{切|き}れる",
-     "끊어지다"
+     "{結成|けっせい}する",
+     "결성하다"
     ],
     [
-     "{苦労|くろう}",
-     "고생"
+     "{条件|じょうけん}",
+     "조건"
     ],
     [
-     "{家庭|かてい}",
-     "가정"
+     "{予選|よせん}",
+     "예선"
     ],
     [
-     "{決|き}まり",
-     "규칙, 정해진 것"
+     "{敗者復活戦|はいしゃふっかつせん}",
+     "패자 부활전"
     ],
     [
-     "{早|はや}め",
-     "조금 일찍"
+     "{優勝|ゆうしょう}する",
+     "우승하다"
     ],
     [
-     "{割合|わりあい}",
-     "비율"
+     "{賞金|しょうきん}",
+     "상금"
     ],
     [
-     "{茹|ゆ}でる",
-     "삶다, 데치다"
+     "{感動|かんどう}する",
+     "감동하다"
     ]
    ],
    "review": {
@@ -141,14 +141,14 @@
    }
   },
   "de": {
-   "count": 56,
-   "latest": "2026-12-22",
-   "topic": "크리스트킨트",
+   "count": 57,
+   "latest": "2026-12-23",
+   "topic": "일요일 영업",
    "sentences": [
-    "Wer in Deutschland fragt, wer an Weihnachten die **Geschenke** bringt, bekommt je nach Region ganz unterschiedliche Antworten.",
-    "Ursprünglich **beschenkte** der heilige Nikolaus die Kinder, und zwar schon seit dem 12. Jahrhundert am 6. Dezember.",
-    "Martin Luther lehnte jedoch die **Verehrung** von Heiligen ab, deshalb verlor der Nikolaus in evangelischen Familien an Bedeutung.",
-    "Forschern zufolge gab es in Luthers Familie ab 1531 Geschenke im Namen des „Heiligen Christ“ statt des Nikolaus."
+    "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
+    "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
+    "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
+    "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent."
    ],
    "chips": [
     "10문장",
@@ -156,51 +156,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "독일에서 크리스마스에 누가 선물을 가져오는지 물으면, 지역에 따라 아주 다른 대답을 듣게 됩니다.",
+   "answer": "대림절이 되면 오스트리아에서는 성탄절 전 일요일에도 가게가 문을 열어야 하는지라는 질문이 나옵니다.",
    "words": [
     [
-     "Geschenk",
-     "선물 (중성 das, 복수 Geschenke)"
+     "Geschäft",
+     "가게, 상점 (중성 das, 복수 Geschäfte)"
     ],
     [
-     "beschenken",
-     "선물하다"
+     "Umfrage",
+     "설문 조사 (여성 die, 복수 Umfragen)"
     ],
     [
-     "Verehrung",
-     "숭배, 공경 (여성 die)"
+     "Zustimmung",
+     "찬성, 동의 (여성 die)"
     ],
     [
-     "erfinden",
-     "발명하다, 만들어 내다"
+     "befragen",
+     "묻다, 조사하다"
     ],
     [
-     "Beleg",
-     "증거, 근거 (남성 der, 복수 Belege)"
+     "Mehrheit",
+     "다수, 과반수 (여성 die, 복수 Mehrheiten)"
     ],
     [
-     "engelhaft",
-     "천사 같은"
+     "Unterschied",
+     "차이 (남성 der, 복수 Unterschiede)"
     ],
     [
-     "heimlich",
-     "몰래, 남모르게"
+     "Alter",
+     "나이 (중성 das)"
     ],
     [
-     "Bescherung",
-     "(크리스마스) 선물 나누기 (여성 die)"
+     "tatsächlich",
+     "실제로"
     ],
     [
-     "Gegend",
-     "지역, 지방 (여성 die, 복수 Gegenden)"
+     "gesellschaftlich",
+     "사회적인"
     ],
     [
-     "Gegenteil",
-     "반대 (중성 das)"
+     "verweisen",
+     "가리키다, 언급하다"
     ],
     [
-     "Weihnachtsmann",
-     "산타클로스 (남성 der, 복수 Weihnachtsmänner)"
+     "verschieben",
+     "옮기다, 미루다"
+    ],
+    [
+     "Gewinn",
+     "이익, 수익 (남성 der, 복수 Gewinne)"
     ]
    ],
    "review": {
@@ -211,6 +215,21 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2026-12-23",
+   "topic": "제설차 이름"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-23",
+   "topic": "M-1 그랑프리"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-23",
+   "topic": "일요일 영업"
+  },
   {
    "lang": "en",
    "day": "2026-12-22",
@@ -300,24 +319,9 @@
    "lang": "de",
    "day": "2026-12-17",
    "topic": "남은 휴가"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-16",
-   "topic": "연말 감정 조사"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-16",
-   "topic": "합격 기원 차표"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-16",
-   "topic": "성탄 방학"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-22/en/"
+  "en": "/ja/2026-12-23/en/"
  }
 }

@@ -1,0 +1,145 @@
+{
+ "title_ko": "M-1 Grand Prix: Japan's Top Manzai Duo",
+ "summary_ko": "This JLPT N3 Japanese reading covers the 2026 M-1 Grand Prix final, the contest that picks Japan's best manzai comedy duo. In a contest with a record 12,663 entries, the duo Gokai Captain, formed in 2019, won and received a 10 million yen prize.",
+ "topic": "M-1 Grand Prix",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "manzai",
+  "comedy duo",
+  "prize money",
+  "entertainment news"
+ ],
+ "words": [
+  [
+   "{漫才|まんざい}",
+   "manzai (stand-up comedy duo)"
+  ],
+  [
+   "{決勝|けっしょう}",
+   "final (match)"
+  ],
+  [
+   "{笑|わら}わせる",
+   "to make someone laugh"
+  ],
+  [
+   "{申|もう}し{込|こ}む",
+   "to apply, to sign up"
+  ],
+  [
+   "{結成|けっせい}する",
+   "to form (a group)"
+  ],
+  [
+   "{条件|じょうけん}",
+   "condition"
+  ],
+  [
+   "{予選|よせん}",
+   "preliminary round"
+  ],
+  [
+   "{敗者復活戦|はいしゃふっかつせん}",
+   "repechage, second-chance round"
+  ],
+  [
+   "{優勝|ゆうしょう}する",
+   "to win (a championship)"
+  ],
+  [
+   "{賞金|しょうきん}",
+   "prize money"
+  ],
+  [
+   "{感動|かんどう}する",
+   "to be moved"
+  ]
+ ],
+ "points": [
+  {
+   "title": "The passive form, common in news",
+   "body": "`{行|おこな}われました` (was held), `{選|えら}ばれた` (was chosen) and `{贈|おく}られました` (was given) are all passive. News often uses the passive, as in `～が{行|おこな}われる`, because the event matters more than who did it. For group 1 verbs, change the last sound to the あ row and add `れる`: `{行|おこな}う→{行|おこな}われる`."
+  },
+  {
+   "title": "The causative `{笑|わら}わせる`",
+   "body": "`{客|きゃく}を{笑|わら}わせる` means \"to make the audience laugh.\" For group 1 verbs, the causative is the あ row + `せる`: `{笑|わら}う→{笑|わら}わせる`. The person who is made to laugh takes `を`. Also, `えぐい` in the quote is slang used by young people, meaning something like \"insane\" or \"unreal.\""
+  }
+ ],
+ "answers": [
+  "On the night of December 20, the final of the \"M-1 Grand Prix,\" which decides Japan's number one manzai act, was held.",
+  "The venue was TV Asahi in Roppongi, Tokyo, and 10 comedy duos stood on the final stage.",
+  "Manzai is usually a performance in which two people make the audience laugh with a funny conversation on stage.",
+  "This year, a record 12,663 teams, professionals and amateurs combined, applied.",
+  "However, there is a condition: only people within 15 years of forming their duo can take part.",
+  "Nine teams that won through the preliminaries and one team chosen in the repechage round went on to the final.",
+  "Of those 10 teams, the winners were the two members of Gokai Captain, who formed their duo in 2019.",
+  "The two winners were given 10 million yen in prize money as a sign of being Japan's number one.",
+  "Be-yan, 32, looked deeply moved and said, \"Amazing, insane, thank you.\"",
+  "His partner, Yamashita Gamble Gorilla, said, \"I'm glad I kept working hard in Osaka.\""
+ ],
+ "advanced": [
+  {
+   "word": "{出場|しゅつじょう}",
+   "meaning": "appearance (in a contest), participation",
+   "confuse": "{出演|しゅつえん} means appearing on TV or on stage as a performer; {出場|しゅつじょう} means taking part in a contest or match.",
+   "example": "M-1に**{出場|しゅつじょう}**できるのは、{結成|けっせい}15{年|ねん}{以内|いない}のコンビです。",
+   "example_ko": "Only duos formed within the last 15 years can enter M-1."
+  },
+  {
+   "word": "{過去最多|かこさいた}",
+   "meaning": "the most ever, a record number",
+   "confuse": null,
+   "example": "{今年|ことし}は**{過去最多|かこさいた}**の1{万|まん}2663{組|くみ}が{申|もう}し{込|こ}みました。",
+   "example_ko": "This year, a record 12,663 teams applied."
+  },
+  {
+   "word": "{相方|あいかた}",
+   "meaning": "partner (in a comedy duo)",
+   "confuse": null,
+   "example": "べーやんさんの**{相方|あいかた}**は、{山下|やました}ギャンブルゴリラさんです。",
+   "example_ko": "Be-yan's partner is Yamashita Gamble Gorilla."
+  },
+  {
+   "word": "{獲得|かくとく}する",
+   "meaning": "to win, to gain",
+   "confuse": null,
+   "example": "{豪快|ごうかい}キャプテンは{賞金|しょうきん}1000{万円|まんえん}を**{獲得|かくとく}**しました。",
+   "example_ko": "Gokai Captain won 10 million yen in prize money."
+  },
+  {
+   "word": "{勝|か}ち{抜|ぬ}く",
+   "meaning": "to win through, to survive (a series of rounds)",
+   "confuse": "{勝|か}ち{上|あ}がる focuses on moving up to the next stage; {勝|か}ち{抜|ぬ}く focuses on winning again and again.",
+   "example": "{予選|よせん}を**{勝|か}ち{抜|ぬ}いた**9{組|くみ}が{決勝|けっしょう}に{進|すす}みました。",
+   "example_ko": "Nine teams that won through the preliminaries went on to the final."
+  },
+  {
+   "word": "{喜|よろこ}びを{語|かた}る",
+   "meaning": "to speak of one's joy",
+   "confuse": null,
+   "example": "{二人|ふたり}は{優勝|ゆうしょう}の**{喜|よろこ}びを{語|かた}りました**。",
+   "example_ko": "The two talked about the joy of winning."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the night of December 20, there was the final of the manzai contest \"M-1 Grand Prix.\"",
+    "The place was a TV station in Tokyo, and 10 teams took part.",
+    "Manzai is when two people talk and make people laugh.",
+    "This year, 12,663 teams applied.",
+    "There is a rule that duos can enter only up to 15 years after forming.",
+    "Nine teams came from the preliminaries, and one team came from a second-chance match.",
+    "The two members of Gokai Captain won.",
+    "The two received 10 million yen in prize money.",
+    "Be-yan was moved and said, \"Amazing, insane, thank you.\"",
+    "Yamashita Gamble Gorilla said, \"I'm glad I kept working hard in Osaka.\""
+   ]
+  }
+ }
+}

@@ -6,7 +6,31 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>시민이 이름 짓는 제설차: 영어 독해 B1~B2, 2026년 12월 23일</title>
+    <link>https://dokhaehanip.com/en/2026-12-23/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/en/2026-12-23/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+    <category>영어</category>
+    <description>B1~B2 영어 읽기 — 시민이 이름 짓는 제설차. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
+  <item>
+    <title>만담 최강자를 가린 M-1 그랑프리: 일본어 독해 JLPT N3, 2026년 12월 23일</title>
+    <link>https://dokhaehanip.com/ja/2026-12-23/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-23/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+    <category>일본어</category>
+    <description>JLPT N3 일본어 읽기 — 만담 최강자를 가린 M-1 그랑프리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
+  <item>
+    <title>오스트리아 대림절 일요일 영업: 독일어 독해 B1~B2, 2026년 12월 23일</title>
+    <link>https://dokhaehanip.com/de/2026-12-23/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-23/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 오스트리아 대림절 일요일 영업. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>물 분자를 흔드는 전자레인지: 영어 독해 B1~B2, 2026년 12월 22일</title>
     <link>https://dokhaehanip.com/en/2026-12-22/</link>
@@ -222,30 +246,6 @@
     <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
     <category>독일어</category>
     <description>B1~B2 독일어 읽기 — 바꾸기 쉬워지는 기기 배터리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>연락 끊긴 조원과 나눈 대화: 영어 독해 B1~B2, 2026년 12월 13일</title>
-    <link>https://dokhaehanip.com/en/2026-12-13/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/en/2026-12-13/</guid>
-    <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
-    <category>영어</category>
-    <description>B1~B2 영어 읽기 — 연락 끊긴 조원과 나눈 대화. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>처음 맡은 회사 송년회 총무: 일본어 독해 JLPT N3, 2026년 12월 13일</title>
-    <link>https://dokhaehanip.com/ja/2026-12-13/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-13/</guid>
-    <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
-    <category>일본어</category>
-    <description>JLPT N3 일본어 읽기 — 처음 맡은 회사 송년회 총무. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>동료 집에서 구운 성탄 쿠키: 독일어 독해 B1~B2, 2026년 12월 13일</title>
-    <link>https://dokhaehanip.com/de/2026-12-13/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-13/</guid>
-    <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 동료 집에서 구운 성탄 쿠키. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
