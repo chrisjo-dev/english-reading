@@ -1157,7 +1157,7 @@ def write_sitemap():
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n", encoding="utf-8")
     # 구글은 RSS 도 사이트맵으로 읽는다. llms.txt 는 정해진 지시어가 없어 주석으로만 알린다
     # Content-Signal: 검색, AI 답변 인용, AI 학습 모두 허용(운영자 결정, 2026-11-12)
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\n"
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /admin/\n\n"  # admin: 운영 화면
                                      f"Sitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/rss.xml\n"
                                      f"# llms.txt: {SITE}/llms.txt\n", encoding="utf-8")
     items = feed_items(by_lang)
