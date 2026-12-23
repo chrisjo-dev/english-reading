@@ -2,6 +2,14 @@
 // 숫자는 계정 기록과 이 기기 기록을 합친 값(dkhAuth.sync)으로 센다.
 (function () {
   "use strict";
+  // 이용 기록 보내기 스위치(계획 docs/funnel-analytics-plan.md 10절). 로그인과 상관없이 이 기기 설정이다
+  (function () {
+    var b = document.getElementById("trackTg");
+    if (!b) return;
+    function paint() { var t = window.dkhTrack; if (!t) { setTimeout(paint, 300); return; } b.setAttribute("aria-checked", String(!t.isOff())); }
+    b.addEventListener("click", function () { var t = window.dkhTrack; if (t) { t.setOff(!t.isOff()); paint(); } });
+    paint();
+  })();
   var A = window.dkhAuth;
   var WD = ["일", "월", "화", "수", "목", "금", "토"];
   var LNAME = { en: "영어", ja: "일본어", de: "독일어" };
@@ -137,9 +145,18 @@
     $("rangeA").textContent = RANGE[L][0]; $("rangeB").textContent = RANGE[L][1];
     $("mailEdit").textContent = p.email ? "주소 바꾸기" : "주소 적기";
   }
+  // 행동 기록(assets/track.js): 메일 구독 켬과 끔(계획 3절 D)
+  function dk(n, p) { try { if (window.dkhT) window.dkhT(n, p); } catch (e) {} }
   function save(patch) {
+    var was = !!(mail && mail.mail_opt_in);
     return c.from("profiles").update(patch).eq("user_id", uid).select("nickname, email, mail_opt_in, mail_verified, mail_lang, mail_level, mail_wait").maybeSingle()
-      .then(function (r) { if (r.error || !r.data) throw r.error || new Error("profile not updated"); mailPaint(r.data); });
+      .then(function (r) {
+        if (r.error || !r.data) throw r.error || new Error("profile not updated");
+        var d = r.data;
+        if (d.mail_opt_in && !was) dk("mail_subscribe", { level: d.mail_level, from: "me", state: d.mail_wait ? "wait" : d.mail_verified ? "verified" : "pending" });
+        if (!d.mail_opt_in && was) dk("mail_unsubscribe", { level: d.mail_level, from: "me" });
+        mailPaint(d);
+      });
   }
   function turnOn(row) {
     clearWant();

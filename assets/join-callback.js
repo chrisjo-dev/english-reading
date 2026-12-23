@@ -20,7 +20,8 @@
   try { oidc = JSON.parse(localStorage.getItem(OIDC_KEY) || "null"); localStorage.removeItem(OIDC_KEY); } catch (e) {}
 
   function $(id) { return document.getElementById(id); }
-  function fail(text, kakaoDown) {
+  function fail(text, kakaoDown, code) {
+    try { if (window.dkhT) window.dkhT("join_fail", { method: oidc && oidc.p, code: code || (kakaoDown ? "kakao_down" : "other") }); } catch (e) {}
     $("spin").hidden = true; $("errIc").hidden = false;
     $("title").textContent = kakaoDown ? "카카오 로그인 연결이 잠깐 안 돼요" : "로그인하지 못했어요";
     $("status").textContent = text;
@@ -42,7 +43,7 @@
   }
 
   if (!A.ready) { fail("로그인은 아직 준비 중이에요."); return; }
-  if (failed) { fail("동의 화면을 닫았거나 연결이 잠깐 끊겼어요. 이 기기의 기록은 그대로 남아 있어요."); return; }
+  if (failed) { fail("동의 화면을 닫았거나 연결이 잠깐 끊겼어요. 이 기기의 기록은 그대로 남아 있어요.", false, /access_denied|cancel/i.test(failed) ? "cancel" : "other"); return; }
   if (!code) {
     A.isMember().then(function (m) { if (m) location.replace(next); else fail("로그인 정보가 없어요. 다시 해 주세요."); });
     return;
@@ -125,6 +126,6 @@
     location.replace(mailRetry ? "/me/" + mq + "#mailcard" : needEmail ? "/join/email/" + nq : mailDone ? "/join/done/" + nq : next);
   }).catch(function (e) {
     if (e && e.kakaoDown) fail("로그인 서버에 요청이 몰렸거나 연결이 끊겼어요. Google로 로그인하거나 잠시 뒤에 다시 해 주세요. 이 기기의 기록과 고른 메일 설정은 그대로 남아 있어요.", true);
-    else fail("로그인을 마치지 못했어요. 이 기기의 기록은 그대로 남아 있어요.");
+    else fail("로그인을 마치지 못했어요. 이 기기의 기록은 그대로 남아 있어요.", false, e && /^exchange/.test(e.message || "") ? "exchange" : e && e.name === "TypeError" ? "network" : "other");
   });
 })();

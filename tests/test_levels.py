@@ -185,7 +185,11 @@ class TestBuildEmail(unittest.TestCase):
             self.skipTest("스냅샷 픽스처 없음")
         result = build_email.build("en", "2026-10-22", "b")
         snap = json.loads(snap_path.read_text(encoding="utf-8"))
-        self.assertEqual(result, snap, "level b 이메일이 Phase 2 이전 출력과 달라졌습니다")
+        # 메일 유입 표시(utm, 계획 docs/funnel-analytics-plan.md 7절)만 더해졌고 나머지는 바이트 그대로다
+        utm = "utm_source=mail&amp;utm_medium=email&amp;utm_campaign=daily-en-b-2026-10-22"
+        self.assertEqual(result["body"].count(utm), 5, "읽으러 가기, 썸네일, 반응 두 개, 지난 지문")
+        body = result["body"].replace("?" + utm + "&amp;", "?").replace("?" + utm, "")
+        self.assertEqual({**result, "body": body}, snap, "level b 이메일이 Phase 2 이전 출력과 달라졌습니다")
 
     def test_build_b_regression_ja(self):
         """build(ja, 2026-10-22, b) 가 Phase 2 이전 출력과 바이트 일치한다."""
@@ -197,7 +201,9 @@ class TestBuildEmail(unittest.TestCase):
             self.skipTest("스냅샷 픽스처 없음")
         result = build_email.build("ja", "2026-10-22", "b")
         snap = json.loads(snap_path.read_text(encoding="utf-8"))
-        self.assertEqual(result, snap, "ja level b 이메일이 Phase 2 이전 출력과 달라졌습니다")
+        utm = "utm_source=mail&amp;utm_medium=email&amp;utm_campaign=daily-ja-b-2026-10-22"
+        body = result["body"].replace("?" + utm + "&amp;", "?").replace("?" + utm, "")
+        self.assertEqual({**result, "body": body}, snap, "ja level b 이메일이 Phase 2 이전 출력과 달라졌습니다(utm 제외)")
 
     def test_build_a_returns_none_when_no_levels(self):
         """levels.a 없는 content 에서 build(level='a') 는 None 을 반환한다."""

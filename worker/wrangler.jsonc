@@ -8,7 +8,8 @@
   // dokhaehanip.com 존이 이 Cloudflare 계정에 있어야 한다. 첫 배포 때 DNS 레코드와 인증서를 만든다.
   "routes": [{ "pattern": "api.dokhaehanip.com", "custom_domain": true }],
   // 사이트 감시(watch.js): 5분마다 열리는지, 매일 08:40 KST 오늘 지문이 올라왔는지
-  "triggers": { "crons": ["*/5 * * * *", "40 23 * * *"] },
+  // 매시 정각: 행동 기록 알림(watch.js checkTrack). 08:40 cron 이 행동 기록 보관 정리도 한다
+  "triggers": { "crons": ["*/5 * * * *", "40 23 * * *", "0 * * * *"] },
   // 감시 상태(다운 여부, 연속 실패 수). 만들기: npx wrangler kv namespace create ALERTS
   // 사이트 반응(/events): IP 마다 1분에 120번까지(지역마다 따로 세는 대략의 제한). 통신사, 학교, 회사는 여러 사람이 IP 하나를 나눠 쓰므로 넉넉히 둔다
   // 앱 통계(/app/stats, APP_LIMIT): IP 마다 1분에 10번. 앱은 하루 몇 번만 보내고 출처는 꾸밀 수 있어 낮게 둔다

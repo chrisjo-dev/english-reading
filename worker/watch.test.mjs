@@ -223,3 +223,48 @@ test('checkPublished: 알림 글에 KST 날짜와 actions 주소가 들어 있�
   assert.match(sent[0], /2026-11-18/);
   assert.ok(sent[0].includes('https://github.com/chrisjo-dev/english-reading/actions'));
 });
+
+// 행동 기록 알림(계획 11절)
+import { checkTrack, funnelDrops } from './watch.js';
+const kvt = () => { const m = new Map(); return { get: async (k) => m.get(k) ?? null, put: async (k, v) => { m.set(k, v); }, m }; };
+const stats = (o) => ({ rows: 1000, rows_week: 1000, people: 100, err_people: 1, people_week: 100, err_people_week: 1, new_errors: [], ...o });
+function trackFetch(s, funnel = []) {
+  const calls = [];
+  return { calls, f: async (url, init = {}) => {
+    calls.push({ url, body: init.body });
+    if (url.endsWith('rpc/dkh_alert_stats')) return new Response(JSON.stringify(s));
+    if (url.endsWith('rpc/dkh_alert_funnel')) return new Response(JSON.stringify(funnel));
+    return new Response(null, { status: 200 });
+  } };
+}
+const TENV = () => ({ SUPABASE_SERVICE_ROLE_KEY: 'sb_secret_x', SLACK_WEBHOOK_URL: 'https://hooks.slack/x', ALERTS: kvt() });
+const TAT = (kst) => Date.parse(`2026-12-23T${String(kst).padStart(2, '0')}:00:30+09:00`) + 3600e3;  // kst 시 한 시간이 지난 뒤
+
+test('checkTrack: 새 오류 3명 이상이면 한 번만 알리고 바뀐 시점에도 남긴다', async () => {
+  const env = TENV();
+  const { f, calls } = trackFetch(stats({ new_errors: [{ s: 'boom @ /assets/drill.js:461', n: 4 }] }));
+  assert.deepEqual(await checkTrack(env, f, TAT(14)), ['new']);
+  assert.ok(calls.some((c) => c.url.includes('hooks.slack') && c.body.includes('drill.js:461')));
+  assert.ok(calls.some((c) => c.url.endsWith('dkh_note') && JSON.parse(c.body).kind === 'alert'));
+  assert.deepEqual(await checkTrack(env, f, TAT(15)), [], '6시간 안에는 다시 보내지 않는다');
+});
+
+test('checkTrack: 오류 비율 2배, 기록 끊김', async () => {
+  let r = trackFetch(stats({ err_people: 9, err_people_week: 3 }));
+  assert.deepEqual(await checkTrack(TENV(), r.f, TAT(14)), ['errrate']);
+  r = trackFetch(stats({ rows: 600 }));
+  assert.deepEqual(await checkTrack(TENV(), r.f, TAT(14)), ['rows']);
+  r = trackFetch(stats({ rows: 600 }));
+  assert.deepEqual(await checkTrack(TENV(), r.f, TAT(3)), [], '새벽은 견주지 않는다');
+  const env = TENV(); await env.ALERTS.put('late:2026-12-23', '1');
+  r = trackFetch(stats({ rows: 100 }));
+  assert.deepEqual(await checkTrack(env, r.f, TAT(7)), [], '발행이 늦은 날 메일 시간은 건너뛴다');
+});
+
+test('funnelDrops: 방문 100 이상인 날, 앞 7일 평균의 70% 미만인 단계만', () => {
+  const rows = [];
+  for (let i = 15; i <= 21; i++) rows.push({ d: `2026-12-${i}`, step: 1, n: 200 }, { d: `2026-12-${i}`, step: 2, n: 100 }, { d: `2026-12-${i}`, step: 3, n: 50 });
+  rows.push({ d: '2026-12-22', step: 1, n: 200 }, { d: '2026-12-22', step: 2, n: 60 }, { d: '2026-12-22', step: 3, n: 30 });
+  assert.deepEqual(funnelDrops(rows, '2026-12-22'), [{ step: 2, today: 30, avg: 50 }]);
+  assert.deepEqual(funnelDrops(rows.map((r) => r.d === '2026-12-22' && r.step === 1 ? { ...r, n: 90 } : r), '2026-12-22'), [], '방문 100 미만');
+});

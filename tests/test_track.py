@@ -41,6 +41,13 @@ class TestTrack(unittest.TestCase):
         self.assertEqual(late3p.apply(page), page)
         self.assertIn(late3p.TRACK_SRC, page)
 
+    def test_weekly_mail_links_have_utm(self):
+        import weekly  # noqa: E402
+        ends = sorted(p.name for p in (ROOT / "en" / "review").iterdir() if p.is_dir())
+        body = weekly.build_email("en", ends[-1])["body"]
+        self.assertIn(f"utm_campaign=weekly-en-{ends[-1]}", body)
+        self.assertNotIn("utm_campaign=weekly-en-" + ends[-1] + "&amp;utm", body)
+
 
 if __name__ == "__main__":
     unittest.main()

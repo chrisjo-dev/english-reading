@@ -204,3 +204,11 @@ export async function forget(request, env, fetchImpl = fetch) {
     return reply(d1.ok && d2.ok ? 204 : 502, origin);
   } catch { return reply(502, origin); }
 }
+
+// 보관 기간 정리와 하루 요약(하루 한 번 cron, 0013 의 dkh_track_prune)
+export async function trackPrune(env, fetchImpl = fetch) {
+  if (!env.SUPABASE_SERVICE_ROLE_KEY) return false;
+  const r = await fetchImpl(REST + 'rpc/dkh_track_prune', { method: 'POST', headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY, 'return=minimal'), body: '{}' });
+  if (!r.ok) throw new Error('prune ' + r.status);
+  return true;
+}

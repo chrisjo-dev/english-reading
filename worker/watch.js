@@ -80,13 +80,91 @@ export async function checkPublished(env, fetchImpl = fetch, now = Date.now()) {
   }
   const missing = Object.keys(DAILY).filter((l) => !(langs[l] && langs[l].latest === today));
   if (missing.length) {
+    await env.ALERTS.put('late:' + today, '1', { expirationTtl: 2 * 864e5 });
     const list = missing.map((l) => `${DAILY[l]}(마지막 ${(langs[l] && langs[l].latest) || '없음'})`).join(', ');
     await slack(env, `🟠 오늘(${today}) 지문이 아직 안 올라온 언어: ${list}. 발행 기록: ${ACTIONS}`, fetchImpl);
   }
   return missing;
 }
 
+// 행동 기록 알림(계획 docs/funnel-analytics-plan.md 11절): 매시 정각에 지난 한 시간을 본다. 같은 알림은 6시간에 한 번(ALERTS KV)
+export const CRON_HOURLY = '0 * * * *';
+const SB = 'https://kfprgssvigujxphfmlth.supabase.co/rest/v1/';
+const ADMIN = SITE + '/admin/';
+
+async function rpc(env, name, args, fetchImpl) {
+  const key = env.SUPABASE_SERVICE_ROLE_KEY;
+  const h = { apikey: key, 'Content-Type': 'application/json' };
+  if (!key.startsWith('sb_')) h.Authorization = `Bearer ${key}`;
+  const r = await fetchImpl(SB + 'rpc/' + name, { method: 'POST', headers: h, body: JSON.stringify(args) });
+  if (!r.ok) throw new Error(name + ' ' + r.status);
+  return r.json();
+}
+
+async function once(env, key, text, fetchImpl) {
+  if (await env.ALERTS.get('a:' + key)) return false;
+  await env.ALERTS.put('a:' + key, '1', { expirationTtl: 6 * 3600 });
+  await slack(env, text, fetchImpl);
+  const k = env.SUPABASE_SERVICE_ROLE_KEY, h = { apikey: k, 'Content-Type': 'application/json', Prefer: 'return=minimal' };
+  if (!k.startsWith('sb_')) h.Authorization = `Bearer ${k}`;
+  await fetchImpl(SB + 'dkh_note', { method: 'POST', headers: h, body: JSON.stringify({ kind: 'alert', text: text.slice(0, 300) }) }).catch(() => null);
+  return true;
+}
+
+// 알림 판정. 보낸 알림 열쇠 목록을 돌려준다(시험용)
+export async function checkTrack(env, fetchImpl = fetch, now = Date.now()) {
+  if (!env.SUPABASE_SERVICE_ROLE_KEY) return [];
+  const hour = new Date(Math.floor(now / 3600e3) * 3600e3 - 3600e3);  // 지난 한 시간의 시작
+  const kh = (hour.getUTCHours() + 9) % 24;
+  const sent = [];
+  const s = await rpc(env, 'dkh_alert_stats', { p_hour: hour.toISOString() }, fetchImpl);
+  // 1) 처음 본 오류를 한 시간에 3명 이상
+  for (const e of s.new_errors || []) {
+    if (await once(env, 'new:' + e.s, `🟠 새 오류를 ${e.n}명이 겪었어요: ${e.s}. ${ADMIN}#A08`, fetchImpl)) sent.push('new');
+  }
+  // 2) 오류 겪은 비율이 지난주 같은 시간의 2배(사람이 20명 넘을 때)
+  const rate = s.people ? s.err_people / s.people : 0, before = s.people_week ? s.err_people_week / s.people_week : 0;
+  if (s.people >= 20 && s.err_people >= 3 && rate >= 2 * Math.max(before, 0.01)) {
+    if (await once(env, 'errrate', `🟠 오류를 겪은 사람 비율이 ${Math.round(rate * 100)}%예요(지난주 같은 시간 ${Math.round(before * 100)}%). ${ADMIN}#A08`, fetchImpl)) sent.push('errrate');
+  }
+  // 4) 8~23시 한 시간 줄 수가 지난주 같은 시간의 70% 미만. 메일 시간(7시)은 지난주와만 견주고, 발행이 늦은 날은 건너뛴다
+  const late = await env.ALERTS.get('late:' + kstDate(hour.getTime()));
+  if (kh >= 7 && kh <= 23 && !(kh === 7 && late) && s.rows_week >= 50 && s.rows < 0.7 * s.rows_week) {
+    if (await once(env, 'rows', `🔴 행동 기록이 줄었어요: ${kh}시 ${s.rows}줄(지난주 같은 시간 ${s.rows_week}줄). 수집 스크립트나 Worker /track 을 봐 주세요.`, fetchImpl)) sent.push('rows');
+  }
+  // 3) 퍼널 한 단계 비율이 7일 평균보다 30% 넘게 떨어짐(그날 방문 100 이상). 한국 시간 9시에 어제 하루를 본다
+  if (kh === 9) {
+    const day = kstDate(hour.getTime() - 864e5);  // 어제(한국 날짜)
+    for (const kind of ['web', 'app']) {
+      const rows = await rpc(env, 'dkh_alert_funnel', { p_kind: kind, p_day: day }, fetchImpl);
+      for (const m of funnelDrops(rows, day)) {
+        if (await once(env, `funnel:${kind}:${m.step}`, `🟠 ${kind === 'web' ? '웹' : '앱'} 퍼널 ${m.step - 1}→${m.step}단계가 어제 ${m.today}%(7일 평균 ${m.avg}%)로 떨어졌어요. ${ADMIN}`, fetchImpl)) sent.push('funnel');
+      }
+    }
+  }
+  return sent;
+}
+
+// [{d, step, n}] 에서 그날 단계 비율이 앞 7일 평균의 70% 미만인 단계
+export function funnelDrops(rows, day) {
+  const by = {};
+  for (const r of rows) (by[r.d] = by[r.d] || {})[r.step] = r.n;
+  const t = by[day] || {};
+  if (!(t[1] >= 100)) return [];
+  const out = [];
+  for (let step = 2; step <= 7; step++) {
+    if (!t[step - 1]) continue;
+    const today = t[step] / t[step - 1] || 0;
+    const past = Object.keys(by).filter((d) => d < day).map((d) => by[d][step - 1] ? (by[d][step] || 0) / by[d][step - 1] : null).filter((x) => x !== null);
+    if (past.length < 3) continue;
+    const avg = past.reduce((a, b) => a + b, 0) / past.length;
+    if (avg > 0 && today < 0.7 * avg) out.push({ step, today: Math.round(today * 100), avg: Math.round(avg * 100) });
+  }
+  return out;
+}
+
 export async function scheduled(event, env) {
   if (event.cron === CRON_PUBLISHED) await checkPublished(env);
+  else if (event.cron === CRON_HOURLY) await checkTrack(env);
   else await checkUp(env);
 }

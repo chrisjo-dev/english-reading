@@ -160,7 +160,7 @@
     ko_toggle: function (p) { return ['view_toggle', { what: 'ko_all', on: !!p.on }]; },
     chunk_toggle: function (p) { return ['view_toggle', { what: 'chunk', on: !!p.on }]; },
     furigana_toggle: function (p) { return ['view_toggle', { what: 'furi', on: !!p.on }]; },
-    word_audio: function () { return ['word_audio', {}]; },
+    word_audio: function (p) { return ['word_audio', p.word ? { word: String(p.word).slice(0, 40) } : {}]; },
     copy_passage: function () { return ['copy_passage', {}]; },
     howto_open: function () { return ['ui_open', { ui: 'tour' }]; },
     gnb_menu_open: function () { return ['ui_open', { ui: 'gnb_menu' }]; },
@@ -324,6 +324,22 @@
       var before = changed, sy = scrollY, href = location.href;
       setTimeout(function () { if (changed === before && scrollY === sy && location.href === href) T('dead_click', p); }, 1000);
     }
+  }, true);
+
+  // 가입 안(3절 D): 가입 뒤 화면 단계, 동의 칸 켬과 끔(전체 동의가 바꾼 칸도), 이메일 칸 상태(값은 모으지 않는다)
+  var STEP = { '/join/agree/': 'agree', '/join/marketing/': 'marketing', '/join/email/': 'email', '/join/done/': 'done' }[location.pathname];
+  if (STEP) T('join_step', { step: STEP });
+  var AGREE = { agreeAge: 'agree_age', agreePriv: 'agree_priv', agreeMail: 'agree_mail', agreeAd: 'agree_ad' }, agreeWas = {};
+  Object.keys(AGREE).forEach(function (k) { var x = D.getElementById(k); if (x) agreeWas[k] = x.checked; });
+  D.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t && t.type === 'checkbox' && /^agree/.test(t.id)) setTimeout(function () {
+      Object.keys(agreeWas).forEach(function (k) {
+        var x = D.getElementById(k);
+        if (x && x.checked !== agreeWas[k]) { agreeWas[k] = x.checked; T('field_change', { field: AGREE[k], state: x.checked ? 'on' : 'off' }); }
+      });
+    }, 0);
+    if (t && t.type === 'email') T('field_change', { field: 'email', state: !t.value ? 'empty' : t.checkValidity() ? 'filled' : 'invalid' });
   }, true);
 
   // 내 해석 칸: 떠날 때 글이 있으면 문장 번호와 글자 수만(글은 모으지 않는다)
