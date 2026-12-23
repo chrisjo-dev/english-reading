@@ -73,6 +73,18 @@
     });
   }
 
+  // 운영 화면 전용: 세션을 이 페이지 메모리에만 둔다(localStorage 에 쓰지 않음). 사이트 다른 페이지의 스크립트가
+  // 2단계 인증(aal2) 토큰을 읽지 못하게, 사이트 로그인(dkh-auth)과는 다른 세션을 쓴다(admin/admin.js)
+  function memClient() {
+    return client().then(function () {
+      var m = {};
+      return window.supabase.createClient(url, key, {
+        auth: { storageKey: "dkh-admin", persistSession: true, autoRefreshToken: true, detectSessionInUrl: false,
+          storage: { getItem: function (k) { return k in m ? m[k] : null; }, setItem: function (k, v) { m[k] = v; }, removeItem: function (k) { delete m[k]; } } }
+      });
+    });
+  }
+
   function session() {
     if (!hasSession()) return Promise.resolve(null);
     return client().then(function (c) { return c.auth.getSession(); })
@@ -162,7 +174,7 @@
   }
 
   window.dkhAuth = {
-    ready: ready, hasSession: hasSession, isMember: isMember, onChange: onChange, client: client,
+    ready: ready, hasSession: hasSession, isMember: isMember, onChange: onChange, client: client, memClient: memClient,
     sync: sync, merge: merge, streak: streak, logEvent: logEvent, joinUrl: joinUrl, safeNext: safeNext,
     kakaoClientId: typeof CFG.kakaoClientId === "string" ? CFG.kakaoClientId : "", api: CFG.api || "", drillKey: DRILL_KEY
   };

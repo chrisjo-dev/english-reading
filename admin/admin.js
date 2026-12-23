@@ -1,5 +1,5 @@
 // 독해한입 운영 화면(계획 docs/funnel-analytics-plan.md 11절, 목업 design/admin A01~A11).
-// 로그인(assets/auth.js) 뒤 운영자(admins)인지 dkh_is_admin() 으로 보고, 숫자는 admin_* 함수(0013_funnel_track.sql)로만 읽는다.
+// 운영 화면 전용 카카오 로그인(메모리 세션, 아래 kakaoLogin) 뒤 운영자(admins)인지 dkh_is_admin() 으로 보고, 숫자는 admin_* 함수(0013_funnel_track.sql)로만 읽는다.
 // 운영자 기기에는 dkh-op=1 을 남겨 사이트 기록에서 뺀다(flags.op).
 (function () {
   'use strict';
@@ -333,7 +333,7 @@
         var tot = rows.reduce(function (a, b) { return a + b.n; }, 0);
         document.getElementById('dOut').innerHTML = table(['떠날 때 스크롤', '사람', '비율'], rows.map(function (x) { return [x.pct + '%', num(x.n), pct(x.n, tot) + '%']; }), 1);
       });
-    } else if (t.id === 'out') { sb.auth.signOut().then(function () { location.reload(); }); }
+    } else if (t.id === 'out') { end().then(function () { location.reload(); }); }
   });
 
   function gate(title, text, btn) {
@@ -371,16 +371,40 @@
     });
   }
 
-  if (!A || !A.ready) { gate('준비 중', '로그인 설정을 읽지 못했어요.'); return; }
-  A.client().then(function (c) {
+  // 운영자 로그인: 사이트 로그인(dkh-auth)과 따로, 이 페이지 메모리에만 있는 세션을 쓴다(auth.js memClient).
+  // 카카오 인가 뒤 콜백(join-callback.js)이 id_token 을 이 탭 sessionStorage 로만 넘긴다. 새로고침하면 다시 로그인한다
+  function hex(b) { return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
+  function rand() { var b = new Uint8Array(32); crypto.getRandomValues(b); return hex(b); }
+  function kakaoLogin() {
+    var state = rand(), nonce = rand();
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode(nonce)).then(function (h) {
+      localStorage.setItem('dkh-oidc', JSON.stringify({ p: 'kakao', state: state, nonce: nonce, at: Date.now(), admin: true }));
+      location.href = 'https://kauth.kakao.com/oauth/authorize?' + new URLSearchParams({ client_id: A.kakaoClientId, redirect_uri: location.origin + '/join/callback/',
+        response_type: 'code', scope: 'openid profile_nickname', state: state, nonce: hex(h) }).toString();
+    });
+  }
+  function takeToken() {
+    var v = null;
+    try { v = JSON.parse(sessionStorage.getItem('dkh-admin-tok') || 'null'); sessionStorage.removeItem('dkh-admin-tok'); } catch (e) {}
+    return v && typeof v.t === 'string' && typeof v.n === 'string' && Date.now() - v.at < 5 * 60 * 1000 ? v : null;
+  }
+  // 이 세션만 끝낸다(scope local). 사이트와 앱 로그인은 그대로 둔다
+  function end() { return sb ? sb.auth.signOut({ scope: 'local' }).then(function () {}, function () {}) : Promise.resolve(); }
+  addEventListener('pagehide', end);
+  document.addEventListener('click', function (e) { if (e.target && e.target.id === 'kakaoIn') kakaoLogin(); });
+
+  if (!A || !A.ready || !A.memClient) { gate('준비 중', '로그인 설정을 읽지 못했어요.'); return; }
+  var tok = takeToken();
+  if (!tok) { gate('운영자 로그인', '운영자 카카오 계정으로 로그인해 주세요. 이 화면의 로그인은 사이트 로그인과 따로이고, 창을 닫거나 새로고침하면 끝나요.', '<button class="btn" id="kakaoIn" type="button">카카오로 로그인</button>'); return; }
+  A.memClient().then(function (c) {
     sb = c;
-    return c.auth.getSession();
+    return c.auth.signInWithIdToken({ provider: 'kakao', token: tok.t, nonce: tok.n });
   }).then(function (r) {
-    if (!(r && r.data && r.data.session)) { gate('운영자 로그인', '운영자 카카오 계정으로 로그인해 주세요.', '<a class="btn" href="/login/?next=%2Fadmin%2F">로그인</a>'); return; }
+    if (r.error || !r.data || !r.data.session) throw r.error || new Error('no session');
     return rpc('dkh_is_admin', {}).then(function (ok) {
-      if (!ok) { gate('운영자만 볼 수 있어요', '이 계정은 운영자 목록에 없어요.'); return; }
+      if (!ok) { end(); gate('운영자만 볼 수 있어요', '이 계정은 운영자 목록에 없어요.'); return; }
       try { localStorage.setItem('dkh-op', '1'); } catch (e) {}  // 운영자 기기의 사이트 기록은 숫자에서 뺀다
       return twoStep().then(function () { addEventListener('hashchange', show); show(); });
     });
-  }).catch(function (e) { gate('불러오지 못했어요', String((e && e.message) || e)); });
+  }).catch(function (e) { gate('불러오지 못했어요', String((e && e.message) || e), '<button class="btn" id="kakaoIn" type="button">다시 로그인</button>'); });
 })();
