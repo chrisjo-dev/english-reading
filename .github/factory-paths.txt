@@ -8,5 +8,11 @@ allow tools/cf/**
 allow tools/check_content.py
 allow tools/check_de_audio.py
 allow docs/**
+# 운영 화면(2026-12-23 사용자 결정 "경로 더하고 main에 올려", 공장 #86 어드민 진단)
+allow admin/**
+allow design/admin/**
+# DB 마이그레이션은 공장이 파일만 쓴다. Supabase 적용은 사람이 승인 뒤 따로 한다
+allow supabase/migrations/**
+warn supabase/migrations/**
 # 아침 발행에 쓰인다: publish.yml 지문 검사와 --overlap, fallback.py import
 warn tools/check_content.py

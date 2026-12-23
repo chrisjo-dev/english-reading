@@ -13,6 +13,7 @@
     $("mailForm").closest("section").hidden = true; $("sentBox").hidden = false;
     return c.from("mail_seats").select("taken, cap").eq("id", 1).maybeSingle().then(function (r) {
       var s = r && r.data;
+      try { if (window.dkhT) window.dkhT("mail_subscribe", { from: "join_email", state: s && s.taken >= s.cap ? "wait" : "pending" }); } catch (e) {}
       if (s && s.taken >= s.cap) { $("sWait").hidden = false; $("sLead").hidden = true; $("sTitle").textContent = "대기 명단에 올려 드렸어요"; }
     }, function () {});
   }

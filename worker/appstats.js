@@ -1,10 +1,11 @@
 // iOS 앱 익명 사용 통계를 Supabase public.app_days 에 쌓는다(supabase/migrations/0010_app_days.sql).
-// 앱(capacitor://localhost)이 하루 한 줄(설치 번호 iid, 날짜)을 text/plain 으로 보내면 같은 줄을 덮어쓴다.
+// 앱(iOS capacitor://localhost, 안드로이드 https://localhost)이 하루 한 줄(설치 번호 iid, 날짜)을 text/plain 으로 보내면 같은 줄을 덮어쓴다.
 // 이름, 이메일, IP 는 남기지 않는다. IP 는 횟수 제한(APP_LIMIT)에만 쓴다.
 import { REST, VID, DAY, LANG, reply, sbHeaders } from './events.js';
 
 const TABLE = REST + 'app_days';
-const APP = 'capacitor://localhost';
+// 안드로이드 Capacitor 는 https 스킴으로 돈다(기본 androidScheme)
+const APPS = new Set(['capacitor://localhost', 'https://localhost']);
 const MAX_BODY = 1024;
 const KEEP_DAYS = 730; // 보관 2년(2026-12-18 사용자 결정)
 const VER = /^\d{1,3}(\.\d{1,3}){1,2}$/;
@@ -29,7 +30,8 @@ export function row(o, now = new Date()) {
 
 export async function appStats(request, env, fetchImpl = fetch, now = new Date()) {
   if (request.method !== 'POST') return reply(405);
-  if (request.headers.get('Origin') !== APP) return reply(403);
+  const APP = request.headers.get('Origin');
+  if (!APPS.has(APP)) return reply(403);
   // 앱은 하루 몇 번만 보내므로 사이트 반응(EVENTS_LIMIT 120회)보다 훨씬 낮게 막는다. 출처 머리말은 꾸밀 수 있어 이게 주된 방어다
   if (env.APP_LIMIT) {
     const { success } = await env.APP_LIMIT.limit({ key: request.headers.get('CF-Connecting-IP') || 'none' });

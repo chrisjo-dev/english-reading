@@ -1,0 +1,12 @@
+/* 독해한입 어드민 토큰. 사이트(design/kakao-login/shared/tokens.css)와 같은 값, 강조색은 브랜드 파랑 #2a52d4 */
+@font-face { font-family: Pretendard; src: url("../assets/PretendardVariable.woff2") format("woff2-variations"); font-weight: 100 900; }
+:root {
+  --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #8b95a1;
+  --line: #e5e8eb; --line-soft: #f2f4f6;
+  --blue: #2a52d4; --blue-press: #2143ad; --blue-soft: #eff3fd; --blue-mid: #a9bcf0;
+  --coral: #f04452; --coral-soft: #ffeeee; --green: #0f9d6b; --green-soft: #e8f7f1;
+  --amber: #c98a00; --amber-soft: #fff6dc;
+  --side: #ffffff;
+  --card-r: 16px; --card-sh: 0 1px 3px rgba(16,24,40,.06);
+  --font: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+}

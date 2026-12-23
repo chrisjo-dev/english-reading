@@ -1,16 +1,16 @@
 {
- "date": "2026-12-21",
- "words_total": 1913,
+ "date": "2026-12-23",
+ "words_total": 1980,
  "langs": {
   "en": {
-   "count": 80,
-   "latest": "2026-12-21",
-   "topic": "새 땃쥐",
+   "count": 82,
+   "latest": "2026-12-23",
+   "topic": "제설차 이름",
    "sentences": [
-    "Scientists in Colorado have found a new kind of **shrew**, a tiny animal that looks a little like a mouse with a long, pointed nose.",
-    "It is the first new land **mammal** from the United States in nearly 90 years, since a pocket mouse was found in Texas in 1938.",
-    "The new shrew, which weighs only 1.1 to 3 grams, is about as heavy as a penny and is one of the smallest mammals on Earth.",
-    "A team led by Christy McCain, a professor at the University of Colorado Boulder, first noticed the animal in 2012 because of its unusually small **skull** and teeth."
+    "Every winter, St. Louis sends out **snowplows** to clear its roads, and this year some of them will get fun new names.",
+    "Earlier this month, the city's street department asked residents to **suggest** names for eight vehicles in its snow-fighting fleet.",
+    "The rules were simple: each person could send only one name, and it had to be 30 **characters** or fewer, including spaces.",
+    "Names that were rude, political, or based on real people or brands were not **allowed**."
    ],
    "chips": [
     "10문장",
@@ -18,55 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "콜로라도의 과학자들이 새로운 종류의 땃쥐를 찾아냈는데, 땃쥐는 길고 뾰족한 코를 가진, 생쥐와 조금 닮은 아주 작은 동물이다.",
+   "answer": "매년 겨울 세인트루이스는 도로를 치우려고 제설차를 내보내는데, 올해는 그중 몇 대가 재미있는 새 이름을 얻게 된다.",
    "words": [
     [
-     "shrew",
-     "땃쥐"
+     "snowplow",
+     "제설차"
     ],
     [
-     "mammal",
-     "포유류"
+     "suggest",
+     "제안하다"
     ],
     [
-     "skull",
-     "두개골"
+     "character",
+     "글자, 문자"
     ],
     [
-     "genetic",
-     "유전의, 유전자의"
+     "allow",
+     "허용하다"
     ],
     [
-     "species",
-     "종"
+     "committee",
+     "위원회"
     ],
     [
-     "trap",
-     "덫"
+     "shortlist",
+     "최종 후보 명단"
     ],
     [
-     "elusive",
-     "찾기 힘든, 잘 잡히지 않는"
+     "vote",
+     "투표하다"
     ],
     [
-     "rare",
-     "드문, 희귀한"
+     "announce",
+     "발표하다"
     ],
     [
-     "honor",
-     "기리다, 존경하다"
+     "crew",
+     "작업반, 작업자들"
     ],
     [
-     "vulnerable",
-     "취약한"
+     "pride",
+     "자부심"
     ],
     [
-     "disturbance",
-     "교란, 방해"
-    ],
-    [
-     "impact",
-     "영향"
+     "come up with",
+     "생각해 내다 (과거 came up with)"
     ]
    ],
    "review": {
@@ -76,14 +72,14 @@
    }
   },
   "ja": {
-   "count": 79,
-   "latest": "2026-12-21",
-   "topic": "도쿄 첫눈",
+   "count": 81,
+   "latest": "2026-12-23",
+   "topic": "M-1 그랑프리",
    "sentences": [
-    "12{月|がつ}20{日|か}の{夕方|ゆうがた}、{気象庁|きしょうちょう}は{東京|とうきょう}でこの{冬|ふゆ}{最初|さいしょ}の{雪|ゆき}、「**{初雪|はつゆき}**」を**{観測|かんそく}した**と{発表|はっぴょう}しました。",
-    "{気象庁|きしょうちょう}によると、{雪|ゆき}が{確|たし}かめられたのは{午後|ごご}5{時|じ}32{分|ふん}で、**{平年|へいねん}**より14{日|か}も{早|はや}いそうです。",
-    "{去年|きょねん}の{冬|ふゆ}と**{比|くら}べて**も13{日|にち}{早|はや}く、{同|おな}じ{日|ひ}の{午後|ごご}には{水戸|みと}や{前橋|まえばし}でも{初雪|はつゆき}が{降|ふ}りました。",
-    "{東京|とうきょう}と{大阪|おおさか}では、{今|いま}も{職員|しょくいん}が{自分|じぶん}の{目|め}で{雪|ゆき}を{見|み}て{決|き}めていますが、ほかの{所|ところ}では{機械|きかい}を{使|つか}います。"
+    "12{月|がつ}20{日|はつか}の{夜|よる}、**{漫才|まんざい}**の{日本一|にっぽんいち}を{決|き}める「M-1グランプリ」の**{決勝|けっしょう}**が{行|おこな}われました。",
+    "{会場|かいじょう}は{東京|とうきょう}の{六本木|ろっぽんぎ}にあるテレビ{朝日|あさひ}で、10{組|くみ}のコンビが{最後|さいご}の{舞台|ぶたい}に{立|た}ちました。",
+    "{漫才|まんざい}は、ふつう2{人|ふたり}が{舞台|ぶたい}の{上|うえ}で{面白|おもしろ}い{会話|かいわ}をして、{客|きゃく}を**{笑|わら}わせる**{芸|げい}です。",
+    "{今年|ことし}は、プロとアマチュアを{合|あ}わせて、これまでで{一番|いちばん}{多|おお}い1{万|まん}2663{組|くみ}が**{申|もう}し{込|こ}み**ました。"
    ],
    "chips": [
     "10문장",
@@ -91,55 +87,51 @@
     "N3 문법 3문장",
     "약 7분"
    ],
-   "answer": "12월 20일 저녁, 기상청은 도쿄에서 이번 겨울 처음 내린 눈인 '첫눈'을 관측했다고 발표했습니다.",
+   "answer": "12월 20일 밤, 만담 일본 1위를 가리는 'M-1 그랑프리' 결승이 열렸습니다.",
    "words": [
     [
-     "{初雪|はつゆき}",
-     "첫눈"
+     "{漫才|まんざい}",
+     "만담, 만자이"
     ],
     [
-     "{観測|かんそく}する",
-     "관측하다"
+     "{決勝|けっしょう}",
+     "결승"
     ],
     [
-     "{平年|へいねん}",
-     "평년"
+     "{笑|わら}わせる",
+     "웃기다"
     ],
     [
-     "{比|くら}べる",
-     "비교하다"
+     "{申|もう}し{込|こ}む",
+     "신청하다"
     ],
     [
-     "{混|ま}ざる",
-     "섞이다"
+     "{結成|けっせい}する",
+     "결성하다"
     ],
     [
-     "{積|つ}もる",
-     "쌓이다"
+     "{条件|じょうけん}",
+     "조건"
     ],
     [
-     "{冷|つめ}たい",
-     "차갑다"
+     "{予選|よせん}",
+     "예선"
     ],
     [
-     "{都心|としん}",
-     "도심"
+     "{敗者復活戦|はいしゃふっかつせん}",
+     "패자 부활전"
     ],
     [
-     "{明|あ}け{方|がた}",
-     "새벽녘"
+     "{優勝|ゆうしょう}する",
+     "우승하다"
     ],
     [
-     "{凍|こお}る",
-     "얼다"
+     "{賞金|しょうきん}",
+     "상금"
     ],
     [
-     "{余裕|よゆう}",
-     "여유"
-    ],
-    [
-     "{歩道橋|ほどうきょう}",
-     "육교"
+     "{感動|かんどう}する",
+     "감동하다"
     ]
    ],
    "review": {
@@ -149,14 +141,14 @@
    }
   },
   "de": {
-   "count": 55,
-   "latest": "2026-12-21",
-   "topic": "내 용기 포장",
+   "count": 57,
+   "latest": "2026-12-23",
+   "topic": "일요일 영업",
    "sentences": [
-    "Wer sich ein Mittagessen zum Mitnehmen kauft, bekommt es in Deutschland meistens in einer **Verpackung** aus Plastik oder Pappe.",
-    "Ab dem 12. Februar 2027 gilt jedoch eine neue Regel der EU, die solchen **Abfall** verringern soll.",
-    "Dann müssen Restaurants, Imbisse, Cafés und Bäckereien Speisen und Getränke auf Wunsch auch in **Behälter** füllen, die die Kundschaft selbst mitbringt.",
-    "Die Pflicht gilt sowohl für heiße als auch für kalte Gerichte und **unabhängig** von der Größe des Betriebs."
+    "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
+    "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
+    "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
+    "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent."
    ],
    "chips": [
     "10문장",
@@ -164,51 +156,55 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "독일에서 포장 점심을 사면 대개 플라스틱이나 판지로 된 포장 용기에 담아 줘요.",
+   "answer": "대림절이 되면 오스트리아에서는 성탄절 전 일요일에도 가게가 문을 열어야 하는지라는 질문이 나옵니다.",
    "words": [
     [
-     "Verpackung",
-     "포장, 포장재 (여성 die, 복수 Verpackungen)"
+     "Geschäft",
+     "가게, 상점 (중성 das, 복수 Geschäfte)"
     ],
     [
-     "Abfall",
-     "쓰레기 (남성 der, 복수 Abfälle)"
+     "Umfrage",
+     "설문 조사 (여성 die, 복수 Umfragen)"
     ],
     [
-     "Behälter",
-     "용기, 그릇 (남성 der, 복수 Behälter)"
+     "Zustimmung",
+     "찬성, 동의 (여성 die)"
     ],
     [
-     "unabhängig",
-     "상관없이, 독립적인"
+     "befragen",
+     "묻다, 조사하다"
     ],
     [
-     "Aufpreis",
-     "추가 요금 (남성 der, 복수 Aufpreise)"
+     "Mehrheit",
+     "다수, 과반수 (여성 die, 복수 Mehrheiten)"
     ],
     [
-     "Hinweis",
-     "안내, 알림 (남성 der, 복수 Hinweise)"
+     "Unterschied",
+     "차이 (남성 der, 복수 Unterschiede)"
     ],
     [
-     "ablehnen",
-     "거절하다"
+     "Alter",
+     "나이 (중성 das)"
     ],
     [
-     "beschädigt",
-     "손상된, 망가진"
+     "tatsächlich",
+     "실제로"
     ],
     [
-     "Theke",
-     "카운터, 계산대 (여성 die, 복수 Theken)"
+     "gesellschaftlich",
+     "사회적인"
     ],
     [
-     "Mehrwegbehälter",
-     "다회용 용기 (남성 der, 복수 Mehrwegbehälter)"
+     "verweisen",
+     "가리키다, 언급하다"
     ],
     [
-     "künftig",
-     "앞으로, 장래에"
+     "verschieben",
+     "옮기다, 미루다"
+    ],
+    [
+     "Gewinn",
+     "이익, 수익 (남성 der, 복수 Gewinne)"
     ]
    ],
    "review": {
@@ -219,6 +215,36 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2026-12-23",
+   "topic": "제설차 이름"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-23",
+   "topic": "M-1 그랑프리"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-23",
+   "topic": "일요일 영업"
+  },
+  {
+   "lang": "en",
+   "day": "2026-12-22",
+   "topic": "전자레인지"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-22",
+   "topic": "해넘이 소바"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-22",
+   "topic": "크리스트킨트"
+  },
   {
    "lang": "en",
    "day": "2026-12-21",
@@ -293,39 +319,9 @@
    "lang": "de",
    "day": "2026-12-17",
    "topic": "남은 휴가"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-16",
-   "topic": "연말 감정 조사"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-16",
-   "topic": "합격 기원 차표"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-16",
-   "topic": "성탄 방학"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-15",
-   "topic": "소음 차단"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-15",
-   "topic": "하고이타 시장"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-15",
-   "topic": "빈 카페 문화"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-21/en/"
+  "en": "/ja/2026-12-23/en/"
  }
 }

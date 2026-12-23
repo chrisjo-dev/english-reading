@@ -20,6 +20,6 @@ test('wrangler.jsonc 의 cron 이 docs/API.md 에 그대로 있다', () => {
   const m = read('worker/wrangler.jsonc').match(/"crons"\s*:\s*\[([^\]]*)\]/);
   assert.ok(m, 'crons 를 못 찾음');
   const crons = [...m[1].matchAll(/"([^"]+)"/g)].map((x) => x[1]);
-  assert.equal(crons.length, 2);
+  assert.equal(crons.length, 3);
   for (const c of crons) assert.ok(doc.includes(c), `docs/API.md 에 cron ${c} 가 없음`);
 });

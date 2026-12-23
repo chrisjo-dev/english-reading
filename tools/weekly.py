@@ -140,6 +140,7 @@ def build_email(lang, end):
     L = langs.get(lang)
     days = collect(lang, end)
     url = f"{SITE}/{lang}/review/{end}/"
+    link = url + f"?utm_source=mail&amp;utm_medium=email&amp;utm_campaign=weekly-{lang}-{end}"  # 메일 유입 표시(계획 7절), 수준 없음
     font = "-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Hiragino Sans','Noto Sans JP',sans-serif"
     rows = "".join(
         f'<tr><td style="padding:10px 0;border-top:1px solid #f2f4f6;font-size:13px;font-weight:700;color:#6b7684;white-space:nowrap;vertical-align:top;">{short(x["day"])}</td>'
@@ -159,11 +160,11 @@ def build_email(lang, end):
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:18px;"><tr>
     <td align="center" style="background:#2a52d4;border-radius:14px;">
-      <a href="{url}" style="display:block;padding:16px 12px;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;">뜻 가리고 복습하기</a>
+      <a href="{link}" style="display:block;padding:16px 12px;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;">뜻 가리고 복습하기</a>
     </td></tr></table>
 </td></tr>
 <tr><td style="padding:16px 8px 0;font-size:13px;color:#6b7684;text-align:center;">
-  <a href="{SITE}/{lang}/archive/" style="color:#4e5968;">지난 지문 모아 보기</a>
+  <a href="{SITE}/{lang}/archive/?utm_source=mail&amp;utm_medium=email&amp;utm_campaign=weekly-{lang}-{end}" style="color:#4e5968;">지난 지문 모아 보기</a>
   <p style="margin:12px 0 0;font-size:12px;line-height:1.6;color:#6b7684;">매일 아침 {L["level"]} {L["name"]} 지문을, 일요일에는 한 주 단어 복습을 보내 드려요.<br>
   더 받지 않으려면 <a href="{{{{ unsubscribe_url }}}}" style="color:#6b7684;">수신거부</a>를 눌러 주세요.</p>
 </td></tr>
@@ -208,7 +209,7 @@ __GNB_CSS__  .back { display: inline-block; margin: 0 8px 12px; font-size: 14px;
 __FOOTER_CSS__</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-43L9WRDB2N"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-43L9WRDB2N',{anonymize_ip:true});</script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yxuphaowch");</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zxhcu7qwnv");</script>
 </head>
 <body>
 __GNB__<main>

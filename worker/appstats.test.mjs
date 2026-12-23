@@ -160,3 +160,10 @@ test('보관 기간 정리는 2년 전보다 오래된 줄만 지운다', async 
   assert.match(calls[0].url, /app_days\?day=lt\.2024-12-21$/);
   assert.equal(await prune({}, async () => { throw new Error('no'); }, NOW), false);
 });
+
+test('안드로이드 앱(https://localhost)도 받고, 그 출처로 답한다', async () => {
+  const r = await appStats(req(JSON.stringify(ok), 'https://localhost'), env, async () => new Response(null, { status: 201 }), NOW);
+  assert.equal(r.status, 204);
+  assert.equal(r.headers.get('Access-Control-Allow-Origin'), 'https://localhost');
+  assert.equal((await appStats(req(JSON.stringify(ok), 'http://localhost'), env, async () => new Response(null, { status: 201 }), NOW)).status, 403);
+});

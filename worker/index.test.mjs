@@ -79,7 +79,7 @@ test('scheduled: cron 에 따라 waitUntil 횟수가 다르고 던지지 않는�
   const orig = globalThis.fetch, urls = [];
   globalThis.fetch = async (url) => { urls.push(String(url)); return new Response('err', { status: 500 }); };
   try {
-    for (const [cron, n] of [['*/5 * * * *', 1], [CRON_PUBLISHED, 2]]) {
+    for (const [cron, n] of [['*/5 * * * *', 1], [CRON_PUBLISHED, 3], ['0 * * * *', 1]]) {
       const ps = [];
       const ctx = { waitUntil: (p) => ps.push(p) };
       await worker.scheduled({ cron }, { ALERTS: kv() }, ctx);
