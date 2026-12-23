@@ -339,6 +339,38 @@
   function gate(title, text, btn) {
     root.innerHTML = '<div class="gate"><img src="/admin/duck.png" alt=""><h1>' + esc(title) + '</h1><p>' + esc(text) + '</p>' + (btn || '') + '</div>';
   }
+  // 2단계 인증(인증 앱 6자리). 숫자 함수는 DB 가 aal2 토큰만 받는다(0015). 처음이면 등록, 다음부터는 코드만
+  function mfa(r) { if (r.error) throw r.error; return r.data; }
+  function codeForm(title, text, extra, onCode) {
+    gate(title, text, (extra || '') + '<form id="mfa" class="mfa"><input id="mfa-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="6자리 코드" required><button class="btn">확인</button></form><p id="mfa-err" class="mfa-err"></p>');
+    var f = document.getElementById('mfa'), err = document.getElementById('mfa-err'), inp = document.getElementById('mfa-code');
+    inp.focus();
+    return new Promise(function (done) {
+      f.addEventListener('submit', function (e) {
+        e.preventDefault(); err.textContent = '';
+        onCode(inp.value.trim()).then(done, function (x) { err.textContent = '코드가 맞지 않아요. 새 코드로 다시 넣어 주세요.'; inp.value = ''; inp.focus(); void x; });
+      });
+    });
+  }
+  function verify(id, code) { return sb.auth.mfa.challengeAndVerify({ factorId: id, code: code }).then(mfa); }
+  function twoStep() {
+    return sb.auth.mfa.getAuthenticatorAssuranceLevel().then(mfa).then(function (l) {
+      if (l.currentLevel === 'aal2') return;
+      return sb.auth.mfa.listFactors().then(mfa).then(function (f) {
+        var ok = (f.totp || []).filter(function (x) { return x.status === 'verified'; })[0];
+        if (ok) return codeForm('2단계 인증', '인증 앱에 보이는 6자리 코드를 넣어 주세요.', '', function (c) { return verify(ok.id, c); });
+        // 처음: 끝나지 않은 등록은 지우고 새로 등록한다
+        var stale = (f.all || []).filter(function (x) { return x.status !== 'verified'; });
+        return Promise.all(stale.map(function (x) { return sb.auth.mfa.unenroll({ factorId: x.id }); }))
+          .then(function () { return sb.auth.mfa.enroll({ factorType: 'totp', friendlyName: '독해한입 운영' }).then(mfa); })
+          .then(function (e) {
+            var qr = '<img class="mfa-qr" alt="인증 앱 등록 QR" src="' + esc(e.totp.qr_code) + '"><p class="mfa-key">직접 넣을 때: <code>' + esc(e.totp.secret) + '</code></p>';
+            return codeForm('2단계 인증 등록', '인증 앱(Google Authenticator 등)으로 QR 을 찍고, 앱에 보이는 6자리 코드를 넣어 주세요.', qr, function (c) { return verify(e.id, c); });
+          });
+      });
+    });
+  }
+
   if (!A || !A.ready) { gate('준비 중', '로그인 설정을 읽지 못했어요.'); return; }
   A.client().then(function (c) {
     sb = c;
@@ -348,8 +380,7 @@
     return rpc('dkh_is_admin', {}).then(function (ok) {
       if (!ok) { gate('운영자만 볼 수 있어요', '이 계정은 운영자 목록에 없어요.'); return; }
       try { localStorage.setItem('dkh-op', '1'); } catch (e) {}  // 운영자 기기의 사이트 기록은 숫자에서 뺀다
-      addEventListener('hashchange', show);
-      show();
+      return twoStep().then(function () { addEventListener('hashchange', show); show(); });
     });
   }).catch(function (e) { gate('불러오지 못했어요', String((e && e.message) || e)); });
 })();
