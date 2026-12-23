@@ -73,14 +73,13 @@
     });
   }
 
-  // 운영 화면 전용: 세션을 이 페이지 메모리에만 둔다(localStorage 에 쓰지 않음). 사이트 다른 페이지의 스크립트가
-  // 2단계 인증(aal2) 토큰을 읽지 못하게, 사이트 로그인(dkh-auth)과는 다른 세션을 쓴다(admin/admin.js)
+  // 운영 화면 전용 세션: 이 탭의 sessionStorage(dkh-admin*)에만 둔다. 새로고침은 버티고 탭을 닫으면 끝난다.
+  // 사이트 로그인(dkh-auth, localStorage)과는 다른 세션이라 2단계 인증(aal2) 토큰이 사이트 공용 저장소에 남지 않는다.
+  // 같은 탭에서 사이트 페이지로 넘어가면 그 페이지 로더(tools/late3p.py SCRUB_JS)가 광고, 분석 스크립트보다 먼저 지운다(admin/admin.js)
   function memClient() {
     return client().then(function () {
-      var m = {};
       return window.supabase.createClient(url, key, {
-        auth: { storageKey: "dkh-admin", persistSession: true, autoRefreshToken: true, detectSessionInUrl: false,
-          storage: { getItem: function (k) { return k in m ? m[k] : null; }, setItem: function (k, v) { m[k] = v; }, removeItem: function (k) { delete m[k]; } } }
+        auth: { storageKey: "dkh-admin", persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, storage: window.sessionStorage }
       });
     });
   }

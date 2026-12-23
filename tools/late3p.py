@@ -20,7 +20,9 @@ CLARITY_OLD = ('<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c
 TRACK_SRC = "/assets/track.js"
 # 이용 기록 끄기(계획 docs/funnel-analytics-plan.md 10절): dkh-track-off=1 이거나 처음부터 GPC 신호가 있으면 GA4 와 Clarity 를 부르지 않고
 # 광고는 개인 맞춤 없이 부른다. 행동 기록 스크립트(assets/track.js)는 언제나 붙인다(끈 기기에서는 아무것도 모으지 않는다).
-OFF_JS = ("var o;try{var v=localStorage.getItem('dkh-track-off');o=v==='1'||(v===null&&navigator.globalPrivacyControl===true)}catch(e){}"
+# 운영 화면(admin/)의 탭 세션(sessionStorage dkh-admin*)을 광고, 분석 스크립트보다 먼저 지운다. 같은 탭에서 사이트로 넘어와도 2단계 인증 토큰을 읽지 못하게
+SCRUB_JS = "try{Object.keys(sessionStorage).forEach(function(k){if(k.indexOf('dkh-admin')===0)sessionStorage.removeItem(k)})}catch(e){}"
+OFF_JS = (SCRUB_JS + "var o;try{var v=localStorage.getItem('dkh-track-off');o=v==='1'||(v===null&&navigator.globalPrivacyControl===true)}catch(e){}"
           "if(o)window['ga-disable-G-43L9WRDB2N']=true;"
           f"var t=document.createElement('script');t.src='{TRACK_SRC}';t.async=true;document.head.appendChild(t);")
 
