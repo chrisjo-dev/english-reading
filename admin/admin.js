@@ -1,5 +1,5 @@
 // 독해한입 운영 화면(계획 docs/funnel-analytics-plan.md 11절, 목업 design/admin A01~A11).
-// 운영 화면 전용 카카오 로그인(메모리 세션, 아래 kakaoLogin) 뒤 운영자(admins)인지 dkh_is_admin() 으로 보고, 숫자는 admin_* 함수(0013_funnel_track.sql)로만 읽는다.
+// 운영 화면 전용 카카오 로그인(탭 세션, 아래 kakaoLogin) 뒤 운영자(admins)인지 dkh_is_admin() 으로 보고, 숫자는 admin_* 함수(0013_funnel_track.sql)로만 읽는다.
 // 운영자 기기에는 dkh-op=1 을 남겨 사이트 기록에서 뺀다(flags.op).
 (function () {
   'use strict';
@@ -417,8 +417,8 @@
     });
   }
 
-  // 운영자 로그인: 사이트 로그인(dkh-auth)과 따로, 이 페이지 메모리에만 있는 세션을 쓴다(auth.js memClient).
-  // 카카오 인가 뒤 콜백(join-callback.js)이 id_token 을 이 탭 sessionStorage 로만 넘긴다. 새로고침하면 다시 로그인한다
+  // 운영자 로그인: 사이트 로그인(dkh-auth)과 따로, 이 탭에만 있는 세션을 쓴다(auth.js memClient).
+  // 카카오 인가 뒤 콜백(join-callback.js)이 id_token 을 이 탭 sessionStorage 로만 넘긴다. 세션도 이 탭 sessionStorage 에 둔다(auth.js memClient)
   function hex(b) { return Array.prototype.map.call(new Uint8Array(b), function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
   function rand() { var b = new Uint8Array(32); crypto.getRandomValues(b); return hex(b); }
   function kakaoLogin() {
@@ -436,17 +436,17 @@
   }
   // 이 세션만 끝낸다(scope local). 사이트와 앱 로그인은 그대로 둔다
   function end() { return sb ? sb.auth.signOut({ scope: 'local' }).then(function () {}, function () {}) : Promise.resolve(); }
-  addEventListener('pagehide', end);
   document.addEventListener('click', function (e) { if (e.target && e.target.id === 'kakaoIn') kakaoLogin(); });
 
   if (!A || !A.ready || !A.memClient) { gate('준비 중', '로그인 설정을 읽지 못했어요.'); return; }
   var tok = takeToken();
-  if (!tok) { gate('운영자 로그인', '운영자 카카오 계정으로 로그인해 주세요. 이 화면의 로그인은 사이트 로그인과 따로이고, 창을 닫거나 새로고침하면 끝나요.', '<button class="btn" id="kakaoIn" type="button">카카오로 로그인</button>'); return; }
   A.memClient().then(function (c) {
     sb = c;
-    return c.auth.signInWithIdToken({ provider: 'kakao', token: tok.t, nonce: tok.n });
+    // 카카오에서 막 돌아왔으면 새 세션, 아니면 이 탭에 남은 세션(새로고침)을 쓴다
+    return tok ? c.auth.signInWithIdToken({ provider: 'kakao', token: tok.t, nonce: tok.n }) : c.auth.getSession();
   }).then(function (r) {
-    if (r.error || !r.data || !r.data.session) throw r.error || new Error('no session');
+    if (r.error) throw r.error;
+    if (!(r.data && r.data.session)) { gate('운영자 로그인', '운영자 카카오 계정으로 로그인해 주세요. 이 화면의 로그인은 사이트 로그인과 따로이고, 이 탭을 닫으면 끝나요.', '<button class="btn" id="kakaoIn" type="button">카카오로 로그인</button>'); return; }
     return rpc('dkh_is_admin', {}).then(function (ok) {
       if (!ok) { end(); gate('운영자만 볼 수 있어요', '이 계정은 운영자 목록에 없어요.'); return; }
       try { localStorage.setItem('dkh-op', '1'); } catch (e) {}  // 운영자 기기의 사이트 기록은 숫자에서 뺀다
