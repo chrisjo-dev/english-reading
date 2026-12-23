@@ -344,7 +344,7 @@
     sb = c;
     return c.auth.getSession();
   }).then(function (r) {
-    if (!(r && r.data && r.data.session)) { gate('운영자 로그인', '운영자 계정으로 로그인해 주세요.', '<a class="btn" href="/login/?next=%2Fadmin%2F">로그인</a>'); return; }
+    if (!(r && r.data && r.data.session)) { gate('운영자 로그인', '운영자 카카오 계정으로 로그인해 주세요.', '<a class="btn" href="/login/?next=%2Fadmin%2F">로그인</a>'); return; }
     return rpc('dkh_is_admin', {}).then(function (ok) {
       if (!ok) { gate('운영자만 볼 수 있어요', '이 계정은 운영자 목록에 없어요.'); return; }
       try { localStorage.setItem('dkh-op', '1'); } catch (e) {}  // 운영자 기기의 사이트 기록은 숫자에서 뺀다
