@@ -611,12 +611,17 @@ set search_path = ''
 as $$
 declare
   uid uuid := auth.uid();
+  devs text[];
 begin
   if uid is null then
     raise exception 'not signed in' using errcode = '42501';
   end if;
-  delete from public.dkh_track    where device in (select device from public.dkh_identity where user_id = uid);
-  delete from public.dkh_device   where device in (select device from public.dkh_identity where user_id = uid);
+  -- 이은 기기: 잇기 표와, 혹시 잇기 표에 못 남은 identify 줄의 기기까지
+  select coalesce(array_agg(distinct d), '{}') into devs from (
+    select device d from public.dkh_identity where user_id = uid
+    union select device from public.dkh_track where user_id = uid) x;
+  delete from public.dkh_track    where device = any(devs) or user_id = uid;
+  delete from public.dkh_device   where device = any(devs);
   delete from public.dkh_identity where user_id = uid;
   delete from public.events      where user_id = uid;
   delete from public.drill_state where user_id = uid;

@@ -3,6 +3,7 @@
 // - 5분마다: 첫 화면과 latest.json 이 열리는지. 두 번 연속 실패하면 "안 열림", 다시 열리면 "복구"를 한 번씩 보낸다.
 // - 매일 08:40 KST: 오늘 지문이 언어마다 latest.json 에 올라왔는지. 빠진 언어가 있으면 보낸다.
 // 상태는 KV(ALERTS)에 둔다. 비밀값: npx wrangler secret put SLACK_WEBHOOK_URL (없으면 아무것도 보내지 않는다)
+import { sha256hex } from './track.js';
 const SITE = 'https://dokhaehanip.com';
 const ACTIONS = 'https://github.com/chrisjo-dev/english-reading/actions';
 export const DAILY = { en: '영어', ja: '일본어', de: '독일어' };
@@ -101,7 +102,14 @@ async function rpc(env, name, args, fetchImpl) {
   return r.json();
 }
 
+// 방문자가 보낸 글(오류 문구)은 Slack 서식이 먹지 않게 바꾸고 짧게 자른다. 원문은 운영 화면에서 본다
+const slackSafe = (s) => String(s).slice(0, 80).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// 한 알림의 실패(KV, Slack)가 다른 판정을 막지 않게 한다
 async function once(env, key, text, fetchImpl) {
+  try { return await once1(env, key, text, fetchImpl); } catch (e) { console.error('alert failed', key.slice(0, 40), e); return false; }
+}
+async function once1(env, key, text, fetchImpl) {
   if (await env.ALERTS.get('a:' + key)) return false;
   await env.ALERTS.put('a:' + key, '1', { expirationTtl: 6 * 3600 });
   await slack(env, text, fetchImpl);
@@ -120,7 +128,8 @@ export async function checkTrack(env, fetchImpl = fetch, now = Date.now()) {
   const s = await rpc(env, 'dkh_alert_stats', { p_hour: hour.toISOString() }, fetchImpl);
   // 1) 처음 본 오류를 한 시간에 3명 이상
   for (const e of s.new_errors || []) {
-    if (await once(env, 'new:' + e.s, `🟠 새 오류를 ${e.n}명이 겪었어요: ${e.s}. ${ADMIN}#A08`, fetchImpl)) sent.push('new');
+    // KV 키 상한(512바이트)을 넘지 않게 오류 묶음은 해시로
+    if (await once(env, 'new:' + (await sha256hex(String(e.s))).slice(0, 32), `🟠 새 오류를 ${Number(e.n)}명이 겪었어요: ${slackSafe(e.s)}. ${ADMIN}#A08`, fetchImpl)) sent.push('new');
   }
   // 2) 오류 겪은 비율이 지난주 같은 시간의 2배(사람이 20명 넘을 때)
   const rate = s.people ? s.err_people / s.people : 0, before = s.people_week ? s.err_people_week / s.people_week : 0;
@@ -128,7 +137,7 @@ export async function checkTrack(env, fetchImpl = fetch, now = Date.now()) {
     if (await once(env, 'errrate', `🟠 오류를 겪은 사람 비율이 ${Math.round(rate * 100)}%예요(지난주 같은 시간 ${Math.round(before * 100)}%). ${ADMIN}#A08`, fetchImpl)) sent.push('errrate');
   }
   // 4) 8~23시 한 시간 줄 수가 지난주 같은 시간의 70% 미만. 메일 시간(7시)은 지난주와만 견주고, 발행이 늦은 날은 건너뛴다
-  const late = await env.ALERTS.get('late:' + kstDate(hour.getTime()));
+  const late = await env.ALERTS.get('late:' + kstDate(hour.getTime())).catch(() => null);
   if (kh >= 7 && kh <= 23 && !(kh === 7 && late) && s.rows_week >= 50 && s.rows < 0.7 * s.rows_week) {
     if (await once(env, 'rows', `🔴 행동 기록이 줄었어요: ${kh}시 ${s.rows}줄(지난주 같은 시간 ${s.rows_week}줄). 수집 스크립트나 Worker /track 을 봐 주세요.`, fetchImpl)) sent.push('rows');
   }

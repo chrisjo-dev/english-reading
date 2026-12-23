@@ -268,3 +268,16 @@ test('funnelDrops: 방문 100 이상인 날, 앞 7일 평균의 70% 미만인 �
   assert.deepEqual(funnelDrops(rows, '2026-12-22'), [{ step: 2, today: 30, avg: 50 }]);
   assert.deepEqual(funnelDrops(rows.map((r) => r.d === '2026-12-22' && r.step === 1 ? { ...r, n: 90 } : r), '2026-12-22'), [], '방문 100 미만');
 });
+
+test('checkTrack: 긴 오류 문구는 열쇠를 해시로, Slack 에는 서식이 먹지 않게, 한 알림 실패가 다른 판정을 막지 않는다', async () => {
+  const env = TENV();
+  const evil = '<!channel> <https://evil.example|관리자 확인>' + '가'.repeat(190);
+  const { f, calls } = trackFetch(stats({ new_errors: [{ s: evil, n: 3 }], rows: 600 }));
+  const put = env.ALERTS.put;
+  env.ALERTS.put = async (k, v, o) => { if (Buffer.byteLength(k) > 512) throw new Error('KV key too long'); return put(k, v, o); };
+  assert.deepEqual(await checkTrack(env, f, TAT(14)), ['new', 'rows']);
+  const msg = calls.find((c) => c.url.includes('hooks.slack') && c.body.includes('새 오류')).body;
+  assert.ok(!msg.includes('<!channel>') && msg.includes('&lt;!channel&gt;'));
+  const env2 = TENV(); env2.ALERTS.get = async () => { throw new Error('kv down'); };
+  assert.deepEqual(await checkTrack(env2, trackFetch(stats({ rows: 600 })).f, TAT(14)), [], 'KV 가 죽어도 던지지 않는다');
+});

@@ -44,7 +44,7 @@
   function kpi(label, n, diff, cls) { return '<div class="panel kpi"><div class="label">' + esc(label) + '</div><div class="num">' + esc(n) + '</div><div class="diff ' + (cls || 'note') + '">' + esc(diff || '') + '</div></div>'; }
   function csvOf(head, rows) {
     return [head].concat(rows.map(function (r) { return r.map(function (c) { return c && c.html != null ? c.html.replace(/<[^>]+>/g, '') : c; }); }))
-      .map(function (r) { return r.map(function (c) { c = String(c == null ? '' : c); return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(','); }).join('\n');
+      .map(function (r) { return r.map(function (c) { c = String(c == null ? '' : c); if (/^[=+\-@\t\r]/.test(c)) c = "'" + c; return /[",\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(','); }).join('\n');
   }
   function T(head, rows, numFrom, sel) { return { html: table(head, rows, numFrom, sel), csv: csvOf(head, rows) }; }
   function P(title, sub, t) { return panel(title, sub, t.html, t.csv); }

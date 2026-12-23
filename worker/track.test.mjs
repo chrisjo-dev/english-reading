@@ -67,7 +67,7 @@ test('크기, 줄 수, 기기 번호가 틀리면 400 이나 413', async () => {
 
 test('한도를 넘으면 퍼널 기록만 남기고 누름과 자세한 기록을 버린다', async () => {
   const { calls, f } = recorder();
-  const lim = { ...env, TRACK_LIMIT: { limit: async () => ({ success: false }) } };
+  const lim = { ...env, TRACK_LIMIT: { limit: async ({ key }) => ({ success: key.startsWith('ess:') }) } };
   const body = { device: DEV, rows: [ev('click'), ev('scroll', { pct: 50 }), ev('passage_done'), ev('signup', { method: 'kakao' }), ev('perf')] };
   await track(req(body), lim, f, NOW);
   assert.deepEqual(JSON.parse(calls.at(-1).init.body).map((r) => r.name), ['passage_done', 'signup']);
@@ -146,4 +146,43 @@ test('기기 비밀값 해시는 처음 값만 남도록 보낸다', async () =>
   const d = calls.find((x) => x.url.includes('dkh_device'));
   assert.match(d.init.headers.Prefer, /ignore-duplicates/);
   assert.deepEqual(JSON.parse(d.init.body), { device: DEV, kh: 'e'.repeat(64) });
+});
+
+test('한도를 넘으면 퍼널 기록도 묶음마다 5줄, 긴 글은 120자, 퍼널 한도까지 넘으면 모두 버린다', async () => {
+  let r = recorder();
+  const lim = { ...env, TRACK_LIMIT: { limit: async ({ key }) => ({ success: key.startsWith('ess:') }) } };
+  const rows = Array.from({ length: 50 }, () => ev('visit', { msg: 'x'.repeat(600) }));
+  await track(req({ device: DEV, rows }), lim, r.f, NOW);
+  const got = JSON.parse(r.calls.at(-1).init.body);
+  assert.equal(got.length, 5);
+  assert.equal(got[0].props.msg.length, 120);
+  r = recorder();
+  const res = await track(req({ device: DEV, rows }), { ...env, TRACK_LIMIT: { limit: async () => ({ success: false }) } }, r.f, NOW);
+  assert.equal(res.status, 204);
+  assert.ok(!r.calls.some((c) => c.url.includes('dkh_track')), '퍼널 한도까지 넘으면 넣지 않는다');
+});
+
+test('숫자 칸은 형을 본다: 정수 칸은 정수만, x, y 는 0~1 만', () => {
+  const base = { device: DEV, surface: 'web', app_ver: null, flags: [] };
+  const p = row(ev('click', { vw: 'abc', py: 1.5, x: 'z', y: 2, px: 300, sy: 10, el: 'a' }), base, NOW).props;
+  assert.deepEqual(p, { px: 300, sy: 10, el: 'a' });
+  const q = row(ev('page_leave', { scroll_max: 'x', visible_ms: 1200, pct: 50.5 }), base, NOW).props;
+  assert.deepEqual(q, { visible_ms: 1200 });
+  assert.equal(row(ev('click', { x: 0.25 }), base, NOW).props.x, 0.25);
+});
+
+test('비밀값 해시를 못 넣으면 502 로 돌려 다시 보내게 한다', async () => {
+  const { f } = recorder({ dkh_device: () => new Response('x', { status: 500 }) });
+  const res = await track(req({ device: DEV, kh: 'e'.repeat(64), rows: [ev('visit')] }), env, f, NOW);
+  assert.equal(res.status, 502);
+});
+
+test('잇기 표에 못 넣으면 identify 줄도 넣지 않는다', async () => {
+  const { calls, f } = recorder({
+    '/auth/v1/user': () => new Response(JSON.stringify({ id: '11111111-1111-1111-1111-111111111111' }), { status: 200 }),
+    dkh_identity: () => new Response('x', { status: 500 }),
+  });
+  await track(req({ device: DEV, token: 't'.repeat(40), rows: [ev('identify'), ev('visit')] }), env, f, NOW);
+  const ins = calls.find((c) => c.url.includes('dkh_track'));
+  assert.deepEqual(JSON.parse(ins.init.body).map((r) => r.name), ['visit']);
 });

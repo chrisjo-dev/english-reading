@@ -69,7 +69,7 @@
       rows.forEach(function (r) { delete r._t; });
       var text = body(rows, token), sentKh = text.indexOf('"kh"') > 0;
       if (beacon && navigator.sendBeacon && text.length < 60000) {
-        if (navigator.sendBeacon(API + '/track', new Blob([text], { type: 'text/plain' }))) { if (sentKh) set(KHKEY, device); continue; }
+        if (navigator.sendBeacon(API + '/track', new Blob([text], { type: 'text/plain' }))) continue; // 응답을 못 보므로 kh 는 보냈다고 적지 않는다
       }
       (function (rows, sentKh) {
         try {
@@ -141,6 +141,7 @@
     if (device && /^[a-f0-9]{32}$/.test(secret || '') && origFetch && !APP) {
       origFetch(API + '/track/forget', { method: 'POST', body: JSON.stringify({ device: device, secret: secret }), headers: { 'Content-Type': 'text/plain' } }).catch(function () {});
     }
+    if (!APP) { set('dkh-vid', null); set('dkh-sec', null); set(KHKEY, null); set('dkh-visit', null); device = null; secret = null; }
   }
   W.dkhTrack = { isOff: isOff, setOff: setOff, device: function () { return device; }, flush: function () { flush(true); } };
   W.dkhT = T;
@@ -355,18 +356,19 @@
   addEventListener('load', function () { setTimeout(function () { try { if (W.clarity) W.clarity('set', 'device', device); } catch (e) {} }, 100); });
 
   // 오류(8절)
+  function noq(s) { return String(s || '').replace(/[?#][^\s:)]*/g, ''); }
   function short(u) { try { var x = new URL(u, location.href); return x.hostname === host ? x.pathname : x.hostname + x.pathname; } catch (e) { return String(u || '').slice(0, 120); } }
   addEventListener('error', function (e) {
     var t = e.target;
     if (t && t !== W && (t.tagName === 'IMG' || t.tagName === 'AUDIO')) { T('media_fail', { media: short(t.currentSrc || t.src), code: t.tagName === 'IMG' ? 'image' : 'audio' }); return; }
     if (t && t !== W) return;
-    T('js_error', { msg: String(e.message || '').slice(0, 200), file: short(e.filename), line: e.lineno, col: e.colno,
-      stack: e.error && e.error.stack ? String(e.error.stack).split('\n').slice(0, 4).join('\n').slice(0, 500) : '' });
+    T('js_error', { msg: noq(e.message).slice(0, 200), file: short(e.filename), line: e.lineno, col: e.colno,
+      stack: e.error && e.error.stack ? noq(e.error.stack).split('\n').slice(0, 4).join('\n').slice(0, 500) : '' });
   }, true);
   addEventListener('unhandledrejection', function (e) {
     var r = e.reason;
-    T('js_error', { msg: String((r && r.message) || r || 'unhandledrejection').slice(0, 200), file: '', line: 0, col: 0,
-      stack: r && r.stack ? String(r.stack).split('\n').slice(0, 4).join('\n').slice(0, 500) : '' });
+    T('js_error', { msg: noq((r && r.message) || r || 'unhandledrejection').slice(0, 200), file: '', line: 0, col: 0,
+      stack: r && r.stack ? noq(r.stack).split('\n').slice(0, 4).join('\n').slice(0, 500) : '' });
   });
   if (origFetch) W.fetch = function (input, init) {
     var url = typeof input === 'string' ? input : (input && input.url) || '', t0 = now();

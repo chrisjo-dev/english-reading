@@ -51,6 +51,14 @@ function clean(v, depth = 0) {
   return undefined;
 }
 
+const INT = new Set('vw vh px py sy visible_ms scroll_max pct right total len line col status dur_ms sent n pos seek_from seek_to audio_ready_ms'.split(' '));
+const FRAC = new Set(['x', 'y']);
+function typed(k, v) {
+  if (INT.has(k)) return Number.isInteger(v) && Math.abs(v) < 2 ** 31 ? v : undefined;
+  if (FRAC.has(k)) return typeof v === 'number' && v >= 0 && v <= 1 ? v : undefined;
+  return v;
+}
+
 // 유입 종류: search, ad, mail, social, direct, app 중 하나(7절)
 export function source(props, surface) {
   if (surface !== 'web') return 'app';
@@ -76,7 +84,7 @@ export function row(o, base, now) {
   if (o.props && typeof o.props === 'object') {
     for (const [k, v] of Object.entries(o.props)) {
       if (!PROPS.has(k)) continue;
-      const c = clean(v);
+      const c = typed(k, clean(v));
       if (c !== undefined) props[k] = c;
     }
   }
@@ -147,7 +155,10 @@ export async function track(request, env, fetchImpl = fetch, nowMs = Date.now())
   if (!base || !Array.isArray(b.rows) || b.rows.length === 0 || b.rows.length > MAX_ROWS) return reply(400, origin);
   let rows = b.rows.map((o) => row(o, base, nowMs)).filter(Boolean);
   if (await limited(env, request.headers.get('CF-Connecting-IP') || 'none')) {
-    const kept = rows.filter((r) => ESSENTIAL.has(r.name));
+    const ip = request.headers.get('CF-Connecting-IP') || 'none';
+    const ok = !env.TRACK_LIMIT || (await env.TRACK_LIMIT.limit({ key: 'ess:' + ip })).success;
+    const kept = ok ? rows.filter((r) => ESSENTIAL.has(r.name)).slice(0, 5) : [];
+    for (const r of kept) for (const k of Object.keys(r.props)) if (typeof r.props[k] === 'string') r.props[k] = r.props[k].slice(0, 120);
     if (kept.length < rows.length) console.log(JSON.stringify({ track_dropped: rows.length - kept.length }));
     rows = kept;
   }
@@ -155,16 +166,18 @@ export async function track(request, env, fetchImpl = fetch, nowMs = Date.now())
   if (rows.some((r) => r.name === 'identify')) {
     const uid = await tokenUser(env, b.token, fetchImpl);
     if (uid) {
-      for (const r of rows) if (r.name === 'identify') r.user_id = uid;
-      await fetchImpl(REST + 'dkh_identity?on_conflict=device,user_id', { method: 'POST',
+      const ir = await fetchImpl(REST + 'dkh_identity?on_conflict=device,user_id', { method: 'POST',
         headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY, 'resolution=ignore-duplicates,return=minimal'),
         body: JSON.stringify({ device: base.device, surface: base.surface, user_id: uid }) }).catch(() => null);
+      if (ir && ir.ok) { for (const r of rows) if (r.name === 'identify') r.user_id = uid; }
+      else rows = rows.filter((r) => r.name !== 'identify');
     } else rows = rows.filter((r) => r.name !== 'identify');
   }
   if (typeof b.kh === 'string' && KH.test(b.kh)) {
-    await fetchImpl(REST + 'dkh_device?on_conflict=device', { method: 'POST',
+    const kr = await fetchImpl(REST + 'dkh_device?on_conflict=device', { method: 'POST',
       headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY, 'resolution=ignore-duplicates,return=minimal'),
       body: JSON.stringify({ device: base.device, kh: b.kh }) }).catch(() => null);
+    if (!kr || !kr.ok) return reply(502, origin);
   }
   if (!rows.length) return reply(204, origin);
   let res;
@@ -197,7 +210,7 @@ export async function forget(request, env, fetchImpl = fetch) {
     const r = await fetchImpl(`${REST}dkh_device?device=eq.${b.device}&select=kh`, { headers: h });
     const got = r.ok ? await r.json() : [];
     // 기록이 하나도 없던 기기(해시도 없음)는 지울 것이 없다
-    if (!got.length) return reply(204, origin);
+    if (!got.length) { console.log(JSON.stringify({ forget_no_kh: b.device.slice(0, 8) })); return reply(204, origin); }
     if (got[0].kh !== await sha256hex(b.secret)) return reply(403, origin);
     const d1 = await fetchImpl(`${REST}dkh_track?device=eq.${b.device}`, { method: 'DELETE', headers: h });
     const d2 = await fetchImpl(`${REST}dkh_device?device=eq.${b.device}`, { method: 'DELETE', headers: h });
