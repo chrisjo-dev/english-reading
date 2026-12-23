@@ -69,6 +69,25 @@
     });
     return '<svg viewBox="0 0 ' + w + ' ' + y + '" width="100%" role="img" aria-label="단계별 남은 사람">' + out.join('') + '</svg>';
   }
+  // 좁은 칸(앱 퍼널, 가입 안)용 퍼널. 목업 gen_boards.py funnel_small 과 같은 모양(너비 560, 이름 위 막대 아래)
+  function funnelSmall(steps, names, kind) {
+    if (!steps.length || !steps[0].n) return '<p class="empty">아직 기록이 없어요</p>';
+    var top = steps[0].n, worst = worstStep(steps), y = 0, out = [];
+    names.forEach(function (name, i) {
+      var s = steps[i] || { n: 0 }, bw = Math.max(6, Math.round(560 * s.n / top)), bad = i === worst;
+      out.push('<text x="0" y="' + (y + 16) + '" font-size="15" font-weight="700" fill="var(--ink)">' + (i + 1) + '. ' + esc(name) + ' <tspan font-weight="800">' + num(s.n) + '</tspan></text>');
+      if (i) {
+        var p = steps[i - 1] ? steps[i - 1].n : 0;
+        var t = '<text x="560" y="' + (y + 16) + '" font-size="14" text-anchor="end" fill="' + (bad ? 'var(--coral)' : 'var(--sub)') + '" font-weight="' + (bad ? 800 : 500) + '">'
+          + pct(s.n, p) + '% 남음, ' + num(p - s.n) + '명 떠남' + (s.med_sec != null ? ', ' + sec(s.med_sec) : '') + '</text>';
+        // 앱 퍼널은 남음 글자를 누르면 그 단계에서 떠난 사람 목록(A09)으로 간다
+        out.push(kind === 'join' ? t : '<a href="#A09" data-drop="' + kind + ':' + i + '"><title>떠난 사람 보기</title>' + t + '</a>');
+      }
+      out.push('<rect x="0" y="' + (y + 26) + '" width="560" height="16" rx="5" fill="var(--line-soft)"/><rect x="0" y="' + (y + 26) + '" width="' + bw + '" height="16" rx="5" fill="' + (bad ? 'var(--coral)' : 'var(--blue)') + '"/>');
+      y += 62;
+    });
+    return '<svg viewBox="0 0 560 ' + (y - 14) + '" width="100%" role="img" aria-label="단계별 남은 수">' + out.join('') + '</svg>';
+  }
   function worstStep(steps) {
     var worst = -1, low = 2, lost = 0;
     for (var i = 1; i < steps.length; i++) {
@@ -116,7 +135,7 @@
         function by(rows, label) { return T([label, '첫 실행', '읽음', '학습함'], rows.map(function (b) { return [b.val === 'ios' ? H('<span class="tag ios">iOS</span>') : b.val === 'android' ? H('<span class="tag and">안드로이드</span>') : b.val, num(b.entered), pct(b.read, b.entered) + '%', pct(b.last, b.entered) + '%']; }), 1); }
         return lead(steps, APP, '알림 켬은 처음 홈에서 묻기 때문에 단계에서 빼고 옆에 따로 셉니다')
           + '<div class="grid2">' + P('단계별로 남은 설치', '설치 번호 기준. 다음 날 다시 옴은 날짜별과 재방문 화면에서 봅니다',
-            { html: funnelSvg(steps, APP, 'app'), csv: csvOf(['단계', '설치', '걸린 시간(초)'], steps.map(function (s, i) { return [APP[i], s.n, s.med_sec]; })) })
+            { html: funnelSmall(steps, APP, 'app'), csv: csvOf(['단계', '설치', '걸린 시간(초)'], steps.map(function (s, i) { return [APP[i], s.n, s.med_sec]; })) })
           + '<div style="display:flex;flex-direction:column;gap:16px">' + kpi('알림 켠 비율', (e.remind_rate || 0) + '%', '첫 실행 ' + num(e.first) + '대 중 한 번이라도 켬')
           + P('첫 화면 선택별', '고른 쪽마다 다음 단계 비율과 다음 날 다시 옴', T(['선택', '설치', '지문 열기', '읽음', '학습', '다음 날'], ch, 1)) + '</div></div>'
           + '<div class="grid3">' + P('플랫폼별', '', by(x[3], '플랫폼')) + P('버전별', '', by(x[2], '버전'))
@@ -145,7 +164,7 @@
         return (best ? '<div class="lead"><strong>' + esc(FROM[best.from] || best.from) + '에서 본 사람이 가장 많이 가입을 시작해요</strong><span>노출 대비 가입 시작 ' + best.start_pct + '%</span></div>' : '')
           + '<div class="grid2">' + P('권유를 본 곳별', 'join_prompt_shown 의 from. 위 메뉴 로그인은 단계 계산에서 빼고 여기만 보입니다',
             T(['본 곳', '본 사람', '가입 시작', '가입 완료'], bf.map(function (b) { return [FROM[b.from] || b.from, num(b.n), b.start_pct + '%', b.done_pct + '%']; }), 1))
-          + P('가입 안 단계', '웹 /join/ 기준', { html: funnelSvg(steps, ['가입 화면 열림', '필수 동의 둘 체크', '방법 누름', '계정 만들어짐'], 'join', 1080), csv: csvOf(['단계', '사람'], st.map(function (n, i) { return [i + 1, n]; })) }) + '</div>'
+          + P('가입 안 단계', '웹 /join/ 기준', { html: funnelSmall(steps, ['가입 화면 열림', '필수 동의 둘 체크', '방법 누름', '계정 만들어짐'], 'join'), csv: csvOf(['단계', '사람'], st.map(function (n, i) { return [i + 1, n]; })) }) + '</div>'
           + '<div class="grid3">' + P('방법별', '', T(['방법', '누름', '완료', '실패'], (j.methods || []).map(function (m) { return [m.method, num(m.n), num(m.done), H('<span class="' + (m.fail ? 'bad' : '') + '">' + num(m.fail) + '</span>')]; }), 1))
           + P('실패 코드', 'join_fail code', T(['코드', '건', '최근'], (j.fails || []).map(function (x) { return [x.code, num(x.n), kst(x.last)]; }), 1))
           + P('동의와 메일', '', T(['항목', '값'], [['광고성 정보 동의', pct(c.ad_yes, c.ad_all) + '% (' + num(c.ad_yes) + '/' + num(c.ad_all) + ')'], ['가입자 중 메일 켬', pct(c.mail, c.signup) + '%'],
@@ -186,7 +205,7 @@
         return '<div class="top"><select class="pick" id="pPage">' + [['passage', '지문 페이지'], ['home', '첫 화면'], ['join', '가입'], ['me', '내 정보'], ['other', '그 밖']].map(function (o) { return '<option value="' + o[0] + '"' + (S.page === o[0] ? ' selected' : '') + '>페이지: ' + o[1] + '</option>'; }).join('') + '</select>'
           + '<select class="pick" id="pSize">' + [['phone', '휴대폰(768 미만)'], ['tablet', '태블릿'], ['desktop', '컴퓨터']].map(function (o) { return '<option value="' + o[0] + '"' + (S.size === o[0] ? ' selected' : '') + '>화면 크기: ' + o[1] + '</option>'; }).join('') + '</select>'
           + '<a class="link" href="https://clarity.microsoft.com/projects/view/yxuphaowch/heatmaps" target="_blank" rel="noopener">녹화와 Clarity 열 지도 보기</a></div>'
-          + '<div class="grid3">' + panel('열 지도', '누른 위치(문서 좌표, 최근 3000번). 검은 테두리는 헛누름', pts.length ? heat : '<p class="empty">아직 기록이 없어요</p>')
+          + '<div class="grid3">' + panel('열 지도', '누른 위치(문서 좌표, 최근 3000번). 검은 테두리는 헛누름', pts.length ? '<div class="scroll">' + heat + '</div>' : '<p class="empty">아직 기록이 없어요</p>')
           + P('많이 누른 요소', 'data-track 이름 기준', T(['요소', '누름', '누른 사람'], (c.top || []).map(function (x) { return [x.el, num(x.n), num(x.people)]; }), 1))
           + P('헛누름과 연타', '누를 수 없는 곳을 눌렀는데 1초 안에 아무 일도 없음', T(['어디', '종류', '건', '사람'], (c.dead || []).map(function (x) { return [x.el, x.kind === 'rage_click' ? '연타' : '헛누름', num(x.n), num(x.people)]; }), 2)) + '</div>';
       });

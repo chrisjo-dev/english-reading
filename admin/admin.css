@@ -14,7 +14,7 @@
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
 body { font-family: var(--font); color: var(--ink); background: var(--bg); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
-.app { display: grid; grid-template-columns: 220px 1fr; min-height: 100%; }
+.app { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
 .side { background: var(--side); border-right: 1px solid var(--line); padding: 22px 14px; display: flex; flex-direction: column; gap: 2px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; padding: 0 8px 18px; letter-spacing: -.02em; }
 .brand img { width: 32px; height: 32px; }
@@ -84,8 +84,23 @@ td.wrap { white-space: normal; word-break: break-all; max-width: 420px; }
 .mfa-qr { width: 200px !important; height: 200px; background: #fff; }
 .mfa-key { font-size: 12px; } .mfa-key code { user-select: all; word-break: break-all; }
 .mfa-err { color: #e03131; min-height: 1em; }
-.live { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--card-r); padding: 12px 18px; margin-bottom: 12px; font-size: 14px; color: var(--sub); }
+.live { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--card-r); padding: 12px 18px; font-size: 14px; color: var(--sub); }
 .live .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px var(--green-soft); flex: none; }
 .live strong { color: var(--ink); font-size: 16px; font-weight: 800; }
 .live strong b { font-size: 22px; }
 .live a { margin-left: auto; color: var(--blue); font-weight: 700; text-decoration: none; }
+
+/* 디자인 QA(2026-12-23): 화면 내용(#view)도 .main 과 같은 16px 간격으로 쌓는다. 비어 있는 자리(#before, #cmp, #dOut)는 간격을 만들지 않게 숨긴다 */
+#view { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+#view > :empty { display: none; }
+/* 열이 많은 표는 카드 안에서 가로로 넘긴다(화면 전체가 옆으로 밀리지 않게) */
+.panel { overflow-x: auto; }
+/* 왼쪽 메뉴: 화면 끝까지 흰 바탕, 긴 화면을 내려도 메뉴는 제자리 */
+.side { position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+a[data-drop] { cursor: pointer; }
+@media (max-width: 900px) { .side { position: static; height: auto; } }
+/* 표 첫 칸(이름, 시각)은 줄바꿈하지 않는다. 입력 줄은 입력칸, 선택칸, 단추 높이를 36px 로 맞춘다 */
+td:first-child { white-space: nowrap; }
+.row { flex-wrap: wrap; }
+.row .field, .row .pick { height: 36px; }
+.row .btn { min-height: 36px; height: 36px; padding: 0 16px; border-radius: 10px; }
