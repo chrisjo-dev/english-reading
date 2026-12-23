@@ -52,7 +52,7 @@
     var b = { device: device, surface: surface, rows: rows, flags: flags };
     if (APP && APP.ver) b.app_ver = APP.ver;
     if (kh && get(KHKEY) !== device) b.kh = kh;
-    if (token) b.token = token;
+    if (token) { b.token = token; b.sec = secret; } // 잇기는 이 기기의 비밀값을 함께 보내야 받는다
     return JSON.stringify(b);
   }
   function keep(rows) {

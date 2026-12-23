@@ -127,6 +127,21 @@ async function limited(env, ip) {
   return false;
 }
 
+// 이 기기의 주인인지: 보낸 비밀값의 해시가 기기에 처음 남은 해시와 같아야 한다(남의 기기 번호만 알아서는 못 잇게).
+// 해시가 아직 없으면 이 값을 처음 값으로 남긴다(/track 의 kh 와 같은 규칙)
+async function ownsDevice(env, device, sec, fetchImpl) {
+  if (typeof sec !== 'string' || !VID.test(sec)) return false;
+  const h = await sha256hex(sec);
+  try {
+    await fetchImpl(REST + 'dkh_device?on_conflict=device', { method: 'POST',
+      headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY, 'resolution=ignore-duplicates,return=minimal'), body: JSON.stringify({ device, kh: h }) });
+    const r = await fetchImpl(REST + `dkh_device?device=eq.${device}&select=kh`, { headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY) });
+    if (!r.ok) return false;
+    const rows = await r.json();
+    return Array.isArray(rows) && rows.length === 1 && rows[0].kh === h;
+  } catch { return false; }
+}
+
 // 토큰의 사용자 번호(확인 실패면 null)
 export async function tokenUser(env, token, fetchImpl) {
   if (typeof token !== 'string' || token.length < 20 || token.length > 4096) return null;
@@ -165,7 +180,7 @@ export async function track(request, env, fetchImpl = fetch, nowMs = Date.now())
   // identify: 토큰을 확인한 사용자로만 잇는다. 확인이 안 되면 그 줄은 버린다
   if (rows.some((r) => r.name === 'identify')) {
     const uid = await tokenUser(env, b.token, fetchImpl);
-    if (uid) {
+    if (uid && await ownsDevice(env, base.device, b.sec, fetchImpl)) {
       const ir = await fetchImpl(REST + 'dkh_identity?on_conflict=device,user_id', { method: 'POST',
         headers: sbHeaders(env.SUPABASE_SERVICE_ROLE_KEY, 'resolution=ignore-duplicates,return=minimal'),
         body: JSON.stringify({ device: base.device, surface: base.surface, user_id: uid }) }).catch(() => null);

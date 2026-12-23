@@ -17,7 +17,7 @@ const recorder = (answers = {}) => {
   const calls = [];
   const f = async (url, init = {}) => {
     calls.push({ url, init });
-    for (const [k, v] of Object.entries(answers)) if (url.includes(k)) return v();
+    for (const [k, v] of Object.entries(answers)) if (url.includes(k)) return await v();
     return new Response(null, { status: 201 });
   };
   return { calls, f };
@@ -105,9 +105,12 @@ test('유입 종류는 Worker 가 정한다', () => {
   });
 });
 
+const SEC = 'd'.repeat(32);
+const own = async (sec = SEC) => ({ 'dkh_device?device=eq.': async () => new Response(JSON.stringify([{ kh: await sha256hex(sec) }])) });
+
 test('identify: 토큰이 없거나 틀리면 버리고, 맞으면 그 토큰의 사용자로만 잇는다', async () => {
   const UID = '11111111-2222-4333-8444-555555555555';
-  const body = { device: DEV, rows: [ev('identify', {}, { user_id: '99999999-2222-4333-8444-555555555555' }), ev('login', { method: 'kakao' })] };
+  const body = { device: DEV, sec: SEC, rows: [ev('identify', {}, { user_id: '99999999-2222-4333-8444-555555555555' }), ev('login', { method: 'kakao' })] };
   let c = recorder({ '/auth/v1/user': () => new Response('{}', { status: 401 }) });
   await track(req({ ...body, token: 'x'.repeat(40) }), env, c.f, NOW);
   assert.deepEqual(JSON.parse(c.calls.at(-1).init.body).map((r) => r.name), ['login'], '남의 토큰이나 틀린 토큰');
@@ -115,7 +118,7 @@ test('identify: 토큰이 없거나 틀리면 버리고, 맞으면 그 토큰의
   c = recorder();
   await track(req(body), env, c.f, NOW);
   assert.ok(!c.calls.some((x) => x.url.includes('auth/v1') || x.url.includes('dkh_identity')), '토큰 없음');
-  c = recorder({ '/auth/v1/user': () => new Response(JSON.stringify({ id: UID })) });
+  c = recorder({ '/auth/v1/user': () => new Response(JSON.stringify({ id: UID })), ...(await own()) });
   await track(req({ ...body, token: 'x'.repeat(40) }), env, c.f, NOW);
   const auth = c.calls.find((x) => x.url.includes('/auth/v1/user'));
   assert.equal(auth.init.headers.Authorization, 'Bearer ' + 'x'.repeat(40));
@@ -177,12 +180,24 @@ test('비밀값 해시를 못 넣으면 502 로 돌려 다시 보내게 한다',
   assert.equal(res.status, 502);
 });
 
+test('identify: 기기 비밀값이 없거나 그 기기의 처음 해시와 다르면 잇지 않는다(남의 기기 번호만 아는 경우)', async () => {
+  const UID = '11111111-2222-4333-8444-555555555555';
+  const user = { '/auth/v1/user': () => new Response(JSON.stringify({ id: UID })) };
+  for (const [sec, answers] of [[undefined, {}], ['e'.repeat(32), await own(SEC)], ['xyz', {}]]) {
+    const c = recorder({ ...user, ...answers });
+    await track(req({ device: DEV, sec, token: 'x'.repeat(40), rows: [ev('identify'), ev('visit')] }), env, c.f, NOW);
+    assert.ok(!c.calls.some((x) => x.url.includes('dkh_identity')), String(sec));
+    assert.deepEqual(JSON.parse(c.calls.at(-1).init.body).map((r) => r.name), ['visit']);
+  }
+});
+
 test('잇기 표에 못 넣으면 identify 줄도 넣지 않는다', async () => {
   const { calls, f } = recorder({
+    ...(await own()),
     '/auth/v1/user': () => new Response(JSON.stringify({ id: '11111111-1111-1111-1111-111111111111' }), { status: 200 }),
     dkh_identity: () => new Response('x', { status: 500 }),
   });
-  await track(req({ device: DEV, token: 't'.repeat(40), rows: [ev('identify'), ev('visit')] }), env, f, NOW);
+  await track(req({ device: DEV, sec: SEC, token: 't'.repeat(40), rows: [ev('identify'), ev('visit')] }), env, f, NOW);
   const ins = calls.find((c) => c.url.includes('dkh_track'));
   assert.deepEqual(JSON.parse(ins.init.body).map((r) => r.name), ['visit']);
 });
