@@ -19,7 +19,16 @@
   function num(n) { return n == null ? '' : Number(n).toLocaleString('ko-KR'); }
   function pct(a, b) { return b ? Math.round(100 * a / b) : 0; }
   function range() { var to = new Date(), from = new Date(); if (S.days === 1) from.setHours(0, 0, 0, 0); else from.setTime(to.getTime() - S.days * 864e5); return { p_from: from.toISOString(), p_to: to.toISOString() }; }
-  function filt() { var f = {}; ['surface', 'src', 'lang', 'level'].forEach(function (k) { if (S[k]) f[k] = S[k]; }); return f; }
+  // 화면마다 실제로 쓰는 필터만 보이고 보낸다. 웹 퍼널은 웹만 세니 화면 필터가 없고, 앱 퍼널은 앱 안에서만 고른다
+  var ALL = ['days', 'src', 'surface', 'lang', 'level'];
+  var FILTERS = { A01: ['days', 'src', 'lang', 'level'], A02: ['days', 'surface', 'lang', 'level'], A03: ALL, A04: ALL, A05: ALL, A06: ['days'], A07: ['days'], A08: ['days'] };
+  var cur = 'A01';
+  function filt() {
+    var f = {};
+    (FILTERS[cur] || []).forEach(function (k) { if (k !== 'days' && S[k]) f[k] = S[k]; });
+    if (cur === 'A02' && f.surface !== 'ios' && f.surface !== 'android') delete f.surface;
+    return f;
+  }
   function rpc(name, args) { return sb.rpc(name, args).then(function (r) { if (r.error) throw r.error; return r.data; }); }
   function sec(s) { if (s == null) return '-'; s = Math.round(s); return s < 60 ? s + '초' : Math.floor(s / 60) + '분 ' + (s % 60) + '초'; }
   function kst(t) { var d = new Date(t); return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
@@ -70,7 +79,7 @@
     return '<svg viewBox="0 0 ' + w + ' ' + y + '" width="100%" role="img" aria-label="단계별 남은 사람">' + out.join('') + '</svg>';
   }
   // 좁은 칸(앱 퍼널, 가입 안)용 퍼널. 목업 gen_boards.py funnel_small 과 같은 모양(너비 560, 이름 위 막대 아래)
-  function funnelSmall(steps, names, kind) {
+  function funnelSmall(steps, names, kind, surface) {
     if (!steps.length || !steps[0].n) return '<p class="empty">아직 기록이 없어요</p>';
     var top = steps[0].n, worst = worstStep(steps), y = 0, out = [];
     names.forEach(function (name, i) {
@@ -81,7 +90,7 @@
         var t = '<text x="560" y="' + (y + 16) + '" font-size="14" text-anchor="end" fill="' + (bad ? 'var(--coral)' : 'var(--sub)') + '" font-weight="' + (bad ? 800 : 500) + '">'
           + pct(s.n, p) + '% 남음, ' + num(p - s.n) + '명 떠남' + (s.med_sec != null ? ', ' + sec(s.med_sec) : '') + '</text>';
         // 앱 퍼널은 남음 글자를 누르면 그 단계에서 떠난 사람 목록(A09)으로 간다
-        out.push(kind === 'join' ? t : '<a href="#A09" data-drop="' + kind + ':' + i + '"><title>떠난 사람 보기</title>' + t + '</a>');
+        out.push(kind === 'join' ? t : '<a href="#A09" data-drop="' + kind + ':' + i + (surface ? ':' + surface : '') + '"><title>떠난 사람 보기</title>' + t + '</a>');
       }
       out.push('<rect x="0" y="' + (y + 26) + '" width="560" height="16" rx="5" fill="var(--line-soft)"/><rect x="0" y="' + (y + 26) + '" width="' + bw + '" height="16" rx="5" fill="' + (bad ? 'var(--coral)' : 'var(--blue)') + '"/>');
       y += 62;
@@ -125,18 +134,23 @@
       });
     },
     A02: function () {
-      var r = range(), f = filt(); f.surface = f.surface && f.surface !== 'web' ? f.surface : '';
+      var r = range(), f = filt();
+      // 플랫폼을 고르지 않았으면 iOS, 안드로이드 퍼널도 따로 받아, 안드로이드 기록이 있으면 둘을 나란히 보인다
+      function plat(s) { var g = {}; for (var k in f) g[k] = f[k]; g.surface = s; return rpc('admin_funnel', { p_kind: 'app', p_from: r.p_from, p_to: r.p_to, p_f: g }); }
       return Promise.all([rpc('admin_funnel', { p_kind: 'app', p_from: r.p_from, p_to: r.p_to, p_f: f }), rpc('admin_app_extra', { p_from: r.p_from, p_to: r.p_to, p_f: f }),
         rpc('admin_funnel_by', { p_kind: 'app', p_dim: 'app_ver', p_from: r.p_from, p_to: r.p_to, p_f: f }),
-        rpc('admin_funnel_by', { p_kind: 'app', p_dim: 'surface', p_from: r.p_from, p_to: r.p_to, p_f: f })]).then(function (x) {
+        rpc('admin_funnel_by', { p_kind: 'app', p_dim: 'surface', p_from: r.p_from, p_to: r.p_to, p_f: f }),
+        f.surface ? null : plat('ios'), f.surface ? null : plat('android')]).then(function (x) {
         var steps = fill(x[0], 5), e = x[1] || {};
+        var ios = x[4] && fill(x[4], 5), and = x[5] && fill(x[5], 5), split = !!(and && and[0].n);
+        function fun(title, st, s) { return P(title, '설치 번호 기준. 다음 날 다시 옴은 날짜별과 재방문 화면에서 봅니다', { html: funnelSmall(st, APP, 'app', s), csv: csvOf(['단계', '설치', '걸린 시간(초)'], st.map(function (q, i) { return [APP[i], q.n, q.med_sec]; })) }); }
         var ch = (e.by_choice || []).map(function (c) { return [c.choice === 'join' ? '가입하고 시작' : c.choice === 'browse' ? '일단 둘러볼래요' : c.choice, num(c.n), pct(c.s3, c.n) + '%', pct(c.s4, c.n) + '%', pct(c.s5, c.n) + '%', (c.d1 || 0) + '%']; });
         var rb = (e.remind_back || []).map(function (c) { return [c.on ? '켬' : '안 켬', num(c.n), (c.d1 || 0) + '%', (c.d7 || 0) + '%']; });
         function by(rows, label) { return T([label, '첫 실행', '읽음', '학습함'], rows.map(function (b) { return [b.val === 'ios' ? H('<span class="tag ios">iOS</span>') : b.val === 'android' ? H('<span class="tag and">안드로이드</span>') : b.val, num(b.entered), pct(b.read, b.entered) + '%', pct(b.last, b.entered) + '%']; }), 1); }
         return lead(steps, APP, '알림 켬은 처음 홈에서 묻기 때문에 단계에서 빼고 옆에 따로 셉니다')
-          + '<div class="grid2">' + P('단계별로 남은 설치', '설치 번호 기준. 다음 날 다시 옴은 날짜별과 재방문 화면에서 봅니다',
-            { html: funnelSmall(steps, APP, 'app'), csv: csvOf(['단계', '설치', '걸린 시간(초)'], steps.map(function (s, i) { return [APP[i], s.n, s.med_sec]; })) })
-          + '<div style="display:flex;flex-direction:column;gap:16px">' + kpi('알림 켠 비율', (e.remind_rate || 0) + '%', '첫 실행 ' + num(e.first) + '대 중 한 번이라도 켬')
+          + (split ? '<div class="grid2e">' + fun('iOS 단계별로 남은 설치', ios, 'ios') + fun('안드로이드 단계별로 남은 설치', and, 'android') + '</div><div class="grid2e">'
+            : '<div class="grid2">' + fun((f.surface === 'ios' ? 'iOS ' : f.surface === 'android' ? '안드로이드 ' : '') + '단계별로 남은 설치', steps, f.surface || ''))
+          + '<div style="' + (split ? 'display:contents' : 'display:flex;flex-direction:column;gap:16px') + '">' + kpi('알림 켠 비율', (e.remind_rate || 0) + '%', '첫 실행 ' + num(e.first) + '대 중 한 번이라도 켬')
           + P('첫 화면 선택별', '고른 쪽마다 다음 단계 비율과 다음 날 다시 옴', T(['선택', '설치', '지문 열기', '읽음', '학습', '다음 날'], ch, 1)) + '</div></div>'
           + '<div class="grid3">' + P('플랫폼별', '', by(x[3], '플랫폼')) + P('버전별', '', by(x[2], '버전'))
           + P('알림 켬과 재방문', '첫 실행 뒤 다음 날, 7일 안에 다시 연 비율', T(['알림', '설치', '다음 날', '7일 안'], rb, 1)) + '</div>';
@@ -286,10 +300,11 @@
     var nav = NAV.map(function (n) { return (GROUPS[n[0]] ? '<div class="grp">' + GROUPS[n[0]] + '</div>' : '') + '<a href="#' + n[0] + '" class="' + (n[0] === id ? 'on' : '') + '">' + n[1] + '</a>'; }).join('');
     var title = NAV.filter(function (n) { return n[0] === id; })[0][1];
     function sel(k, opts) { return '<select class="pick" data-k="' + k + '">' + opts.map(function (o) { return '<option value="' + o[0] + '"' + (String(S[k]) === String(o[0]) ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select>'; }
-    var picks = id === 'A10' || id === 'A09' || id === 'A11' ? '' : sel('days', [[1, '기간: 오늘'], [7, '기간: 최근 7일'], [30, '기간: 최근 30일'], [90, '기간: 최근 90일']])
-      + sel('src', [['', '유입: 전체'], ['search', '검색'], ['mail', '메일'], ['social', 'SNS'], ['ad', '광고'], ['direct', '직접']])
-      + sel('surface', [['', '화면: 전체'], ['web', '웹'], ['ios', 'iOS'], ['android', '안드로이드'], ['app', '앱 전체']])
-      + sel('lang', [['', '언어: 전체'], ['en', '영어'], ['ja', '일본어'], ['de', '독일어']]) + sel('level', [['', '수준: 전체'], ['a', '기초'], ['b', '중급']]);
+    var OPT = { days: [[1, '기간: 오늘'], [7, '기간: 최근 7일'], [30, '기간: 최근 30일'], [90, '기간: 최근 90일']],
+      src: [['', '유입: 전체'], ['search', '검색'], ['mail', '메일'], ['social', 'SNS'], ['ad', '광고'], ['direct', '직접']],
+      surface: id === 'A02' ? [['', '화면: 앱 전체'], ['ios', 'iOS'], ['android', '안드로이드']] : [['', '화면: 전체'], ['web', '웹'], ['ios', 'iOS'], ['android', '안드로이드'], ['app', '앱 전체']],
+      lang: [['', '언어: 전체'], ['en', '영어'], ['ja', '일본어'], ['de', '독일어']], level: [['', '수준: 전체'], ['a', '기초'], ['b', '중급']] };
+    var picks = (FILTERS[id] || []).map(function (k) { return sel(k, OPT[k]); }).join('');
     root.innerHTML = '<div class="app"><nav class="side"><div class="brand"><img src="/admin/duck.png" alt=""><div>독해한입<small>운영 화면</small></div></div>' + nav
       + '<div class="who">운영자<br><button class="link" id="out" type="button">로그아웃</button></div></nav>'
       + '<main class="main"><div class="top"><h1>' + title + '</h1><span class="note">기기 기준(회원은 묶은 기기), 운영자와 시험과 봇 뺌</span>' + picks + '</div><div id="view" class="loading"></div></main></div>';
@@ -309,7 +324,7 @@
   function show() {
     var id = (location.hash.match(/^#(A\d\d)/) || [])[1] || 'A01';
     clearTimeout(timer);
-    shell(id); CSV = {}; csvN = 0;
+    cur = id; shell(id); CSV = {}; csvN = 0;
     var v = document.getElementById('view');
     VIEW[id]().then(function (html) { v.innerHTML = html; v.classList.remove('loading'); last.id = id; live(); },
       function (e) { v.classList.remove('loading'); v.innerHTML = '<p class="empty">숫자를 불러오지 못했어요: ' + esc(e && (e.message || e.code)) + '</p>'; });
@@ -331,9 +346,10 @@
       a.download = 'dokhaehanip-' + (last.id || 'admin') + '-' + new Date().toISOString().slice(0, 10) + '.csv'; a.click();
     } else if (t.dataset.drop) {
       e.preventDefault();
-      var p = t.dataset.drop.split(':'), r = range(), names = p[0] === 'web' ? WEB : APP;
-      rpc('admin_dropped', { p_kind: p[0], p_step: Number(p[1]), p_from: r.p_from, p_to: r.p_to, p_f: filt() }).then(function (list) {
-        S.drop = { label: names[Number(p[1]) - 1] + ' → ' + names[Number(p[1])], list: list }; S.who = '';
+      var p = t.dataset.drop.split(':'), r = range(), names = p[0] === 'web' ? WEB : APP, df = filt();
+      if (p[2]) df.surface = p[2];  // 나란히 보인 플랫폼 퍼널에서 눌렀으면 그 플랫폼만
+      rpc('admin_dropped', { p_kind: p[0], p_step: Number(p[1]), p_from: r.p_from, p_to: r.p_to, p_f: df }).then(function (list) {
+        S.drop = { label: (p[2] === 'ios' ? 'iOS ' : p[2] === 'android' ? '안드로이드 ' : '') + names[Number(p[1]) - 1] + ' → ' + names[Number(p[1])], list: list }; S.who = '';
         if (location.hash === '#A09') show(); else location.hash = '#A09';
       });
     } else if (t.dataset.who) { S.who = t.dataset.who; show(); }
