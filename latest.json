@@ -1,16 +1,16 @@
 {
  "date": "2026-12-24",
- "words_total": 2003,
+ "words_total": 2014,
  "langs": {
   "en": {
-   "count": 82,
-   "latest": "2026-12-23",
-   "topic": "제설차 이름",
+   "count": 83,
+   "latest": "2026-12-24",
+   "topic": "겨우살이",
    "sentences": [
-    "Every winter, St. Louis sends out **snowplows** to clear its roads, and this year some of them will get fun new names.",
-    "Earlier this month, the city's street department asked residents to **suggest** names for eight vehicles in its snow-fighting fleet.",
-    "The rules were simple: each person could send only one name, and it had to be 30 **characters** or fewer, including spaces.",
-    "Names that were rude, political, or based on real people or brands were not **allowed**."
+    "Tonight, many homes will hang a small green plant with white **berries** above a door, and people standing under it are expected to kiss.",
+    "This plant is mistletoe, and it does not grow in the ground like most plants.",
+    "It is a **parasite** that lives on the branches of a **host** tree and takes water and **nutrients** from it instead of from soil.",
+    "Birds help it spread: they eat the berries and leave the sticky seeds on branches, where the seeds **sprout** in the bark."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "매년 겨울 세인트루이스는 도로를 치우려고 제설차를 내보내는데, 올해는 그중 몇 대가 재미있는 새 이름을 얻게 된다.",
+   "answer": "오늘 밤 많은 집이 하얀 열매가 달린 작은 초록 식물을 문 위에 걸 것이고, 그 아래 선 사람들은 입을 맞추기로 되어 있다.",
    "words": [
     [
-     "snowplow",
-     "제설차"
+     "berry",
+     "열매, 베리"
     ],
     [
-     "suggest",
-     "제안하다"
+     "parasite",
+     "기생 생물"
     ],
     [
-     "character",
-     "글자, 문자"
+     "host",
+     "숙주"
     ],
     [
-     "allow",
-     "허용하다"
+     "nutrient",
+     "영양분, 양분"
     ],
     [
-     "committee",
-     "위원회"
+     "sprout",
+     "싹트다"
     ],
     [
-     "shortlist",
-     "최종 후보 명단"
+     "symbol",
+     "상징"
     ],
     [
-     "vote",
-     "투표하다"
+     "doorway",
+     "출입구"
     ],
     [
-     "announce",
-     "발표하다"
+     "custom",
+     "풍습, 관습"
     ],
     [
-     "crew",
-     "작업반, 작업자들"
+     "refuse",
+     "거절하다"
     ],
     [
-     "pride",
-     "자부심"
+     "remove",
+     "떼어 내다, 없애다"
     ],
     [
-     "come up with",
-     "생각해 내다 (과거 came up with)"
+     "poisonous",
+     "독이 있는"
     ]
    ],
    "review": {
@@ -216,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-24",
+   "topic": "겨우살이"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-24",
    "topic": "관공서 연말 휴일"
@@ -314,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-18",
    "topic": "영구동토 탄소"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-17",
-   "topic": "딸꾹질"
   }
  ],
  "hl": {
