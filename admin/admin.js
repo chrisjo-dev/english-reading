@@ -218,7 +218,7 @@
           + pts.map(function (p) { var k = 400 / (S.size === 'phone' ? 390 : S.size === 'tablet' ? 800 : 1280); return '<circle cx="' + (p[0] * 400) + '" cy="' + (p[1] * k) + '" r="' + (p[2] ? 7 : 5) + '" fill="' + (p[2] ? 'none' : 'var(--coral)') + '" stroke="' + (p[2] ? 'var(--ink)' : 'none') + '" opacity="' + (p[2] ? 1 : .35) + '"/>'; }).join('') + '</svg>';
         return '<div class="top"><select class="pick" id="pPage">' + [['passage', '지문 페이지'], ['home', '첫 화면'], ['join', '가입'], ['me', '내 정보'], ['other', '그 밖']].map(function (o) { return '<option value="' + o[0] + '"' + (S.page === o[0] ? ' selected' : '') + '>페이지: ' + o[1] + '</option>'; }).join('') + '</select>'
           + '<select class="pick" id="pSize">' + [['phone', '휴대폰(768 미만)'], ['tablet', '태블릿'], ['desktop', '컴퓨터']].map(function (o) { return '<option value="' + o[0] + '"' + (S.size === o[0] ? ' selected' : '') + '>화면 크기: ' + o[1] + '</option>'; }).join('') + '</select>'
-          + '<a class="link" href="https://clarity.microsoft.com/projects/view/yxuphaowch/heatmaps" target="_blank" rel="noopener">녹화와 Clarity 열 지도 보기</a></div>'
+          + '<a class="link" href="https://clarity.microsoft.com/projects/view/zxhcu7qwnv/heatmaps" target="_blank" rel="noopener">녹화와 Clarity 열 지도 보기</a></div>'
           + '<div class="grid3">' + panel('열 지도', '누른 위치(문서 좌표, 최근 3000번). 검은 테두리는 헛누름', pts.length ? '<div class="scroll">' + heat + '</div>' : '<p class="empty">아직 기록이 없어요</p>')
           + P('많이 누른 요소', 'data-track 이름 기준', T(['요소', '누름', '누른 사람'], (c.top || []).map(function (x) { return [x.el, num(x.n), num(x.people)]; }), 1))
           + P('헛누름과 연타', '누를 수 없는 곳을 눌렀는데 1초 안에 아무 일도 없음', T(['어디', '종류', '건', '사람'], (c.dead || []).map(function (x) { return [x.el, x.kind === 'rage_click' ? '연타' : '헛누름', num(x.n), num(x.people)]; }), 2)) + '</div>';
@@ -262,7 +262,7 @@
         }), 9);
         return head + '<div class="grid2">' + P('시간 순서(최근 것부터)', '내 해석 글과 이메일은 모으지 않아 보이지 않습니다', { html: '<div class="scroll">' + t.html + '</div>', csv: t.csv })
           + '<div style="display:flex;flex-direction:column;gap:16px">' + panel('이 사람', '', table(['기기', '화면'], Object.keys(devs).map(function (d) { return [d, devs[d]]; }), 9))
-          + panel('녹화', '웹 기기 번호로 Clarity 녹화 찾기(Clarity 맞춤 태그 device)', '<a class="link" href="https://clarity.microsoft.com/projects/view/yxuphaowch/impressions" target="_blank" rel="noopener">Clarity 에서 녹화 보기</a>')
+          + panel('녹화', '웹 기기 번호로 Clarity 녹화 찾기(Clarity 맞춤 태그 device)', '<a class="link" href="https://clarity.microsoft.com/projects/view/zxhcu7qwnv/impressions" target="_blank" rel="noopener">Clarity 에서 녹화 보기</a>')
           + '</div></div>' + dropList;
       });
     },

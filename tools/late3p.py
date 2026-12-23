@@ -14,7 +14,7 @@ AD_OLD = f'<script async src="{AD_SRC}"\n     crossorigin="anonymous"></script>\
 GA_OLD = f'<script async src="{GA_SRC}"></script>\n'
 CLARITY_OLD = ('<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};'
                't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];'
-               'y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","yxuphaowch");</script>\n')
+               'y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zxhcu7qwnv");</script>\n')
 
 
 TRACK_SRC = "/assets/track.js"
