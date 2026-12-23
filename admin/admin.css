@@ -77,3 +77,10 @@ a.link, button.link { background: none; border: 0; padding: 0; cursor: pointer; 
 .scroll { overflow: auto; max-height: 560px; }
 td.wrap { white-space: normal; word-break: break-all; max-width: 420px; }
 @media (max-width: 900px) { .app { grid-template-columns: 1fr; } .side { flex-direction: row; flex-wrap: wrap; } .side .grp, .side .who { display: none; } .grid2, .grid2e, .grid3, .grid4 { grid-template-columns: 1fr; } }
+
+/* 2단계 인증 */
+.mfa { display: flex; gap: 8px; }
+.mfa input { width: 140px; padding: 10px 12px; font: inherit; font-size: 18px; letter-spacing: 4px; text-align: center; border: 1px solid var(--line, #e5e8eb); border-radius: 10px; }
+.mfa-qr { width: 200px !important; height: 200px; background: #fff; }
+.mfa-key { font-size: 12px; } .mfa-key code { user-select: all; word-break: break-all; }
+.mfa-err { color: #e03131; min-height: 1em; }
