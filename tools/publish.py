@@ -1157,7 +1157,7 @@ def write_sitemap():
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n", encoding="utf-8")
     # 구글은 RSS 도 사이트맵으로 읽는다. llms.txt 는 정해진 지시어가 없어 주석으로만 알린다
     # Content-Signal: 검색, AI 답변 인용, AI 학습 모두 허용(운영자 결정, 2026-11-12)
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\n"
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /admin/\n\n"  # admin: 운영 화면
                                      f"Sitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/rss.xml\n"
                                      f"# llms.txt: {SITE}/llms.txt\n", encoding="utf-8")
     items = feed_items(by_lang)
@@ -1167,7 +1167,7 @@ def write_sitemap():
 
 # 안내 페이지(/about/, /privacy/, /contact/, 시안 design/own-pages O06, O07, O08). 지문 페이지 카드 결과 같은 위 메뉴를 쓴다.
 # 시행일(개인정보처리방침)과 사이트맵 lastmod. 문구를 바꾸면 이 날짜도 바꾼다(매번 오늘 날짜로 쓰지 않아 다시 만들어도 같다)
-INFO_DATE = "2026-12-21"
+INFO_DATE = "2026-12-23"
 NUM = '<span class="num">{}</span>'
 INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; --blue-soft: #eff3fd; --edge: #e5e8eb;
            --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); }
@@ -1210,6 +1210,7 @@ INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #
   .keys li:first-child { border-top: 0; }
   .keys code { flex: none; width: 128px; font: 600 12px/1.6 ui-monospace, Menlo, monospace; color: var(--ink); overflow-wrap: anywhere; }
   a.ln { color: var(--blue); font-weight: 600; text-decoration: none; }
+  .tgbtn { border: 1px solid var(--edge); background: #fff; color: var(--ink); font: inherit; font-weight: 600; border-radius: 10px; padding: 9px 14px; cursor: pointer; }
   .mailbox { display: flex; align-items: center; gap: 12px; padding: 16px; border-radius: 16px; background: var(--blue-soft); }
   .mailbox svg { width: 24px; height: 24px; flex: none; fill: none; stroke: var(--blue); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .mailbox b { display: block; font-size: 17px; color: var(--ink); letter-spacing: 0; }
@@ -1264,14 +1265,17 @@ def info_pages():
         '<span class="who">맡긴 곳: Supabase (로그인과 기록 저장), Cloudflare (카카오 로그인 연결)</span></div>'
         '<div class="row" id="mail"><h3>아침 지문 메일 (선택)</h3><p>가입할 때나 마이페이지에서 메일 받기를 켜면 <b>이메일 주소</b>와 <b>수신에 동의한 시각</b>을 저장해요. Google 가입자는 로그인한 이메일을, 카카오 가입자는 직접 적은 주소를 써요. '
         '매일 아침 지문 메일과 주간 복습 메일을 보내는 데만 쓰고, 마이페이지에서 언제든 끄면 보내지 않아요.</p><span class="who">맡긴 곳: Supabase (주소 저장)</span></div>'
-        '<div class="row"><h3>방문 통계</h3><p>방문 수, 유입 경로, 페이지 이용 흐름, 버튼 사용(주제 반응, 단어 외우기, 의견 보내기 등)을 익명 통계로 봐요. IP 주소는 익명 처리하고 이름이나 이메일과 연결하지 않아요. 주제 반응, 언어 요청, 의견 버튼은 무작위 방문 번호와 함께 우리 통계에도 남겨요.</p><span class="who">맡긴 곳: Google Analytics 4, Microsoft Clarity, Cloudflare와 Supabase(반응 통계)</span></div>'
+        '<div class="row" id="stats"><h3>방문 통계와 이용 기록</h3><p>더 나은 독해한입을 만들려고, 이용자가 어디서 들어와 어떤 화면에서 무엇을 누르고 어디서 멈추는지 봐요. 모으는 것: <b>무작위 기기 번호</b>, 들어온 경로(검색, 메일, SNS 등과 캠페인 이름), 연 페이지와 머문 시간, 스크롤 깊이, 누른 버튼과 화면 위치, 듣기와 단어 학습, 문제 점수, 내 해석을 쓴 <b>글자 수</b>(글 내용은 모으지 않아요), 가입 단계와 실패 이유, 화면 오류와 느린 정도, 기기 종류와 화면 크기. 모으지 않는 것: 내 해석과 AI 질문, 답의 내용, 이메일 칸에 적은 값, 이름, 주소창 검색어, IP 주소(지나친 요청을 막는 데만 잠깐 쓰고 저장하지 않아요). 로그인하면 그 기기 번호를 계정과 이어서, 가입 전에 같은 기기에서 한 기록도 그 계정의 이용 흐름으로 봐요. Microsoft Clarity 에는 화면 녹화를 찾으려고 같은 기기 번호를 넘기고, 글을 쓰는 칸은 가려서 녹화해요. 보관: 가입과 학습 흐름, 오류 기록 90일, 자세한 화면 기록 30일, 누른 위치 14일, 그 뒤에는 날짜별 합계만 남겨요. 탈퇴하면 이어진 기기의 기록도 함께 지워요.</p>'
+        '<p><b>끄기</b>: 아래 단추나 <a class="ln" href="/me/">마이페이지</a>에서 언제든 끌 수 있어요. 끄면 이 기기의 이용 기록 수집과 Google Analytics, Microsoft Clarity 가 멈추고, 광고는 개인 맞춤 없이 보여요. 이 기기에서 이미 모인 이용 기록도 지워요. 브라우저의 GPC(Global Privacy Control) 신호를 켜 두었으면 처음부터 꺼져 있어요. 앱은 계정 화면의 사용 통계 스위치로 꺼요.</p>'
+        '<p><button type="button" class="tgbtn" id="trackTg" hidden></button></p><script>(function(){var b=document.getElementById("trackTg");function p(){var t=window.dkhTrack;if(!t){setTimeout(p,300);return}var off=t.isOff();b.textContent=off?"이용 기록 다시 켜기":"이 기기의 이용 기록 끄기";b.hidden=false}b.onclick=function(){var t=window.dkhTrack;if(!t)return;t.setOff(!t.isOff());p()};p()})();</script>'
+        '<span class="who">맡긴 곳: Supabase(이용 기록 저장), Cloudflare(기록 받기), Google Analytics 4, Microsoft Clarity</span></div>'
         '<div class="row" id="marketing"><h3>광고성 정보 수신 (선택)</h3><p>가입할 때, 처음 로그인할 때, 마이페이지에서 동의하면 <b>동의 여부와 동의, 철회한 시각</b>을 저장해요. 새 기능, 이벤트, 할인 소식을 이메일(계정에 이메일이 있을 때)과 앱 알림으로 보내는 데 쓰고, 동의하지 않아도 모든 기능을 쓸 수 있어요. 마이페이지와 앱 계정 화면에서 언제든 철회할 수 있고, 동의와 철회 결과를 날짜와 함께 알려 드려요.</p><span class="who">맡긴 곳: Supabase (동의 기록 저장)</span></div>'
         '<div class="row"><h3>광고</h3><p>Google AdSense 광고를 보여 줄 수 있어요. 아래 3번을 봐 주세요.</p><span class="who">맡긴 곳: Google AdSense</span></div>'
         '<div class="row"><h3>의견 메일</h3><p>기능 건의나 버그 제보 버튼은 메일 앱을 열어요. 버그 제보에는 누른 페이지 주소, 기기와 브라우저 이름, 화면 크기가 미리 채워지고, 보내기 전에 지울 수 있어요. 받은 메일은 답장과 수정에만 써요.</p></div>'
         '<div class="row"><h3>접속 기록</h3><p>사이트는 GitHub Pages로 제공돼요. GitHub는 보안과 운영을 위해 접속 IP 등을 기록할 수 있어요. 글꼴(cdnjs, 일본어 화면과 릴리 그림책 화면은 Google Fonts도)을 불러올 때도 그 제공자에게 접속 정보가 전달될 수 있어요.</p><span class="who">제공: GitHub Pages, cdnjs, Google Fonts</span></div></section>\n'
         f'<section class="card" id="storage"><h2>{NUM.format(2)}브라우저에 저장하는 값</h2><p>학습 기록과 설정은 이용자 기기의 브라우저 저장소(localStorage)에 둬요. 로그인하지 않으면 서버로 보내지 않고, 로그인하면 단어 기록(<code>drill:v1</code>)만 계정에도 저장해요. 내 해석 노트는 로그인해도 이 기기에만 있어요. 브라우저 사이트 데이터를 지우면 기기에 둔 값은 사라져요.</p>'
         '<ul class="keys"><li><code>drill:v1</code><span>단어 외우기 복습 기록(다시 물을 날짜)</span></li><li><code>drill:pref</code><span>단어 외우기 방식(카드, 문제)</span></li><li><code>dkh-auth</code><span>로그인 상태 유지(로그인했을 때만)</span></li><li><code>dkh-me</code><span>위 메뉴에 보일 닉네임(로그인했을 때만)</span></li>'
-        '<li><code>dkh-vid</code><span>주제 반응, 언어 요청, 의견 버튼을 셀 때 쓰는 무작위 방문 번호(누르면 반응 내용과 함께 보내요. 이름이나 이메일과 연결하지 않아요)</span></li><li><code>mine:v1</code><span>문장마다 쓴 내 해석, 헷갈림 표시, 다시 쓴 해석(서버로 보내지 않아요)</span></li><li><code>mine:ai</code><span>붙여 둔 AI 답(서버로 보내지 않아요)</span></li><li><code>mine:on</code>, <code>mine:seen</code><span>해석 쓰기 켜고 끄기, 노트를 열어 봤는지</span></li><li><code>dkh-next</code>, <code>dkh-oidc</code><span>로그인하는 동안 돌아갈 곳과 확인값(로그인할 때만)</span></li><li><code>read_level:언어</code><span>언어별로 고른 지문 수준</span></li><li><code>read_speed</code><span>음성 재생 속도</span></li>'
+        '<li><code>dkh-vid</code><span>무작위 기기 번호(이용 기록과 주제 반응, 언어 요청, 의견 버튼을 셀 때 써요. 로그인하면 계정과 이어져요)</span></li><li><code>dkh-sec</code><span>이 기기의 이용 기록을 지울 때 쓰는 확인값(서버에는 그 해시만 가요)</span></li><li><code>dkh-visit</code>, <code>dkh-first</code><span>이번 방문 번호와 처음 들어온 경로</span></li><li><code>dkh-track-off</code><span>이용 기록 끄기 설정</span></li><li><code>dkh-tq</code><span>보내지 못한 이용 기록(다음 방문에 보내고 지워요)</span></li><li><code>mine:v1</code><span>문장마다 쓴 내 해석, 헷갈림 표시, 다시 쓴 해석(서버로 보내지 않아요)</span></li><li><code>mine:ai</code><span>붙여 둔 AI 답(서버로 보내지 않아요)</span></li><li><code>mine:on</code>, <code>mine:seen</code><span>해석 쓰기 켜고 끄기, 노트를 열어 봤는지</span></li><li><code>dkh-next</code>, <code>dkh-oidc</code><span>로그인하는 동안 돌아갈 곳과 확인값(로그인할 때만)</span></li><li><code>read_level:언어</code><span>언어별로 고른 지문 수준</span></li><li><code>read_speed</code><span>음성 재생 속도</span></li>'
         '<li><code>vote:언어/날짜</code><span>오늘 주제 반응(좋아요, 별로예요). 반응 자체는 방문 통계로도 보내요</span></li>'
         "<li><code>lily.justListen</code><span>릴리 그림책 듣기 페이지의 '듣기만' 설정</span></li></ul></section>\n"
         f'<section class="card" id="cookies"><h2>{NUM.format(3)}쿠키와 광고</h2><p>Google을 포함한 제3자 광고 업체는 쿠키를 써서, 이 사이트와 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줄 수 있어요. 자세한 내용은 <a class="ln" href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트의 데이터 사용 방식</a>에 있어요.</p>'
@@ -1361,7 +1365,7 @@ def rebuild_info_pages():
 
 # 로그인 페이지(/join/, /join/callback/, /me/, 시안 design/kakao-login K02, K03, K04, K06). 검색에는 내보내지 않는다.
 # 스크립트: assets/auth.js(설정과 Supabase 연결) 다음에 화면별 스크립트. 콜백 페이지는 광고와 통계를 부르지 않는다.
-ACCOUNT_V = "17"
+ACCOUNT_V = "18"  # 18: 행동 기록(가입 단계, 메일 구독, 이용 기록 스위치, 콜백 대기열)
 ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, .gbtn 처럼 display 를 정한 요소도 hidden 이면 숨긴다 */
   :root { --blue: #2a52d4; --blue-soft: #eff3fd; --green: #0f9d6b; --green-soft: #e8f7f1; --coral: #f04452; --coral-soft: #ffeeee; --opt: #f4f6f8; --line: #eef0f3; }
   .step { font-size: 13px; font-weight: 700; color: var(--blue); }
@@ -1585,6 +1589,8 @@ def account_pages():
         '<button class="btn line" type="button" id="mailEdit">주소 바꾸기</button><p class="msg" id="mailMsg" role="status" hidden></p></section>'
         '<section class="card" id="adcard" hidden><div class="mailrow"><div><b>광고성 정보 받기</b><span>이메일, 앱 알림</span></div>'  # 시안 K36, 0012
         '<button class="tg" type="button" id="adTg" role="switch" aria-checked="false" aria-label="광고성 정보 받기"></button></div><p class="msg" id="adMsg" role="status" hidden></p></section>'
+        '<section class="card" id="trackcard"><div class="mailrow"><div><b>이용 기록 보내기</b><span>더 나은 독해한입을 위한 익명 이용 기록. 끄면 이 기기에서 모인 기록도 지워요 <a class="ln" href="/privacy/#stats">자세히</a></span></div>'  # 계획 docs/funnel-analytics-plan.md 10절
+        '<button class="tg" type="button" id="trackTg" role="switch" aria-checked="true" aria-label="이용 기록 보내기"></button></div></section>'
         '<section class="card rows"><button type="button" id="logout">로그아웃</button><button type="button" class="danger" id="del">탈퇴하고 기록 지우기</button>'
         '<p class="msg" id="msg" role="status" hidden></p></section></div>\n'
     )

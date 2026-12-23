@@ -11,7 +11,7 @@ import prepare_site  # noqa: E402
 
 PUBLIC = ["index.html", "CNAME", "404.html", ".nojekyll", "latest.json", "sitemap.xml", "robots.txt",
           "llms.txt", "rss.xml", "ads.txt", "favicon.ico", "icon-32.png", "apple-icon.png"]
-PUBLIC_DIRS = ["_next/static", "assets/brand", "lily", "listen"]
+PUBLIC_DIRS = ["_next/static", "assets/brand", "lily", "listen", "admin"]
 PRIVATE = ["content/en/2026-01-01.json", "pool/en/001.json", "tools/publish.py", "tests/test_x.py",
            "landing/package.json", "docs/plan.md", "design/a.html", "founder/a.md", ".github/workflows/x.yml",
            "README.md", ".gitignore", "models/kokoro.onnx"]

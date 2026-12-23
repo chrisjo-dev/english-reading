@@ -27,7 +27,9 @@
           var x = d && d.langs && d.langs[lang];
           if (x && x.latest) $("dGo").href = "/" + lang + "/" + x.latest + "/";
         }).catch(function () {});
-        if (p.mail_wait || (seats && seats.taken >= seats.cap)) {
+        var wait = !!(p.mail_wait || (seats && seats.taken >= seats.cap));
+        try { if (window.dkhT) window.dkhT("mail_subscribe", { level: p.mail_level === "a" ? "a" : "b", from: "join_done", state: wait ? "wait" : "verified" }); } catch (e) {}
+        if (wait) {
           $("dTitle").textContent = "대기 명단에 올려 드렸어요";
           $("dWait").hidden = false; $("dLead").hidden = true;
           $("dNote").textContent = "그동안 사이트에서 매일 새 지문을 읽고 단어를 외울 수 있어요.";

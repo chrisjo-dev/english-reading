@@ -20,7 +20,19 @@
   try { oidc = JSON.parse(localStorage.getItem(OIDC_KEY) || "null"); localStorage.removeItem(OIDC_KEY); } catch (e) {}
 
   function $(id) { return document.getElementById(id); }
-  function fail(text, kakaoDown) {
+  // 행동 기록(퍼널 7단계, 가입 실패): 이 페이지는 통계 스크립트를 부르지 않으므로, 보내기 대기열(dkh-tq)에 적어 두면
+  // 다음 페이지의 track.js 가 보낸다(assets/track.js 의 "이전에 못 보낸 줄"). 끈 기기에는 적지 않는다
+  function tq(name, props) {
+    try {
+      var off = localStorage.getItem("dkh-track-off");
+      if (off === "1" || (off === null && navigator.globalPrivacyControl === true) || !crypto.randomUUID) return;
+      var q = JSON.parse(localStorage.getItem("dkh-tq") || "[]");
+      q.push({ id: crypto.randomUUID(), at: Date.now(), name: name, visit: null, page: location.pathname, lang: null, day: null, props: props, flags: ["queued"] });
+      localStorage.setItem("dkh-tq", JSON.stringify(q.slice(-200)));
+    } catch (e) {}
+  }
+  function fail(text, kakaoDown, code) {
+    tq("join_fail", { method: oidc && oidc.p, code: code || (kakaoDown ? "kakao_down" : "other") });
     $("spin").hidden = true; $("errIc").hidden = false;
     $("title").textContent = kakaoDown ? "카카오 로그인 연결이 잠깐 안 돼요" : "로그인하지 못했어요";
     $("status").textContent = text;
@@ -42,7 +54,7 @@
   }
 
   if (!A.ready) { fail("로그인은 아직 준비 중이에요."); return; }
-  if (failed) { fail("동의 화면을 닫았거나 연결이 잠깐 끊겼어요. 이 기기의 기록은 그대로 남아 있어요."); return; }
+  if (failed) { fail("동의 화면을 닫았거나 연결이 잠깐 끊겼어요. 이 기기의 기록은 그대로 남아 있어요.", false, /access_denied|cancel/i.test(failed) ? "cancel" : "other"); return; }
   if (!code) {
     A.isMember().then(function (m) { if (m) location.replace(next); else fail("로그인 정보가 없어요. 다시 해 주세요."); });
     return;
@@ -78,6 +90,7 @@
       if (r.error || !r.data || !r.data.user) throw r.error || new Error("no session");
       var isNew = Date.now() - Date.parse(r.data.user.created_at) < NEW_USER_WINDOW;
       if (typeof gtag === "function") gtag("event", isNew ? "sign_up" : "login", { method: oidc.p });
+      tq(isNew ? "signup" : "login", { method: oidc.p });
       var uid = r.data.user.id;
       // 위 메뉴의 마이페이지 동그라미가 쓰는 닉네임(첫 글자)을 이 기기에 둔다
       // 가입 화면에서 필수 동의를 했으면 서버에 남긴다(agree_terms, 0009). 동의 기록이 없는 계정은 동의 화면(K33)을 거친다
@@ -125,6 +138,6 @@
     location.replace(mailRetry ? "/me/" + mq + "#mailcard" : needEmail ? "/join/email/" + nq : mailDone ? "/join/done/" + nq : next);
   }).catch(function (e) {
     if (e && e.kakaoDown) fail("로그인 서버에 요청이 몰렸거나 연결이 끊겼어요. Google로 로그인하거나 잠시 뒤에 다시 해 주세요. 이 기기의 기록과 고른 메일 설정은 그대로 남아 있어요.", true);
-    else fail("로그인을 마치지 못했어요. 이 기기의 기록은 그대로 남아 있어요.");
+    else fail("로그인을 마치지 못했어요. 이 기기의 기록은 그대로 남아 있어요.", false, e && /^exchange/.test(e.message || "") ? "exchange" : e && e.name === "TypeError" ? "network" : "other");
   });
 })();

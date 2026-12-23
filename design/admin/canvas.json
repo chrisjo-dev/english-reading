@@ -1,0 +1,99 @@
+{
+  "boards": {
+    "A01-WebFunnel.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A01-WebFunnel",
+      "group": "어드민"
+    },
+    "A02-AppFunnel.html": {
+      "x": 1480,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A02-AppFunnel",
+      "group": "어드민"
+    },
+    "A03-Passages.html": {
+      "x": 2960,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A03-Passages",
+      "group": "어드민"
+    },
+    "A04-Join.html": {
+      "x": 4440,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A04-Join",
+      "group": "어드민"
+    },
+    "A05-Daily.html": {
+      "x": 5920,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A05-Daily",
+      "group": "어드민"
+    },
+    "A06-Clicks.html": {
+      "x": 7400,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A06-Clicks",
+      "group": "어드민"
+    },
+    "A07-Mail.html": {
+      "x": 8880,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A07-Mail",
+      "group": "어드민"
+    },
+    "A08-Problems.html": {
+      "x": 10360,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A08-Problems",
+      "group": "어드민"
+    },
+    "A09-Journey.html": {
+      "x": 11840,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A09-Journey",
+      "group": "어드민"
+    },
+    "A10-Realtime.html": {
+      "x": 13320,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A10-Realtime",
+      "group": "어드민"
+    },
+    "A11-Alerts.html": {
+      "x": 14800,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "A11-Alerts",
+      "group": "어드민"
+    }
+  },
+  "groups": [
+    {
+      "id": "어드민",
+      "label": "어드민"
+    }
+  ],
+  "links": []
+}

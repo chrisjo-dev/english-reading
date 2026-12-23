@@ -47,9 +47,9 @@ class TestVoteEmail(unittest.TestCase):
         b = build_email.build("en", "2026-10-29", "b")["body"]
         self.assertIn(">10월 29일 목요일</p>", b)
         self.assertIn("오늘은 미래 분야였어요", b)
-        self.assertIn('href="https://dokhaehanip.com/en/2026-10-29/?vote=up&amp;from=email#vote"', b)
+        self.assertIn('href="https://dokhaehanip.com/en/2026-10-29/?utm_source=mail&amp;utm_medium=email&amp;utm_campaign=daily-en-b-2026-10-29&amp;vote=up&amp;from=email#vote"', b)
         a = build_email.build("en", "2026-10-29", "a")["body"]
-        self.assertTrue(re.search(r'href="https://dokhaehanip\.com/en/2026-10-29/\?level=a&amp;vote=down&amp;from=email#vote"', a))
+        self.assertTrue(re.search(r'href="https://dokhaehanip\.com/en/2026-10-29/\?level=a&amp;utm_source=mail&amp;utm_medium=email&amp;utm_campaign=daily-en-a-2026-10-29&amp;vote=down&amp;from=email#vote"', a))
 
 
 if __name__ == "__main__":

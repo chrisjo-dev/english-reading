@@ -14,6 +14,8 @@
 | `/app/stats` | `POST` | 앱 `capacitor://localhost` | iOS 앱 익명 하루 통계를 저장한다 | `worker/appstats.js` |
 | `/apple/revoke` | `POST` | 앱 `capacitor://localhost` | 계정 삭제 때 Sign in with Apple 토큰을 철회한다 | `worker/apple.js` |
 | `/mascot` | `GET`, `PUT`, `OPTIONS` | 사이트와 앱 | 마스코트 설정 읽기와 저장 | `worker/mascot.js` |
+| `/track` | `POST`, `OPTIONS` | 사이트와 앱 | 퍼널 행동 기록을 `dkh_track` 에 넣는다 | `worker/track.js` |
+| `/track/forget` | `POST`, `OPTIONS` | 사이트와 앱 | 기기 비밀값이 맞으면 그 기기의 기록을 지운다 | `worker/track.js` |
 | 그 밖 | 모두 | 없음 | 404 | `worker/index.js` |
 
 사이트 출처는 `SITE_ORIGIN` 환경 변수로 바꿀 수 있고, 없으면 `https://dokhaehanip.com` 이다.
@@ -250,19 +252,24 @@ iOS 앱 계정 삭제 때 Sign in with Apple 토큰을 철회한다. 앱이 Appl
 
 회원별 마스코트 커스텀 설정을 읽고 저장하는 경로. 요청, 응답, 오류 코드는 [MASCOT_API.md](MASCOT_API.md) 를 본다.
 
+## `/track`, `/track/forget`
+
+퍼널 분석용 행동 기록(계획 `docs/funnel-analytics-plan.md`). 받는 기록 이름과 칸은 `worker/track.js` 의 허용 목록(NAMES, PROPS)뿐이고, 숫자 칸은 형을 검사한다. 출처는 사이트, iOS 앱, Android 앱 셋만 받는다. 횟수 제한은 IP 마다 분당 60번(`TRACK_LIMIT`)과 전체 분당 600번(`TRACK_ALL`)이고, 넘으면 가입과 학습 완료 같은 핵심 기록만 한 번에 5줄까지 남긴다. `identify` 줄은 로그인 토큰을 Supabase `/auth/v1/user` 로 확인한 뒤에만 계정과 잇는다. `/track/forget` 은 기기가 처음 보낸 비밀값 해시와 맞을 때만 지운다. 비밀값은 `SUPABASE_SERVICE_KEY`(Worker secret).
+
 ## 모르는 경로
 
 위 표에 없는 경로는 메서드와 상관없이 404, 본문 `Not Found`, `Cache-Control: no-store`.
 
 ## 예약 실행(cron)
 
-HTTP 경로가 아니다. `worker/wrangler.jsonc` 의 `triggers.crons` 두 개를 Cloudflare 가 부른다. 알림은 `SLACK_WEBHOOK_URL` 이 없으면 보내지 않고, 감시 상태는 KV `ALERTS` 에 둔다.
+HTTP 경로가 아니다. `worker/wrangler.jsonc` 의 `triggers.crons` 세 개를 Cloudflare 가 부른다. 알림은 `SLACK_WEBHOOK_URL` 이 없으면 보내지 않고, 감시 상태는 KV `ALERTS` 에 둔다.
 
 | cron | 시각 | 하는 일 |
 | --- | --- | --- |
 | `*/5 * * * *` | 5분마다 | `worker/watch.js` 의 점검. 첫 화면과 `latest.json` 이 열리는지 본다. 두 번 연속 실패하면 "안 열림"을, 다시 열리면 "복구"를 Slack 에 한 번씩 보낸다. |
-| `40 23 * * *` | 매일 08:40 KST | `worker/watch.js` 의 발행 확인. 오늘 지문이 언어(`en`, `ja`, `de`)마다 `latest.json` 에 올라왔는지 보고 빠진 언어가 있으면 Slack 에 보낸다. 같은 때 `worker/appstats.js` 의 `prune` 이 보관 기간(730일, 2년)이 지난 `app_days` 줄을 지운다. 정리가 실패하면 로그에 남긴다. |
+| `40 23 * * *` | 매일 08:40 KST | `worker/watch.js` 의 발행 확인. 오늘 지문이 언어(`en`, `ja`, `de`)마다 `latest.json` 에 올라왔는지 보고 빠진 언어가 있으면 Slack 에 보낸다. 같은 때 `worker/appstats.js` 의 `prune` 이 보관 기간(730일, 2년)이 지난 `app_days` 줄을 지운다. 정리가 실패하면 로그에 남긴다. 같은 때 `dkh_track_prune` 이 어제 하루 요약을 남기고 보관 기간(누름 14일, 자세한 기록 30일, 나머지 90일)이 지난 행동 기록을 지운다. |
+| `0 * * * *` | 매시 정각 | `worker/watch.js` 의 행동 기록 알림. 지난 한 시간의 새 오류, 오류 비율, 기록 끊김(메일 시간 7시는 9시에 함께 판정), 9시에는 어제 퍼널 단계 비율을 보고 Slack 과 `dkh_note` 에 남긴다. |
 
 ## 맺음
 
-이 문서는 코드에서 옮겨 적은 것이다. 어긋나면 코드가 맞다. `tests/api_doc.test.mjs` 는 `worker/index.js` 의 경로가 모두 이 문서에 있는지, `MASCOT_API.md` 링크가 있는지, `worker/wrangler.jsonc` 의 cron 두 개가 그대로 적혀 있는지만 확인한다(문장 내용은 확인하지 않는다).
+이 문서는 코드에서 옮겨 적은 것이다. 어긋나면 코드가 맞다. `tests/api_doc.test.mjs` 는 `worker/index.js` 의 경로가 모두 이 문서에 있는지, `MASCOT_API.md` 링크가 있는지, `worker/wrangler.jsonc` 의 cron 세 개가 그대로 적혀 있는지만 확인한다(문장 내용은 확인하지 않는다).

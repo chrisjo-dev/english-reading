@@ -15,6 +15,7 @@
   function pick(on, b) {
     if (!c) return;
     b.disabled = true;
+    try { if (window.dkhT) window.dkhT("join_marketing", { consent: on ? "yes" : "no" }); } catch (e) {}
     c.rpc("set_marketing", { agree: on, src: "web", via: "ask", text_version: "m1" }).then(function (r) {
       if (r.error) throw r.error;
       if (!on) { location.replace(next); return; }

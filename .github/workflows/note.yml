@@ -1,0 +1,32 @@
+# 코드 배포를 어드민 "바뀐 시점"(dkh_note)에 남긴다(계획 docs/funnel-analytics-plan.md 11절).
+# main push 가운데 사이트 동작을 바꾸는 경로만 넣는다. 매일 콘텐츠 cron push 와 발행 자동 커밋(content/, en/, ja/, de/)은 paths 에 없어 돌지 않는다.
+# Worker 배포(wrangler), 앱 출시, 홍보는 어드민 A11 에서 손으로 넣는다.
+name: note
+on:
+  push:
+    branches: [main]
+    paths: ["tools/**", "assets/**", "worker/**", "join/**", "me/**", "privacy/**"]
+permissions:
+  contents: read
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 바뀐 시점 넣기
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SHA: ${{ github.event.head_commit.id }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          key = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
+          text = (os.environ["SHA"][:8] + " " + os.environ["MSG"].splitlines()[0])[:300]
+          req = urllib.request.Request("https://kfprgssvigujxphfmlth.supabase.co/rest/v1/dkh_note",
+              data=json.dumps({"kind": "deploy", "text": text}).encode(), method="POST",
+              headers={"apikey": key, "Content-Type": "application/json", "Prefer": "return=minimal",
+                       **({} if key.startswith("sb_") else {"Authorization": "Bearer " + key})})
+          urllib.request.urlopen(req, timeout=20)
+          print("ok:", text)
+          EOF

@@ -444,8 +444,16 @@
   }
   var _playMode = ''; // 'full' | 'single' | 'word'
   var _fullI = 0;    // current sentence index during full passage play
+  // 행동 기록(assets/track.js). 없으면(끔, 로컬) 아무 일도 하지 않는다
+  function dk(n, p) { try { if (window.dkhT) window.dkhT(n, p); } catch (e) {} }
+  var _t0 = 0;
+  player.addEventListener('playing', function () { if (_t0) { window.__dkhAudioReady = window.__dkhAudioReady || Date.now() - _t0; _t0 = 0; } });
+  player.addEventListener('error', function () { if (player.src) dk('media_fail', { media: new URL(player.src, location.href).pathname, code: 'audio' }); });
   function next() {
-    if (!queue.length) { stop(); return; }
+    if (!queue.length) {
+      if (_playMode === 'full') { dk('listen_done', { speed: rate }); if (window.dkhTrack && window.dkhTrack.passageDone) window.dkhTrack.passageDone(); }
+      stop(); return;
+    }
     var i = queue.shift(), t = token; mark(i);
     if (_playMode === 'full') { _fullI = i; pbarLabel.textContent = '전체 듣기 ' + (i + 1) + '/' + rows.length; }
     if (!_gaPlayed) { _gaPlayed = true; gaEvent('audio_play', {lang: _gaLang, day: _gaDay}); }
@@ -460,8 +468,8 @@
     } else stop();
   }
   playBtn.addEventListener('click', function () {
-    if (playBtn.classList.contains('on')) { stop(); return; }
-    stop(); _playMode = 'full'; _fullI = 0;
+    if (playBtn.classList.contains('on')) { dk('pause', { sent: _fullI + 1 }); stop(); return; }
+    stop(); _playMode = 'full'; _fullI = 0; _t0 = Date.now(); dk('play', { sent: 1 });
     queue = rows.map(function (_, i) { return i; });
     playBtnSetPlaying(true);
     pbarShow('전체 듣기 1/' + rows.length); pbarSetPlaying(true); next();
@@ -469,7 +477,8 @@
   rows.forEach(function (r, i) {
     r.querySelector('.no').addEventListener('click', function () {
       var same = r.classList.contains('playing'); stop();
-      if (!same) { _playMode = 'single'; queue = [i]; pbarShow((i + 1) + '번 문장 듣는 중'); pbarSetPlaying(true); next(); }
+      if (same) dk('pause', { sent: i + 1 });
+      if (!same) { _playMode = 'single'; queue = [i]; _t0 = Date.now(); dk('play', { sent: i + 1 }); pbarShow((i + 1) + '번 문장 듣는 중'); pbarSetPlaying(true); next(); }
     });
   });
   // ── 플레이어 바 ────────────────────────────────────────────────────────────
@@ -536,7 +545,7 @@
         if (same) return;
         var kind = btn.dataset.kind, i = parseInt(btn.dataset.i, 10), word = btn.dataset.word;
         var src = (kind === 'v' ? ADV_AUDIO : WORD_AUDIO)[i] || null;
-        gaEvent('word_audio', { lang: _gaLang, day: _gaDay });
+        gaEvent('word_audio', { lang: _gaLang, day: _gaDay, word: word });
         curWbtn = btn; btn.classList.add('playing');
         _playMode = 'word'; pbarShow('단어 발음'); pbarSetPlaying(true);
         function done() {
