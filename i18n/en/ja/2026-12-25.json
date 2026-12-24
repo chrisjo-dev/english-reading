@@ -1,0 +1,152 @@
+{
+ "title_ko": "A Rock from the Moon's Mantle",
+ "summary_ko": "A JLPT N3 Japanese reading about Japan's SLIM lander finding rock from the mantle on the Moon's surface for the first time. It examined 10 rocks near its landing site and found olivine up to 4 cm in size.",
+ "topic": "Moon mantle rock",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "Moon",
+  "mantle",
+  "olivine",
+  "science news"
+ ],
+ "words": [
+  [
+   "{表面|ひょうめん}",
+   "surface"
+  ],
+  [
+   "{深|ふか}い",
+   "deep"
+  ],
+  [
+   "{着陸|ちゃくりく}する",
+   "to land"
+  ],
+  [
+   "{探査機|たんさき}",
+   "space probe"
+  ],
+  [
+   "{岩|いわ}",
+   "rock, boulder"
+  ],
+  [
+   "{付|つ}ける",
+   "to attach, to give (a name)"
+  ],
+  [
+   "{鉱物|こうぶつ}",
+   "mineral"
+  ],
+  [
+   "{持|も}ち{帰|かえ}る",
+   "to bring back"
+  ],
+  [
+   "{手|て}がかり",
+   "clue"
+  ],
+  [
+   "{天体|てんたい}",
+   "celestial body"
+  ],
+  [
+   "{続|つづ}ける",
+   "to continue"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～おかげで: thanks to ~",
+   "body": "`{降|お}りられたおかげで` means \"thanks to being able to land.\" The plain form (such as the た-form) comes before `おかげで`, and a good result follows: `{手|て}がかりが{増|ふ}えました`. For the cause of a bad result, use `～せいで` instead."
+  },
+  {
+   "title": "～によると ～そうです: reporting what you heard",
+   "body": "`{発表|はっぴょう}によると、…{付|つ}けられたそうです` means \"according to the announcement, ... were given (names).\" `によると` names the source, and `そうです` at the end shows the information comes from someone else. The plain form `{付|つ}けられた` comes before `そうです`. `なかったそうです` works the same way."
+  }
+ ],
+ "answers": [
+  "On December 21, JAXA announced that it had found rock from the \"mantle\" on the Moon's surface for the first time.",
+  "The mantle is the part of the Moon that lies far deeper than its surface.",
+  "The one that found it was SLIM, a small Japanese space probe that landed on the Moon in January 2024.",
+  "Using a special camera, SLIM examined 10 rocks near the place where it landed.",
+  "According to the announcement, each rock was given the name of a dog breed, such as \"Dalmatian.\"",
+  "As a result, they found a mineral called olivine inside the rocks, with the largest pieces 4 cm across.",
+  "Reportedly, olivine this large had never been found even among the Moon rocks brought back so far.",
+  "Thanks to SLIM landing right next to the rocks, there are now more important clues about how the Moon was formed.",
+  "The group thinks the Moon was made mainly from a celestial body called \"Theia\" that hit the Earth long ago.",
+  "However, there is still much that is unknown, so they say they will continue their research."
+ ],
+ "advanced": [
+  {
+   "word": "{地殻|ちかく}",
+   "meaning": "crust (of a planet)",
+   "confuse": "It is read the same as {知覚|ちかく} (perception).",
+   "example": "マントルは、{月|つき}の**{地殻|ちかく}**の{下|した}にあります。",
+   "example_ko": "The mantle lies under the Moon's crust."
+  },
+  {
+   "word": "{観測|かんそく}する",
+   "meaning": "to observe",
+   "confuse": null,
+   "example": "SLIMはカメラで{岩|いわ}を**{観測|かんそく}しました**。",
+   "example_ko": "SLIM observed the rocks with its camera."
+  },
+  {
+   "word": "{試料|しりょう}",
+   "meaning": "sample (for study)",
+   "confuse": "It is read the same as {資料|しりょう} (materials, documents).",
+   "example": "これまでの{月|つき}の**{試料|しりょう}**には、こんなに{大|おお}きいかんらん{石|せき}はありませんでした。",
+   "example_ko": "Lunar samples so far had no olivine this large."
+  },
+  {
+   "word": "{起源|きげん}",
+   "meaning": "origin",
+   "confuse": null,
+   "example": "かんらん{石|せき}は、{月|つき}の**{起源|きげん}**を{知|し}る{手|て}がかりになります。",
+   "example_ko": "Olivine is a clue to the Moon's origin."
+  },
+  {
+   "word": "{衝突|しょうとつ}する",
+   "meaning": "to collide",
+   "confuse": null,
+   "example": "{昔|むかし}、{地球|ちきゅう}に「テイア」という{天体|てんたい}が**{衝突|しょうとつ}しました**。",
+   "example_ko": "Long ago, a celestial body called Theia collided with the Earth."
+  },
+  {
+   "word": "{推定|すいてい}する",
+   "meaning": "to estimate",
+   "confuse": null,
+   "example": "グループは、{月|つき}の{多|おお}くがテイアの{成分|せいぶん}だと**{推定|すいてい}して**います。",
+   "example_ko": "The group estimates that much of the Moon is made of Theia's material."
+  },
+  {
+   "word": "{検証|けんしょう}",
+   "meaning": "verification",
+   "confuse": null,
+   "example": "この{考|かんが}えは、これからも**{検証|けんしょう}**が{必要|ひつよう}です。",
+   "example_ko": "This idea still needs to be verified."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "An unusual stone was found on the Moon's surface.",
+    "That stone came from deep inside the Moon.",
+    "Japan's space probe SLIM landed on the Moon in 2024.",
+    "SLIM looked at 10 rocks with its camera.",
+    "They gave the rocks dog names.",
+    "Inside the rocks there was a big stone 4 cm in size.",
+    "Even the stones brought back from the Moon have no stone this big.",
+    "This is a clue to understanding the Moon.",
+    "The Moon may have formed from a celestial body that hit the Earth long ago.",
+    "The group is still continuing its research."
+   ]
+  }
+ }
+}
