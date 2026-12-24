@@ -1,16 +1,16 @@
 {
  "date": "2026-12-25",
- "words_total": 2036,
+ "words_total": 2047,
  "langs": {
   "en": {
-   "count": 83,
-   "latest": "2026-12-24",
-   "topic": "겨우살이",
+   "count": 84,
+   "latest": "2026-12-25",
+   "topic": "시멘트 재활용",
    "sentences": [
-    "Tonight, many homes will hang a small green plant with white **berries** above a door, and people standing under it are expected to kiss.",
-    "This plant is mistletoe, and it does not grow in the ground like most plants.",
-    "It is a **parasite** that lives on the branches of a **host** tree and takes water and **nutrients** from it instead of from soil.",
-    "Birds help it spread: they eat the berries and leave the sticky seeds on branches, where the seeds **sprout** in the bark."
+    "When old buildings are torn down, huge amounts of broken **concrete** are left behind, and much of it ends up in landfills.",
+    "Researchers at Rice University say they can make the cement in this waste useful again in about 60 seconds.",
+    "This matters because making new cement produces about 8 percent of the world's carbon dioxide **emissions**.",
+    "Once cement has **hardened**, it stops reacting with water, so it cannot bind sand and stones together a second time."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,51 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "오늘 밤 많은 집이 하얀 열매가 달린 작은 초록 식물을 문 위에 걸 것이고, 그 아래 선 사람들은 입을 맞추기로 되어 있다.",
+   "answer": "오래된 건물이 허물어지면 부서진 콘크리트가 엄청나게 남는데, 그중 많은 양이 결국 매립지로 간다.",
    "words": [
     [
-     "berry",
-     "열매, 베리"
+     "concrete",
+     "콘크리트"
     ],
     [
-     "parasite",
-     "기생 생물"
+     "emission",
+     "배출, 배출량"
     ],
     [
-     "host",
-     "숙주"
+     "harden",
+     "굳다, 단단해지다"
     ],
     [
-     "nutrient",
-     "영양분, 양분"
+     "gravel",
+     "자갈"
     ],
     [
-     "sprout",
-     "싹트다"
+     "wrap",
+     "감싸다"
     ],
     [
-     "symbol",
-     "상징"
+     "reactive",
+     "반응성의"
     ],
     [
-     "doorway",
-     "출입구"
+     "comparable",
+     "비슷한, 견줄 만한"
     ],
     [
-     "custom",
-     "풍습, 관습"
+     "estimate",
+     "추정하다"
     ],
     [
-     "refuse",
-     "거절하다"
+     "demolition",
+     "철거"
     ],
     [
-     "remove",
-     "떼어 내다, 없애다"
+     "model",
+     "모델, 모형"
     ],
     [
-     "poisonous",
-     "독이 있는"
+     "depend on",
+     "~에 달려 있다"
     ]
    ],
    "review": {
@@ -212,6 +212,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-25",
+   "topic": "시멘트 재활용"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-25",
    "topic": "맨틀 암석 발견"
@@ -310,11 +315,6 @@
    "lang": "de",
    "day": "2026-12-19",
    "topic": "하이델베르크 성"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-18",
-   "topic": "피겨 채점"
   }
  ],
  "hl": {
