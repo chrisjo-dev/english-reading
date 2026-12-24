@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 83편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 82편
+- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 83편
 - [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 59편
 
 ## 최근 지문
@@ -20,13 +20,13 @@
 - [영어, 2026-12-20, 선물 교환에서 고른 작은 화분](https://dokhaehanip.com/en/2026-12-20/)
 - [영어, 2026-12-19, 단골 이발소 대신 찾은 새 미용실](https://dokhaehanip.com/en/2026-12-19/)
 - [영어, 2026-12-18, 얼음 소리를 듣는 피겨 채점](https://dokhaehanip.com/en/2026-12-18/): 출처 Acoustics can help reduce subjectivity in figure skating #ASA191 (EurekAlert!, 2026-12-16)
+- [일본어, 2026-12-25, 달 표면에서 찾은 맨틀의 돌](https://dokhaehanip.com/ja/2026-12-25/): 출처 JAXAの小型月着陸機が月のマントル由来の岩石を初めて発見、最大4cmのかんらん石を確認 (TechnoEdge, 2026-12-21)
 - [일본어, 2026-12-24, 12월 29일부터 쉬는 일본의 관공서](https://dokhaehanip.com/ja/2026-12-24/): 출처 行政機関の休日に関する法律 (法令リード)
 - [일본어, 2026-12-23, 만담 최강자를 가린 M-1 그랑프리](https://dokhaehanip.com/ja/2026-12-23/): 출처 M―1、豪快キャプテンが優勝 (カナロコ 神奈川新聞・共同通信, 2026-12-20)
 - [일본어, 2026-12-22, 한 해를 보내는 해넘이 메밀국수](https://dokhaehanip.com/ja/2026-12-22/): 출처 お蕎麦を知って美味しい年越しそばを食べよう！ (農林水産省)
 - [일본어, 2026-12-21, 평년보다 2주 빨리 온 도쿄의 첫눈](https://dokhaehanip.com/ja/2026-12-21/): 출처 東京で初雪 平年より14日早く、昨シーズンより13日早い観測 (ウェザーニュース, 2026-12-20)
 - [일본어, 2026-12-20, 공원 스케이트장에서 보낸 겨울 오후](https://dokhaehanip.com/ja/2026-12-20/)
 - [일본어, 2026-12-19, 산사 숙소에서 보낸 겨울 하룻밤](https://dokhaehanip.com/ja/2026-12-19/)
-- [일본어, 2026-12-18, 동굴에서 찾은 세계 최대 나가코무시](https://dokhaehanip.com/ja/2026-12-18/): 출처 世界最大の「ナガコムシ」新種 山口・秋吉台の洞窟で発見 (熊本日日新聞/共同通信, 2026-12-08)
 - [독일어, 2026-12-25, 애벌레 속에서 자라는 파리 79종](https://dokhaehanip.com/de/2026-12-25/): 출처 Forscher entdecken 79 neue Arten parasitischer Fliegen in tropischen Wäldern (SWNS)
 - [독일어, 2026-12-24, 공휴일이 아닌 독일의 성탄 전야](https://dokhaehanip.com/de/2026-12-24/): 출처 Arbeiten an Heiligabend und Silvester: Was gilt? (Allianz Rechtsschutz)
 - [독일어, 2026-12-23, 오스트리아 대림절 일요일 영업](https://dokhaehanip.com/de/2026-12-23/): 출처 Österreichweite Umfrage: Zustimmung zur Sonntagsöffnung im Advent sinkt deutlich (Leadersnet)
