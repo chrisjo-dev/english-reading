@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "words_total": 2047,
+ "date": "2026-12-26",
+ "words_total": 2058,
  "langs": {
   "en": {
    "count": 84,
@@ -141,14 +141,14 @@
    }
   },
   "de": {
-   "count": 59,
-   "latest": "2026-12-25",
-   "topic": "기생파리 발견",
+   "count": 60,
+   "latest": "2026-12-26",
+   "topic": "밤베르크 옛 시청",
    "sentences": [
-    "In einem Schutzgebiet im Nordwesten von Costa Rica haben Forschende 79 bisher unbekannte Arten von kleinen Fliegen entdeckt.",
-    "Die Fliegen gehören zur Gattung Lespesia, und ihre **Larven** entwickeln sich als Parasiten im Körper von **Raupen**.",
-    "Da vorher in ganz Nord- und Südamerika nur 84 Arten bekannt waren, hat sich die Zahl der bekannten Arten damit fast **verdoppelt**.",
-    "Grundlage der Studie ist ein seit mehr als vierzig Jahren laufendes Projekt, in dem einheimische Fachkräfte wilde Raupen **sammeln**."
+    "Zwischen Weihnachten und Neujahr habe ich mir drei freie Tage genommen und bin mit dem Zug nach Bamberg in Franken gefahren.",
+    "Gleich am ersten Morgen bin ich durch die engen **Gassen** der Altstadt gelaufen, deren Boden aus altem **Kopfsteinpflaster** besteht.",
+    "Besonders überrascht hat mich das Alte **Rathaus**, das nicht auf einem Platz, sondern mitten im Fluss steht.",
+    "Man erreicht das an den Außenwänden mit bunten **Malereien** verzierte Gebäude über eine alte Brücke, die direkt hindurchführt."
    ],
    "chips": [
     "10문장",
@@ -156,51 +156,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "코스타리카 북서부의 한 보호구역에서 연구자들이 지금까지 알려지지 않은 작은 파리 79종을 발견했습니다.",
+   "answer": "크리스마스와 새해 사이에 저는 사흘 휴가를 내고 기차를 타고 프랑켄 지방의 밤베르크에 다녀왔습니다.",
    "words": [
     [
-     "Larve",
-     "애벌레, 유충 (여성 die, 복수 Larven)"
+     "Gasse",
+     "골목 (여성 die, 복수 Gassen)"
     ],
     [
-     "Raupe",
-     "(나비의) 애벌레 (여성 die, 복수 Raupen)"
+     "Kopfsteinpflaster",
+     "돌 포장길 (중성 das)"
     ],
     [
-     "verdoppeln",
-     "두 배로 늘리다"
+     "Rathaus",
+     "시청 (중성 das, 복수 Rathäuser)"
     ],
     [
-     "sammeln",
-     "모으다, 채집하다"
+     "Malerei",
+     "그림, 벽화 (여성 die, 복수 Malereien)"
     ],
     [
-     "Futterpflanze",
-     "먹이 식물 (여성 die, 복수 Futterpflanzen)"
+     "Fischerhaus",
+     "어부의 집 (중성 das, 복수 Fischerhäuser)"
     ],
     [
-     "schlüpfen",
-     "(알이나 번데기에서) 나오다, 부화하다"
+     "Krippe",
+     "(성탄) 구유 (여성 die, 복수 Krippen)"
     ],
     [
-     "auswerten",
-     "분석하다, 평가하다"
+     "betrachten",
+     "바라보다, 관찰하다"
     ],
     [
-     "unterscheiden",
-     "구별하다"
+     "Einzelheit",
+     "세부, 세부 사항 (여성 die, 복수 Einzelheiten)"
     ],
     [
-     "ähnlich",
-     "비슷한"
+     "Turm",
+     "탑 (남성 der, 복수 Türme)"
     ],
     [
-     "Exemplar",
-     "표본, 개체 (중성 das, 복수 Exemplare)"
+     "Rauchbier",
+     "훈연 맥주 (중성 das)"
     ],
     [
-     "benennen",
-     "이름 짓다, 명명하다"
+     "beschließen",
+     "결심하다, 정하다"
     ]
    ],
    "review": {
@@ -211,6 +211,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-26",
+   "topic": "밤베르크 옛 시청"
+  },
   {
    "lang": "en",
    "day": "2026-12-25",
@@ -310,14 +315,9 @@
    "lang": "ja",
    "day": "2026-12-19",
    "topic": "절에서 하룻밤"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-19",
-   "topic": "하이델베르크 성"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-25/en/"
+  "en": "/de/2026-12-26/en/"
  }
 }
