@@ -2,8 +2,6 @@
 # 매시 한 번이라 마이페이지 스위치를 여러 번 눌러도 Buttondown 에는 한 번만 반영된다. 실패하면 notify.yml 이 Slack 으로 알린다.
 name: sync-members
 on:
-  schedule:
-    - cron: "10 * * * *"
   workflow_dispatch:
 permissions:
   contents: read

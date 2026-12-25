@@ -358,32 +358,3 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
-
-      - name: Send email
-        # 지난 날짜를 다시 만들 때는 보내지 않는다(수동 실행에서 send 를 켠 경우만 예외). no_email 이면 오늘 날짜여도 보내지 않는다.
-        # b 와 a 발송은 서로 독립이다. 한쪽의 실패나 in_flight 타임아웃이 다른 쪽을 건너뛰지 않는다.
-        # 진짜 실패(API 오류 등)는 단계 끝에 모아 한 번에 드러낸다.
-        run: |
-          step_failed=""
-          for pair in ${{ steps.pick.outputs.pairs }}; do
-            lang=${pair%%:*}; day=${pair#*:}
-            if [ "${{ inputs.no_email }}" = "true" ]; then
-              echo "skip email for $pair (no_email)"
-            elif [ "$day" = "${{ steps.pick.outputs.today }}" ] || [ "${{ inputs.send }}" = "true" ]; then
-              # b 발송. send_email.py 에서 in_flight 는 경고로 처리하므로 종료 코드 0 이 된다.
-              python tools/send_email.py $lang $day --level b \
-                || step_failed="$step_failed b:$pair"
-              # level a 는 levels 플래그가 True 인 언어(영어, 독일어, 일본어)만.
-              _has_levels=$(python -c "import sys; sys.path.insert(0,'tools'); import langs; print(langs.LANGS.get('$lang',{}).get('levels',False))")
-              if [ "$_has_levels" = "True" ]; then
-                python tools/send_email.py $lang $day --level a \
-                  || step_failed="$step_failed a:$pair"
-              fi
-            else
-              echo "skip email for $pair (not today)"
-            fi
-          done
-          # 하나라도 진짜 실패가 있으면 단계를 실패로 끝낸다
-          [ -z "${step_failed// /}" ] || { echo "::error::이메일 발송 실패: $step_failed"; exit 1; }
-        env:
-          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
