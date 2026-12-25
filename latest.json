@@ -1,16 +1,16 @@
 {
  "date": "2026-12-26",
- "words_total": 2069,
+ "words_total": 2079,
  "langs": {
   "en": {
-   "count": 84,
-   "latest": "2026-12-25",
-   "topic": "시멘트 재활용",
+   "count": 85,
+   "latest": "2026-12-26",
+   "topic": "옷장 정리",
    "sentences": [
-    "When old buildings are torn down, huge amounts of broken **concrete** are left behind, and much of it ends up in landfills.",
-    "Researchers at Rice University say they can make the cement in this waste useful again in about 60 seconds.",
-    "This matters because making new cement produces about 8 percent of the world's carbon dioxide **emissions**.",
-    "Once cement has **hardened**, it stops reacting with water, so it cannot bind sand and stones together a second time."
+    "On the day after Christmas, I finally opened my **closet** and decided to clear out everything I had not touched in a year.",
+    "I gathered everything onto the floor and made three **piles**: one to keep, one to give away, and one to throw out.",
+    "Throwing away old clothes turned out to be harder than I expected, because almost every shirt **reminded** me of a trip, a party, or a person.",
+    "I hesitated over a thick winter coat for a long time, even though it had not **fit** me for years."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,47 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "오래된 건물이 허물어지면 부서진 콘크리트가 엄청나게 남는데, 그중 많은 양이 결국 매립지로 간다.",
+   "answer": "크리스마스 다음 날, 나는 마침내 옷장을 열고 1년 동안 손대지 않은 것을 모두 치우기로 했다.",
    "words": [
     [
-     "concrete",
-     "콘크리트"
+     "closet",
+     "옷장"
     ],
     [
-     "emission",
-     "배출, 배출량"
+     "pile",
+     "더미"
     ],
     [
-     "harden",
-     "굳다, 단단해지다"
+     "remind",
+     "떠올리게 하다, 상기시키다"
     ],
     [
-     "gravel",
-     "자갈"
+     "fit",
+     "(크기가) 맞다"
     ],
     [
-     "wrap",
-     "감싸다"
+     "faded",
+     "빛바랜"
     ],
     [
-     "reactive",
-     "반응성의"
+     "envelope",
+     "봉투"
     ],
     [
-     "comparable",
-     "비슷한, 견줄 만한"
+     "judging by",
+     "~로 보아, ~로 판단하건대"
     ],
     [
-     "estimate",
-     "추정하다"
+     "handwriting",
+     "손글씨, 필체"
     ],
     [
-     "demolition",
-     "철거"
+     "realize",
+     "깨닫다"
     ],
     [
-     "model",
-     "모델, 모형"
-    ],
-    [
-     "depend on",
-     "~에 달려 있다"
+     "secondhand",
+     "중고의"
     ]
    ],
    "review": {
@@ -212,6 +208,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-26",
+   "topic": "옷장 정리"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-26",
    "topic": "사슴 공원"
@@ -310,11 +311,6 @@
    "lang": "de",
    "day": "2026-12-20",
    "topic": "크리스마스트리"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-19",
-   "topic": "새 미용실"
   }
  ],
  "hl": {
