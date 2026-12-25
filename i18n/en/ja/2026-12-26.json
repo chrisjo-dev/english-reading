@@ -1,0 +1,145 @@
+{
+ "title_ko": "A Day Trip to Nara, Where Deer Bow",
+ "summary_ko": "A JLPT N3 Japanese reading about a winter day trip to Nara with a university friend, meeting the deer in the park. It is a made-up story for learners: the deer surround them as soon as they buy deer crackers, and the friend, scared at first, slowly gets used to them.",
+ "topic": "Deer park",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "deer",
+  "deer crackers",
+  "Great Buddha",
+  "trip to an old city"
+ ],
+ "words": [
+  [
+   "{芝生|しばふ}",
+   "lawn"
+  ],
+  [
+   "{鹿|しか}",
+   "deer"
+  ],
+  [
+   "{息|いき}",
+   "breath"
+  ],
+  [
+   "{囲|かこ}む",
+   "to surround"
+  ],
+  [
+   "{驚|おどろ}く",
+   "to be surprised"
+  ],
+  [
+   "お{辞儀|じぎ}",
+   "bow"
+  ],
+  [
+   "{慣|な}れる",
+   "to get used to"
+  ],
+  [
+   "{大仏|だいぶつ}",
+   "Great Buddha, large Buddha statue"
+  ],
+  [
+   "{穴|あな}",
+   "hole"
+  ],
+  [
+   "{柱|はしら}",
+   "pillar"
+  ],
+  [
+   "{思|おも}い{出|で}",
+   "memory (of an experience)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ことにしました (decided to ~)",
+   "body": "`{来|く}ることにしました` means \"we decided to come.\" It describes a decision we made ourselves. Add `ことにする` to the dictionary form of a verb. If someone else (a school, a company) decided it, use `～ことになりました` instead."
+  },
+  {
+   "title": "～ようになりました (came to be able to ~)",
+   "body": "`{近|ちか}づけるようになりました` means \"became able to approach.\" Adding `ようになる` to the potential form `{近|ちか}づける` shows a change: something you could not do at first, you gradually became able to do. In an earlier sentence, `{囲|かこ}まれて` is passive: \"we were surrounded\" by the deer."
+  }
+ ],
+ "answers": [
+  "On a Saturday in December, my university friend and I took the 8 a.m. train and set off on a day trip to Nara.",
+  "After walking a little from the station, we saw lots of deer resting lazily on the lawn of a large park.",
+  "It was a very cold morning, so we could clearly see white breath coming out of the deer's noses.",
+  "The moment we bought deer crackers at a nearby shop, we were surrounded by many deer.",
+  "My friend was startled and cried out without meaning to, but I laughed and gave the crackers out one at a time.",
+  "When I showed a cracker and lowered my head, the deer bowed the same way, which was really cute.",
+  "My friend, who was scared at first, got used to the deer after feeding them a few times and became able to walk up to them on their own.",
+  "After lunch, we went into an old temple with a huge Buddha statue and quietly gazed at it for a while.",
+  "Inside the temple was a thick pillar with a hole at the bottom, and children were crawling through it one by one.",
+  "On the train home, looking at photos of the day's memories, we decided to come again together when spring arrives."
+ ],
+ "advanced": [
+  {
+   "word": "{群|むら}がる",
+   "meaning": "to swarm, to crowd around",
+   "confuse": "Stronger than `{集|あつ}まる`: many things crowd tightly into one spot.",
+   "example": "せんべいを{買|か}うと、{鹿|しか}がすぐに**{群|むら}がって**きました。",
+   "example_ko": "Once we bought crackers, the deer quickly crowded around us."
+  },
+  {
+   "word": "{境内|けいだい}",
+   "meaning": "temple or shrine grounds",
+   "confuse": null,
+   "example": "お{寺|てら}の**{境内|けいだい}**にも、{鹿|しか}がゆっくり{歩|ある}いていました。",
+   "example_ko": "Deer were walking slowly in the temple grounds, too."
+  },
+  {
+   "word": "おそるおそる",
+   "meaning": "timidly, nervously",
+   "confuse": null,
+   "example": "{友達|ともだち}は**おそるおそる**{手|て}を{出|だ}して、せんべいをあげました。",
+   "example_ko": "My friend timidly held out a hand and gave a cracker."
+  },
+  {
+   "word": "{礼儀正|れいぎただ}しい",
+   "meaning": "polite, well-mannered",
+   "confuse": null,
+   "example": "お{辞儀|じぎ}をする{鹿|しか}は、とても**{礼儀正|れいぎただ}しく**{見|み}えました。",
+   "example_ko": "The bowing deer looked very well-mannered."
+  },
+  {
+   "word": "{見物|けんぶつ}する",
+   "meaning": "to go sightseeing, to look around",
+   "confuse": "`{見学|けんがく}する` is visiting a factory or school to learn; `{見物|けんぶつ}する` is looking around for fun.",
+   "example": "{午後|ごご}は{古|ふる}いお{寺|てら}をゆっくり**{見物|けんぶつ}しました**。",
+   "example_ko": "In the afternoon, we took our time looking around the old temple."
+  },
+  {
+   "word": "{名残惜|なごりお}しい",
+   "meaning": "sad to leave, reluctant to part",
+   "confuse": "`{残念|ざんねん}` is for when things don't go as hoped; `{名残惜|なごりお}しい` is for feeling sad to leave or part.",
+   "example": "{帰|かえ}りの{電車|でんしゃ}に{乗|の}るとき、とても**{名残惜|なごりお}しかった**です。",
+   "example_ko": "I felt very reluctant to leave when we got on the train home."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On a Saturday in December, I went to Nara with a friend on the 8 a.m. train.",
+    "There were many deer on the park lawn.",
+    "It was a cold morning, so we could see the deer's white breath.",
+    "When we bought crackers, lots of deer gathered.",
+    "My friend was surprised, but I laughed.",
+    "When I lowered my head, the deer bowed too.",
+    "My friend soon got used to them and went up to the deer.",
+    "The temple's Great Buddha is big and looks very heavy.",
+    "Children were going through the hole at the bottom of the pillar.",
+    "On the train, we looked at photos of our memories and said we want to come again in spring."
+   ]
+  }
+ }
+}

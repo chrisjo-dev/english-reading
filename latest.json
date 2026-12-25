@@ -1,16 +1,16 @@
 {
- "date": "2026-12-25",
- "words_total": 2047,
+ "date": "2026-12-26",
+ "words_total": 2079,
  "langs": {
   "en": {
-   "count": 84,
-   "latest": "2026-12-25",
-   "topic": "시멘트 재활용",
+   "count": 85,
+   "latest": "2026-12-26",
+   "topic": "옷장 정리",
    "sentences": [
-    "When old buildings are torn down, huge amounts of broken **concrete** are left behind, and much of it ends up in landfills.",
-    "Researchers at Rice University say they can make the cement in this waste useful again in about 60 seconds.",
-    "This matters because making new cement produces about 8 percent of the world's carbon dioxide **emissions**.",
-    "Once cement has **hardened**, it stops reacting with water, so it cannot bind sand and stones together a second time."
+    "On the day after Christmas, I finally opened my **closet** and decided to clear out everything I had not touched in a year.",
+    "I gathered everything onto the floor and made three **piles**: one to keep, one to give away, and one to throw out.",
+    "Throwing away old clothes turned out to be harder than I expected, because almost every shirt **reminded** me of a trip, a party, or a person.",
+    "I hesitated over a thick winter coat for a long time, even though it had not **fit** me for years."
    ],
    "chips": [
     "10문장",
@@ -18,51 +18,47 @@
     "B2 3문장",
     "약 5분"
    ],
-   "answer": "오래된 건물이 허물어지면 부서진 콘크리트가 엄청나게 남는데, 그중 많은 양이 결국 매립지로 간다.",
+   "answer": "크리스마스 다음 날, 나는 마침내 옷장을 열고 1년 동안 손대지 않은 것을 모두 치우기로 했다.",
    "words": [
     [
-     "concrete",
-     "콘크리트"
+     "closet",
+     "옷장"
     ],
     [
-     "emission",
-     "배출, 배출량"
+     "pile",
+     "더미"
     ],
     [
-     "harden",
-     "굳다, 단단해지다"
+     "remind",
+     "떠올리게 하다, 상기시키다"
     ],
     [
-     "gravel",
-     "자갈"
+     "fit",
+     "(크기가) 맞다"
     ],
     [
-     "wrap",
-     "감싸다"
+     "faded",
+     "빛바랜"
     ],
     [
-     "reactive",
-     "반응성의"
+     "envelope",
+     "봉투"
     ],
     [
-     "comparable",
-     "비슷한, 견줄 만한"
+     "judging by",
+     "~로 보아, ~로 판단하건대"
     ],
     [
-     "estimate",
-     "추정하다"
+     "handwriting",
+     "손글씨, 필체"
     ],
     [
-     "demolition",
-     "철거"
+     "realize",
+     "깨닫다"
     ],
     [
-     "model",
-     "모델, 모형"
-    ],
-    [
-     "depend on",
-     "~에 달려 있다"
+     "secondhand",
+     "중고의"
     ]
    ],
    "review": {
@@ -72,14 +68,14 @@
    }
   },
   "ja": {
-   "count": 83,
-   "latest": "2026-12-25",
-   "topic": "맨틀 암석 발견",
+   "count": 84,
+   "latest": "2026-12-26",
+   "topic": "사슴 공원",
    "sentences": [
-    "JAXAは12{月|がつ}21{日|にち}、{月|つき}の**{表面|ひょうめん}**で「マントル」から{来|き}た{岩石|がんせき}を{初|はじ}めて{見|み}つけたと{発表|はっぴょう}しました。",
-    "マントルというのは、{月|つき}の{表面|ひょうめん}よりずっと**{深|ふか}い**ところにある{部分|ぶぶん}のことです。",
-    "{見|み}つけたのは、2024{年|ねん}1{月|がつ}に{月|つき}に**{着陸|ちゃくりく}した**{日本|にほん}の{小|ちい}さな**{探査機|たんさき}**「SLIM」です。",
-    "SLIMは{特別|とくべつ}なカメラを{使|つか}って、{着陸|ちゃくりく}した{場所|ばしょ}の{近|ちか}くにある10{個|こ}の**{岩|いわ}**を{調|しら}べました。"
+    "12{月|がつ}の{土曜日|どようび}、{大学|だいがく}の{友達|ともだち}と{二人|ふたり}で、{朝|あさ}8{時|じ}の{電車|でんしゃ}に{乗|の}って{奈良|なら}へ{日帰|ひがえ}り{旅行|りょこう}に{出|で}かけました。",
+    "{駅|えき}から{少|すこ}し{歩|ある}くと、{広|ひろ}い{公園|こうえん}の**{芝生|しばふ}**の{上|うえ}で、たくさんの**{鹿|しか}**がのんびり{休|やす}んでいました。",
+    "その{日|ひ}はとても{寒|さむ}い{朝|あさ}だったので、{鹿|しか}の{鼻|はな}から{白|しろ}い**{息|いき}**が{出|で}ているのがよく{見|み}えました。",
+    "{近|ちか}くの{店|みせ}で{鹿|しか}せんべいを{買|か}ったとたん、{私|わたし}たちは{何頭|なんとう}もの{鹿|しか}に**{囲|かこ}まれて**しまいました。"
    ],
    "chips": [
     "10문장",
@@ -87,51 +83,51 @@
     "N3 문법 3문장",
     "약 7분"
    ],
-   "answer": "JAXA는 12월 21일, 달 표면에서 '맨틀'에서 온 암석을 처음으로 발견했다고 발표했습니다.",
+   "answer": "12월의 토요일, 대학 친구와 둘이서 아침 8시 전철을 타고 나라로 당일치기 여행을 떠났습니다.",
    "words": [
     [
-     "{表面|ひょうめん}",
-     "표면"
+     "{芝生|しばふ}",
+     "잔디밭"
     ],
     [
-     "{深|ふか}い",
-     "깊다"
+     "{鹿|しか}",
+     "사슴"
     ],
     [
-     "{着陸|ちゃくりく}する",
-     "착륙하다"
+     "{息|いき}",
+     "숨, 입김"
     ],
     [
-     "{探査機|たんさき}",
-     "탐사기"
+     "{囲|かこ}む",
+     "둘러싸다"
     ],
     [
-     "{岩|いわ}",
-     "바위"
+     "{驚|おどろ}く",
+     "놀라다"
     ],
     [
-     "{付|つ}ける",
-     "붙이다"
+     "お{辞儀|じぎ}",
+     "절, (고개 숙인) 인사"
     ],
     [
-     "{鉱物|こうぶつ}",
-     "광물"
+     "{慣|な}れる",
+     "익숙해지다"
     ],
     [
-     "{持|も}ち{帰|かえ}る",
-     "가지고 돌아가다"
+     "{大仏|だいぶつ}",
+     "대불, 큰 불상"
     ],
     [
-     "{手|て}がかり",
-     "단서, 실마리"
+     "{穴|あな}",
+     "구멍"
     ],
     [
-     "{天体|てんたい}",
-     "천체"
+     "{柱|はしら}",
+     "기둥"
     ],
     [
-     "{続|つづ}ける",
-     "계속하다"
+     "{思|おも}い{出|で}",
+     "추억"
     ]
    ],
    "review": {
@@ -141,14 +137,14 @@
    }
   },
   "de": {
-   "count": 59,
-   "latest": "2026-12-25",
-   "topic": "기생파리 발견",
+   "count": 60,
+   "latest": "2026-12-26",
+   "topic": "밤베르크 옛 시청",
    "sentences": [
-    "In einem Schutzgebiet im Nordwesten von Costa Rica haben Forschende 79 bisher unbekannte Arten von kleinen Fliegen entdeckt.",
-    "Die Fliegen gehören zur Gattung Lespesia, und ihre **Larven** entwickeln sich als Parasiten im Körper von **Raupen**.",
-    "Da vorher in ganz Nord- und Südamerika nur 84 Arten bekannt waren, hat sich die Zahl der bekannten Arten damit fast **verdoppelt**.",
-    "Grundlage der Studie ist ein seit mehr als vierzig Jahren laufendes Projekt, in dem einheimische Fachkräfte wilde Raupen **sammeln**."
+    "Zwischen Weihnachten und Neujahr habe ich mir drei freie Tage genommen und bin mit dem Zug nach Bamberg in Franken gefahren.",
+    "Gleich am ersten Morgen bin ich durch die engen **Gassen** der Altstadt gelaufen, deren Boden aus altem **Kopfsteinpflaster** besteht.",
+    "Besonders überrascht hat mich das Alte **Rathaus**, das nicht auf einem Platz, sondern mitten im Fluss steht.",
+    "Man erreicht das an den Außenwänden mit bunten **Malereien** verzierte Gebäude über eine alte Brücke, die direkt hindurchführt."
    ],
    "chips": [
     "10문장",
@@ -156,51 +152,51 @@
     "B2 3문장",
     "약 6분"
    ],
-   "answer": "코스타리카 북서부의 한 보호구역에서 연구자들이 지금까지 알려지지 않은 작은 파리 79종을 발견했습니다.",
+   "answer": "크리스마스와 새해 사이에 저는 사흘 휴가를 내고 기차를 타고 프랑켄 지방의 밤베르크에 다녀왔습니다.",
    "words": [
     [
-     "Larve",
-     "애벌레, 유충 (여성 die, 복수 Larven)"
+     "Gasse",
+     "골목 (여성 die, 복수 Gassen)"
     ],
     [
-     "Raupe",
-     "(나비의) 애벌레 (여성 die, 복수 Raupen)"
+     "Kopfsteinpflaster",
+     "돌 포장길 (중성 das)"
     ],
     [
-     "verdoppeln",
-     "두 배로 늘리다"
+     "Rathaus",
+     "시청 (중성 das, 복수 Rathäuser)"
     ],
     [
-     "sammeln",
-     "모으다, 채집하다"
+     "Malerei",
+     "그림, 벽화 (여성 die, 복수 Malereien)"
     ],
     [
-     "Futterpflanze",
-     "먹이 식물 (여성 die, 복수 Futterpflanzen)"
+     "Fischerhaus",
+     "어부의 집 (중성 das, 복수 Fischerhäuser)"
     ],
     [
-     "schlüpfen",
-     "(알이나 번데기에서) 나오다, 부화하다"
+     "Krippe",
+     "(성탄) 구유 (여성 die, 복수 Krippen)"
     ],
     [
-     "auswerten",
-     "분석하다, 평가하다"
+     "betrachten",
+     "바라보다, 관찰하다"
     ],
     [
-     "unterscheiden",
-     "구별하다"
+     "Einzelheit",
+     "세부, 세부 사항 (여성 die, 복수 Einzelheiten)"
     ],
     [
-     "ähnlich",
-     "비슷한"
+     "Turm",
+     "탑 (남성 der, 복수 Türme)"
     ],
     [
-     "Exemplar",
-     "표본, 개체 (중성 das, 복수 Exemplare)"
+     "Rauchbier",
+     "훈연 맥주 (중성 das)"
     ],
     [
-     "benennen",
-     "이름 짓다, 명명하다"
+     "beschließen",
+     "결심하다, 정하다"
     ]
    ],
    "review": {
@@ -211,6 +207,21 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2026-12-26",
+   "topic": "옷장 정리"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-26",
+   "topic": "사슴 공원"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-26",
+   "topic": "밤베르크 옛 시청"
+  },
   {
    "lang": "en",
    "day": "2026-12-25",
@@ -300,24 +311,9 @@
    "lang": "de",
    "day": "2026-12-20",
    "topic": "크리스마스트리"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-19",
-   "topic": "새 미용실"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-19",
-   "topic": "절에서 하룻밤"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-19",
-   "topic": "하이델베르크 성"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-25/en/"
+  "en": "/ja/2026-12-26/en/"
  }
 }
