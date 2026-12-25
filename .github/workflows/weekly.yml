@@ -121,12 +121,3 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
-
-      - name: Send email
-        if: steps.day.outputs.day == steps.day.outputs.today || inputs.send
-        run: |
-          for lang in ${{ steps.build.outputs.langs }}; do
-            python tools/send_email.py $lang ${{ steps.day.outputs.day }} --weekly
-          done
-        env:
-          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
