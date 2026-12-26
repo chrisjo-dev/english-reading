@@ -889,11 +889,26 @@ def hub_title(lang):
     return f"{L['name']} 독해 지문 모음 ({L['level']}, 음성과 해석, 무료)"
 
 
-def hub_faq(lang):
+def level_text(lang, days):
+    """목록에 실린 지문들의 수준. 기준이 바뀌기 전 지문이 섞이면 함께 적는다(예: "JLPT N3, 일부 N4~N5")."""
     L = langs.get(lang)
-    lv = f"{L['level']} 수준이에요."
-    if L.get("levels"):
-        lv += f" 같은 이야기를 쉽게 쓴 기초 판({L.get('level_a_label', '기초 A2~B1').removeprefix('기초 ')})도 함께 있어요."
+    old = sorted({langs.level_on(lang, d) for d in days} - {L["level"]})
+    return L["level"] + (f", 일부 {'/'.join(o.removeprefix('JLPT ') for o in old)}" if old else "")
+
+
+def basic_count(lang, days):
+    """기초 판(levels.a)이 있는 지문 수."""
+    return sum('"levels"' in (ROOT / "content" / lang / f"{d}.json").read_text(encoding="utf-8")
+               for d in days if (ROOT / "content" / lang / f"{d}.json").exists())
+
+
+def hub_faq(lang, days):
+    L = langs.get(lang)
+    lv = f"{level_text(lang, days)} 수준이에요."
+    n = basic_count(lang, days) if L.get("levels") else 0
+    if n:
+        lab = L.get('level_a_label', '기초 A2~B1').removeprefix('기초 ')
+        lv += (" 같은 이야기를 쉽게 쓴" if n == len(days) else f" {len(days)}편 중 {n}편은 같은 이야기를 쉽게 쓴") + f" 기초 판({lab})도 함께 있어요."
     return [("어느 수준에 맞나요?", lv),
             ("해석과 음성도 있나요?", "문장마다 음성, 끊어 읽기, 모범 해석이 있고 핵심 단어도 정리돼 있어요."),
             ("정말 무료인가요?", "네, 가입 없이 모든 지문을 읽을 수 있어요. 가입하면 단어 복습 기록이 남아요.")]
@@ -927,9 +942,10 @@ def rebuild_lists(lang):
     chips = "".join(
         f'<button type="button" class="chip" data-cat="{c}" aria-pressed="false">{thumb.CATS[c][0]}</button>' for c in cats
     )
-    faq = hub_faq(lang)
-    facts = [f"지문 {len(entries)}편", L["level"] + (f", {L.get('level_a_label', '기초 A2~B1')}" if L.get("levels") else ""), "음성", "해석과 핵심 단어"]
-    lead = f"매일 아침 새 {L['name']} 지문이 올라와요. {L['level']} 수준이고, 문장마다 음성과 해석이 있어 가입 없이 무료로 읽어요."
+    faq = hub_faq(lang, days)
+    nb = basic_count(lang, days) if L.get("levels") else 0
+    facts = [f"지문 {len(entries)}편", level_text(lang, days)] + ([f"{L.get('level_a_label', '기초 A2~B1')} 판 {nb}편"] if nb else []) + ["음성", "해석과 핵심 단어"]
+    lead = f"매일 아침 새 {L['name']} 지문이 올라와요. {level_text(lang, days)} 수준이고, 문장마다 음성과 해석이 있어 가입 없이 무료로 읽어요."
     pages = [(ROOT / lang, "./", "../", f"{L['name']} 독해 지문 모음", entries, None),
              (ROOT / lang / "archive", "../", "../../", f"{L['name']} 지난 지문", entries, None)]
     pages += [(ROOT / lang / c, "../", "../../", f"{thumb.CATS[c][0]} {L['name']} 독해 지문", [e for e in entries if e["cat"] == c], c) for c in cats]
@@ -963,7 +979,8 @@ def rebuild_lists(lang):
         review = (f'  <a class="review" href="{p}review/{reviews[0]}/"><span>이번 주 단어 복습</span><span>→</span></a>\n' if reviews and not cat else "")
         if cat:
             cname = thumb.CATS[cat][0]
-            meta_desc_raw = f"{cname} 분야 {L['level']} {L['name']} 독해 지문 {len(rows)}편. 문장마다 음성과 해석, 핵심 단어가 있고 무료로 읽어요."
+            lv = level_text(lang, [e["day"] for e in rows])
+            meta_desc_raw = f"{cname} 분야 {lv} {L['name']} 독해 지문 {len(rows)}편. 문장마다 음성과 해석, 핵심 단어가 있고 무료로 읽어요."
             canonical = page_url = f"{SITE}/{lang}/{cat}/"
             intro = meta_desc_raw
             extra = f'  <nav class="topics" aria-label="분야">{topic_links(lang, cats, counts, cat, "../")}</nav>\n'
@@ -995,7 +1012,7 @@ def rebuild_lists(lang):
             page = page.replace(f"<title>{title} | {L['site']}</title>", f"<title>{full} | {langs.BRAND}</title>", 1)
             page = page.replace(f'content="{title} | {langs.BRAND}"', f'content="{full} | {langs.BRAND}"', 1)
         if cat:  # 검색 결과 제목: "과학 영어 독해 지문 16편 (B1~B2) | 독해한입"(시안 S03)
-            full = html.escape(f"{title} {len(rows)}편 ({L['level']})")
+            full = html.escape(f"{title} {len(rows)}편 ({level_text(lang, [e['day'] for e in rows])})")
             page = page.replace(f"<title>{title} | {L['site']}</title>", f"<title>{full} | {langs.BRAND}</title>", 1)
             page = page.replace(f'content="{title} | {langs.BRAND}"', f'content="{full} | {langs.BRAND}"', 1)
         if cat:  # 분야 페이지는 그 분야 지문만 있어 분야 버튼 대신 분야 링크를 쓰고, 언어 탭은 그 분야로 간다
@@ -1155,7 +1172,9 @@ def write_sitemap():
         # 분야 페이지(/<lang>/<분야>/): 그 분야의 가장 새 지문 날짜
         newest = {}
         for d in days:
-            newest.setdefault(entry(code, d)["cat"], d)
+            c = entry(code, d)["cat"]
+            if c in thumb.CATS:  # rebuild_lists 가 폴더를 만드는 분야만
+                newest.setdefault(c, d)
         entries += [(f"{SITE}/{code}/{c}/", d) for c, d in newest.items()]
         entries += [(f"{SITE}/{code}/{d}/", d) for d in days]
         for hl in hls.HLS:
