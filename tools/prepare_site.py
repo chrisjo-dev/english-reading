@@ -21,6 +21,7 @@ REQUIRED = ["index.html", "CNAME"]
 # 있으면 복사한다
 FILES = [
     "404.html", ".nojekyll", "latest.json", "sitemap.xml", "robots.txt", "ads.txt", "llms.txt", "rss.xml",
+    "7d00e0cf6893f209edb88bc03667a2a8.txt",  # IndexNow 키 파일(tools/indexnow.py)
     "favicon.ico", "icon.svg", "icon.png", "icon-32.png", "icon-192.png", "icon-512.png", "apple-icon.png",
 ]
 DIRS = ["_next", "assets", "lily", "listen", "about", "privacy", "contact", "join", "login", "me", "admin"]  # admin: 운영 화면(계획 11절)

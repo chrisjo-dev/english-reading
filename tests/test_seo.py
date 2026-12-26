@@ -72,21 +72,21 @@ class ReadingPageTest(unittest.TestCase):
 
     def test_title_has_topic_level_and_year(self):
         page, c = self.patched("en", "2026-11-12")
-        title = f"{c['title_ko']}: 영어 독해 B1~B2, 2026년 11월 12일 | 독해한입"
+        title = f"영어 독해 지문 B1~B2: {c['title_ko']} | 독해한입"
         self.assertIn(f"<title>{title}</title>", page)
         self.assertIn(f'<meta property="og:title" content="{title}">', page)
         self.assertEqual(page.count("<title>"), 1)
 
     def test_ja_title_uses_jlpt_level_and_preconnects_fonts(self):
         page, _ = self.patched("ja", "2026-11-12")
-        self.assertRegex(page, r"<title>[^<]+ 일본어 독해 JLPT N3, 2026년 11월 12일 \| 독해한입</title>")
+        self.assertRegex(page, r"<title>일본어 독해 지문 JLPT N3: [^<]+ \| 독해한입</title>")
         self.assertIn('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>', page)
         self.assertEqual(page.count('rel="preconnect" href="https://cdnjs.cloudflare.com"'), 1)
 
     def test_old_ja_page_keeps_its_own_level(self):
         """2026-10-29 전 일본어 지문은 본문이 N4~N5 였다. 지금 기준(N3)으로 잘못 적지 않는다."""
         page, _ = self.patched("ja", "2026-10-20")
-        self.assertRegex(page, r"<title>[^<]+ 일본어 독해 JLPT N4~N5, 2026년 10월 20일 \| 독해한입</title>")
+        self.assertRegex(page, r"<title>일본어 독해 지문 JLPT N4~N5: [^<]+ \| 독해한입</title>")
         self.assertEqual(ld_of(page)["@graph"][0]["educationalLevel"], "JLPT N4~N5")
 
     def test_jsonld_article_learning_resource_breadcrumb(self):
@@ -223,7 +223,7 @@ class FeedsTest(unittest.TestCase):
         self.assertEqual(len(items), 3)
         self.assertEqual(items[0].findtext("link"), f"{langs.SITE}/en/2026-11-12/")
         self.assertEqual(items[1].findtext("link"), f"{langs.SITE}/ja/2026-11-12/")
-        self.assertIn("2026년 11월 12일", items[0].findtext("title"))
+        self.assertIn("독해 지문", items[0].findtext("title"))  # 날짜는 pubDate 에 있다
         self.assertFalse(items[0].findtext("title").endswith("| 독해한입"), "피드 안에서는 사이트 이름을 반복하지 않는다")
         self.assertEqual(items[0].findtext("pubDate"), "Thu, 12 Nov 2026 07:00:00 +0900")
         robots = self.read("robots.txt")
@@ -267,3 +267,24 @@ class SiteConstantTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SearchHubTest(unittest.TestCase):
+    """언어 모음 페이지와 분야 페이지(시안 design/search-hub S01~S03)."""
+
+    def test_hub_title_h1_faq_and_topic_links(self):
+        page = (ROOT / "en" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<title>영어 독해 지문 모음 (B1~B2, 음성과 해석, 무료) | 독해한입</title>", page)
+        self.assertIn("<h1>영어 독해 지문 모음</h1>", page)
+        self.assertIn('href="./science/"', page)
+        faq = next(n for n in ld_of(page)["@graph"] if n["@type"] == "FAQPage")
+        self.assertEqual(len(faq["mainEntity"]), 3)
+        self.assertEqual(page.count('<details>'), 3)
+
+    def test_topic_page_lists_only_its_category_and_is_in_sitemap(self):
+        page = (ROOT / "en" / "science" / "index.html").read_text(encoding="utf-8")
+        self.assertRegex(page, r"<title>과학 영어 독해 지문 \d+편 \(B1~B2\) \| 독해한입</title>")
+        self.assertIn('<link rel="canonical" href="https://dokhaehanip.com/en/science/">', page)
+        cats = set(re.findall(r'class="item" href="[^"]+" data-cat="(\w+)"', page))
+        self.assertEqual(cats, {"science"})
+        self.assertIn("<loc>https://dokhaehanip.com/en/science/</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))

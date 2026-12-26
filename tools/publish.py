@@ -881,6 +881,54 @@ def redirect(to, title):
             f'<body><p><a href="{to}">{title}(으)로 이동</a></p></body></html>\n')
 
 
+def hub_title(lang):
+    """언어 모음 페이지 <title>(브랜드 앞까지). 사람들이 치는 말("영어 독해 지문", "JLPT N3")을 앞에 둔다(시안 search-hub S03)."""
+    L = langs.get(lang)
+    if L["level"].startswith("JLPT"):
+        return f"{L['level']} {L['name']} 독해 지문 모음 (음성과 해석, 무료)"
+    return f"{L['name']} 독해 지문 모음 ({L['level']}, 음성과 해석, 무료)"
+
+
+def level_text(lang, days):
+    """목록에 실린 지문들의 수준. 기준이 바뀌기 전 지문이 섞이면 함께 적는다(예: "JLPT N3, 일부 N4~N5")."""
+    L = langs.get(lang)
+    old = sorted({langs.level_on(lang, d) for d in days} - {L["level"]})
+    return L["level"] + (f", 일부 {'/'.join(o.removeprefix('JLPT ') for o in old)}" if old else "")
+
+
+def basic_count(lang, days):
+    """기초 판(levels.a)이 있는 지문 수."""
+    return sum('"levels"' in (ROOT / "content" / lang / f"{d}.json").read_text(encoding="utf-8")
+               for d in days if (ROOT / "content" / lang / f"{d}.json").exists())
+
+
+def hub_faq(lang, days):
+    L = langs.get(lang)
+    lv = f"{level_text(lang, days)} 수준이에요."
+    n = basic_count(lang, days) if L.get("levels") else 0
+    if n:
+        lab = L.get('level_a_label', '기초 A2~B1').removeprefix('기초 ')
+        lv += (" 같은 이야기를 쉽게 쓴" if n == len(days) else f" {len(days)}편 중 {n}편은 같은 이야기를 쉽게 쓴") + f" 기초 판({lab})도 함께 있어요."
+    return [("어느 수준에 맞나요?", lv),
+            ("해석과 음성도 있나요?", "문장마다 원어민 음성, 끊어 읽기, 모범 해석이 있고 핵심 단어도 정리돼 있어요."),
+            ("정말 무료인가요?", "네, 가입 없이 모든 지문을 읽을 수 있어요. 가입하면 단어 복습 기록이 남아요.")]
+
+
+def faq_html(faq):
+    rows = "".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faq)
+    return f'  <section class="faq"><h2>자주 묻는 질문</h2><div class="card">{rows}</div></section>\n'
+
+
+def faq_ld(url, faq):
+    return {"@type": "FAQPage", "@id": f"{url}#faq", "url": url,
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+
+def topic_links(lang, cats, counts, cur=None, p="./"):
+    return "".join(f'<a href="{p}{c}/"' + (' class="on" aria-current="page"' if c == cur else "")
+                   + f'><b>{thumb.CATS[c][0]}</b><span>{counts[c]}편</span></a>' for c in cats)
+
+
 def rebuild_lists(lang):
     L = langs.get(lang)
     days = days_of(lang)
@@ -889,16 +937,25 @@ def rebuild_lists(lang):
     rdir = ROOT / lang / "review"
     reviews = sorted((p.name for p in rdir.glob("*") if p.is_dir()), reverse=True) if rdir.exists() else []
     cats = [c for c in thumb.CATS if any(e["cat"] == c for e in entries)]
+    counts = {c: sum(e["cat"] == c for e in entries) for c in cats}
+    cats.sort(key=lambda c: -counts[c])
     chips = "".join(
         f'<button type="button" class="chip" data-cat="{c}" aria-pressed="false">{thumb.CATS[c][0]}</button>' for c in cats
     )
-    for out, p, home, title in ((ROOT / lang, "./", "../", f"{L['name']} 지문"),
-                                (ROOT / lang / "archive", "../", "../../", f"{L['name']} 지난 지문")):
-        sub = "archive/" if p == "../" else ""
+    faq = hub_faq(lang, days)
+    nb = basic_count(lang, days) if L.get("levels") else 0
+    facts = [f"지문 {len(entries)}편", level_text(lang, days)] + ([f"{L.get('level_a_label', '기초 A2~B1')} 판 {nb}편"] if nb else []) + ["원어민 음성", "해석과 핵심 단어"]
+    lead = f"매일 아침 새 {L['name']} 지문이 올라와요. {level_text(lang, days)} 수준이고, 문장마다 원어민 음성과 해석이 있어 가입 없이 무료로 읽어요."
+    pages = [(ROOT / lang, "./", "../", f"{L['name']} 독해 지문 모음", entries, None),
+             (ROOT / lang / "archive", "../", "../../", f"{L['name']} 지난 지문", entries, None)]
+    pages += [(ROOT / lang / c, "../", "../../", f"{thumb.CATS[c][0]} {L['name']} 독해 지문", [e for e in entries if e["cat"] == c], c) for c in cats]
+    for out, p, home, title, rows, cat in pages:
+        hub = out == ROOT / lang
+        sub = "archive/" if out.name == "archive" else ""
         tabs = "".join(f'<a href="/{c}/{sub}"' + (' class="on" aria-current="page"' if c == lang else "") + f'>{langs.LANGS[c]["name"]}</a>'
                        for c in public_langs(lang))
         groups, month = [], None
-        for e in entries:
+        for e in rows:
             if e["month"] != month:
                 if month is not None:
                     groups.append("    </div>\n  </section>")
@@ -919,22 +976,51 @@ def rebuild_lists(lang):
                 f'<span class="t">{html.escape(e["topic"])}</span></span></a>'
             )
         groups.append("    </div>\n  </section>")
-        review = (f'  <a class="review" href="{p}review/{reviews[0]}/"><span>이번 주 단어 복습</span><span>→</span></a>\n' if reviews else "")
-        meta_desc_raw = f"{L['intro']} 지금까지 {len(entries)}편 수록."
-        meta_desc = html.escape(meta_desc_raw, quote=True)
-        # 지난 지문(/archive/)은 언어 첫 화면과 목록이 같아 canonical 을 언어 첫 화면으로 모은다(사이트맵에서도 뺀다)
-        canonical = f"{SITE}/{lang}/"
-        page_url = canonical if p == "./" else f"{SITE}/{lang}/archive/"
-        ld = list_ld(lang, entries, meta_desc_raw)
+        review = (f'  <a class="review" href="{p}review/{reviews[0]}/"><span>이번 주 단어 복습</span><span>→</span></a>\n' if reviews and not cat else "")
+        if cat:
+            cname = thumb.CATS[cat][0]
+            lv = level_text(lang, [e["day"] for e in rows])
+            meta_desc_raw = f"{cname} 분야 {lv} {L['name']} 독해 지문 {len(rows)}편. 문장마다 원어민 음성과 해석, 핵심 단어가 있고 무료로 읽어요."
+            canonical = page_url = f"{SITE}/{lang}/{cat}/"
+            intro = meta_desc_raw
+            extra = f'  <nav class="topics" aria-label="분야">{topic_links(lang, cats, counts, cat, "../")}</nav>\n'
+            ld = ld_script([{"@type": "CollectionPage", "@id": f"{canonical}#page", "url": canonical, "name": title, "description": meta_desc_raw,
+                             "inLanguage": "ko-KR", "isPartOf": {"@id": WEBSITE_ID}, "publisher": {"@id": ORG_ID},
+                             "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": min(len(rows), LIST_LD_SIZE),
+                                            "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{SITE}/{lang}/{e['day']}/", "name": e["topic"]}
+                                                                for i, e in enumerate(rows[:LIST_LD_SIZE], 1)]}},
+                            crumbs_ld((langs.BRAND, f"{SITE}/"), (f"{L['name']} 독해 지문 모음", f"{SITE}/{lang}/"), (cname, canonical)), *site_nodes()])
+        else:
+            meta_desc_raw = f"{lead} 지금까지 {len(entries)}편 수록." if hub else f"{L['intro']} 지금까지 {len(entries)}편 수록."
+            # 지난 지문(/archive/)은 언어 첫 화면과 목록이 같아 canonical 을 언어 첫 화면으로 모은다(사이트맵에서도 뺀다)
+            canonical = f"{SITE}/{lang}/"
+            page_url = canonical if hub else f"{SITE}/{lang}/archive/"
+            intro = lead if hub else L["intro"]
+            extra = ("  <ul class=\"facts\">" + "".join(f"<li>{html.escape(f)}</li>" for f in facts) + "</ul>\n"
+                     f'  <h2 class="sec">분야별 지문</h2>\n  <nav class="topics" aria-label="분야">{topic_links(lang, cats, counts)}</nav>\n'
+                     '  <h2 class="sec">날짜별 지문</h2>\n') if hub else ""
+            ld = list_ld(lang, entries, meta_desc_raw, [faq_ld(canonical, faq)] if hub else [])
         page = (ARCHIVE.replace("__REVIEW__", review).replace("__OG_IMAGE__", f"{SITE}/{lang}/{latest}/thumb.png")
-                .replace("__TITLE__", title).replace("__ARCHIVE__", f"{p}archive/" if p == "./" else "./").replace("__TODAY__", f"{p}{latest}/").replace("__HOME__", home)
+                .replace("__HUB__", extra).replace("__FAQ__", faq_html(faq) if hub else "")
+                .replace("__TITLE__", title).replace("__ARCHIVE__", f"{p}archive/" if hub else "./" if sub else f"{p}archive/").replace("__TODAY__", f"{p}{latest}/").replace("__HOME__", home)
                 .replace("__NAME__", L["name"]).replace("__GNB_CSS__", gnb.css_block()).replace("__BRAND__", langs.BRAND)
-                .replace("__GNB__", gnb.header_html(lang, "#subscribe", on_archive=p == "../")).replace("__GNB_JS__", gnb.SCRIPT)
-                .replace("__SITE__", L["site"]).replace("__INTRO__", L["intro"]).replace("__SEARCH_EXAMPLE__", L["search_example"])
+                .replace("__GNB__", gnb.header_html(lang, "#subscribe", on_archive=bool(sub))).replace("__GNB_JS__", gnb.SCRIPT)
+                .replace("__SITE__", L["site"]).replace("__INTRO__", html.escape(intro)).replace("__SEARCH_EXAMPLE__", L["search_example"])
                 .replace("__CHIPS__", chips).replace("__LANGTABS__", tabs).replace("__SUB_CSS__", SUB_CSS).replace("__INTRO_CSS__", INTRO_CSS)
                 .replace("__SUB_HTML__", sub_html(lang)).replace("__GROUPS__", "\n".join(groups))
-                .replace("__META_DESC__", meta_desc).replace("__CANONICAL__", canonical).replace("__FOOTER_CSS__", "  " + FOOTER_CSS).replace("__FOOTER__", FOOTER_HTML)
+                .replace("__META_DESC__", html.escape(meta_desc_raw, quote=True)).replace("__CANONICAL__", canonical).replace("__FOOTER_CSS__", "  " + FOOTER_CSS).replace("__FOOTER__", FOOTER_HTML)
                 .replace("__LD__", ld).replace("__RSS__", RSS_LINK))
+        if hub:  # 검색 결과 제목: 검색어가 앞, 브랜드는 짧게(시안 S03)
+            full = html.escape(hub_title(lang))
+            page = page.replace(f"<title>{title} | {L['site']}</title>", f"<title>{full} | {langs.BRAND}</title>", 1)
+            page = page.replace(f'content="{title} | {langs.BRAND}"', f'content="{full} | {langs.BRAND}"', 1)
+        if cat:  # 검색 결과 제목: "과학 영어 독해 지문 16편 (B1~B2) | 독해한입"(시안 S03)
+            full = html.escape(f"{title} {len(rows)}편 ({level_text(lang, [e['day'] for e in rows])})")
+            page = page.replace(f"<title>{title} | {L['site']}</title>", f"<title>{full} | {langs.BRAND}</title>", 1)
+            page = page.replace(f'content="{title} | {langs.BRAND}"', f'content="{full} | {langs.BRAND}"', 1)
+        if cat:  # 분야 페이지는 그 분야 지문만 있어 분야 버튼 대신 분야 링크를 쓰고, 언어 탭은 그 분야로 간다
+            page = re.sub(r'  <div class="chips" role="group".*?</div>\n', "", page, count=1, flags=re.S)
+            page = page.replace('<nav class="ltabs"', '<nav class="ltabs" hidden', 1)
         page = feedback.apply(page, lang, page_url)
         page = migrate.apply(page)
         if L.get("noindex", False):
@@ -977,14 +1063,14 @@ def write_days(lang, days):
 LIST_LD_SIZE = 30
 
 
-def list_ld(lang, entries, desc):
+def list_ld(lang, entries, desc, extra=()):
     """언어 목록 페이지 구조화 데이터: CollectionPage + ItemList(최근 지문, 최신순) + BreadcrumbList.
     /archive/ 도 canonical 이 언어 첫 화면이라 @id, url 은 언어 첫 화면으로 같게 둔다."""
     L = langs.get(lang)
     url = f"{SITE}/{lang}/"
     recent = entries[:LIST_LD_SIZE]
     page = {
-        "@type": "CollectionPage", "@id": f"{url}#page", "url": url, "name": f"{L['name']} 지문", "description": desc,
+        "@type": "CollectionPage", "@id": f"{url}#page", "url": url, "name": f"{L['name']} 독해 지문 모음", "description": desc,
         "inLanguage": "ko-KR", "isPartOf": {"@id": WEBSITE_ID}, "publisher": {"@id": ORG_ID},
         "mainEntity": {
             "@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": len(recent),
@@ -992,7 +1078,7 @@ def list_ld(lang, entries, desc):
                                 for i, e in enumerate(recent, 1)],
         },
     }
-    return ld_script([page, crumbs_ld((langs.BRAND, f"{SITE}/"), (f"{L['name']} 지문", url)), *site_nodes()])
+    return ld_script([page, *extra, crumbs_ld((langs.BRAND, f"{SITE}/"), (f"{L['name']} 독해 지문 모음", url)), *site_nodes()])
 
 
 def entry(lang, day):
@@ -1086,6 +1172,13 @@ def write_sitemap():
     entries = [(f"{SITE}/", root_lastmod([d[0] for d in by_lang.values()]))]
     for code, days in by_lang.items():
         entries.append((f"{SITE}/{code}/", days[0]))
+        # 분야 페이지(/<lang>/<분야>/): 그 분야의 가장 새 지문 날짜
+        newest = {}
+        for d in days:
+            c = entry(code, d)["cat"]
+            if c in thumb.CATS:  # rebuild_lists 가 폴더를 만드는 분야만
+                newest.setdefault(c, d)
+        entries += [(f"{SITE}/{code}/{c}/", d) for c, d in newest.items()]
         entries += [(f"{SITE}/{code}/{d}/", d) for d in days]
         for hl in hls.HLS:
             hd = [d for d in hls.days(hl, code) if d in days] if hl != "ko" else []
@@ -1617,9 +1710,17 @@ def llms_txt(by_lang, items):
     ]
     for code in by_lang:
         L = langs.LANGS[code]
-        lv = L["level"] + (f" ({L['level_a_label']})" if L.get("levels") and L.get("level_a_label") else
-                          (" (기초 A2~B1)" if L.get("levels") else ""))
-        lines.append(f"- [{L['name']} 지문 목록]({SITE}/{code}/): {lv} {L['name']} 읽기, 지금까지 {len(by_lang[code])}편")
+        days = by_lang[code]
+        lines.append(f"- [{L['name']} 독해 지문 모음]({SITE}/{code}/): {level_text(code, days)} {L['name']} 읽기, 지금까지 {len(days)}편"
+                     + (f", 기초 판 {basic_count(code, days)}편" if L.get("levels") else ""))
+    lines += ["", "## 분야별 지문"]
+    for code in by_lang:
+        cnt = {}
+        for d in by_lang[code]:
+            c = entry(code, d)["cat"]
+            if c in thumb.CATS:
+                cnt[c] = cnt.get(c, 0) + 1
+        lines += [f"- [{thumb.CATS[c][0]} {langs.LANGS[code]['name']} 독해 지문]({SITE}/{code}/{c}/): {n}편" for c, n in sorted(cnt.items(), key=lambda x: -x[1])]
     lines += ["", "## 최근 지문"]
     for code in by_lang:
         for i in [i for i in items if i["lang"] == code][:7]:
@@ -1664,6 +1765,21 @@ __GNB_CSS__  .ltabs { display: flex; gap: 6px; margin: 0 0 16px; padding: 4px; b
   .search:focus { border-color: #2a52d4; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0 8px; }
   .chips::-webkit-scrollbar { display: none; }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 8px 18px; padding: 0; list-style: none; }
+  .facts li { padding: 5px 11px; border-radius: 999px; background: #fff; font-size: 13px; font-weight: 600; color: #4e5968; }
+  .facts li:first-child { background: #eff3fd; color: #2a52d4; }
+  h2.sec, .faq h2 { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; margin: 22px 8px 10px; }
+  .topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 6px; }
+  .topics a { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 16px; background: #fff; color: #191f28; text-decoration: none; box-shadow: 0 4px 18px rgba(16,24,40,.05); }
+  .topics a b { font-size: 15px; font-weight: 700; }
+  .topics a span { font-size: 13px; color: #6b7684; }
+  .topics a.on { background: #2a52d4; color: #fff; }
+  .topics a.on span { color: #dbe4fb; }
+  .faq .card { padding: 4px 20px; }
+  .faq details { border-top: 1px solid #f2f4f6; padding: 14px 0; }
+  .faq details:first-child { border-top: 0; }
+  .faq summary { font-size: 15px; font-weight: 700; cursor: pointer; }
+  .faq details p { margin: 8px 0 0; font-size: 14px; line-height: 1.65; color: #4e5968; }
   .chip { flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: #fff; color: #4e5968;
           font: 600 14px Pretendard, -apple-system, sans-serif; cursor: pointer; position: relative; }
   .chip::after { content: ""; position: absolute; inset: -5px -3px; }
@@ -1699,12 +1815,12 @@ __GNB__<main>
   <h1>__TITLE__</h1>
   <nav class="ltabs" aria-label="언어">__LANGTABS__</nav>
   <p class="intro" style="margin: -8px 8px 14px">__INTRO__</p>
-__REVIEW__  <input class="search" id="q" type="search" placeholder="날짜, 주제로 찾기 (예: 10월 20일, __SEARCH_EXAMPLE__)" aria-label="지난 지문 검색" autocomplete="off">
+__HUB____REVIEW__  <input class="search" id="q" type="search" placeholder="날짜, 주제로 찾기 (예: 10월 20일, __SEARCH_EXAMPLE__)" aria-label="지난 지문 검색" autocomplete="off">
   <div class="chips" role="group" aria-label="분야"><button type="button" class="chip" data-cat="" aria-pressed="true">전체</button>__CHIPS__</div>
 __GROUPS__
   <p class="empty" id="empty" hidden>찾는 지문이 없어요.</p>
   <button class="more" id="more" type="button" hidden>더 보기</button>
-  <div class="sub-wrap">
+__FAQ__  <div class="sub-wrap">
 __SUB_HTML__  </div>
 </main>
 __FOOTER__<script>
