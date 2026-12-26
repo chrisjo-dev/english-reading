@@ -205,6 +205,7 @@ def check(path):
 
 B2_FROM = dt.date(2026, 12, 3)  # 이날 지문부터 B2(일본어는 N3 문법) 문장 3개 안팎(2~4개). 일본어, 독일어는 사용자 결정으로 같은 날부터
 QUIZ_FROM = dt.date(2026, 12, 2)  # 이날 지문부터 중급 8~10문장과 내용 확인 문제 3개(시안 design/reading-habit H01~H03)
+SHORT_FROM = dt.date(2026, 12, 27)  # 이날 지문부터 중급 5~6문장, B2 2개 안팎(1~3개)으로 되돌림(2026-12-27 사용자 결정)
 
 
 def check_quiz(c, path):
@@ -215,11 +216,13 @@ def check_quiz(c, path):
     except ValueError:
         new = False
     n = len(c.get("sentences", []))
-    if new and not 8 <= n <= 10:
-        warnings.append(f"중급 지문은 8~10문장이에요(지금 {n}문장).")
+    short = new and dt.date.fromisoformat(path.stem) >= SHORT_FROM
+    lo, hi = (5, 6) if short else (8, 10)
+    if new and not lo <= n <= hi:
+        warnings.append(f"중급 지문은 {lo}~{hi}문장이에요(지금 {n}문장).")
     b2 = sum(1 for s in c.get("sentences", []) if isinstance(s, dict) and s.get("b2"))
-    if new and dt.date.fromisoformat(path.stem) >= B2_FROM and not 2 <= b2 <= 4:
-        warnings.append(f"중급 지문의 B2(일본어는 N3 문법) 문장은 3개 안팎(2~4개)이에요(지금 {b2}개).")
+    if new and dt.date.fromisoformat(path.stem) >= B2_FROM and not (1 <= b2 <= 3 if short else 2 <= b2 <= 4):
+        warnings.append(f"중급 지문의 B2(일본어는 N3 문법) 문장은 {'2개 안팎(1~3개)' if short else '3개 안팎(2~4개)'}이에요(지금 {b2}개).")
     quiz = c.get("quiz")
     if quiz is None:
         if new:
