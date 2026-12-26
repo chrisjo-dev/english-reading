@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "words_total": 2079,
+ "date": "2026-12-27",
+ "words_total": 2091,
  "langs": {
   "en": {
    "count": 85,
@@ -137,66 +137,70 @@
    }
   },
   "de": {
-   "count": 60,
-   "latest": "2026-12-26",
-   "topic": "밤베르크 옛 시청",
+   "count": 61,
+   "latest": "2026-12-27",
+   "topic": "남은 음식",
    "sentences": [
-    "Zwischen Weihnachten und Neujahr habe ich mir drei freie Tage genommen und bin mit dem Zug nach Bamberg in Franken gefahren.",
-    "Gleich am ersten Morgen bin ich durch die engen **Gassen** der Altstadt gelaufen, deren Boden aus altem **Kopfsteinpflaster** besteht.",
-    "Besonders überrascht hat mich das Alte **Rathaus**, das nicht auf einem Platz, sondern mitten im Fluss steht.",
-    "Man erreicht das an den Außenwänden mit bunten **Malereien** verzierte Gebäude über eine alte Brücke, die direkt hindurchführt."
+    "In den stillen Tagen zwischen den Jahren ist mein **Kühlschrank** noch voll mit **Resten** vom großen Weihnachtsessen meiner Familie.",
+    "Weil ich das gute Essen nicht **wegwerfen** möchte, lade ich meine **Nachbarin** ein, die über die Feiertage allein geblieben ist.",
+    "Aus Rotkohl, Klößen und dem übrigen Braten machen wir zusammen einen **Auflauf** und **reiben** viel Käse darüber.",
+    "Den Auflauf lassen wir eine halbe Stunde im **Ofen** backen, während es im **Treppenhaus** schon nach Plätzchen duftet."
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "B1 위주",
-    "B2 3문장",
-    "약 6분"
+    "B2 2문장",
+    "약 4분"
    ],
-   "answer": "크리스마스와 새해 사이에 저는 사흘 휴가를 내고 기차를 타고 프랑켄 지방의 밤베르크에 다녀왔습니다.",
+   "answer": "연말연시 사이의 조용한 날들, 제 냉장고는 아직 우리 가족의 성대한 성탄 식사에서 남은 음식으로 가득합니다.",
    "words": [
     [
-     "Gasse",
-     "골목 (여성 die, 복수 Gassen)"
+     "Kühlschrank",
+     "냉장고 (남성 der, 복수 Kühlschränke)"
     ],
     [
-     "Kopfsteinpflaster",
-     "돌 포장길 (중성 das)"
+     "Rest",
+     "나머지, 남은 음식 (남성 der, 복수 Reste)"
     ],
     [
-     "Rathaus",
-     "시청 (중성 das, 복수 Rathäuser)"
+     "wegwerfen",
+     "버리다"
     ],
     [
-     "Malerei",
-     "그림, 벽화 (여성 die, 복수 Malereien)"
+     "Nachbarin",
+     "(여자) 이웃 (여성 die, 복수 Nachbarinnen)"
     ],
     [
-     "Fischerhaus",
-     "어부의 집 (중성 das, 복수 Fischerhäuser)"
+     "Auflauf",
+     "그라탱 (남성 der, 복수 Aufläufe)"
     ],
     [
-     "Krippe",
-     "(성탄) 구유 (여성 die, 복수 Krippen)"
+     "reiben",
+     "(강판에) 갈다"
     ],
     [
-     "betrachten",
-     "바라보다, 관찰하다"
+     "Ofen",
+     "오븐 (남성 der, 복수 Öfen)"
     ],
     [
-     "Einzelheit",
-     "세부, 세부 사항 (여성 die, 복수 Einzelheiten)"
+     "Treppenhaus",
+     "계단실 (중성 das, 복수 Treppenhäuser)"
     ],
     [
-     "Turm",
-     "탑 (남성 der, 복수 Türme)"
+     "Einladung",
+     "초대 (여성 die, 복수 Einladungen)"
     ],
     [
-     "Rauchbier",
-     "훈연 맥주 (중성 das)"
+     "Butterbrot",
+     "버터빵 (중성 das, 복수 Butterbrote)"
     ],
     [
-     "beschließen",
-     "결심하다, 정하다"
+     "Abschied",
+     "작별 (남성 der, 복수 Abschiede)"
+    ],
+    [
+     "verabreden",
+     "(만날) 약속을 하다"
     ]
    ],
    "review": {
@@ -207,6 +211,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-27",
+   "topic": "남은 음식"
+  },
   {
    "lang": "en",
    "day": "2026-12-26",
@@ -306,14 +315,9 @@
    "lang": "ja",
    "day": "2026-12-20",
    "topic": "야외 스케이트"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-20",
-   "topic": "크리스마스트리"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-26/en/"
+  "en": "/de/2026-12-27/en/"
  }
 }
