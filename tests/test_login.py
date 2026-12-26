@@ -33,7 +33,7 @@ class AccountPagesTest(unittest.TestCase):
         self.assertIn('c.rpc("agree_terms")', cb)  # 가입 화면 동의는 서버에 남긴다(0009)
         self.assertIn("agreed_at", cb)
         self.assertNotIn("last_sign_in_at", cb)  # 처음인 계정 추정 대신 서버 기록으로 본다
-        self.assertIn('mail: false, agreed: false', cb)  # 저장값이 없으면 동의를 거친다
+        self.assertIn('saved = { next: "/", agreed: false }', cb)  # 저장값이 없으면 동의를 거친다
         self.assertIn('c.rpc("agree_terms")', (ROOT / "assets/join-agree.js").read_text(encoding="utf-8"))
         self.assertIn("agreed_at", (ROOT / "assets/me.js").read_text(encoding="utf-8"))
         sql = (ROOT / "supabase/migrations/0009_consent.sql").read_text(encoding="utf-8")
@@ -187,18 +187,20 @@ class HeaderMeTest(unittest.TestCase):
 class MailOptInTest(unittest.TestCase):
     """아침 지문 메일 수신(선택, 시안 K16~K18)."""
 
-    def test_join_has_optional_mail_checkbox(self):
-        s = (ROOT / "join/index.html").read_text(encoding="utf-8")
-        self.assertIn('id="agreeMail"', s)
-        self.assertNotIn('id="agreeMail" checked', s)  # 기본은 꺼짐
-
-    def test_email_page_and_me_mail_card(self):
-        e = (ROOT / "join/email/index.html").read_text(encoding="utf-8")
-        self.assertIn('id="mailForm"', e)
-        self.assertIn("/assets/join-email.js?v=", e)
+    def test_no_mail_screens(self):
+        """아침 메일은 2026-12 에 끝났다(시안 design/no-mail N03, N04): 가입에 메일 선택이 없고, 주소 화면과 가입 완료 화면이 없다."""
+        j = (ROOT / "join/index.html").read_text(encoding="utf-8")
+        for gone in ('id="agreeMail"', 'id="mailPick"', "아침 메일", "지문 메일"):
+            self.assertNotIn(gone, j.split("<main")[1].split("</main>")[0])
+        self.assertFalse((ROOT / "join/email").exists())
+        self.assertFalse((ROOT / "join/done").exists())
         m = (ROOT / "me/index.html").read_text(encoding="utf-8")
-        for needle in ('id="mailTg"', 'role="switch"', 'id="mailPend"', 'id="mailEdit"'):
-            self.assertIn(needle, m)
+        self.assertNotIn('id="mailTg"', m)
+        self.assertIn('id="appcard"', m)
+        self.assertIn("https://apps.apple.com/kr/app/id6848535254", m)
+        cb = (ROOT / "assets/join-callback.js").read_text(encoding="utf-8")
+        self.assertNotIn("/join/email/", cb)
+        self.assertNotIn("mail_opt_in", cb)
 
     def test_client_cannot_set_verified(self):
         sql = (ROOT / "supabase/migrations/0002_mail.sql").read_text(encoding="utf-8")
@@ -208,7 +210,7 @@ class MailOptInTest(unittest.TestCase):
     def test_privacy_mentions_mail(self):
         s = (ROOT / "privacy/index.html").read_text(encoding="utf-8")
         self.assertIn('id="mail"', s)
-        self.assertIn("수신에 동의한 시각", s)
+        self.assertIn("2026년 12월에 끝났어요", s)  # 이미 받은 주소를 어떻게 다루는지 남긴다
 
 
 class NoAnonEventsTest(unittest.TestCase):

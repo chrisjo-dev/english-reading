@@ -3,12 +3,12 @@
 import React, { useRef, useState } from "react";
 import { fireGtag } from "@/lib/gtag";
 import { sendEvent } from "@/lib/event";
-import { MEMBER_CTA, joinNote, useJoinHref, useMailFull, useMember } from "./forms";
+import { AppRow, readHref, useToday } from "./forms";
 
 const FORMS = [
-  { lang: "en", name: "영어", label: "영어 지문 받기", level: "EN B1~B2", desc: "최근 소식과 생활 글로 읽는 영어 지문" },
-  { lang: "ja", name: "일본어", label: "일본어 지문 받기", level: "JA N3 / 기초 N4~N5", desc: "일본의 소식과 문화, 생활을 다룬 일본어 지문" },
-  { lang: "de", name: "독일어", label: "독일어 지문 받기", level: "DE B1~B2", desc: "독일의 소식과 문화, 생활을 다룬 독일어 지문" },
+  { lang: "en", name: "영어", label: "영어 지문 읽기", level: "EN B1~B2", desc: "최근 소식과 생활 글로 읽는 영어 지문" },
+  { lang: "ja", name: "일본어", label: "일본어 지문 읽기", level: "JA N3 / 기초 N4~N5", desc: "일본의 소식과 문화, 생활을 다룬 일본어 지문" },
+  { lang: "de", name: "독일어", label: "독일어 지문 읽기", level: "DE B1~B2", desc: "독일의 소식과 문화, 생활을 다룬 독일어 지문" },
 ];
 
 // levels=True 언어: 수준 선택 라디오를 표시한다(en, de, ja).
@@ -29,17 +29,15 @@ const LEVELS_BY_LANG: Record<string, { value: "a" | "b"; title: string; range: s
 
 const delay = (i: number) => ({ transitionDelay: `${i * 60}ms` });
 
-// 메일 받기 칸(design/sub-tabs 시안 A, 가입으로 바꾼 것은 kakao-login K20). 메일 하나에 언어 하나라, 언어를 탭으로 고르게 해
-// 여러 언어를 함께 받을 수 있는 것처럼 보이지 않게 한다. 수준은 언어를 바꿔도 유지하고 기본은 중급.
+// 오늘 지문 고르기 칸(design/sub-tabs 시안 A, 메일을 끝내며 바꾼 것은 design/no-mail N02). 언어를 탭으로 고르고
+// 수준은 언어를 바꿔도 유지하며 기본은 중급. 버튼은 그 오늘 지문을 바로 연다.
 function SubForm({ style }: { style?: React.CSSProperties }) {
   const [i, setI] = useState(0);
   const [level, setLevel] = useState<"a" | "b">("b");
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const f = FORMS[i];
   const levels = LEVELS_BY_LANG[f.lang] ?? [];
-  const href = useJoinHref(f.lang, level);
-  const full = useMailFull();
-  const member = useMember();
+  const href = readHref(f.lang, level, useToday(f.lang));
   const pick = (n: number) => {
     const next = (n + FORMS.length) % FORMS.length;
     setI(next);
@@ -50,7 +48,7 @@ function SubForm({ style }: { style?: React.CSSProperties }) {
       <div
         className="sub-tabs"
         role="tablist"
-        aria-label="받을 언어"
+        aria-label="읽을 언어"
         onKeyDown={(e) => {
           if (e.key === "ArrowRight") pick(i + 1);
           else if (e.key === "ArrowLeft") pick(i - 1);
@@ -104,11 +102,11 @@ function SubForm({ style }: { style?: React.CSSProperties }) {
             </label>
           ))}
         </fieldset>
-        <span className="seat-pill">선착순 100명 무료</span>
-        <a className="join-cta" href={href} onClick={() => fireGtag("subscribe_submit", { lang: f.lang, level, placement: "section" })}>
-          {member ? MEMBER_CTA : "가입하고 아침 메일 받기"}
+        <a className="join-cta" href={href} data-track="sub.read" onClick={() => fireGtag("read_today", { lang: f.lang, level, placement: "section" })}>
+          오늘 지문 바로 읽기
         </a>
-        <p className="join-note">{joinNote(full, member)}</p>
+        <p className="join-note">가입 없이 바로 읽어요. 무료예요.</p>
+        <AppRow where="sub.app" />
       </div>
     </div>
   );

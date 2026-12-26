@@ -2,6 +2,7 @@
 // 버튼은 /join/ 으로만 간다(동의는 가입 화면에서 받는다). 아이콘은 tools/drill.py 의 KAKAO_ICON, GOOGLE_ICON 과 같은 모양.
 
 const JOIN = "/join/?next=%2F&from=home";
+const LOGIN = "/login/?next=%2F";
 
 function KakaoIcon() {
   return (
@@ -57,6 +58,9 @@ export default function LoginSection() {
               Google로 시작하기
             </a>
             <p className="words-note">무료예요. 로그인에 필요한 정보만 받아요.</p>
+            <p className="words-note">
+              이미 가입했나요? <a href={LOGIN}>로그인</a>
+            </p>
           </div>
         </div>
       </div>

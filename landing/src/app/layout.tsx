@@ -7,9 +7,9 @@ import { ALT_NAMES, SAME_AS, SITE } from "@/lib/site";
 import "./globals.css";
 import "./gnb.css";
 
-const TITLE = "독해한입 | 매일 영어, 일본어, 독일어 독해 연습 (무료 뉴스레터)";
+const TITLE = "독해한입 | 매일 영어, 일본어, 독일어 독해 연습 (무료)";
 const DESCRIPTION =
-  "매일 아침 무료로 받는 외국어 읽기 뉴스레터. 영어, 일본어, 독일어 짧은 지문을 문장별 음성, 단어, 해석과 함께.";
+  "매일 아침 무료로 올라오는 외국어 읽기 지문. 영어, 일본어, 독일어 짧은 지문을 문장별 음성, 단어, 해석과 함께.";
 const latest = loadLatest();
 const OG_IMAGE = latest.langs.en?.latest ? `${SITE}/en/${latest.langs.en.latest}/thumb.png` : `${SITE}/en/thumb.png`;
 
@@ -37,7 +37,7 @@ const JSON_LD = {
       alternateName: ALT_NAMES,
       url: `${SITE}/`,
       description:
-        "영어, 일본어, 독일어 독해 지문을 문장별 음성, 주요 단어, 모범 해석과 함께 매일 아침 무료로 올리고 메일로 보내는 1인 운영 서비스.",
+        "영어, 일본어, 독일어 독해 지문을 문장별 음성, 주요 단어, 모범 해석과 함께 매일 아침 무료로 올리는 1인 운영 서비스.",
       logo: { "@type": "ImageObject", url: `${SITE}/assets/brand/icon-512.png`, width: 512, height: 512 },
       sameAs: SAME_AS,
     },
