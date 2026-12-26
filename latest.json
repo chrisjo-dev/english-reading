@@ -1,64 +1,72 @@
 {
  "date": "2026-12-27",
- "words_total": 2102,
+ "words_total": 2114,
  "langs": {
   "en": {
-   "count": 85,
-   "latest": "2026-12-26",
-   "topic": "옷장 정리",
+   "count": 86,
+   "latest": "2026-12-27",
+   "topic": "후배 가르치기",
    "sentences": [
-    "On the day after Christmas, I finally opened my **closet** and decided to clear out everything I had not touched in a year.",
-    "I gathered everything onto the floor and made three **piles**: one to keep, one to give away, and one to throw out.",
-    "Throwing away old clothes turned out to be harder than I expected, because almost every shirt **reminded** me of a trip, a party, or a person.",
-    "I hesitated over a thick winter coat for a long time, even though it had not **fit** me for years."
+    "During the quiet last week of December, my manager **assigned** me to train Mina, a new **colleague** who had just joined our sales team.",
+    "On her first morning, she looked a little nervous, so I started with the basics, like where to find files in our **shared** **folder**.",
+    "If someone had shown me these simple **shortcuts** in my own first week, I would have saved hours of searching through old **spreadsheets**.",
+    "Mina took careful notes and asked lots of questions, and some of them made me **rethink** the way our team **handles** customer orders."
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "B1 위주",
-    "B2 3문장",
-    "약 5분"
+    "B2 2문장",
+    "약 4분"
    ],
-   "answer": "크리스마스 다음 날, 나는 마침내 옷장을 열고 1년 동안 손대지 않은 것을 모두 치우기로 했다.",
+   "answer": "조용한 12월 마지막 주에, 팀장님은 우리 영업팀에 막 들어온 새 동료 미나를 교육하는 일을 나에게 맡겼다.",
    "words": [
     [
-     "closet",
-     "옷장"
+     "assign",
+     "맡기다, 배정하다"
     ],
     [
-     "pile",
-     "더미"
+     "colleague",
+     "동료"
     ],
     [
-     "remind",
-     "떠올리게 하다, 상기시키다"
+     "shared",
+     "공유의, 공동의"
     ],
     [
-     "fit",
-     "(크기가) 맞다"
+     "folder",
+     "폴더"
     ],
     [
-     "faded",
-     "빛바랜"
+     "shortcut",
+     "단축키, 지름길"
     ],
     [
-     "envelope",
-     "봉투"
+     "spreadsheet",
+     "스프레드시트"
     ],
     [
-     "judging by",
-     "~로 보아, ~로 판단하건대"
+     "rethink",
+     "재고하다"
     ],
     [
-     "handwriting",
-     "손글씨, 필체"
+     "handle",
+     "처리하다, 다루다"
     ],
     [
-     "realize",
-     "깨닫다"
+     "confident",
+     "자신감 있는"
     ],
     [
-     "secondhand",
-     "중고의"
+     "on her own",
+     "혼자서, 스스로"
+    ],
+    [
+     "tiring",
+     "피곤한, 힘든"
+    ],
+    [
+     "grow",
+     "성장하다"
     ]
    ],
    "review": {
@@ -212,6 +220,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-27",
+   "topic": "후배 가르치기"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-27",
    "topic": "귀성길"
@@ -310,11 +323,6 @@
    "lang": "de",
    "day": "2026-12-21",
    "topic": "내 용기 포장"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-20",
-   "topic": "선물 교환"
   }
  ],
  "hl": {
