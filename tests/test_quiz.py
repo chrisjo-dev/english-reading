@@ -54,6 +54,20 @@ class TestCheckQuiz(unittest.TestCase):
             self.assertEqual(len(run_check(c(1), day="2026-12-03", folder=f"content/{lang}")[1]), 1)
             self.assertEqual(run_check(c(3), day="2026-12-03", folder=f"content/{lang}"), ([], []))
 
+    def test_short_passage_from_dec27(self):
+        quiz5 = json.loads(json.dumps(QUIZ))
+        for q in quiz5:
+            q["ref"] = [1]
+
+        def c(n, k):
+            return {"sentences": [{"en": f"s{i}", "b2": i < k} for i in range(n)], "quiz": quiz5}
+        for n, k in ((5, 1), (6, 2), (6, 3)):
+            self.assertEqual(run_check(c(n, k), day="2026-12-27"), ([], []))
+        for n, k in ((4, 2), (7, 2), (10, 3), (6, 0), (6, 4)):  # 문장 수나 B2 수 하나씩만 벗어남
+            self.assertEqual(len(run_check(c(n, k), day="2026-12-27")[1]), 1, (n, k))
+        self.assertEqual(run_check(c(10, 3), day="2026-12-26"), ([], []))  # 그 전날까지는 8~10문장
+        self.assertEqual(len(run_check(c(6, 2), day="2026-12-26")[1]), 1)
+
     def test_malformed_quiz_is_error(self):
         bad = json.loads(json.dumps(QUIZ))
         bad[0]["options"] = ["A", "A", "B"]

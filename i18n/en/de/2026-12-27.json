@@ -1,0 +1,414 @@
+{
+ "title_ko": "A dinner made from Christmas leftovers",
+ "summary_ko": "A B1–B2 German text, written as a made-up story, about cooking dinner with a neighbour from leftovers after Christmas. To avoid throwing the food away, the writer invites a neighbour who spent the holidays alone, and they bake a casserole together.",
+ "topic": "Leftovers",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "leftovers",
+  "casserole",
+  "neighbour",
+  "sharing dinner with a neighbour"
+ ],
+ "words": [
+  [
+   "Kühlschrank",
+   "fridge, refrigerator (masculine der, plural Kühlschränke)"
+  ],
+  [
+   "Rest",
+   "rest, leftovers (masculine der, plural Reste)"
+  ],
+  [
+   "wegwerfen",
+   "to throw away"
+  ],
+  [
+   "Nachbarin",
+   "(female) neighbour (feminine die, plural Nachbarinnen)"
+  ],
+  [
+   "Auflauf",
+   "casserole, gratin (masculine der, plural Aufläufe)"
+  ],
+  [
+   "reiben",
+   "to grate"
+  ],
+  [
+   "Ofen",
+   "oven (masculine der, plural Öfen)"
+  ],
+  [
+   "Treppenhaus",
+   "stairwell (neuter das, plural Treppenhäuser)"
+  ],
+  [
+   "Einladung",
+   "invitation (feminine die, plural Einladungen)"
+  ],
+  [
+   "Butterbrot",
+   "slice of bread and butter (neuter das, plural Butterbrote)"
+  ],
+  [
+   "Abschied",
+   "farewell, goodbye (masculine der, plural Abschiede)"
+  ],
+  [
+   "verabreden",
+   "to arrange to meet"
+  ]
+ ],
+ "points": [
+  {
+   "title": "würde gern — expressing a wish politely",
+   "body": "`sie würde gern öfter so gemütlich mit mir essen` means 'she would like to eat together like this more often'. `würde` + infinitive + `gern` is a softer way to say what you want than `Ich will`. For an imagined past situation, use `hätte` + past participle instead, as in `nur ein Butterbrot gegessen hätte` ('would only have eaten a slice of bread and butter')."
+  },
+  {
+   "title": "lassen + infinitive — letting something happen",
+   "body": "`Den Auflauf lassen wir eine halbe Stunde im Ofen backen` means 'we let the casserole bake in the oven for half an hour'. `lassen` is the finite verb in second position, and the actual action `backen` goes to the end as an infinitive. The same frame is used for having someone else do something: `Ich lasse das Auto reparieren` ('I'm having the car repaired')."
+  }
+ ],
+ "answers": [
+  "In the quiet days between Christmas and New Year, my fridge is still full of leftovers from my family's big Christmas dinner.",
+  "Because I don't want to throw the good food away, I invite my neighbour, who spent the holidays alone.",
+  "Together we make a casserole from red cabbage, dumplings and the leftover roast, and grate plenty of cheese over it.",
+  "We let the casserole bake in the oven for half an hour, while the stairwell already smells of Christmas cookies.",
+  "Over dinner she says with a laugh that without my invitation she would probably have eaten just a slice of bread and butter in front of the TV.",
+  "As she leaves, she says she would love to have such cosy meals with me more often, and we immediately arrange to meet on New Year's Eve."
+ ],
+ "advanced": [
+  {
+   "word": "übrig",
+   "meaning": "left over, remaining",
+   "confuse": "`übrig` means left over after use; `restlich` is similar but is used only before a noun",
+   "example": "Vom Kuchen ist noch ein Stück **übrig**.",
+   "example_ko": "There's still one piece of cake left."
+  },
+  {
+   "word": "aufwärmen",
+   "meaning": "to heat up, to warm up",
+   "confuse": "`aufwärmen` means reheating food that has gone cold; `erwärmen` means raising the temperature in general",
+   "example": "Die Suppe von gestern **wärme** ich in der Mikrowelle **auf**.",
+   "example_ko": "I heat up yesterday's soup in the microwave."
+  },
+  {
+   "word": "einfrieren",
+   "meaning": "to freeze",
+   "confuse": "`einfrieren` means putting something in the freezer; `frieren` means a person feeling cold",
+   "example": "Den restlichen Braten habe ich portionsweise **eingefroren**.",
+   "example_ko": "I froze the leftover roast in single portions."
+  },
+  {
+   "word": "verwerten",
+   "meaning": "to make use of, to use up",
+   "confuse": null,
+   "example": "Aus altem Brot kann man Semmelknödel machen und es so sinnvoll **verwerten**.",
+   "example_ko": "You can make bread dumplings from old bread and use it up sensibly."
+  },
+  {
+   "word": "Gastgeberin",
+   "meaning": "(female) host (feminine die, plural Gastgeberinnen)",
+   "confuse": "`Gastgeberin` is the person receiving guests; `Gast` is the invited guest",
+   "example": "Die **Gastgeberin** hatte für alle eine kleine Überraschung vorbereitet.",
+   "example_ko": "The host had prepared a little surprise for everyone."
+  },
+  {
+   "word": "sich revanchieren",
+   "meaning": "to return the favour",
+   "confuse": null,
+   "example": "Nächstes Mal koche ich, dann kann ich mich **revanchieren**.",
+   "example_ko": "Next time I'll cook, then I can return the favour."
+  },
+  {
+   "word": "haltbar",
+   "meaning": "keeps well, long-lasting (of food)",
+   "confuse": "`haltbar` means food that keeps without going bad; `dauerhaft` means a state that lasts a long time",
+   "example": "Gekochter Rotkohl ist im Kühlschrank einige Tage **haltbar**.",
+   "example_ko": "Cooked red cabbage keeps for a few days in the fridge."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In den stillen Tagen zwischen den Jahren ist mein **Kühlschrank** noch voll mit **Resten** vom großen Weihnachtsessen meiner Familie.",
+   "b2": false,
+   "chunks": [
+    [
+     "In den stillen Tagen",
+     "in the quiet days"
+    ],
+    [
+     "zwischen den Jahren",
+     "between the years (Christmas to New Year)"
+    ],
+    [
+     "ist mein **Kühlschrank**",
+     "my fridge is"
+    ],
+    [
+     "noch voll mit **Resten**",
+     "still full of leftovers"
+    ],
+    [
+     "vom großen Weihnachtsessen meiner Familie.",
+     "from my family's big Christmas dinner"
+    ]
+   ]
+  },
+  {
+   "en": "Weil ich das gute Essen nicht **wegwerfen** möchte, lade ich meine **Nachbarin** ein, die über die Feiertage allein geblieben ist.",
+   "b2": false,
+   "chunks": [
+    [
+     "Weil ich das gute Essen",
+     "Because I the good food"
+    ],
+    [
+     "nicht **wegwerfen** möchte,",
+     "don't want to throw away"
+    ],
+    [
+     "lade ich meine **Nachbarin** ein,",
+     "I invite my neighbour"
+    ],
+    [
+     "die über die Feiertage",
+     "who over the holidays"
+    ],
+    [
+     "allein geblieben ist.",
+     "stayed alone"
+    ]
+   ]
+  },
+  {
+   "en": "Aus Rotkohl, Klößen und dem übrigen Braten machen wir zusammen einen **Auflauf** und **reiben** viel Käse darüber.",
+   "b2": false,
+   "chunks": [
+    [
+     "Aus Rotkohl, Klößen",
+     "From red cabbage, dumplings"
+    ],
+    [
+     "und dem übrigen Braten",
+     "and the leftover roast"
+    ],
+    [
+     "machen wir zusammen",
+     "we make together"
+    ],
+    [
+     "einen **Auflauf**",
+     "a casserole"
+    ],
+    [
+     "und **reiben** viel Käse darüber.",
+     "and grate lots of cheese over it"
+    ]
+   ]
+  },
+  {
+   "en": "Den Auflauf lassen wir eine halbe Stunde im **Ofen** backen, während es im **Treppenhaus** schon nach Plätzchen duftet.",
+   "b2": false,
+   "chunks": [
+    [
+     "Den Auflauf lassen wir",
+     "The casserole we let"
+    ],
+    [
+     "eine halbe Stunde",
+     "for half an hour"
+    ],
+    [
+     "im **Ofen** backen,",
+     "bake in the oven"
+    ],
+    [
+     "während es im **Treppenhaus** schon",
+     "while in the stairwell already"
+    ],
+    [
+     "nach Plätzchen duftet.",
+     "it smells of Christmas cookies"
+    ]
+   ]
+  },
+  {
+   "en": "Beim Essen erzählt sie lachend, dass sie ohne meine **Einladung** wohl nur ein **Butterbrot** vor dem Fernseher gegessen hätte.",
+   "b2": true,
+   "chunks": [
+    [
+     "Beim Essen erzählt sie lachend,",
+     "Over dinner she says, laughing,"
+    ],
+    [
+     "dass sie ohne meine **Einladung**",
+     "that without my invitation"
+    ],
+    [
+     "wohl nur ein **Butterbrot**",
+     "probably just a slice of bread and butter"
+    ],
+    [
+     "vor dem Fernseher gegessen hätte.",
+     "she would have eaten in front of the TV"
+    ]
+   ]
+  },
+  {
+   "en": "Zum **Abschied** meint sie, sie würde gern öfter so gemütlich mit mir essen, und wir **verabreden** uns gleich für Silvester.",
+   "b2": true,
+   "chunks": [
+    [
+     "Zum **Abschied** meint sie,",
+     "As a goodbye she says"
+    ],
+    [
+     "sie würde gern öfter",
+     "she would like more often"
+    ],
+    [
+     "so gemütlich mit mir essen,",
+     "to eat so cosily with me"
+    ],
+    [
+     "und wir **verabreden** uns",
+     "and we arrange to meet"
+    ],
+    [
+     "gleich für Silvester.",
+     "right away for New Year's Eve"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "After Christmas my fridge is still full of leftovers.",
+    "I don't want to throw the food away, so I invite my neighbour.",
+    "We make a casserole from the leftovers and grate cheese over it.",
+    "The casserole is in the oven for half an hour, and the stairwell smells good.",
+    "\"Without your invitation, all I'd have at home is a slice of bread and butter,\" she says with a laugh.",
+    "As we say goodbye, we immediately arrange to meet on New Year's Eve."
+   ],
+   "sentences": [
+    {
+     "en": "Nach Weihnachten ist mein **Kühlschrank** noch voll mit **Resten**.",
+     "chunks": [
+      [
+       "Nach Weihnachten",
+       "After Christmas"
+      ],
+      [
+       "ist mein **Kühlschrank**",
+       "my fridge is"
+      ],
+      [
+       "noch voll mit **Resten**.",
+       "still full of leftovers"
+      ]
+     ]
+    },
+    {
+     "en": "Ich will das Essen nicht **wegwerfen** und lade meine **Nachbarin** ein.",
+     "chunks": [
+      [
+       "Ich will das Essen",
+       "I don't want the food"
+      ],
+      [
+       "nicht **wegwerfen**",
+       "to throw away"
+      ],
+      [
+       "und lade meine **Nachbarin** ein.",
+       "and invite my neighbour"
+      ]
+     ]
+    },
+    {
+     "en": "Wir machen einen **Auflauf** aus den Resten und **reiben** Käse darüber.",
+     "chunks": [
+      [
+       "Wir machen",
+       "We make"
+      ],
+      [
+       "einen **Auflauf** aus den Resten",
+       "a casserole from the leftovers"
+      ],
+      [
+       "und **reiben** Käse darüber.",
+       "and grate cheese over it"
+      ]
+     ]
+    },
+    {
+     "en": "Der Auflauf ist eine halbe Stunde im **Ofen**, und im **Treppenhaus** riecht es gut.",
+     "chunks": [
+      [
+       "Der Auflauf ist",
+       "The casserole is"
+      ],
+      [
+       "eine halbe Stunde im **Ofen**,",
+       "in the oven for half an hour"
+      ],
+      [
+       "und im **Treppenhaus**",
+       "and in the stairwell"
+      ],
+      [
+       "riecht es gut.",
+       "it smells good"
+      ]
+     ]
+    },
+    {
+     "en": "„Ohne deine **Einladung** gibt es bei mir nur ein **Butterbrot**“, sagt sie lachend.",
+     "chunks": [
+      [
+       "„Ohne deine **Einladung**",
+       "\"Without your invitation"
+      ],
+      [
+       "gibt es bei mir",
+       "there is at my place"
+      ],
+      [
+       "nur ein **Butterbrot**“,",
+       "only a slice of bread and butter\""
+      ],
+      [
+       "sagt sie lachend.",
+       "she says, laughing"
+      ]
+     ]
+    },
+    {
+     "en": "Zum **Abschied** **verabreden** wir uns gleich für Silvester.",
+     "chunks": [
+      [
+       "Zum **Abschied**",
+       "As a goodbye"
+      ],
+      [
+       "**verabreden** wir uns",
+       "we arrange to meet"
+      ],
+      [
+       "gleich für Silvester.",
+       "right away for New Year's Eve"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
