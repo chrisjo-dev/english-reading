@@ -22,6 +22,7 @@
   // 아침 메일은 2026-12 에 끝났다(시안 design/no-mail N03). 가입 화면은 필수 동의와 광고성 정보(선택)만 받는다
   if (!login) {
     $("alreadyNext").href = next;
+    $("toLogin").href = "/login/?" + new URLSearchParams({ next: next }).toString();
     // 모두 동의(시안 K34): 필수 두 개와 선택(광고성 정보)을 한 번에. 하나라도 풀면 모두 동의도 풀린다
     var boxes = [age, priv, adOpt].filter(Boolean);
     if (all) {

@@ -2173,3 +2173,8 @@ html:not(.js) .sw {
 .oc-go:focus-visible, .oc-x:focus-visible, .oc-later:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 @keyframes oc-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .oc-dim { animation: none; } }
+
+.words-note a {
+  color: var(--blue);
+  font-weight: 700;
+}

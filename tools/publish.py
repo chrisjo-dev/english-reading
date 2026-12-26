@@ -1461,6 +1461,7 @@ def account_pages():
         f'<button class="gbtn off" type="button" id="google" aria-disabled="true">{drill.GOOGLE_ICON}Google로 시작하기</button>'
         '<p class="gnote" id="gNote" hidden>Google은 브라우저에서 열면 눌러져요</p>'
         '<p class="msg" id="msg" role="status" hidden></p>'
+        '<p class="sw">이미 가입했나요? <a id="toLogin" href="/login/">로그인</a></p>'  # 돌아온 회원이 동의 칸 없이 로그인 화면으로(2026-12-26)
         '<p class="note">가입은 무료이고 결제는 없어요. 탈퇴하면 기록은 바로 지워져요.</p></section>\n'
     )
     # 로그인 화면(시안 K32): 동의 칸 없이 버튼만. 처음인 계정이면 콜백이 동의 화면(K33, join/agree)으로 보낸다. 스크립트는 join.js 를 같이 쓴다
