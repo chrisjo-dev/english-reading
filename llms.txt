@@ -9,7 +9,7 @@
 
 ## 언어별 지문
 - [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 85편, 기초 판 65편
-- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 84편, 기초 판 59편
+- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 85편, 기초 판 60편
 - [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 61편, 기초 판 61편
 
 ## 분야별 지문
@@ -19,7 +19,7 @@
 - [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
 - [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 9편
 - [미래 영어 독해 지문](https://dokhaehanip.com/en/future/): 7편
-- [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 51편
+- [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 52편
 - [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 22편
 - [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
 - [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 31편
@@ -35,13 +35,13 @@
 - [영어, 2026-12-22, 물 분자를 흔드는 전자레인지](https://dokhaehanip.com/en/2026-12-22/): 출처 This device causes water molecules to flip back and forth some 2.45 billion times a second. What is it? (McGill Office for Science and Society, 2017-03-20)
 - [영어, 2026-12-21, 88년 만에 찾은 미국의 새 포유류](https://dokhaehanip.com/en/2026-12-21/): 출처 Tiny shrew discovered in Colorado mountains makes scientific history (Axios Boulder, 2026-12-15)
 - [영어, 2026-12-20, 선물 교환에서 고른 작은 화분](https://dokhaehanip.com/en/2026-12-20/)
+- [일본어, 2026-12-27, 신칸센 타고 가는 연말 귀성길](https://dokhaehanip.com/ja/2026-12-27/)
 - [일본어, 2026-12-26, 사슴이 인사하는 나라 당일치기](https://dokhaehanip.com/ja/2026-12-26/)
 - [일본어, 2026-12-25, 달 표면에서 찾은 맨틀의 돌](https://dokhaehanip.com/ja/2026-12-25/): 출처 JAXAの小型月着陸機が月のマントル由来の岩石を初めて発見、最大4cmのかんらん石を確認 (TechnoEdge, 2026-12-21)
 - [일본어, 2026-12-24, 12월 29일부터 쉬는 일본의 관공서](https://dokhaehanip.com/ja/2026-12-24/): 출처 行政機関の休日に関する法律 (法令リード)
 - [일본어, 2026-12-23, 만담 최강자를 가린 M-1 그랑프리](https://dokhaehanip.com/ja/2026-12-23/): 출처 M―1、豪快キャプテンが優勝 (カナロコ 神奈川新聞・共同通信, 2026-12-20)
 - [일본어, 2026-12-22, 한 해를 보내는 해넘이 메밀국수](https://dokhaehanip.com/ja/2026-12-22/): 출처 お蕎麦を知って美味しい年越しそばを食べよう！ (農林水産省)
 - [일본어, 2026-12-21, 평년보다 2주 빨리 온 도쿄의 첫눈](https://dokhaehanip.com/ja/2026-12-21/): 출처 東京で初雪 平年より14日早く、昨シーズンより13日早い観測 (ウェザーニュース, 2026-12-20)
-- [일본어, 2026-12-20, 공원 스케이트장에서 보낸 겨울 오후](https://dokhaehanip.com/ja/2026-12-20/)
 - [독일어, 2026-12-27, 남은 성탄 음식으로 차린 저녁](https://dokhaehanip.com/de/2026-12-27/)
 - [독일어, 2026-12-26, 강 위에 선 밤베르크 옛 시청](https://dokhaehanip.com/de/2026-12-26/)
 - [독일어, 2026-12-25, 애벌레 속에서 자라는 파리 79종](https://dokhaehanip.com/de/2026-12-25/): 출처 Forscher entdecken 79 neue Arten parasitischer Fliegen in tropischen Wäldern (SWNS)
