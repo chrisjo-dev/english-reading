@@ -50,7 +50,7 @@ export default function Week() {
               </li>
             ))}
             {!x.items.length && <li className="empty mono">{x.future ? "07:00 공개 예정" : "지문 없음"}</li>}
-            {i === 6 && <li className="review">주간 단어 복습 메일</li>}
+            {i === 6 && <li className="review">주간 단어 복습</li>}
           </ul>
         </li>
       ))}

@@ -33,7 +33,6 @@ from render import LEVEL_SEG, MADE_HTML, date_label, page_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = langs.SITE
-SUBSCRIBE = "https://buttondown.com/api/emails/embed-subscribe/dokhaehanip"
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 DAYS = "월화수목금토일"
 
@@ -103,51 +102,22 @@ def intro_html(lang):
     return f'    <p class="intro">{L["intro"]} 듣고, 해석하고, AI에게 피드백을 받아 보세요.</p>\n'
 
 
-def _sub_script(lang):
-    """메일 받기 칸 스크립트(시안 design/kakao-login K22).
-    - 돌아올 곳(next)을 이 페이지로 채운다(safeNext 가 쿼리를 받지 않는다. 기초 보기는 페이지가 read_level 로 기억한다).
-    - 기초 지문이면 메일 수준도 기초로 미리 고른다.
-    - 로그인했으면 가입 화면 대신 마이페이지 메일 칸으로 고른 언어, 수준과 함께 보낸다(me.js 가 켠다). 버튼과 안내도 가입 문구 대신 짧게.
-    - 선착순 자리(public.mail_seats)가 찼으면 안내 문구를 대기 명단으로 바꾼다. 못 읽으면 그대로 둔다.
-    - GA subscribe 이벤트, :has() 미지원 브라우저의 선택 표시(data-checked)
-    """
-    return (
-        f'    <script>(function(){{\n'
-        f'      var sec=document.getElementById("subscribe");if(!sec)return;\n'
-        f'      var f=sec.querySelector("form");if(!f)return;\n'
-        f'      f.elements.next.value=location.pathname;\n'
-        f'      if(document.documentElement.classList.contains("level-a")){{var ra=f.querySelector(\'input[name="level"][value="a"]\');if(ra)ra.checked=true;}}\n'
-        f'      var mem=false;try{{mem=localStorage.getItem("dkh-auth")!==null;}}catch(x){{}}\n'
-        f'      if(mem){{f.querySelector("button").textContent="{MEMBER_CTA}";sec.querySelector(".join-note").textContent="{MEMBER_NOTE}";var nt=sec.querySelector("p.note");if(nt)nt.hidden=true;}}\n'
-        f'      f.addEventListener("submit",function(e){{\n'
-        f'        var cl=f.querySelector(\'input[name="level"]:checked\');\n'
-        f'        try{{if(typeof gtag==="function")gtag("event","subscribe",{{lang:"{lang}",level:cl?cl.value:"b"}});}}catch(x){{}}\n'
-        f'        try{{if(localStorage.getItem("dkh-auth")){{e.preventDefault();location.href="/me/?"+new URLSearchParams({{mail:"1",lang:"{lang}",level:cl?cl.value:"b"}})+"#mailcard";}}}}catch(x){{}}\n'
-        f'      }});\n'
-        f'      fetch("{SEATS_URL}",{{headers:{{apikey:"{SEATS_KEY}"}}}}).then(function(r){{return r.ok?r.json():[];}}).then(function(a){{\n'
-        f'        if(a[0]&&a[0].taken>=a[0].cap)sec.querySelector(".join-note").textContent=mem?"{MEMBER_FULL_NOTE}":"{FULL_NOTE}";\n'
-        f'      }}).catch(function(){{}});\n'
-        f'      var opts=sec.querySelectorAll(".lvopt");\n'
-        f'      var update=function(){{opts.forEach(function(o){{var r=o.querySelector("input");if(r&&r.checked)o.setAttribute("data-checked","");else o.removeAttribute("data-checked");}});}};\n'
-        f'      update();opts.forEach(function(o){{var r=o.querySelector("input");if(r)r.addEventListener("change",update);}});\n'
-        f'    }})();</script>\n'
-    )
+# 앱 받기 줄(시안 design/no-mail N02, N04). 메일은 2026-12 에 끝났고 매일 알림은 앱이 한다. 안드로이드 앱은 준비 중
+APPLE_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8C7 7.3 5.6 8.2 4.8 9.6c-1.6 2.8-.4 6.9 1.2 9.2.8 1.1 1.7 2.3 2.9 2.3 1.2-.1 1.6-.8 3-.8s1.8.8 3 .7c1.3 0 2-1.1 2.8-2.3.9-1.3 1.2-2.5 1.2-2.6 0 0-2.5-1-2.5-3.5zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>')
+APP_CSS = ("<style>.app-row{display:flex;align-items:center;gap:12px;margin-top:12px;padding:14px 16px;border:1px solid #e5e8eb;border-radius:16px;background:#fff}"
+           ".app-row .ic{width:40px;height:40px;border-radius:10px;flex:none}.app-row .tx{flex:1;min-width:0}"
+           ".app-row .tx b{display:block;font-size:15px;line-height:1.35;color:#191f28}.app-row .tx span{display:block;margin-top:2px;font-size:13px;color:#4e5968;line-height:1.4}"
+           ".app-row .store{flex:none;display:inline-flex;align-items:center;gap:6px;background:#000;color:#fff;border-radius:9px;padding:8px 12px;font-size:13px;font-weight:700;text-decoration:none}"
+           ".app-row .store svg{width:15px;height:15px;fill:#fff}.app-soon,.card p.app-soon{margin:8px 0 0;font-size:12px;line-height:1.5;color:#6b7684;text-align:center}"
+           ".ap-h{display:block;font-size:17px}.card p.ap-s{margin:4px 0 0;font-size:14px;line-height:1.5;color:#4e5968}.card p.ap-end{margin:12px 0 0;font-size:13px;color:#6b7684;line-height:1.5}</style>")
 
 
-# 선착순 무료 자리(동기화 tools/sync_members.py 가 매시 갱신). 공개 읽기 전용 표, 공개 키.
-SEATS_URL = "https://kfprgssvigujxphfmlth.supabase.co/rest/v1/mail_seats?select=taken,cap&id=eq.1"
-SEATS_KEY = "sb_publishable_cyzW-kfuGUNsm1mDeyKm1Q_dmlOxt9U"
-SEATS_NOTE = "카카오나 Google 계정으로 가입해요. 무료예요."
-FULL_NOTE = "선착순 100명이 다 찼어요. 지금 가입하면 대기 명단에 올려 드려요."
-# 로그인한 사람에게(가입 문구 대신)
-MEMBER_CTA = "아침 메일 받기"
-MEMBER_NOTE = "마이페이지에서 바로 켜져요."
-MEMBER_FULL_NOTE = "선착순이 다 찼어요. 켜면 대기 명단에 올라가요."
-# 카드 안에 넣는 추가 스타일(지난 페이지는 카드만 바꾸므로 머리 CSS 를 건드리지 않게 카드에 둔다)
-SUB_V4_CSS = ("<style>.sub .seat-pill{display:block;width:max-content;margin:6px auto 2px;padding:5px 12px;border-radius:999px;"
-              "background:#ffeeee;color:#f04452;font-size:13px;font-weight:700}"
-              ".sub form button[type='submit']{flex:1 1 100%;height:54px;font-size:16px}"
-              ".sub .join-note{flex-basis:100%;margin:2px 0 0;text-align:center;font-size:13px;color:var(--sub)}</style>")
+def app_row(title, sub, where):
+    """앱 아이콘, 제목과 설명, App Store 배지. where 는 누른 곳 기록 이름(assets/track.js 의 data-track)."""
+    return (f'<div class="app-row"><img class="ic" src="/assets/brand/app-icon-96.png" alt="" width="40" height="40">'
+            f'<div class="tx"><b>{title}</b><span>{sub}</span></div>'
+            f'<a class="store" href="{gnb.APP_URL}" data-track="{where}">{APPLE_SVG}App Store</a></div>'
+            '<p class="app-soon">안드로이드 앱은 준비 중이에요</p>')
 
 
 # 수준 선택 카드의 언어별 문구: (기초 범위, 기초 설명, 중급 범위, 중급 설명)
@@ -162,42 +132,15 @@ LEVEL_CHOICES = {
 
 
 def sub_html(lang):
-    """메일 받기 칸(시안 design/kakao-login K22). 메일은 가입한 사람만 받는다(2026-11-18).
-    폼은 가입 화면(/join/)으로 GET 으로 넘긴다: mail=1, lang, level(a=기초, b=중급, 기본 중급), next(스크립트가 채움).
-    스크립트가 없어도 가입 화면으로 간다. levels=False 언어는 수준 고르기 없이 같은 버튼만.
-    버전 마커: data-v="8" — patch_page 가 이 값으로 이전 카드를 교체한다. 8: 설명 줄, 수준 설명, 마이페이지 안내를 뺐다(design/page-declutter D02).
+    """매일 알림 칸(시안 design/no-mail N02). 아침 메일은 2026-12 에 끝나서 앱 받기로 바꿨다.
+    id="subscribe" 는 예전 링크(#subscribe)가 이 칸으로 오도록 그대로 둔다.
+    버전 마커: data-v="9" — patch_page 가 이 값으로 이전 카드(메일 받기, data-v 8 이하)를 교체한다.
     """
     L = langs.get(lang)
-    level_html = ""
-    if langs.LANGS[lang].get("levels", False):
-        range_a, _, range_b, _ = LEVEL_CHOICES.get(lang, LEVEL_CHOICES["en"])
-        level_html = (
-            '      <fieldset class="levels">\n'
-            '        <legend>수준을 골라 주세요</legend>\n'
-            '        <label class="lvopt">\n'
-            '          <input type="radio" name="level" value="a">\n'
-            '          <span class="lv-t">기초 <span class="lv-chk">&#10003;</span></span>\n'
-            f'          <span class="lv-r">{range_a}</span>\n'
-            '        </label>\n'
-            '        <label class="lvopt">\n'
-            '          <input type="radio" name="level" value="b" checked>\n'
-            '          <span class="lv-t">중급 <span class="lv-chk">&#10003;</span></span>\n'
-            f'          <span class="lv-r">{range_b}</span>\n'
-            '        </label>\n'
-            '      </fieldset>\n'
-        )
     return (
-        '  <section class="card sub" id="subscribe" data-v="8">' + SUB_V4_CSS + "\n"
-        f"    <h2>매일 아침 {L['name']} 지문 받기</h2>\n"
-        '    <form action="/join/" method="get">\n'
-        f'      <input type="hidden" name="mail" value="1"><input type="hidden" name="lang" value="{lang}">'
-        '<input type="hidden" name="next" value="/"><input type="hidden" name="from" value="page">\n'
-        + level_html +
-        '      <span class="seat-pill">선착순 100명 무료</span>\n'
-        '      <button type="submit">가입하고 아침 메일 받기</button>\n'
-        f'      <p class="join-note">{SEATS_NOTE}</p>\n'
-        "    </form>\n"
-        + _sub_script(lang) +
+        '  <section class="card sub" id="subscribe" data-v="9">' + APP_CSS + "\n"
+        f"    <h2>매일 아침 {L['name']} 지문 알림</h2>\n"
+        "    " + app_row("매일 알림은 앱에서", "정한 시간에 오늘 지문을 알려 드려요", "sub.app") + "\n"
         "  </section>\n"
     )
 
@@ -549,8 +492,6 @@ def patch_page(lang, day, hl="ko"):
     page = re.sub(r'<meta property="og:url" content="[^"]*">', lambda m: f'<meta property="og:url" content="{url}">', page, count=1)
     page = re.sub(r'(<meta property="og:image" content=")https?://[^/"]+/', lambda m: f"{m.group(1)}{SITE}/", page, count=1)
     page = re.sub(r'<link rel="canonical" href="[^"]*">', lambda m: f'<link rel="canonical" href="{url}">', page, count=1)
-    # 구독 폼 주소도 지금 Buttondown 계정 주소로 맞춘다(계정 이름을 바꾼 뒤 지난 페이지 반영)
-    page = re.sub(r'https://buttondown\.com/api/emails/embed-subscribe/[A-Za-z0-9_-]+', SUBSCRIBE, page)
     if 'class="site-footer"' not in page:
         page = page.replace("  .gnb {", "  " + FOOTER_CSS + "  .site-footer { padding-bottom: 32px; }\n  .gnb {", 1)
         page = page.replace("</main>", "</main>\n" + FOOTER_HTML, 1)
@@ -571,9 +512,8 @@ def patch_page(lang, day, hl="ko"):
             page = page.replace("  .intro {", INTRO_CSS + "  .gnb {", 1)
             page = page.replace("</main>", sub_html(lang) + "</main>", 1)
             page = page.replace(TOP_END, "\n" + intro_html(lang) + TOP_END[1:], 1)
-    elif 'id="subscribe" data-v="8"' not in page:  # data-v 는 다른 요소(주제 카드 등)에도 있어 카드 표시로 본다
-        # 수준 선택이 새로 생긴 언어(ja, 2026-10-29)의 지난 페이지 카드도 같은 방식으로 바꾼다.
-        # 이전 버전 카드가 있는 경우: 카드 HTML만 교체하고 수준 선택 CSS를 추가한다
+    elif 'id="subscribe" data-v="9"' not in page:  # data-v 는 다른 요소(주제 카드 등)에도 있어 카드 표시로 본다
+        # 이전 버전 카드(메일 받기 등)가 있으면 카드 HTML만 지금 카드(앱 알림)로 바꾼다
         page = re.sub(
             r'<section class="card sub"[^>]*id="subscribe"[^>]*>.*?</section>',
             sub_html(lang).strip(),
@@ -609,6 +549,8 @@ def patch_page(lang, day, hl="ko"):
                 "  .sub .lvopt:has(input:checked) .lv-chk,.sub .lvopt[data-checked] .lv-chk { background: #2a52d4; border-color: #2a52d4; color: #fff; }\n"
             )
             page = page.replace("  .sub .note {", SUB_EXTRA + "  .sub .note {", 1)
+    # 안내 투어의 마지막 칸(#subscribe)도 메일 대신 앱 알림으로(2026-12 메일 끝)
+    page = page.replace("['#subscribe', '메일로 받기', '매일 아침 새 지문을 메일로 받아 보세요. 출근길 5분이면 충분해요.']", "['#subscribe', '매일 알림', '독해한입 앱을 받으면 정한 시간에 오늘 지문을 알려 드려요. 출근길 5분이면 충분해요.']", 1)
     page = intro_source(page, c)
     # AI 초안 표기(시안 S06 A, 링크 없이): 출처 줄 바로 아래 회색 한 줄
     if 'class="made"' not in page:
@@ -1167,7 +1109,7 @@ def write_sitemap():
 
 # 안내 페이지(/about/, /privacy/, /contact/, 시안 design/own-pages O06, O07, O08). 지문 페이지 카드 결과 같은 위 메뉴를 쓴다.
 # 시행일(개인정보처리방침)과 사이트맵 lastmod. 문구를 바꾸면 이 날짜도 바꾼다(매번 오늘 날짜로 쓰지 않아 다시 만들어도 같다)
-INFO_DATE = "2026-12-23"
+INFO_DATE = "2026-12-26"
 NUM = '<span class="num">{}</span>'
 INFO_CSS = """  :root { --bg: #f2f4f6; --card: #ffffff; --ink: #191f28; --sub: #4e5968; --muted: #6b7684; --blue: #2a52d4; --blue-soft: #eff3fd; --edge: #e5e8eb;
            --card-r: 20px; --card-sh: 0 4px 18px rgba(16,24,40,.07); }
@@ -1232,7 +1174,7 @@ def info_pages():
     mail = f'<a class="ln" href="mailto:{feedback.MAIL}">{feedback.MAIL}</a>'
     about = (
         '<div class="top"><div class="date">독해한입 소개</div><h1>매일 아침 <em>외국어 지문 한 편</em></h1>'
-        '<p class="lead">독해한입은 한국인 학습자를 위해 매일 아침 영어, 일본어, 독일어 짧은 지문을 한 편씩 올리는 무료 읽기 사이트예요. 페이지에서 바로 읽고, 메일로도 받아 볼 수 있어요.</p></div>\n'
+        '<p class="lead">독해한입은 한국인 학습자를 위해 매일 아침 영어, 일본어, 독일어 짧은 지문을 한 편씩 올리는 무료 읽기 사이트예요. 페이지에서 바로 읽고, 앱으로 매일 알림을 받을 수 있어요.</p></div>\n'
         f'<section class="card"><h2>{NUM.format(1)}누구를 위한 곳인가요</h2><p>출퇴근길처럼 짧은 틈에 외국어 글 한 편을 읽고, 듣고, 해석까지 확인하고 싶은 분을 위해 만들었어요. 회원 가입 없이 누구나 읽을 수 있어요.</p></section>\n'
         f'<section class="card"><h2>{NUM.format(2)}매일 무엇이 오나요</h2><table class="lv">'
         '<tr><th>영어</th><td><span class="b">중급 CEFR B1~B2</span><span>기초 A2~B1</span></td></tr>'
@@ -1255,17 +1197,17 @@ def info_pages():
     d = dt.date.fromisoformat(INFO_DATE)
     privacy = (
         f'<div class="top"><div class="date">독해한입 안내</div><h1>개인정보처리방침</h1><p class="eff">시행일: {d.year}년 {d.month}월 {d.day}일</p>'
-        '<p class="lead" style="margin-top:10px">독해한입(dokhaehanip.com)과 독해한입이 보내는 메일에 적용돼요. 읽기는 가입 없이 쓸 수 있고, 아래에 적은 경우가 아니면 개인정보를 모으지 않아요.</p>'
+        '<p class="lead" style="margin-top:10px">독해한입(dokhaehanip.com)에 적용돼요. 읽기는 가입 없이 쓸 수 있고, 아래에 적은 경우가 아니면 개인정보를 모으지 않아요.</p>'
         '<nav class="toc" aria-label="목차"><a href="#collect">모으는 정보</a><a href="#account">로그인</a><a href="#storage">브라우저 저장값</a><a href="#cookies">쿠키와 광고</a>'
-        '<a href="#retention">구독 해지</a><a href="#ask">문의</a></nav></div>\n'
+        '<a href="#retention">보관과 삭제</a><a href="#ask">문의</a></nav></div>\n'
         f'<section class="card" id="collect"><h2>{NUM.format(1)}모으는 정보와 쓰는 곳</h2>'
-        '<div class="row"><h3>메일 구독</h3><p>구독 칸에 넣은 <b>이메일 주소</b>와 고른 <b>언어</b>, <b>지문 수준</b>(기초, 중급). 매일 아침 지문 메일과 일요일 주간 복습 메일을 보내는 데만 써요.</p><span class="who">맡긴 곳: Buttondown (미국, 메일 발송)</span></div>'
         '<div class="row" id="account"><h3>로그인 (선택)</h3><p>단어 문제 풀기를 쓰려면 카카오나 Google로 로그인해요. 카카오는 <b>회원번호와 닉네임</b>, Google은 <b>계정 식별자, 이메일 주소, 이름</b>(Google이 함께 주는 프로필 사진 주소 포함)을 받아요. '
-        '로그인하면 <b>단어 학습 기록</b>(외운 단어, 복습 날짜, 공부한 날)을 계정에 저장해 여러 기기에서 이어 쓰는 데만 써요. 광고에는 쓰지 않아요. 아침 지문 메일을 켠 Google 가입자에게는 로그인한 이메일로 보내요(아래 아침 지문 메일 항목 참고).</p>'
+        '로그인하면 <b>단어 학습 기록</b>(외운 단어, 복습 날짜, 공부한 날)을 계정에 저장해 여러 기기에서 이어 쓰는 데만 써요. 광고에는 쓰지 않아요.</p>'
         '<span class="who">맡긴 곳: Supabase (로그인과 기록 저장), Cloudflare (카카오 로그인 연결)</span></div>'
-        '<div class="row" id="mail"><h3>아침 지문 메일 (선택)</h3><p>가입할 때나 마이페이지에서 메일 받기를 켜면 <b>이메일 주소</b>와 <b>수신에 동의한 시각</b>을 저장해요. Google 가입자는 로그인한 이메일을, 카카오 가입자는 직접 적은 주소를 써요. '
-        '매일 아침 지문 메일과 주간 복습 메일을 보내는 데만 쓰고, 마이페이지에서 언제든 끄면 보내지 않아요.</p><span class="who">맡긴 곳: Supabase (주소 저장)</span></div>'
-        '<div class="row" id="stats"><h3>방문 통계와 이용 기록</h3><p>더 나은 독해한입을 만들려고, 이용자가 어디서 들어와 어떤 화면에서 무엇을 누르고 어디서 멈추는지 봐요. 모으는 것: <b>무작위 기기 번호</b>, 들어온 경로(검색, 메일, SNS 등과 캠페인 이름), 연 페이지와 머문 시간, 스크롤 깊이, 누른 버튼과 화면 위치, 듣기와 단어 학습, 문제 점수, 내 해석을 쓴 <b>글자 수</b>(글 내용은 모으지 않아요), 가입 단계와 실패 이유, 화면 오류와 느린 정도, 기기 종류와 화면 크기. 모으지 않는 것: 내 해석과 AI 질문, 답의 내용, 이메일 칸에 적은 값, 이름, 주소창 검색어, IP 주소(지나친 요청을 막는 데만 잠깐 쓰고 저장하지 않아요). 로그인하면 그 기기 번호를 계정과 이어서, 가입 전에 같은 기기에서 한 기록도 그 계정의 이용 흐름으로 봐요. Microsoft Clarity 에는 화면 녹화를 찾으려고 같은 기기 번호를 넘기고, 글을 쓰는 칸은 가려서 녹화해요. 보관: 가입과 학습 흐름, 오류 기록 90일, 자세한 화면 기록 30일, 누른 위치 14일, 그 뒤에는 날짜별 합계만 남겨요. 탈퇴하면 이어진 기기의 기록도 함께 지워요.</p>'
+        '<div class="row" id="mail"><h3>아침 지문 메일 (2026년 12월 종료)</h3><p>아침 지문 메일과 주간 복습 메일은 2026년 12월에 끝났어요. 그전에 받던 <b>이메일 주소</b>와 <b>수신에 동의한 시각</b>은 더 이상 메일을 보내는 데 쓰지 않아요. '
+        '가입하고 적은 주소는 탈퇴할 때 계정과 함께 지워져요. 가입 전 구독 칸에 넣은 주소는 메일 발송을 맡겼던 Buttondown 에 남아 있을 수 있어요. 어느 쪽이든 지우고 싶으면 아래 메일로 요청해 주세요.</p>'
+        '<span class="who">맡긴 곳: Supabase (가입 주소 저장), Buttondown (미국, 예전 구독 주소)</span></div>'
+        '<div class="row" id="stats"><h3>방문 통계와 이용 기록</h3><p>더 나은 독해한입을 만들려고, 이용자가 어디서 들어와 어떤 화면에서 무엇을 누르고 어디서 멈추는지 봐요. 모으는 것: <b>무작위 기기 번호</b>, 들어온 경로(검색, SNS 등과 캠페인 이름), 연 페이지와 머문 시간, 스크롤 깊이, 누른 버튼과 화면 위치, 듣기와 단어 학습, 문제 점수, 내 해석을 쓴 <b>글자 수</b>(글 내용은 모으지 않아요), 가입 단계와 실패 이유, 화면 오류와 느린 정도, 기기 종류와 화면 크기. 모으지 않는 것: 내 해석과 AI 질문, 답의 내용, 이메일 칸에 적은 값, 이름, 주소창 검색어, IP 주소(지나친 요청을 막는 데만 잠깐 쓰고 저장하지 않아요). 로그인하면 그 기기 번호를 계정과 이어서, 가입 전에 같은 기기에서 한 기록도 그 계정의 이용 흐름으로 봐요. Microsoft Clarity 에는 화면 녹화를 찾으려고 같은 기기 번호를 넘기고, 글을 쓰는 칸은 가려서 녹화해요. 보관: 가입과 학습 흐름, 오류 기록 90일, 자세한 화면 기록 30일, 누른 위치 14일, 그 뒤에는 날짜별 합계만 남겨요. 탈퇴하면 이어진 기기의 기록도 함께 지워요.</p>'
         '<p><b>끄기</b>: 아래 단추나 <a class="ln" href="/me/">마이페이지</a>에서 언제든 끌 수 있어요. 끄면 이 기기의 이용 기록 수집과 Google Analytics, Microsoft Clarity 가 멈추고, 광고는 개인 맞춤 없이 보여요. 이 기기에서 이미 모인 이용 기록도 지워요. 브라우저의 GPC(Global Privacy Control) 신호를 켜 두었으면 처음부터 꺼져 있어요. 앱은 계정 화면의 사용 통계 스위치로 꺼요.</p>'
         '<p><button type="button" class="tgbtn" id="trackTg" hidden></button></p><script>(function(){var b=document.getElementById("trackTg");function p(){var t=window.dkhTrack;if(!t){setTimeout(p,300);return}var off=t.isOff();b.textContent=off?"이용 기록 다시 켜기":"이 기기의 이용 기록 끄기";b.hidden=false}b.onclick=function(){var t=window.dkhTrack;if(!t)return;t.setOff(!t.isOff());p()};p()})();</script>'
         '<span class="who">맡긴 곳: Supabase(이용 기록 저장), Cloudflare(기록 받기), Google Analytics 4, Microsoft Clarity</span></div>'
@@ -1280,26 +1222,26 @@ def info_pages():
         "<li><code>lily.justListen</code><span>릴리 그림책 듣기 페이지의 '듣기만' 설정</span></li></ul></section>\n"
         f'<section class="card" id="cookies"><h2>{NUM.format(3)}쿠키와 광고</h2><p>Google을 포함한 제3자 광고 업체는 쿠키를 써서, 이 사이트와 다른 사이트를 방문한 기록을 바탕으로 광고를 보여 줄 수 있어요. 자세한 내용은 <a class="ln" href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트의 데이터 사용 방식</a>에 있어요.</p>'
         '<p>맞춤 광고는 <a class="ln" href="https://adssettings.google.com/">Google 광고 설정</a>에서, 제3자 업체 맞춤 광고 쿠키는 <a class="ln" href="https://www.aboutads.info/choices/">www.aboutads.info</a>에서 끌 수 있어요. Google Analytics 수집은 <a class="ln" href="https://tools.google.com/dlpage/gaoptout">수집 거부 부가 기능</a>으로 막을 수 있어요. 쿠키를 거부해도 읽기에는 문제가 없어요.</p></section>\n'
-        f'<section class="card" id="retention"><h2>{NUM.format(4)}보관과 구독 해지</h2><ul class="dots"><li>이메일 주소는 수신거부하거나 삭제를 요청할 때까지 보관하고, 요청을 받으면 지체 없이 지워요.</li>'
-        '<li>모든 메일 맨 아래 <b>수신거부</b> 링크를 누르면 바로 해지돼요.</li><li>아침 지문 메일은 마이페이지에서 끄면 바로 보내지 않아요. 적은 주소는 탈퇴할 때 계정과 함께 지워지고, 그 전에 지우고 싶으면 아래 메일로 요청해 주세요.</li><li>로그인 계정과 단어 기록은 탈퇴할 때까지 보관해요. <a class="ln" href="/me/">마이페이지</a>에서 탈퇴하면 바로 지워져요.</li><li>내 정보 열람, 정정, 삭제, 처리 정지는 아래 메일로 요청해 주세요.</li>'
+        f'<section class="card" id="retention"><h2>{NUM.format(4)}보관과 삭제</h2><ul class="dots">'
+        '<li>로그인 계정과 단어 기록은 탈퇴할 때까지 보관해요. <a class="ln" href="/me/">마이페이지</a>에서 탈퇴하면 바로 지워져요.</li><li>내 정보 열람, 정정, 삭제, 처리 정지는 아래 메일로 요청해 주세요.</li>'
         '<li>만 14세 미만은 로그인할 수 없고, 만 14세 미만 아동의 개인정보는 알면서 모으지 않아요.</li><li>내용이 바뀌면 이 페이지에 새 시행일과 함께 알려요.</li></ul></section>\n'
         f'<section class="card" id="ask"><h2>{NUM.format(5)}문의</h2><p>개인정보 문의: {mail} (운영자 {OPERATOR})</p></section>\n'
     )
     buttons = (f'<div class="fb-row"><a class="fb-btn" data-fb="idea" href="{html.escape(feedback.mailto(feedback.IDEA_SUBJECT, feedback.idea_body()))}">{feedback.IDEA_ICON}기능 건의</a>'
                f'<a class="fb-btn" data-fb="bug" href="{html.escape(feedback.mailto(feedback.BUG_SUBJECT, feedback.bug_body(f"{SITE}/contact/")))}">{feedback.BUG_ICON}버그 제보</a></div>')
     contact = (
-        '<div class="top"><div class="date">독해한입 안내</div><h1>연락처</h1><p class="lead">지문 오류 제보, 기능 의견, 구독과 개인정보 요청은 메일로 보내 주세요. 운영자가 직접 읽어요.</p></div>\n'
+        '<div class="top"><div class="date">독해한입 안내</div><h1>연락처</h1><p class="lead">지문 오류 제보, 기능 의견, 개인정보 요청은 메일로 보내 주세요. 운영자가 직접 읽어요.</p></div>\n'
         f'<section class="card"><h2>이메일</h2><div class="mailbox">{MAIL_ICON}<div><b>{feedback.MAIL}</b><span>운영자 {OPERATOR}</span></div></div>'
         f'<a class="btn" href="mailto:{feedback.MAIL}">메일 쓰기</a></section>\n'
         f'<section class="card"><h2>양식이 있는 메일로 보내기</h2><p>누르면 메일 앱이 열리고 제목과 본문 양식이 미리 채워져요. 버그 제보에는 페이지 주소, 기기, 화면 크기가 들어가요.</p>{buttons}</section>\n'
         '<section class="card"><h2>이런 내용을 보내 주세요</h2><ul class="dots"><li>지문, 해석, 단어 뜻에서 틀린 내용이나 이상한 음성</li><li>화면이 깨지거나 버튼이 안 눌리는 문제</li>'
-        '<li>있으면 좋을 기능이나 읽고 싶은 주제</li><li>구독 해지가 안 되는 경우, 내 정보 삭제 요청</li><li>저작권 관련 문의</li></ul></section>\n'
-        '<section class="card"><h2>답변</h2><p>보통 3일 안에 답장을 드려요. 메일 수신거부는 받은 메일 맨 아래 <b>수신거부</b> 링크로 바로 할 수 있어요.</p></section>\n'
+        '<li>있으면 좋을 기능이나 읽고 싶은 주제</li><li>내 정보 삭제 요청</li><li>저작권 관련 문의</li></ul></section>\n'
+        '<section class="card"><h2>답변</h2><p>보통 3일 안에 답장을 드려요.</p></section>\n'
     )
     return [
         ("about", f"{langs.BRAND} 소개", "독해한입은 매일 아침 영어, 일본어, 독일어 짧은 지문을 한 편씩 올리는 무료 읽기 사이트예요. 누구를 위해, 어떻게 만드는지 소개해요.", "AboutPage", about),
-        ("privacy", "개인정보처리방침", "독해한입이 모으는 정보(메일 구독, 로그인, 방문 통계, 광고)와 브라우저 저장값, 쿠키, 구독 해지 방법을 안내해요.", "WebPage", privacy),
-        ("contact", "연락처", "지문 오류 제보, 기능 의견, 구독과 개인정보 요청은 메일로 보내 주세요. 운영자가 직접 읽어요.", "ContactPage", contact),
+        ("privacy", "개인정보처리방침", "독해한입이 모으는 정보(로그인, 방문 통계, 광고)와 브라우저 저장값, 쿠키, 보관과 삭제 방법을 안내해요.", "WebPage", privacy),
+        ("contact", "연락처", "지문 오류 제보, 기능 의견, 개인정보 요청은 메일로 보내 주세요. 운영자가 직접 읽어요.", "ContactPage", contact),
     ]
 
 
@@ -1365,7 +1307,7 @@ def rebuild_info_pages():
 
 # 로그인 페이지(/join/, /join/callback/, /me/, 시안 design/kakao-login K02, K03, K04, K06). 검색에는 내보내지 않는다.
 # 스크립트: assets/auth.js(설정과 Supabase 연결) 다음에 화면별 스크립트. 콜백 페이지는 광고와 통계를 부르지 않는다.
-ACCOUNT_V = "19"  # 19: 운영자 로그인 메모리 세션. 18: 행동 기록(가입 단계, 메일 구독, 이용 기록 스위치, 콜백 대기열)
+ACCOUNT_V = "20"  # 20: 아침 메일 끝(메일 설정, 주소 화면, 가입 완료 화면 뺌). 19: 운영자 로그인 메모리 세션. 18: 행동 기록(가입 단계, 메일 구독, 이용 기록 스위치, 콜백 대기열)
 ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, .gbtn 처럼 display 를 정한 요소도 hidden 이면 숨긴다 */
   :root { --blue: #2a52d4; --blue-soft: #eff3fd; --green: #0f9d6b; --green-soft: #e8f7f1; --coral: #f04452; --coral-soft: #ffeeee; --opt: #f4f6f8; --line: #eef0f3; }
   .step { font-size: 13px; font-weight: 700; color: var(--blue); }
@@ -1459,6 +1401,7 @@ ACCOUNT_CSS = """  [hidden] { display: none !important; }  /* .pend, .need-msg, 
   .chk em.op { color: var(--sub); }
   .chk.all { font-size: 15px; font-weight: 800; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .optbox .chk.ad { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.optbox .chk.ad:first-child { margin-top: 0; padding-top: 0; border-top: 0; }  /* 메일 선택을 뺀 뒤 광고성 정보만 남았다(2026-12) */
   .flabel { display: block; font-size: 13px; font-weight: 700; color: var(--sub); margin-top: 8px; }
   .field { display: block; box-sizing: border-box; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border-radius: 12px; border: 1.5px solid #e2e6ea; background: #fff; font: inherit; font-size: 16px; color: var(--ink); }
   .field:focus { outline: none; border-color: var(--blue); }
@@ -1496,28 +1439,24 @@ FONT_TAG = ('<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossori
 def account_pages():
     """(폴더, 제목, 본문, 스크립트, 통계 여부). 문구는 승인 시안(design/kakao-login) 그대로."""
     perk = '<div class="perk"><i>{}</i><div><b>{}</b><span>{}</span></div></div>'
-    PICK = ('<div class="pick" id="mailPick" hidden><div class="h">받을 메일</div><div class="seg" id="pickLang"><button type="button" data-v="en">영어</button><button type="button" data-v="ja">일본어</button><button type="button" data-v="de">독일어</button></div><div class="seg" id="pickLevel"><button type="button" data-v="a">기초<small id="rangeA">A2~B1</small></button><button type="button" data-v="b">중급<small id="rangeB">B1~B2</small></button></div><p class="t" id="pickNote">매일 07:00 전후에 한 통 와요. 가입한 뒤 마이페이지에서 바꿀 수 있어요.</p></div>')  # 받을 메일 고르기(시안 K21, K26)
     join = (
         '<div class="card" id="notReady" hidden><h1>로그인은 준비 중이에요</h1><p>조금만 기다려 주세요. 단어 외우기와 문제 풀기는 지금도 쓸 수 있어요.</p></div>\n'
-        '<section class="card" id="joinBox"><div class="step" id="jStep">무료로 시작하기</div><h1 id="jTitle">단어 기록을 어디서나 이어서</h1>'
+        '<section class="card" id="joinBox"><div class="step" id="jStep">가입</div><h1 id="jTitle">가입하면 공부 기록이 남아요</h1>'
         '<div class="ok-box" id="already" hidden>이미 로그인했어요. <a id="alreadyNext" href="/">이어서 공부하러 가기</a></div>'
         '<div class="perks">'
         + perk.format(1, "외운 단어와 복습 날짜 저장", "기기를 바꿔도 내일 복습할 단어가 그대로 나와요.")
         + perk.format(2, "연속 학습일", "하루 한 지문, 며칠째 이어 가는지 보여 드려요.")
-        + perk.format(3, "이 기기의 기록도 함께", "로그인 전에 푼 기록은 첫 로그인 때 그대로 옮겨 드려요.").replace('<div class="perk">', '<div class="perk" id="perk3">')
         + '</div><div class="agree">'
         '<label class="chk all"><input type="checkbox" id="agreeAll"><span>모두 동의해요</span></label>'  # 모두 동의(시안 K34, 2026-12-21)
         '<label class="chk"><input type="checkbox" id="agreeAge"><span><em>필수</em>만 14세 이상이에요</span></label>'
         '<label class="chk"><input type="checkbox" id="agreePriv"><span><em>필수</em><a href="/privacy/#account" target="_blank">개인정보 수집과 이용</a>에 동의해요'
         '<small>로그인에 필요한 정보만 받아요. 카카오는 닉네임, Google은 이메일과 이름이에요.</small></span></label></div>'
         '<p class="need-msg" id="needMsg" hidden><i>!</i>필수 항목 두 개에 동의하면 로그인할 수 있어요</p>'
-        '<div class="optbox"><label class="chk"><input type="checkbox" id="agreeMail"><span><em class="op">선택</em><b id="mailLabel" style="font-weight:400">매일 아침 지문 메일도 받을래요</b>'
-        '<small>Google은 로그인한 이메일로 보내요. 카카오는 다음 화면에서 받을 주소를 적어 주세요. 언제든 끌 수 있어요.</small></span></label>'
-        + PICK + '<label class="chk ad"><input type="checkbox" id="agreeAd"><span><em class="op">선택</em>광고성 정보를 받을게요<small>이메일, 앱 알림으로 소식을 보내요</small></span></label></div>'  # 광고성 정보 수신(선택, 시안 K34, 0012)
+        '<div class="optbox"><label class="chk ad"><input type="checkbox" id="agreeAd"><span><em class="op">선택</em>광고성 정보를 받을게요<small>이메일, 앱 알림으로 소식을 보내요</small></span></label></div>'  # 광고성 정보 수신(선택, 시안 K34, 0012)
         '<div class="inapp" id="inApp" hidden><b>Google 로그인은 브라우저에서 열어 주세요</b>'
         '<p>스레드, 인스타그램, 카카오톡 같은 앱 안 화면에서는 Google이 로그인을 막아요. 카카오 로그인은 여기서 바로 돼요.</p>'
         '<div class="acts"><button type="button" class="pri" id="openOut" hidden>브라우저로 열기</button><button type="button" class="sec" id="copyLink">링크 복사</button></div>'
-        '<p class="how">"브라우저로 열기"가 안 되면 오른쪽 위 메뉴(⋯)에서 "브라우저에서 열기"를 눌러 주세요. 고른 메일 설정은 그대로 이어져요.</p></div>'
+        '<p class="how">"브라우저로 열기"가 안 되면 오른쪽 위 메뉴(⋯)에서 "브라우저에서 열기"를 눌러 주세요.</p></div>'
         f'<button class="kbtn off" type="button" id="kakao" aria-disabled="true">{drill.KAKAO_ICON}카카오로 시작하기</button>'
         f'<button class="gbtn off" type="button" id="google" aria-disabled="true">{drill.GOOGLE_ICON}Google로 시작하기</button>'
         '<p class="gnote" id="gNote" hidden>Google은 브라우저에서 열면 눌러져요</p>'
@@ -1528,12 +1467,12 @@ def account_pages():
     login = (
         '<div class="card" id="notReady" hidden><h1>로그인은 준비 중이에요</h1><p>조금만 기다려 주세요. 단어 외우기와 문제 풀기는 지금도 쓸 수 있어요.</p></div>\n'
         '<section class="card" id="joinBox"><div class="step">로그인</div><h1>다시 오셨네요</h1>'
-        '<p class="lead">쓰던 카카오나 Google 계정으로 로그인하면 단어 기록과 메일 설정을 이어서 볼 수 있어요.</p>'
+        '<p class="lead">쓰던 카카오나 Google 계정으로 로그인하면 단어 기록을 이어서 볼 수 있어요.</p>'
         '<div class="ok-box" id="already" hidden>이미 로그인했어요. <a id="alreadyNext" href="/">이어서 공부하러 가기</a></div>'
         '<div class="inapp" id="inApp" hidden><b>Google 로그인은 브라우저에서 열어 주세요</b>'
         '<p>스레드, 인스타그램, 카카오톡 같은 앱 안 화면에서는 Google이 로그인을 막아요. 카카오 로그인은 여기서 바로 돼요.</p>'
         '<div class="acts"><button type="button" class="pri" id="openOut" hidden>브라우저로 열기</button><button type="button" class="sec" id="copyLink">링크 복사</button></div>'
-        '<p class="how">"브라우저로 열기"가 안 되면 오른쪽 위 메뉴(⋯)에서 "브라우저에서 열기"를 눌러 주세요. 고른 메일 설정은 그대로 이어져요.</p></div>'
+        '<p class="how">"브라우저로 열기"가 안 되면 오른쪽 위 메뉴(⋯)에서 "브라우저에서 열기"를 눌러 주세요.</p></div>'
         f'<button class="kbtn" type="button" id="kakao">{drill.KAKAO_ICON}카카오로 로그인</button>'
         f'<button class="gbtn" type="button" id="google">{drill.GOOGLE_ICON}Google로 로그인</button>'
         '<p class="gnote" id="gNote" hidden>Google은 브라우저에서 열면 눌러져요</p>'
@@ -1580,13 +1519,9 @@ def account_pages():
         '<div class="cal-k"><span><i class="kd"></i>공부한 날</span><span><i class="kd t"></i>오늘</span></div></section>'
         '<section class="card"><div class="stats"><div class="stat"><b id="nWords">0</b><span>외운 단어</span></div><div class="stat"><b id="nDue">0</b><span>오늘 복습</span></div>'
         '<div class="stat"><b id="nPages">0</b><span>푼 지문</span></div></div><a class="btn" id="dueGo" href="/" hidden></a></section>'
-        '<section class="card" id="mailcard"><div class="mailrow"><div><b>아침 지문 메일</b><span id="mailAddr">받을 주소가 없어요</span></div>'
-        '<button class="tg" type="button" id="mailTg" role="switch" aria-checked="false" aria-label="아침 지문 메일 받기"></button></div>'
-        '<span class="pend" id="mailPend" hidden>확인 메일을 기다리는 중</span><span class="pend" id="mailWait" hidden>대기 명단에 있어요</span>'
-        + PICK.replace('id="mailPick" hidden', 'id="mailPick"').replace('매일 07:00 전후에 한 통 와요. 가입한 뒤 마이페이지에서 바꿀 수 있어요.', '바꾼 내용은 다음 날 아침 메일부터 적용돼요.') +
-        '<form id="mailForm" hidden novalidate><input class="field" id="mail" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@example.com">'
-        '<button class="btn" type="submit">저장</button></form>'
-        '<button class="btn line" type="button" id="mailEdit">주소 바꾸기</button><p class="msg" id="mailMsg" role="status" hidden></p></section>'
+        '<section class="card" id="appcard">' + APP_CSS + '<b class="ap-h">매일 알림</b><p class="ap-s">독해한입 앱에서 정한 시간에 오늘 지문을 알려 드려요</p>'  # 시안 design/no-mail N04
+        + app_row("독해한입 앱", "같은 계정이면 기록이 이어져요", "me.app") +
+        '<p class="ap-end">아침 메일은 2026년 12월에 끝났어요. 지문은 사이트와 앱에서 매일 그대로 올라와요.</p></section>'
         '<section class="card" id="adcard" hidden><div class="mailrow"><div><b>광고성 정보 받기</b><span>이메일, 앱 알림</span></div>'  # 시안 K36, 0012
         '<button class="tg" type="button" id="adTg" role="switch" aria-checked="false" aria-label="광고성 정보 받기"></button></div><p class="msg" id="adMsg" role="status" hidden></p></section>'
         '<section class="card" id="trackcard"><div class="mailrow"><div><b>이용 기록 보내기</b><span>더 나은 독해한입을 위한 익명 이용 기록. 끄면 이 기기에서 모인 기록도 지워요 <a class="ln" href="/privacy/#stats">자세히</a></span></div>'  # 계획 docs/funnel-analytics-plan.md 10절
@@ -1594,32 +1529,7 @@ def account_pages():
         '<section class="card rows"><button type="button" id="logout">로그아웃</button><button type="button" class="danger" id="del">탈퇴하고 기록 지우기</button>'
         '<p class="msg" id="msg" role="status" hidden></p></section></div>\n'
     )
-    email = (
-        '<section class="card"><div class="step">거의 다 됐어요</div><h1>메일 받을 주소를 알려 주세요</h1>'
-        '<p>카카오 로그인에서는 이메일을 받지 않아서 직접 적어 주셔야 해요. 매일 아침 7시 전후로 지문 한 편을 보내 드려요.</p>'
-        '<form id="mailForm" novalidate><label class="flabel" for="mail">이메일</label>'
-        '<input class="field" id="mail" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>'
-        '<button class="btn" type="submit" id="mailSave">이 주소로 받기</button></form>'
-        '<a class="later" id="skip" href="/">다음에 할게요</a>'
-        '<p class="msg" id="msg" role="status" hidden></p>'
-        '<p class="note">입력한 주소로 영문 확인 메일(Confirm your subscription)을 한 번 보내요. 메일 속 버튼을 눌러야 발송이 시작돼요. 안 보이면 스팸함도 확인해 주세요. 마이페이지에서 바꾸거나 끌 수 있어요.</p></section>\n'
-        '<section class="card" id="sentBox" hidden><div class="step">마지막 단계</div><h1 id="sTitle">확인 메일을 보낼게요</h1>'
-        '<div class="waitbox" id="sWait" hidden>선착순 무료 구독 100명이 다 찼어요. 대기 명단에 올려 드렸고, 자리가 나면 가입한 순서대로 확인 메일을 보내 드려요.</div>'
-        '<p id="sLead"><b id="sAddr"></b> 으로 한 시간 안에 영어 확인 메일이 가요. 메일 속 버튼을 누르면 다음 날 아침부터 지문이 와요.</p>'
-        '<div class="mbox"><div class="h">메일이 안 보이면</div><p class="t">스팸함이나 프로모션함을 확인해 주세요. 주소가 틀렸다면 마이페이지에서 고칠 수 있어요.</p></div>'
-        '<a class="btn" id="sGo" href="/">오늘 지문 읽기</a><a class="later" href="/me/#mailcard">주소 고치기</a></section>\n'
-    )
-    done = (
-        '<section class="card" id="doneBox"><div class="step">가입 완료</div><h1 id="dTitle">내일 아침부터 메일이 가요</h1>'
-        '<div class="waitbox" id="dWait" hidden>선착순 무료 구독 100명이 다 찼어요. 자리가 나면 가입한 순서대로 아침 메일을 보내 드려요.</div>'
-        '<p id="dLead">매일 07:00 전후에 오늘의 지문 한 편을 보내 드려요.</p>'
-        '<div class="mbox"><div class="h">받을 메일</div><p class="v" id="dWhat"></p><p class="t" id="dAddr"></p></div>'
-        '<a class="btn" id="dGo" href="/">오늘 지문 읽기</a>'
-        '<p class="note" id="dNote">언어, 수준, 메일 켜고 끄기는 마이페이지에서 바꿀 수 있어요.</p></section>\n'
-    )
     return [("join", "카카오, Google로 시작하기", join, "join.js", True),
-            ("join/email", "메일 받을 주소", email, "join-email.js", True),
-            ("join/done", "가입 완료", done, "join-done.js", True),
             ("join/callback", "로그인", callback, "join-callback.js", False),
             ("login", "로그인", login, "join.js", True),
             ("join/agree", "가입 동의", agree, "join-agree.js", True),
@@ -1695,7 +1605,7 @@ def llms_txt(by_lang, items):
            if n.lower() not in [m.lower() for m in langs.ALT_NAMES[:i]] and n not in langs.BRAND_ROOT]
     lines = [
         f"# {langs.BRAND}", "",
-        f"> {langs.BRAND}은 한국어 사용자를 위한 무료 외국어 독해 사이트이자 이메일 뉴스레터입니다. "
+        f"> {langs.BRAND}은 한국어 사용자를 위한 무료 외국어 독해 사이트입니다. "
         "매일 아침 영어, 일본어, 독일어 짧은 지문을 한 편씩 올리고, 지문마다 문장별 음성, 주요 단어, 한국어 모범 해석, 문법 체크 포인트를 함께 둡니다. "
         "지문은 AI가 초안을 쓰고 자동 검사(화면 표기 오류, 출처 없는 구체적 수치, 최근 지문과의 겹침 등)를 거쳐 올라갑니다. 기사를 바탕으로 쓴 날은 원출처를 페이지에 밝힙니다.", "",
         f"- 다른 표기: {', '.join(alt)}",
@@ -1720,7 +1630,7 @@ def llms_txt(by_lang, items):
         lines += ["", "## 주간 단어 복습"]
         lines += [f"- [{langs.LANGS[code]['name']} 주간 단어 복습, {rv[0]}]({SITE}/{code}/review/{rv[0]}/): 그 주 지문의 주요 단어 {rv[1]}개"
                   for code, rv in reviews]
-    lines += ["", "## 이용 방법", f"- [첫 화면과 자주 묻는 질문]({SITE}/): 구독 방법, 수준 안내",
+    lines += ["", "## 이용 방법", f"- [첫 화면과 자주 묻는 질문]({SITE}/): 매일 알림(앱), 수준 안내",
               "", "## Optional", f"- [사이트맵]({SITE}/sitemap.xml)", f"- [새 지문 피드(RSS)]({SITE}/rss.xml)",
               f"- [개인정보처리방침]({SITE}/privacy/)", ""]
     return "\n".join(lines)

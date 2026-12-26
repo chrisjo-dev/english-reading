@@ -13,35 +13,17 @@
   var AUTHORIZE = "https://kauth.kakao.com/oauth/authorize";
   var CALLBACK = location.origin + "/join/callback/";
   function $(id) { return document.getElementById(id); }
-  var age = $("agreeAge"), priv = $("agreePriv"), mailOpt = $("agreeMail"), adOpt = $("agreeAd"), all = $("agreeAll"), kakao = $("kakao"), google = $("google"), msg = $("msg");
+  var age = $("agreeAge"), priv = $("agreePriv"), adOpt = $("agreeAd"), all = $("agreeAll"), kakao = $("kakao"), google = $("google"), msg = $("msg");
   var login = !age;  // 로그인 화면: 동의는 콜백이 처음인 계정에만 받는다
   var q = new URLSearchParams(location.search);
   var next = A.safeNext(q.get("next") || "/");
   var from = q.get("from") || "";
   var busy = false;
-  // 받을 메일(시안 K21): 랜딩이나 지문 페이지에서 고른 언어와 수준을 채운다. 메일은 가입한 사람만 받는다.
-  var LANGS = { en: ["A2~B1", "B1~B2"], ja: ["N4~N5", "N3"], de: ["A2~B1", "B1~B2"] };
-  var mailLang = LANGS[q.get("lang")] ? q.get("lang") : "en";
-  var mailLevel = q.get("level") === "a" ? "a" : "b";
-  function paintPick() {
-    if (login) return;
-    [].forEach.call($("pickLang").children, function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === mailLang)); });
-    [].forEach.call($("pickLevel").children, function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === mailLevel)); });
-    $("rangeA").textContent = LANGS[mailLang][0]; $("rangeB").textContent = LANGS[mailLang][1];
-    $("mailPick").hidden = !mailOpt.checked;
-    // 이미 가입한 사람: 메일 받기를 골랐으면 고른 언어, 수준으로 마이페이지에서 바로 켠다(me.js)
-    var an = $("alreadyNext");
-    if (mailOpt.checked) {
-      an.textContent = "고른 설정으로 아침 메일 켜기";
-      an.href = "/me/?" + new URLSearchParams({ mail: "1", lang: mailLang, level: mailLevel }).toString() + "#mailcard";
-    } else { an.textContent = "이어서 공부하러 가기"; an.href = next; }
-  }
+  // 아침 메일은 2026-12 에 끝났다(시안 design/no-mail N03). 가입 화면은 필수 동의와 광고성 정보(선택)만 받는다
   if (!login) {
-    $("pickLang").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { mailLang = b.dataset.v; paintPick(); } });
-    $("pickLevel").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { mailLevel = b.dataset.v; paintPick(); } });
-    mailOpt.addEventListener("change", paintPick);
-    // 모두 동의(시안 K34): 필수 두 개와 선택(메일, 광고성 정보)을 한 번에. 하나라도 풀면 모두 동의도 풀린다
-    var boxes = [age, priv, mailOpt, adOpt].filter(Boolean);
+    $("alreadyNext").href = next;
+    // 모두 동의(시안 K34): 필수 두 개와 선택(광고성 정보)을 한 번에. 하나라도 풀면 모두 동의도 풀린다
+    var boxes = [age, priv, adOpt].filter(Boolean);
     if (all) {
       all.addEventListener("change", function () {
         boxes.forEach(function (x) { if (x.checked !== all.checked) { x.checked = all.checked; x.dispatchEvent(new Event("change")); } });
@@ -52,14 +34,6 @@
     $("alreadyNext").href = next;
     $("toJoin").href = "/join/?" + new URLSearchParams({ next: next }).toString();
   }
-  if (!login && q.get("mail") === "1") {
-    mailOpt.checked = true;
-    $("jStep").innerHTML = '아침 메일 받기 <span class="seat">선착순 100명 무료</span>';
-    $("jTitle").textContent = "가입하면 매일 아침 지문이 와요";
-    $("mailLabel").textContent = "매일 아침 지문 메일을 받을래요";
-    $("perk3").style.display = "none";  // .perk 의 display:flex 가 hidden 을 이긴다
-  }
-  paintPick();
 
   function say(text, err) { msg.textContent = text; msg.classList.toggle("err", !!err); msg.hidden = !text; }
   function agreed() { return login || (age.checked && priv.checked); }
@@ -84,14 +58,13 @@
     if (!agreed()) { need(true); return false; }
     return true;
   }
-  function here() {  // 지금 고른 메일 설정을 실은 이 화면 주소(밖 브라우저에서 그대로 이어지게)
+  function here() {  // 이 화면 주소(밖 브라우저에서 그대로 이어지게)
     var rq = { next: next };
     if (from) rq.from = from;
-    if (mailOpt && mailOpt.checked) { rq.mail = "1"; rq.lang = mailLang; rq.level = mailLevel; }
     return location.origin + (login ? "/login/?" : "/join/?") + new URLSearchParams(rq).toString();
   }
   function remember(p) {
-    try { localStorage.setItem(NEXT_KEY, JSON.stringify({ next: next, mail: !!(mailOpt && mailOpt.checked), ad: !!(adOpt && adOpt.checked), lang: mailLang, level: mailLevel, agreed: !login, at: Date.now() })); } catch (e) {}
+    try { localStorage.setItem(NEXT_KEY, JSON.stringify({ next: next, ad: !!(adOpt && adOpt.checked), agreed: !login, at: Date.now() })); } catch (e) {}
     try { localStorage.setItem(OIDC_KEY, JSON.stringify(p)); } catch (e) {}
   }
   function hex(buf) { return Array.prototype.map.call(new Uint8Array(buf), function (x) { return ("0" + x.toString(16)).slice(-2); }).join(""); }

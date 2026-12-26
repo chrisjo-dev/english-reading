@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { fireGtag } from "@/lib/gtag";
 import { readMe, type Me } from "@/lib/me";
 import { useLatest } from "./ref/latest";
-import { useJoinHref } from "./forms";
+import { APP_URL } from "./forms";
 
 // 위 메뉴(GNB) 시안 A(design/gnb-mobile G01, G02, G03). 지문 페이지와 같은 마크업, 같은 CSS(../app/gnb.css)를 쓴다.
 // 첫 화면은 언어가 정해지지 않아 칩 문구를 "언어"로 두고, 시트에는 언어별 단어 복습 줄을 넣지 않는다.
@@ -82,17 +82,6 @@ function dueToday(langs: Record<string, { latest?: string }>): { n: number; href
     return null;
   }
 }
-// 아침 메일 설정 설명: 마이페이지(me.js)가 이 기기에 남긴 dkh-me 의 ml(받을 언어), mo(받는 중). tools/gnb.py SCRIPT 와 같은 문구
-function mailNote(): string {
-  try {
-    const k = JSON.parse(localStorage.getItem("dkh-me") || "null") || {};
-    if (typeof k.mo !== "boolean") return "";
-    const names: Record<string, string> = { en: "영어", ja: "일본어", de: "독일어" };
-    return k.mo ? `${names[k.ml] || "영어"}, 매일 아침` : "받지 않는 중";
-  } catch {
-    return "";
-  }
-}
 // 고른 언어는 브라우저에 남긴다(tools/gnb.py SCRIPT, tools/hls.py auto_script 와 같은 키 hl)
 const keepLang = (v: string) => {
   try {
@@ -109,28 +98,17 @@ export default function Nav() {
   const latest = useLatest();
   const data = latest.langs;
   const enHref = latest.hl?.en;
-  // 로그인 여부(아침 메일 설정 줄)와 오늘 복습할 단어(이 기기 drill:v1, tools/gnb.py SCRIPT 와 같은 규칙)
+  // 로그인 여부와 오늘 복습할 단어(이 기기 drill:v1, tools/gnb.py SCRIPT 와 같은 규칙)
   const [signedIn, setSignedIn] = useState(false);
-  const [mailDesc, setMailDesc] = useState("");
-  const [mailOn, setMailOn] = useState(false);
   const [due, setDue] = useState<{ n: number; href: string } | null>(null);
   useEffect(() => {
     const on = readMe().on;
     setSignedIn(on);
-    setMailDesc(mailNote());
-    // 이미 메일을 받는 중이면 위 메뉴의 메일로 받기를 뺀다(tools/gnb.py SCRIPT 와 같다, 시안 U02)
-    try {
-      setMailOn(on && (JSON.parse(localStorage.getItem("dkh-me") || "null") || {}).mo === true);
-    } catch {
-      setMailOn(false);
-    }
     setDue(dueToday(data));
   }, [data]);
   // 열린 것: 언어 시트(칩) 또는 메뉴(☰, 시안 C design/gnb-mobile G13, G14). 둘 중 하나만 열린다
   const [panel, setPanel] = useState<"sheet" | "menu" | null>(null);
   const open = panel === "sheet";
-  // 메일로 받기는 아래 메일 칸으로 내리지 않고 바로 가입 화면으로(시안 K28b). 로그인했으면 마이페이지 메일 칸
-  const mailHref = useJoinHref("en", "b");
   const chip = useRef<HTMLButtonElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
   const burger = useRef<HTMLButtonElement>(null);
@@ -229,8 +207,8 @@ export default function Nav() {
               <Down />
             </span>
           </button>
-          <a className="gnb-tap gnb-mail" href={mailHref} hidden={mailOn}>
-            <span className="gnb-pill">메일로 받기</span>
+          <a className="gnb-tap gnb-mail" href={APP_URL} data-track="gnb.app">
+            <span className="gnb-pill">앱 받기</span>
           </a>
           <button
             ref={burger}
@@ -308,17 +286,6 @@ export default function Nav() {
         </div>
         <div className="gm-acct">
         <MeButton />
-        {signedIn && (
-          <a className="gm-row" id="gnb-mailset" href="/me/#mailcard">
-            <span>
-              아침 메일 설정
-              <small className="gm-d" id="gnb-mailset-d">
-                {mailDesc}
-              </small>
-            </span>
-            <Right />
-          </a>
-        )}
         </div>
         {/* 학습(시안 G21, G22). 첫 화면은 언어가 없어 오늘 복습할 단어와 내 해석 노트만 */}
         <p className="gm-sec">학습</p>

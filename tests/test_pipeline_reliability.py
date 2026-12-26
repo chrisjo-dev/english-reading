@@ -291,7 +291,7 @@ class TestMiniCronScript(unittest.TestCase):
     def test_script_mentions_fallback(self):
         text = self.SCRIPT.read_text(encoding="utf-8")
         self.assertIn("fallback.yml", text)
-        self.assertIn("catchup.yml", text)
+        self.assertNotIn("run catchup.yml", text)  # 아침 메일 끝(2026-12)
         self.assertIn("weekly.yml", text)
 
     def test_script_references_kst_hours(self):

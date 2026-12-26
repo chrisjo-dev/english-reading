@@ -257,14 +257,10 @@ test('checkTrack: 오류 비율 2배, 기록 끊김', async () => {
   assert.deepEqual(await checkTrack(TENV(), r.f, TAT(14)), ['rows']);
   r = trackFetch(stats({ rows: 600 }));
   assert.deepEqual(await checkTrack(TENV(), r.f, TAT(3)), [], '새벽은 견주지 않는다');
-  const env = TENV(); await env.ALERTS.put('late:2026-12-23', '1');
   r = trackFetch(stats({ rows: 100 }));
+  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(7)), [], '7시는 판정하지 않는다');
   r = trackFetch(stats({ rows: 100 }));
-  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(7)), [], '7시는 그 시간에 판정하지 않는다');
-  r = trackFetch(stats({ rows: 100 }));
-  assert.deepEqual(await checkTrack(env, r.f, TAT(9)), ['rows'], '발행이 늦은 날은 9시 판정에서 7시를 건너뛴다');
-  r = trackFetch(stats({ rows: 100 }));
-  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(9)), ['rows', 'rows7'], '발행이 제때면 9시 판정에서 7시도 본다');
+  assert.deepEqual(await checkTrack(ENV2(), r.f, TAT(9)), ['rows'], '9시 판정은 9시만 본다(7시 따로 보기는 메일을 끝내며 뺐다)');
 });
 
 test('funnelDrops: 방문 100 이상인 날, 앞 7일 평균의 70% 미만인 단계만', () => {

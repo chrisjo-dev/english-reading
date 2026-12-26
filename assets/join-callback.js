@@ -15,7 +15,7 @@
 
   var saved = null, oidc = null;
   try { saved = JSON.parse(localStorage.getItem(NEXT_KEY) || "null"); localStorage.removeItem(NEXT_KEY); } catch (e) {}
-  if (!saved || !(Date.now() - saved.at < NEXT_TTL)) saved = { next: "/", mail: false, agreed: false };  // 동의 여부를 모르면 동의 화면을 거친다
+  if (!saved || !(Date.now() - saved.at < NEXT_TTL)) saved = { next: "/", agreed: false };  // 동의 여부를 모르면 동의 화면을 거친다
   var next = A.safeNext(saved.next);
   try { oidc = JSON.parse(localStorage.getItem(OIDC_KEY) || "null"); localStorage.removeItem(OIDC_KEY); } catch (e) {}
 
@@ -36,10 +36,9 @@
     $("spin").hidden = true; $("errIc").hidden = false;
     $("title").textContent = kakaoDown ? "카카오 로그인 연결이 잠깐 안 돼요" : "로그인하지 못했어요";
     $("status").textContent = text;
-    // 다시 시도해도 가입 화면에서 고른 메일 받기와 언어, 수준이 그대로 남게 한다
+    // 다시 시도하면 온 화면(가입 또는 로그인)으로 돌려보낸다
     var rq = { next: next };
     var base = saved.agreed === false ? "/login/?" : "/join/?";  // 로그인 화면에서 왔으면 로그인 화면으로
-    if (saved.mail === true) { rq.mail = "1"; rq.lang = saved.lang || "en"; rq.level = saved.level || "b"; }
     $("retryLink").href = base + new URLSearchParams(rq).toString();
     // 카카오 토큰 교환(api Worker)이 안 되면(하루 한도, 횟수 제한, 장애) Worker 를 거치지 않는 Google 로그인을 먼저 권한다(시안 K30)
     if (kakaoDown) {
@@ -80,7 +79,7 @@
     return;
   }
 
-  var needEmail = false, mailDone = false, mailRetry = false, needAgree = false, needMarketing = false;
+  var needAgree = false, needMarketing = false;
   var n = count();
   if (n) $("status").textContent = "이 기기의 단어 기록 " + n + "개를 함께 옮기고 있어요.";
 
@@ -114,7 +113,7 @@
         if (!a.error) return c.rpc("set_marketing", { agree: saved.ad === true, src: "web", via: "signup", text_version: "m1" });
       }).then(function () {}, function () {}) : Promise.resolve();
       var nick = agree.then(function () {
-        return c.from("profiles").select("nickname, email, agreed_at").eq("user_id", uid).maybeSingle();
+        return c.from("profiles").select("nickname, agreed_at").eq("user_id", uid).maybeSingle();
       }).then(function (p) {
         if (p.error) throw p.error;
         if (!(p.data && p.data.agreed_at)) { needAgree = true; return; }
@@ -123,23 +122,9 @@
           if (!m.error && m.data && !m.data.marketing_asked_at) needMarketing = true;
         }, function () {});
         try { localStorage.setItem("dkh-me", JSON.stringify({ n: (p.data && p.data.nickname) || "" })); } catch (e) {}
-        // 가입 화면에서 메일 받기를 골랐으면 고른 언어, 수준과 함께 켠다(시안 K21).
-        // 주소가 없으면(카카오) 주소 적는 화면(K17), 있으면(Google) 가입 완료 화면(K24)으로 보낸다.
-        if (saved.mail === true) {
-          if (!(p.data && p.data.email)) needEmail = true; else mailDone = true;
-          return Promise.all([asked, c.from("profiles").update({
-            mail_opt_in: true,
-            mail_lang: ["en", "ja", "de"].indexOf(saved.lang) >= 0 ? saved.lang : "en",
-            mail_level: saved.level === "a" ? "a" : "b"
-          }).eq("user_id", uid).select("user_id").maybeSingle().then(function (u) {
-            if (u.error || !u.data) throw u.error || new Error("profile not updated");
-          })]);
-        }
         return asked;
       }).catch(function () {
         if (saved.agreed !== true) needAgree = true;  // 동의 기록을 읽지 못했으면 로그인 화면에서 온 사람은 동의 화면에서 다시 확인한다
-        // 메일 설정을 저장하지 못했으면 메일이 간다고 말하지 않고, 마이페이지가 고른 설정으로 한 번 더 켜게 한다(me.js)
-        if (saved.mail === true) { needEmail = false; mailDone = false; mailRetry = true; }
       });
       return Promise.all([A.logEvent(isNew ? "signup" : "login"), A.sync().catch(function () { return null; }), nick]);
     });
@@ -147,12 +132,11 @@
     $("title").textContent = "로그인했어요";
     $("status").textContent = "이어서 공부하러 가요.";
     var nq = "?" + new URLSearchParams({ next: next }).toString();
-    var mq = "?" + new URLSearchParams({ mail: "1", lang: saved.lang || "en", level: saved.level || "b" }).toString();
     if (needAgree) { location.replace("/join/agree/" + nq); return; }
-    if (needMarketing && !needEmail && !mailDone && !mailRetry) { location.replace("/join/marketing/" + nq); return; }
-    location.replace(mailRetry ? "/me/" + mq + "#mailcard" : needEmail ? "/join/email/" + nq : mailDone ? "/join/done/" + nq : next);
+    if (needMarketing) { location.replace("/join/marketing/" + nq); return; }
+    location.replace(next);
   }).catch(function (e) {
-    if (e && e.kakaoDown) fail("로그인 서버에 요청이 몰렸거나 연결이 끊겼어요. Google로 로그인하거나 잠시 뒤에 다시 해 주세요. 이 기기의 기록과 고른 메일 설정은 그대로 남아 있어요.", true);
+    if (e && e.kakaoDown) fail("로그인 서버에 요청이 몰렸거나 연결이 끊겼어요. Google로 로그인하거나 잠시 뒤에 다시 해 주세요. 이 기기의 기록은 그대로 남아 있어요.", true);
     else fail("로그인을 마치지 못했어요. 이 기기의 기록은 그대로 남아 있어요.", false, e && /^exchange/.test(e.message || "") ? "exchange" : e && e.name === "TypeError" ? "network" : "other");
   });
 })();
