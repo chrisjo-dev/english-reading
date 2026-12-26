@@ -910,7 +910,7 @@ def hub_faq(lang, days):
         lab = L.get('level_a_label', '기초 A2~B1').removeprefix('기초 ')
         lv += (" 같은 이야기를 쉽게 쓴" if n == len(days) else f" {len(days)}편 중 {n}편은 같은 이야기를 쉽게 쓴") + f" 기초 판({lab})도 함께 있어요."
     return [("어느 수준에 맞나요?", lv),
-            ("해석과 음성도 있나요?", "문장마다 음성, 끊어 읽기, 모범 해석이 있고 핵심 단어도 정리돼 있어요."),
+            ("해석과 음성도 있나요?", "문장마다 원어민 음성, 끊어 읽기, 모범 해석이 있고 핵심 단어도 정리돼 있어요."),
             ("정말 무료인가요?", "네, 가입 없이 모든 지문을 읽을 수 있어요. 가입하면 단어 복습 기록이 남아요.")]
 
 
@@ -944,8 +944,8 @@ def rebuild_lists(lang):
     )
     faq = hub_faq(lang, days)
     nb = basic_count(lang, days) if L.get("levels") else 0
-    facts = [f"지문 {len(entries)}편", level_text(lang, days)] + ([f"{L.get('level_a_label', '기초 A2~B1')} 판 {nb}편"] if nb else []) + ["음성", "해석과 핵심 단어"]
-    lead = f"매일 아침 새 {L['name']} 지문이 올라와요. {level_text(lang, days)} 수준이고, 문장마다 음성과 해석이 있어 가입 없이 무료로 읽어요."
+    facts = [f"지문 {len(entries)}편", level_text(lang, days)] + ([f"{L.get('level_a_label', '기초 A2~B1')} 판 {nb}편"] if nb else []) + ["원어민 음성", "해석과 핵심 단어"]
+    lead = f"매일 아침 새 {L['name']} 지문이 올라와요. {level_text(lang, days)} 수준이고, 문장마다 원어민 음성과 해석이 있어 가입 없이 무료로 읽어요."
     pages = [(ROOT / lang, "./", "../", f"{L['name']} 독해 지문 모음", entries, None),
              (ROOT / lang / "archive", "../", "../../", f"{L['name']} 지난 지문", entries, None)]
     pages += [(ROOT / lang / c, "../", "../../", f"{thumb.CATS[c][0]} {L['name']} 독해 지문", [e for e in entries if e["cat"] == c], c) for c in cats]
@@ -980,7 +980,7 @@ def rebuild_lists(lang):
         if cat:
             cname = thumb.CATS[cat][0]
             lv = level_text(lang, [e["day"] for e in rows])
-            meta_desc_raw = f"{cname} 분야 {lv} {L['name']} 독해 지문 {len(rows)}편. 문장마다 음성과 해석, 핵심 단어가 있고 무료로 읽어요."
+            meta_desc_raw = f"{cname} 분야 {lv} {L['name']} 독해 지문 {len(rows)}편. 문장마다 원어민 음성과 해석, 핵심 단어가 있고 무료로 읽어요."
             canonical = page_url = f"{SITE}/{lang}/{cat}/"
             intro = meta_desc_raw
             extra = f'  <nav class="topics" aria-label="분야">{topic_links(lang, cats, counts, cat, "../")}</nav>\n'
