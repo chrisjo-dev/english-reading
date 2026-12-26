@@ -101,7 +101,7 @@
   .gs-review > svg { width: 20px; height: 20px; color: #6b7684; }
   /* 키보드 포커스 테두리는 줄 모양(둥근 16px) 안쪽에 그린다 */
   .gnb-sheet .gs-tx:focus-visible, .gnb-sheet .gs-review:focus-visible { outline-offset: -2px; border-radius: 16px; }
-  /* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 메일로 받기는 위 메뉴에 그대로 */
+  /* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 앱 받기는 위 메뉴에 그대로 */
   .gnb-burger .gnb-pill { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; color: #191f28; }
   .gnb-burger .gnb-pill svg { width: 22px; height: 22px; }
   .gnb-burger:hover .gnb-pill, .gnb-burger[aria-expanded="true"] .gnb-pill { background: #f2f4f6; }
@@ -123,7 +123,6 @@
   .gnb-menu .gnb-me .gm-t { display: block; }
   .gnb-menu .gnb-me:not(.in) .gm-t::after { content: "Keep your word history across devices"; display: block; margin-top: 2px; font-size: 12.5px; font-weight: 500; color: #6b7684; }
   .gnb-menu .gnb-me.in .gnb-pill { background: none; }
-  .gm-acct #gnb-mailset { padding-left: 64px; border-top: 1px solid #eceef1; }
   .gnb-menu .gnb-me.in .gm-ic { display: none; }
   .gnb-menu .gnb-me .gm-av { width: 36px; height: 36px; }
   .gnb-menu .gnb-me .gm-b { position: static; margin-left: auto; height: 22px; padding: 0 8px; gap: 3px; border: 0; box-shadow: none; background: #ffeeee; font-size: 12px; }
@@ -199,7 +198,7 @@
   <div class="gs-handle"></div>
   <p class="gs-title" id="gnb-sheet-h">Which language are you learning?</p>
   <p class="gs-hint">Tap a language to open today’s reading with English notes</p>
-  <div class="gs-row"><a class="gs-tx" href="/ja/2026-12-25/en/"><span class="gs-badge" aria-hidden="true">JA</span><span class="gs-tt"><span class="gs-nm">Japanese</span><span class="gs-ds">JLPT N3, today: A Rock from the Moon&#x27;s Mantle</span></span></a></div>
+  <div class="gs-row"><a class="gs-tx" href="/ja/2026-12-26/en/"><span class="gs-badge" aria-hidden="true">JA</span><span class="gs-tt"><span class="gs-nm">Japanese</span><span class="gs-ds">JLPT N3, today: A Day Trip to Nara, Where Deer Bow</span></span></a></div>
   <div class="gs-row on"><a class="gs-tx" href="/de/2026-12-26/en/" aria-current="true"><span class="gs-badge" aria-hidden="true">DE</span><span class="gs-tt"><span class="gs-nm">German<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="gs-ds">B1~B2, today: Bamberg&#x27;s old town hall on the river</span></span></a></div>
 </div>
 <div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="en">
