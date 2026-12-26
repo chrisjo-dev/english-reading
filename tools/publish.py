@@ -985,7 +985,10 @@ def rebuild_lists(lang):
             intro = meta_desc_raw
             extra = f'  <nav class="topics" aria-label="분야">{topic_links(lang, cats, counts, cat, "../")}</nav>\n'
             ld = ld_script([{"@type": "CollectionPage", "@id": f"{canonical}#page", "url": canonical, "name": title, "description": meta_desc_raw,
-                             "inLanguage": "ko-KR", "isPartOf": {"@id": WEBSITE_ID}, "publisher": {"@id": ORG_ID}},
+                             "inLanguage": "ko-KR", "isPartOf": {"@id": WEBSITE_ID}, "publisher": {"@id": ORG_ID},
+                             "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": min(len(rows), LIST_LD_SIZE),
+                                            "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{SITE}/{lang}/{e['day']}/", "name": e["topic"]}
+                                                                for i, e in enumerate(rows[:LIST_LD_SIZE], 1)]}},
                             crumbs_ld((langs.BRAND, f"{SITE}/"), (f"{L['name']} 독해 지문 모음", f"{SITE}/{lang}/"), (cname, canonical)), *site_nodes()])
         else:
             meta_desc_raw = f"{lead} 지금까지 {len(entries)}편 수록." if hub else f"{L['intro']} 지금까지 {len(entries)}편 수록."
@@ -1707,9 +1710,17 @@ def llms_txt(by_lang, items):
     ]
     for code in by_lang:
         L = langs.LANGS[code]
-        lv = L["level"] + (f" ({L['level_a_label']})" if L.get("levels") and L.get("level_a_label") else
-                          (" (기초 A2~B1)" if L.get("levels") else ""))
-        lines.append(f"- [{L['name']} 지문 목록]({SITE}/{code}/): {lv} {L['name']} 읽기, 지금까지 {len(by_lang[code])}편")
+        days = by_lang[code]
+        lines.append(f"- [{L['name']} 독해 지문 모음]({SITE}/{code}/): {level_text(code, days)} {L['name']} 읽기, 지금까지 {len(days)}편"
+                     + (f", 기초 판 {basic_count(code, days)}편" if L.get("levels") else ""))
+    lines += ["", "## 분야별 지문"]
+    for code in by_lang:
+        cnt = {}
+        for d in by_lang[code]:
+            c = entry(code, d)["cat"]
+            if c in thumb.CATS:
+                cnt[c] = cnt.get(c, 0) + 1
+        lines += [f"- [{thumb.CATS[c][0]} {langs.LANGS[code]['name']} 독해 지문]({SITE}/{code}/{c}/): {n}편" for c, n in sorted(cnt.items(), key=lambda x: -x[1])]
     lines += ["", "## 최근 지문"]
     for code in by_lang:
         for i in [i for i in items if i["lang"] == code][:7]:

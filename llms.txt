@@ -8,9 +8,24 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 지문 목록](https://dokhaehanip.com/en/): B1~B2 (기초 A2~B1) 영어 읽기, 지금까지 85편
-- [일본어 지문 목록](https://dokhaehanip.com/ja/): JLPT N3 (기초 N4~N5) 일본어 읽기, 지금까지 84편
-- [독일어 지문 목록](https://dokhaehanip.com/de/): B1~B2 (기초 A2~B1) 독일어 읽기, 지금까지 60편
+- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 85편, 기초 판 65편
+- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 84편, 기초 판 59편
+- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 60편, 기초 판 60편
+
+## 분야별 지문
+- [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 19편
+- [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 18편
+- [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 16편
+- [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
+- [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 9편
+- [미래 영어 독해 지문](https://dokhaehanip.com/en/future/): 7편
+- [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 51편
+- [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 22편
+- [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
+- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 30편
+- [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 20편
+- [과학 독일어 독해 지문](https://dokhaehanip.com/de/science/): 9편
+- [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
 
 ## 최근 지문
 - [영어, 2026-12-26, 옷장 정리 중 찾은 옛 편지 상자](https://dokhaehanip.com/en/2026-12-26/)

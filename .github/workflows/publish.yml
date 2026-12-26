@@ -358,3 +358,9 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+
+      # 배포가 끝나면 새 주소를 IndexNow 로 알린다(tools/indexnow.py). 실패해도 배포 결과는 그대로다
+      - name: IndexNow
+        if: steps.deploy.outcome == 'success' || steps.deploy_retry.outcome == 'success'
+        continue-on-error: true
+        run: python tools/indexnow.py
