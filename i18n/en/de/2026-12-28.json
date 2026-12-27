@@ -1,0 +1,462 @@
+{
+  "title_ko": "Germany's new e-scooter rules",
+  "summary_ko": "A B1-B2 German text about the e-scooter rules that change in Germany in the new year. From 1 March, scooters will largely be treated like bicycles, and the fines for riding on the pavement or riding two at a time rise to 25 euros.",
+  "topic": "E-scooter rules",
+  "chips": [
+    "6 sentences",
+    "Mostly B1",
+    "2 B2 sentences",
+    "About 4 min"
+  ],
+  "keywords": [
+    "e-scooters",
+    "traffic rules",
+    "fines",
+    "everyday news"
+  ],
+  "words": [
+    [
+      "Regel",
+      "rule (feminine die, plural Regeln)"
+    ],
+    [
+      "Alltag",
+      "everyday life (masculine der)"
+    ],
+    [
+      "Straßenverkehr",
+      "road traffic (masculine der)"
+    ],
+    [
+      "behandeln",
+      "to treat"
+    ],
+    [
+      "Ampel",
+      "traffic light (feminine die, plural Ampeln)"
+    ],
+    [
+      "Pfeil",
+      "arrow (masculine der, plural Pfeile)"
+    ],
+    [
+      "abbiegen",
+      "to turn (off)"
+    ],
+    [
+      "Blinker",
+      "turn signal, indicator (masculine der, plural Blinker)"
+    ],
+    [
+      "anzeigen",
+      "to indicate, to signal"
+    ],
+    [
+      "Gehweg",
+      "pavement, sidewalk (masculine der, plural Gehwege)"
+    ],
+    [
+      "Bußgeld",
+      "fine (neuter das, plural Bußgelder)"
+    ],
+    [
+      "bisher",
+      "until now, so far"
+    ]
+  ],
+  "points": [
+    {
+      "title": "werden + infinitive: Futur I for upcoming rules",
+      "body": "`werden alle ab 2027 neu zugelassenen Roller Blinker haben müssen` means 'all scooters newly registered from 2027 will have to have turn signals'. `werden` takes the second position and the infinitive goes to the end. Here a modal verb is added, so two infinitives stand side by side at the end: `haben müssen`. News texts often use this to announce changes that are already decided."
+    },
+    {
+      "title": "sowohl ... als auch: when both apply",
+      "body": "`sowohl beim Fahren auf dem Gehweg als auch dann, wenn mehr als eine Person auf dem Roller steht` means 'both when riding on the pavement and when more than one person stands on the scooter'. `sowohl` comes before the first item and `als auch` before the second, stressing that both cases apply. As here, the second item can even be a `wenn` clause."
+    }
+  ],
+  "answers": [
+    "In the new year, several rules change in Germany for e-scooters, which have become part of everyday life in many cities.",
+    "According to the dpa news agency, from 1 March scooters will largely be treated like bicycles in road traffic.",
+    "Anyone standing at a red light on an e-scooter may then turn right at a green arrow, just like cyclists.",
+    "In addition, all scooters newly registered from 2027 will have to have turn signals, so riders will no longer have to signal their direction with their arm.",
+    "It gets more expensive both for riding on the pavement and when more than one person stands on the scooter.",
+    "In both cases the fine rises to 25 euros, whereas until now you only had to pay 15 or even just 5 euros."
+  ],
+  "advanced": [
+    {
+      "word": "weitgehend",
+      "meaning": "largely, to a great extent",
+      "confuse": "`weitgehend` means 'almost entirely'; `weit` means 'far'",
+      "example": "Die neuen Regeln gelten **weitgehend** auch für Lastenräder.",
+      "example_ko": "The new rules largely apply to cargo bikes as well."
+    },
+    {
+      "word": "zulassen",
+      "meaning": "to register (a vehicle), to approve",
+      "confuse": "`zulassen` is to officially permit or register; `lassen` means 'to let, to have done'",
+      "example": "Das Auto wurde erst im Herbst **zugelassen**.",
+      "example_ko": "The car was only registered in the autumn."
+    },
+    {
+      "word": "Verstoß",
+      "meaning": "violation, breach (masculine der, plural Verstöße)",
+      "confuse": "`Verstoß` is breaking a rule; `Stoß` means 'push, bump'",
+      "example": "Bei einem **Verstoß** gegen die Regel droht ein Bußgeld.",
+      "example_ko": "If you break the rule, you may get a fine."
+    },
+    {
+      "word": "Fahrbahn",
+      "meaning": "roadway, carriageway (feminine die, plural Fahrbahnen)",
+      "confuse": "`Fahrbahn` is where cars drive; `Gehweg` is where people walk",
+      "example": "Ohne Radweg müssen E-Scooter auf der **Fahrbahn** fahren.",
+      "example_ko": "Without a bike lane, e-scooters have to ride on the road."
+    },
+    {
+      "word": "verschärfen",
+      "meaning": "to tighten, to make stricter",
+      "confuse": null,
+      "example": "Die Stadt will die Kontrollen im Winter **verschärfen**.",
+      "example_ko": "The city wants to step up checks in winter."
+    },
+    {
+      "word": "Vorschrift",
+      "meaning": "regulation, rule (feminine die, plural Vorschriften)",
+      "confuse": "`Vorschrift` is an official rule to follow; `Vorschlag` means 'suggestion'",
+      "example": "Nach der neuen **Vorschrift** braucht jeder Roller ein Licht.",
+      "example_ko": "Under the new regulation, every scooter needs a light."
+    },
+    {
+      "word": "ausstatten",
+      "meaning": "to equip, to fit",
+      "confuse": "`ausstatten` is to fit with equipment; `ausstellen` means 'to exhibit, to issue'",
+      "example": "Viele Leihroller sind schon mit Blinkern **ausgestattet**.",
+      "example_ko": "Many rental scooters already have turn signals."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Im neuen Jahr ändern sich in Deutschland mehrere **Regeln** für E-Scooter, die in vielen Städten zum **Alltag** gehören.",
+      "b2": false,
+      "chunks": [
+        [
+          "Im neuen Jahr",
+          "In the new year"
+        ],
+        [
+          "ändern sich",
+          "change"
+        ],
+        [
+          "in Deutschland",
+          "in Germany"
+        ],
+        [
+          "mehrere **Regeln** für E-Scooter,",
+          "several rules for e-scooters,"
+        ],
+        [
+          "die in vielen Städten",
+          "which in many cities"
+        ],
+        [
+          "zum **Alltag** gehören.",
+          "have become everyday life."
+        ]
+      ]
+    },
+    {
+      "en": "Ab dem 1. März werden die Roller im **Straßenverkehr** weitgehend wie Fahrräder **behandelt**, berichtet die Nachrichtenagentur dpa.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ab dem 1. März",
+          "From 1 March"
+        ],
+        [
+          "werden die Roller",
+          "scooters"
+        ],
+        [
+          "im **Straßenverkehr**",
+          "in road traffic"
+        ],
+        [
+          "weitgehend wie Fahrräder **behandelt**,",
+          "are largely treated like bicycles,"
+        ],
+        [
+          "berichtet die Nachrichtenagentur dpa.",
+          "reports the dpa news agency."
+        ]
+      ]
+    },
+    {
+      "en": "Wer mit einem E-Scooter an einer roten **Ampel** steht, darf dann wie Radfahrer beim grünen **Pfeil** rechts **abbiegen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wer mit einem E-Scooter",
+          "Anyone on an e-scooter"
+        ],
+        [
+          "an einer roten **Ampel** steht,",
+          "standing at a red light"
+        ],
+        [
+          "darf dann",
+          "may then"
+        ],
+        [
+          "wie Radfahrer",
+          "like cyclists"
+        ],
+        [
+          "beim grünen **Pfeil**",
+          "at a green arrow"
+        ],
+        [
+          "rechts **abbiegen**.",
+          "turn right."
+        ]
+      ]
+    },
+    {
+      "en": "Außerdem werden alle ab 2027 neu zugelassenen Roller **Blinker** haben müssen, sodass Fahrer die Richtung nicht mehr mit dem Arm **anzeigen** müssen.",
+      "b2": true,
+      "chunks": [
+        [
+          "Außerdem werden",
+          "In addition,"
+        ],
+        [
+          "alle ab 2027 neu zugelassenen Roller",
+          "all scooters newly registered from 2027"
+        ],
+        [
+          "**Blinker** haben müssen,",
+          "will have to have turn signals,"
+        ],
+        [
+          "sodass Fahrer die Richtung",
+          "so riders their direction"
+        ],
+        [
+          "nicht mehr mit dem Arm",
+          "no longer with their arm"
+        ],
+        [
+          "**anzeigen** müssen.",
+          "have to signal."
+        ]
+      ]
+    },
+    {
+      "en": "Teurer wird es sowohl beim Fahren auf dem **Gehweg** als auch dann, wenn mehr als eine Person auf dem Roller steht.",
+      "b2": true,
+      "chunks": [
+        [
+          "Teurer wird es",
+          "It gets more expensive"
+        ],
+        [
+          "sowohl beim Fahren",
+          "both for riding"
+        ],
+        [
+          "auf dem **Gehweg**",
+          "on the pavement"
+        ],
+        [
+          "als auch dann,",
+          "and also"
+        ],
+        [
+          "wenn mehr als eine Person",
+          "when more than one person"
+        ],
+        [
+          "auf dem Roller steht.",
+          "stands on the scooter."
+        ]
+      ]
+    },
+    {
+      "en": "Das **Bußgeld** steigt in beiden Fällen auf 25 Euro, während man **bisher** nur 15 oder sogar nur 5 Euro zahlen musste.",
+      "b2": false,
+      "chunks": [
+        [
+          "Das **Bußgeld** steigt",
+          "The fine rises"
+        ],
+        [
+          "in beiden Fällen",
+          "in both cases"
+        ],
+        [
+          "auf 25 Euro,",
+          "to 25 euros,"
+        ],
+        [
+          "während man **bisher**",
+          "whereas until now you"
+        ],
+        [
+          "nur 15 oder sogar nur 5 Euro",
+          "only 15 or even just 5 euros"
+        ],
+        [
+          "zahlen musste.",
+          "had to pay."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "In many cities, e-scooters are part of everyday life, and now new rules are coming.",
+        "From 1 March, they will be treated almost like bicycles in road traffic.",
+        "They may then turn right at a red light when there is a green arrow.",
+        "From 2027, new scooters need turn signals to show the direction.",
+        "Riding on the pavement or two people on one scooter becomes more expensive.",
+        "Then a 25-euro fine is charged in both cases; until now it was less."
+      ],
+      "sentences": [
+        {
+          "en": "In vielen Städten gehören E-Scooter zum **Alltag**, und jetzt kommen neue **Regeln**.",
+          "chunks": [
+            [
+              "In vielen Städten",
+              "In many cities"
+            ],
+            [
+              "gehören E-Scooter",
+              "e-scooters belong"
+            ],
+            [
+              "zum **Alltag**,",
+              "to everyday life,"
+            ],
+            [
+              "und jetzt kommen",
+              "and now come"
+            ],
+            [
+              "neue **Regeln**.",
+              "new rules."
+            ]
+          ]
+        },
+        {
+          "en": "Ab dem 1. März werden sie im **Straßenverkehr** fast wie Fahrräder **behandelt**.",
+          "chunks": [
+            [
+              "Ab dem 1. März",
+              "From 1 March"
+            ],
+            [
+              "werden sie",
+              "they are"
+            ],
+            [
+              "im **Straßenverkehr**",
+              "in road traffic"
+            ],
+            [
+              "fast wie Fahrräder **behandelt**.",
+              "treated almost like bicycles."
+            ]
+          ]
+        },
+        {
+          "en": "An einer roten **Ampel** dürfen sie dann beim grünen **Pfeil** rechts **abbiegen**.",
+          "chunks": [
+            [
+              "An einer roten **Ampel**",
+              "At a red light"
+            ],
+            [
+              "dürfen sie dann",
+              "they may then"
+            ],
+            [
+              "beim grünen **Pfeil**",
+              "at a green arrow"
+            ],
+            [
+              "rechts **abbiegen**.",
+              "turn right."
+            ]
+          ]
+        },
+        {
+          "en": "Neue Roller brauchen ab 2027 **Blinker**, um die Richtung **anzuzeigen**.",
+          "chunks": [
+            [
+              "Neue Roller brauchen",
+              "New scooters need"
+            ],
+            [
+              "ab 2027",
+              "from 2027"
+            ],
+            [
+              "**Blinker**,",
+              "turn signals,"
+            ],
+            [
+              "um die Richtung **anzuzeigen**.",
+              "to show the direction."
+            ]
+          ]
+        },
+        {
+          "en": "Das Fahren auf dem **Gehweg** oder zu zweit auf einem Roller wird teurer.",
+          "chunks": [
+            [
+              "Das Fahren",
+              "Riding"
+            ],
+            [
+              "auf dem **Gehweg**",
+              "on the pavement"
+            ],
+            [
+              "oder zu zweit",
+              "or two at a time"
+            ],
+            [
+              "auf einem Roller",
+              "on one scooter"
+            ],
+            [
+              "wird teurer.",
+              "becomes more expensive."
+            ]
+          ]
+        },
+        {
+          "en": "Dann werden in beiden Fällen 25 Euro **Bußgeld** gefordert, **bisher** war es weniger.",
+          "chunks": [
+            [
+              "Dann werden",
+              "Then"
+            ],
+            [
+              "in beiden Fällen",
+              "in both cases"
+            ],
+            [
+              "25 Euro **Bußgeld** gefordert,",
+              "a 25-euro fine is charged,"
+            ],
+            [
+              "**bisher** war es weniger.",
+              "before it was less."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
