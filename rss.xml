@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>독일어 독해 지문 B1~B2: 새해에 바뀌는 전동 킥보드 규칙</title>
+    <link>https://dokhaehanip.com/de/2026-12-28/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-28/</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 새해에 바뀌는 전동 킥보드 규칙. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>영어 독해 지문 B1~B2: 연말에 맡은 새 동료 교육</title>
     <link>https://dokhaehanip.com/en/2026-12-27/</link>
@@ -238,14 +246,6 @@
     <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 동굴에서 찾은 세계 최대 나가코무시. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>독일어 독해 지문 B1~B2: 언 땅의 탄소를 메우는 북극 식물</title>
-    <link>https://dokhaehanip.com/de/2026-12-18/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-18/</guid>
-    <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 언 땅의 탄소를 메우는 북극 식물. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>

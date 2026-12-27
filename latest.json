@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "words_total": 2114,
+ "date": "2026-12-28",
+ "words_total": 2126,
  "langs": {
   "en": {
    "count": 86,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 61,
-   "latest": "2026-12-27",
-   "topic": "남은 음식",
+   "count": 62,
+   "latest": "2026-12-28",
+   "topic": "전동 킥보드 규칙",
    "sentences": [
-    "In den stillen Tagen zwischen den Jahren ist mein **Kühlschrank** noch voll mit **Resten** vom großen Weihnachtsessen meiner Familie.",
-    "Weil ich das gute Essen nicht **wegwerfen** möchte, lade ich meine **Nachbarin** ein, die über die Feiertage allein geblieben ist.",
-    "Aus Rotkohl, Klößen und dem übrigen Braten machen wir zusammen einen **Auflauf** und **reiben** viel Käse darüber.",
-    "Den Auflauf lassen wir eine halbe Stunde im **Ofen** backen, während es im **Treppenhaus** schon nach Plätzchen duftet."
+    "Im neuen Jahr ändern sich in Deutschland mehrere **Regeln** für E-Scooter, die in vielen Städten zum **Alltag** gehören.",
+    "Ab dem 1. März werden die Roller im **Straßenverkehr** weitgehend wie Fahrräder **behandelt**, berichtet die Nachrichtenagentur dpa.",
+    "Wer mit einem E-Scooter an einer roten **Ampel** steht, darf dann wie Radfahrer beim grünen **Pfeil** rechts **abbiegen**.",
+    "Außerdem werden alle ab 2027 neu zugelassenen Roller **Blinker** haben müssen, sodass Fahrer die Richtung nicht mehr mit dem Arm **anzeigen** müssen."
    ],
    "chips": [
     "6문장",
@@ -160,55 +160,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "연말연시 사이의 조용한 날들, 제 냉장고는 아직 우리 가족의 성대한 성탄 식사에서 남은 음식으로 가득합니다.",
+   "answer": "새해에 독일에서는 많은 도시에서 일상이 된 전동 킥보드에 관한 여러 규칙이 바뀝니다.",
    "words": [
     [
-     "Kühlschrank",
-     "냉장고 (남성 der, 복수 Kühlschränke)"
+     "Regel",
+     "규칙 (여성 die, 복수 Regeln)"
     ],
     [
-     "Rest",
-     "나머지, 남은 음식 (남성 der, 복수 Reste)"
+     "Alltag",
+     "일상 (남성 der)"
     ],
     [
-     "wegwerfen",
-     "버리다"
+     "Straßenverkehr",
+     "도로 교통 (남성 der)"
     ],
     [
-     "Nachbarin",
-     "(여자) 이웃 (여성 die, 복수 Nachbarinnen)"
+     "behandeln",
+     "다루다, 취급하다"
     ],
     [
-     "Auflauf",
-     "그라탱 (남성 der, 복수 Aufläufe)"
+     "Ampel",
+     "신호등 (여성 die, 복수 Ampeln)"
     ],
     [
-     "reiben",
-     "(강판에) 갈다"
+     "Pfeil",
+     "화살표 (남성 der, 복수 Pfeile)"
     ],
     [
-     "Ofen",
-     "오븐 (남성 der, 복수 Öfen)"
+     "abbiegen",
+     "방향을 틀다, 꺾다"
     ],
     [
-     "Treppenhaus",
-     "계단실 (중성 das, 복수 Treppenhäuser)"
+     "Blinker",
+     "방향 지시등 (남성 der, 복수 Blinker)"
     ],
     [
-     "Einladung",
-     "초대 (여성 die, 복수 Einladungen)"
+     "anzeigen",
+     "표시하다, 알리다"
     ],
     [
-     "Butterbrot",
-     "버터빵 (중성 das, 복수 Butterbrote)"
+     "Gehweg",
+     "인도, 보도 (남성 der, 복수 Gehwege)"
     ],
     [
-     "Abschied",
-     "작별 (남성 der, 복수 Abschiede)"
+     "Bußgeld",
+     "범칙금, 과태료 (중성 das, 복수 Bußgelder)"
     ],
     [
-     "verabreden",
-     "(만날) 약속을 하다"
+     "bisher",
+     "지금까지"
     ]
    ],
    "review": {
@@ -219,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-28",
+   "topic": "전동 킥보드 규칙"
+  },
   {
    "lang": "en",
    "day": "2026-12-27",
@@ -318,14 +323,9 @@
    "lang": "ja",
    "day": "2026-12-21",
    "topic": "도쿄 첫눈"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-21",
-   "topic": "내 용기 포장"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-27/en/"
+  "en": "/de/2026-12-28/en/"
  }
 }
