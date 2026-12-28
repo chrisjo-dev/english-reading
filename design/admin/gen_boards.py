@@ -1,17 +1,18 @@
-"""독해한입 어드민 목업 보드 A01~A11을 만든다. 숫자는 모두 예시다.
-계획: docs/funnel-analytics-plan.md 11절. 돌리기: python3 design/admin/gen_boards.py
+"""독해한입 어드민 목업 보드 A01~A11과 D01(진단)을 만든다. 숫자는 모두 예시다.
+계획: docs/funnel-analytics-plan.md 11절, 진단 D01은 docs/admin-diagnosis-plan.md. 돌리기: python3 design/admin/gen_boards.py
 """
 import pathlib
 
 OUT = pathlib.Path(__file__).resolve().parent / "boards"
 
 NAV = [
+    ("D01-Diagnosis.html", "진단"),
     ("A01-WebFunnel.html", "웹 퍼널"), ("A02-AppFunnel.html", "앱 퍼널"), ("A03-Passages.html", "지문별"),
     ("A04-Join.html", "가입 안"), ("A05-Daily.html", "날짜별과 재방문"), ("A06-Clicks.html", "누른 곳"),
     ("A07-Mail.html", "메일"), ("A08-Problems.html", "문제 있는 곳"), ("A09-Journey.html", "한 사람의 여정"),
     ("A10-Realtime.html", "실시간"), ("A11-Alerts.html", "알림과 바뀐 시점"),
 ]
-GROUPS = {0: "흐름", 4: "추이", 7: "문제와 사람", 9: "운영"}
+GROUPS = {1: "흐름", 5: "추이", 8: "문제와 사람", 10: "운영"}
 
 
 def page(file, title, body, picks=True, note="예시 숫자, 기기 기준, 운영자와 시험과 봇 뺌"):
@@ -350,4 +351,163 @@ page("A11-Alerts.html", "알림과 바뀐 시점",
                     ["12/19 18:02", "코드 배포", "노래방 하이라이트(PR 85)", "자동(note.yml)", '<a class="link">전후 7일 비교</a>'],
                     ["12/18 10:00", "홍보", "스레드 홍보 시작", "손으로", '<a class="link">전후 7일 비교</a>']], num_from=9)
              + '<p class="sub" style="margin-top:10px"><span class="pick">+ 바뀐 시점 넣기</span></p>'))
+# D01 진단 ------------------------------------------------------------------
+# 정의서: docs/admin-diagnosis-plan.md. 평균은 화면 전체(웹과 앱 합쳐 보기), 숫자는 모두 예시.
+AVG = {"read": 41, "d1": 29, "d7": 38}
+NEED = '<span class="note">입력</span>'
+DAYS = [0, 1, 3, 7, 14, 30]
+
+
+def vs(v, avg, unit="%"):
+    """평균보다 5%p 넘게 낮으면 coral, 넘게 높으면 파랑 글씨(정의서 5절)."""
+    if v < avg - 5:
+        return f"<span class=bad>{v}{unit}</span>"
+    if v > avg + 5:
+        return f"<span class=up>{v}{unit}</span>"
+    return f"{v}{unit}"
+
+
+def end_labels(items, top=12, bottom=262, gap=15):
+    """items: [(x, y, 글, 색)]. 같은 x 끝에 놓는 이름표를 gap 이상 벌리되 [top, bottom] 안에 둔다.
+    아래로 밀다 bottom 을 넘으면 위로 올린다."""
+    out = []
+    for x in sorted({i[0] for i in items}):
+        col = sorted((i for i in items if i[0] == x), key=lambda i: i[1])
+        ys = [max(top, c[1]) for c in col]
+        for k in range(1, len(ys)):
+            ys[k] = max(ys[k], ys[k - 1] + gap)
+        ys[-1] = min(ys[-1], bottom)
+        for k in range(len(ys) - 2, -1, -1):
+            ys[k] = min(ys[k], ys[k + 1] - gap)
+        for (_, _, text, color), y in zip(col, ys):
+            out.append(f'<text x="{x + 10}" y="{y:.0f}" font-size="12" font-weight="700" fill="{color}" '
+                       f'paint-order="stroke" stroke="#fff" stroke-width="3">{text}</text>')
+    return "".join(out)
+
+
+def curve_svg(series, within):
+    """series: [(이름, 색, [0, 1, 3, 7, 14, 30일 값 또는 None])]. within: 평균 N일 안 값."""
+    W, H, x0, step = 720, 290, 60, 100
+    X = lambda i: x0 + i * step
+    Y = lambda p: 250 - p * 2.2
+    g = []
+    for p in (0, 25, 50, 75, 100):
+        g.append(f'<line x1="{x0}" y1="{Y(p):.0f}" x2="{X(5)}" y2="{Y(p):.0f}" stroke="var(--line)"/>'
+                 f'<text x="{x0 - 10}" y="{Y(p) + 4:.0f}" font-size="11" text-anchor="end" fill="var(--muted)">{p}%</text>')
+    for i, d in enumerate(DAYS):
+        g.append(f'<text x="{X(i)}" y="282" font-size="12" text-anchor="middle" fill="var(--muted)">{d}일</text>')
+    labels = []
+    for name, color, vals, dash, wd in series + [("평균 안", "var(--muted)", within, "2 4", 2)]:
+        pts = [(X(i), Y(v)) for i, v in enumerate(vals) if v is not None]
+        da = f' stroke-dasharray="{dash}"' if dash else ""
+        g.append(f'<polyline points="{" ".join(f"{a},{b:.0f}" for a, b in pts)}" fill="none" stroke="{color}" '
+                 f'stroke-width="{wd}"{da}/>')
+        if dash != "2 4":
+            g.append("".join(f'<circle cx="{a}" cy="{b:.0f}" r="3.5" fill="{color}"/>' for a, b in pts))
+        last = max(i for i, v in enumerate(vals) if v is not None)
+        tail = ", 30일 아직" if vals[5] is None else ""
+        labels.append((X(last), Y(vals[last]), f"{name} {vals[last]}%{tail}", color))
+    return (f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="날이 지난 뒤 다시 온 사람 비율 곡선">'
+            f'{"".join(g)}{end_labels(labels)}</svg>')
+
+
+curve = [("평균", "var(--ink)", [100, 29, 21, 16, 11, 9], "6 4", 2),
+         ("검색", "var(--blue)", [100, 30, 22, 17, 12, 9], None, 3),
+         ("메일", "var(--blue-mid)", [100, 34, 25, 18, 13, 11], None, 3),
+         ("직접", "var(--muted)", [100, 30, 21, 16, 11, 9], None, 3),
+         ("SNS", "var(--coral)", [100, 14, 9, 6, 4, None], None, 4)]
+curve_rows = [["평균", "2,400"] + [f"{v}%" for v in curve[0][2][1:]],
+              ["검색", "1,098"] + [f"{v}%" for v in curve[1][2][1:]],
+              ["메일", "520"] + [f"{v}%" for v in curve[2][2][1:]],
+              ["직접", "450"] + [f"{v}%" for v in curve[3][2][1:]],
+              ["<span class=bad>SNS</span>", "310"] + [f"<span class=bad>{v}%</span>" for v in curve[4][2][1:5]] + ['<span class="note">아직</span>']]
+curve_tbl = table(["묶음", "0일 사람"] + [f"{d}일" for d in DAYS[1:]], curve_rows)
+split = "".join(f'<span class="pick{" sel" if k == "유입" else ""}">{k}</span>'
+                for k in ["유입", "캠페인", "플랫폼(웹, iOS, 안드로이드)", "언어(en, ja, de)", "수준(기초, 중급)", "들어온 사이트"])
+
+
+def fix_card(rank, tag, q, evidence, people, score, go):
+    return (f'<div class="fix"><div class="rk">{rank}</div><span class="tag new">{tag}</span><p class="q">{q}</p>'
+            f'<p class="ev">근거 {evidence}</p><p class="who">영향받는 사람 <b>{people}</b></p>'
+            f'<p class="score">평균만큼 남았다면 7일 안에 <b>{score}명</b> 더</p><a class="link">{go}</a></div>')
+
+
+cards = ('<div class="cards">'
+         + fix_card(1, "유입 묶음 SNS", "SNS 유입은 7일 리텐션이 평균의 절반", "7일 안 리텐션 19%, 평균 38%", "310명", 59, "A09 떠난 사람 여정 보기")
+         + fix_card(2, "첫 페이지 첫 화면(/)", "첫 화면으로 들어온 사람이 지문까지 못 가요", "첫날 지문 읽음 27%, 평균 41%", "900명", 35, "A01 웹 퍼널 2단계와 3단계 사이 보기")
+         + fix_card(3, "언어 ja", "일본어로 들어온 사람은 7일 안에 덜 돌아와요", "7일 안 리텐션 31%, 평균 38%", "430명", 30, "A07 메일에서 일본어 보기")
+         + '</div>')
+
+
+def srow(kind, val, n, read, sig, d1, d7, spend=None, input_cell=False):
+    """성적표 한 줄. read, d1, d7 은 %, sig 는 가입한 사람 수."""
+    if spend:
+        cost = f"{spend:,}원", f'{round(spend / n):,}원 <span class="note">가입당 {round(spend / sig):,}원</span>'
+    elif input_cell:
+        cost = NEED, NEED
+    else:
+        cost = '<span class="note">-</span>', '<span class="note">-</span>'
+    return [kind, val, f"{n:,}", f"{vs(read, AVG['read'])}({round(n * read / 100):,})", f"{sig}({sig / n * 100:.1f}%)",
+            vs(d1, AVG["d1"]), vs(d7, AVG["d7"]), *cost]
+
+
+src_rows = [
+    ["", "<b>전체</b>", "2,400", "41%(984)", "96(4.0%)", "29%", "38%", "480,000원", '200원 <span class="note">가입당 5,000원</span>'],
+    srow("유입 묶음", "검색", 1098, 40, 43, 30, 39, input_cell=True), srow("", "메일", 520, 66, 32, 34, 52, input_cell=True),
+    srow("", "SNS", 310, 22, 5, 14, 19, spend=480000), srow("", "직접", 450, 28, 15, 30, 35, input_cell=True),
+    srow("캠페인", "threads-dec", 310, 22, 5, 14, 19, spend=480000), srow("", "daily-en-b-12-22", 520, 66, 32, 34, 52, input_cell=True),
+    srow("", "(없음)", 1570, 37, 59, 30, 38),
+    srow("들어온 사이트", "google.com", 760, 42, 31, 31, 40), srow("", "search.naver.com", 360, 38, 13, 29, 36),
+    srow("", "threads.net", 310, 22, 5, 14, 19), srow("", "(없음)", 970, 41, 47, 32, 41),
+    srow("첫 페이지", "지문", 1150, 53, 56, 34, 41), srow("", "첫 화면(/)", 900, 27, 25, 23, 36),
+    srow("", "지난 지문", 210, 45, 9, 29, 38), srow("", "그 밖", 140, 30, 6, 27, 34),
+]
+spend_form = ('<p class="sub" style="margin:12px 0 0">광고비는 손으로 넣어요. 다른 기준(사이트, 첫 페이지)에는 광고비 열을 쓰지 않습니다</p>'
+              '<div class="top" style="margin-top:8px"><span class="pick">캠페인 <b>threads-dec</b></span>'
+              '<span class="pick">쓴 기간 <b>12/18~12/24</b></span><span class="pick">금액 <b>480,000원</b></span>'
+              '<span class="pick sel">+ 광고비 넣기</span></div>')
+
+
+def lrow(label, n, read, sig, d1, d7, spend, top, app, basic):
+    return [label, f"{n:,}", f"{vs(read, AVG['read'])}({round(n * read / 100):,})", f"{sig}({sig / n * 100:.1f}%)",
+            vs(d1, AVG["d1"]), vs(d7, AVG["d7"]), f"{spend:,}원", f"{round(spend / n):,}원", top, f"{app}%", basic]
+
+
+lhead = ["언어", "들어옴", "지문 읽음", "가입", "1일", "7일 안", "광고비", "한 명당 비용", "주 유입", "앱 비율", "기초 비율"]
+lang_tbl = table(lhead, [
+    lrow("en 영어", 1580, 43, 69, 31, 41, 232300, "검색 55%", 12, "33%"),
+    lrow("ja 일본어", 430, 37, 15, 22, 31, 185800, "검색 41%", 9, "58%"),
+    lrow("de 독일어", 390, 38, 12, 27, 36, 61900, "메일 38%", 6, "30%")])
+lang_lvl = table(["언어와 수준"] + lhead[1:], [
+    lrow("en-a", 520, 38, 18, 29, 37, 76500, "검색 52%", 14, "-"), lrow("en-b", 1060, 46, 51, 32, 43, 155800, "검색 57%", 11, "-"),
+    lrow("ja-a", 250, 36, 8, 22, 30, 108000, "검색 39%", 8, "-"), lrow("ja-b", 180, 38, 7, 22, 32, 77800, "검색 44%", 10, "-"),
+    lrow("de-a", 117, 36, 3, 26, 34, 18600, "메일 40%", 7, "-"), lrow("de-b", 273, 39, 9, 27, 37, 43300, "메일 37%", 6, "-")])
+
+
+def arow(act, did, n, d1, w3, w7, w30, gap=""):
+    return [act, did, f"{n:,}", f"{d1}%", f"{w3}%", f"{w7}%", f"{w30}%", f"<b>{gap}</b>" if gap else ""]
+
+
+act_tbl = table(["첫날 행동", "첫날에", "사람 수", "1일", "3일 안", "7일 안", "30일 안", "7일 안 차이"], [
+    arow("지문 끝까지 읽음", "함", 984, 41, 45, 55, 60, "+28%p"), arow("", "안 함", 1416, 21, 24, 27, 33),
+    arow("학습", "함", 312, 46, 52, 65, 68, "+31%p"), arow("", "안 함", 2088, 26, 30, 34, 40),
+    arow("알림 켬(앱만)", "함", 230, 50, 56, 64, 70, "+29%p"), arow("", "안 함", 2170, 27, 31, 35, 41),
+    arow("가입", "함", 96, 52, 58, 70, 76, "+33%p"), arow("", "안 함", 2304, 28, 32, 37, 43)], num_from=2)
+
+page("D01-Diagnosis.html", "진단",
+     panel("고칠 곳 3개", "숫자로 고른 문제 셋. 점수는 평균만큼 남았다면 7일 안에 더 남았을 사람 수. 사람이 절반 넘게 겹치는 후보와 사람 수 30명 미만 후보는 뺐어요. 카드를 누르면 볼 화면으로 갑니다",
+           cards, csv=False)
+     + panel("리텐션 곡선", "0일에 처음 온 사람이 N일째 다시 온 비율(굵은 선). 점선은 평균, 점박이는 평균의 N일 안 값. 평균보다 낮은 묶음은 coral, 날이 덜 지난 점은 아직",
+             f'<div class="top" style="margin-bottom:8px"><span class="note">나눠 보기</span>{split}</div>'
+             + curve_svg(curve, [100, 29, 33, 38, 41, 44])
+             + curve_tbl
+             + '<p class="sub" style="margin:10px 0 0">사람 수가 30명보다 적은 묶음(광고 22명)은 비교에서 뺐어요. 창이 다 지난 사람만 센 비율입니다</p>')
+     + '<div class="grid2e">'
+     + panel("첫날 행동별 리텐션", "첫날 한 사람과 안 한 사람이 며칠 뒤에 다시 오는지. 함께 나타난 것이지 원인이라는 뜻은 아닙니다. 고친 뒤 효과는 바뀐 시점 전후 비교로 봅니다", act_tbl)
+     + panel("유입 성적표", "어디서 온 사람이 남는지, 돈 쓴 곳이 값을 하는지. 평균보다 5%p 넘게 낮으면 coral, 높으면 파랑. 1일은 정확히 다음 날, 7일은 7일 안",
+             table(["기준", "값", "들어옴", "지문 읽음", "가입", "1일", "7일 안", "광고비", "한 명당 비용"], src_rows, num_from=2) + spend_form)
+     + '</div>'
+     + panel("언어별 성적표", "어떤 언어로 얼마나 들어오고 어떤 사람인지. 줄을 누르면 유입 성적표가 그 언어로 열립니다. 광고비는 그 언어 사람 수로 나눈 값",
+             lang_tbl + '<p class="sub" style="margin:14px 0 8px">언어와 수준으로 나눈 같은 표</p>' + lang_lvl),
+     note="예시 숫자, 기기 기준, 운영자와 시험과 봇 뺌, 기간은 어제까지")
 print("done")

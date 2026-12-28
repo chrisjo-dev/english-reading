@@ -35,6 +35,14 @@ tr.sel td { background: var(--blue-soft); }
 .bad { color: var(--coral); font-weight: 700; }
 .good { color: var(--green); font-weight: 700; }
 .warn { color: var(--amber); font-weight: 700; }
+.up { color: var(--blue); font-weight: 700; }
+.pick.sel { background: var(--blue-soft); border-color: var(--blue-mid); color: var(--blue); font-weight: 700; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.fix { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.fix .rk { font-size: 28px; font-weight: 800; color: var(--coral); line-height: 1; }
+.fix .q { font-size: 16px; font-weight: 800; letter-spacing: -.01em; }
+.fix .ev, .fix .who, .fix .score { font-size: 13px; color: var(--sub); }
+.fix .score b { color: var(--coral); font-size: 15px; }
 .kpi .label { color: var(--muted); font-size: 12px; font-weight: 600; }
 .kpi .num { font-size: 28px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .kpi .diff { font-size: 12px; }
