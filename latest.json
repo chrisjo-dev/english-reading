@@ -1,16 +1,16 @@
 {
- "date": "2026-12-27",
- "words_total": 2114,
+ "date": "2026-12-28",
+ "words_total": 2149,
  "langs": {
   "en": {
-   "count": 86,
-   "latest": "2026-12-27",
-   "topic": "후배 가르치기",
+   "count": 87,
+   "latest": "2026-12-28",
+   "topic": "로켓 회수",
    "sentences": [
-    "During the quiet last week of December, my manager **assigned** me to train Mina, a new **colleague** who had just joined our sales team.",
-    "On her first morning, she looked a little nervous, so I started with the basics, like where to find files in our **shared** **folder**.",
-    "If someone had shown me these simple **shortcuts** in my own first week, I would have saved hours of searching through old **spreadsheets**.",
-    "Mina took careful notes and asked lots of questions, and some of them made me **rethink** the way our team **handles** customer orders."
+    "For the first time, SpaceX has **recovered** both parts of its giant Starship rocket after a single flight to space.",
+    "A few minutes after **liftoff**, the lower part, called the **booster**, flew back and was grabbed by two huge metal arms on the **launch tower**.",
+    "Meanwhile, the upper part, the ship itself, **released** 24 internet satellites and stayed in **orbit** around Earth for about 22 hours.",
+    "On December 22, it fired its engines to slow down, made a sharp turn, and **flipped** **upright** before the same tower arms caught it at its base in Texas."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "조용한 12월 마지막 주에, 팀장님은 우리 영업팀에 막 들어온 새 동료 미나를 교육하는 일을 나에게 맡겼다.",
+   "answer": "처음으로 스페이스X가 단 한 번의 우주 비행 뒤에 자사의 거대한 스타십 로켓의 두 부분을 모두 회수했다.",
    "words": [
     [
-     "assign",
-     "맡기다, 배정하다"
+     "recover",
+     "회수하다, 되찾다"
     ],
     [
-     "colleague",
-     "동료"
+     "liftoff",
+     "이륙, 발사"
     ],
     [
-     "shared",
-     "공유의, 공동의"
+     "booster",
+     "부스터, 추진 로켓"
     ],
     [
-     "folder",
-     "폴더"
+     "launch tower",
+     "발사탑"
     ],
     [
-     "shortcut",
-     "단축키, 지름길"
+     "release",
+     "내보내다, 놓아주다"
     ],
     [
-     "spreadsheet",
-     "스프레드시트"
+     "orbit",
+     "궤도"
     ],
     [
-     "rethink",
-     "재고하다"
+     "flip",
+     "뒤집다"
     ],
     [
-     "handle",
-     "처리하다, 다루다"
+     "upright",
+     "똑바로 선, 수직의"
     ],
     [
-     "confident",
-     "자신감 있는"
+     "significantly",
+     "상당히, 크게"
     ],
     [
-     "on her own",
-     "혼자서, 스스로"
+     "reduce",
+     "줄이다"
     ],
     [
-     "tiring",
-     "피곤한, 힘든"
+     "prove",
+     "증명하다"
     ],
     [
-     "grow",
-     "성장하다"
+     "reusable",
+     "재사용할 수 있는"
     ]
    ],
    "review": {
@@ -76,14 +76,14 @@
    }
   },
   "ja": {
-   "count": 85,
-   "latest": "2026-12-27",
-   "topic": "귀성길",
+   "count": 86,
+   "latest": "2026-12-28",
+   "topic": "거북 바위 금줄",
    "sentences": [
-    "12{月|がつ}27{日|にち}の{朝|あさ}、{大|おお}きな**{荷物|にもつ}**を{持|も}って、{東京駅|とうきょうえき}から**{故郷|ふるさと}**へ{帰|かえ}る{新幹線|しんかんせん}に{乗|の}りました。",
-    "{年末|ねんまつ}の**{帰省|きせい}**の{時期|じき}なので、ホームはお{土産|みやげ}の{袋|ふくろ}を{持|も}った{家族連|かぞくづ}れでとても**{混|こ}んで**いました。",
-    "{窓|まど}の{外|そと}の**{景色|けしき}**は、{高|たか}いビルから{雪|ゆき}の**{積|つ}もった**{田|た}んぼに{少|すこ}しずつ{変|か}わっていきました。",
-    "{実家|じっか}に{帰|かえ}るたびに、{母|はは}は{私|わたし}が{子|こ}どものころ{大好|だいす}きだった**{煮物|にもの}**を{作|つく}って{待|ま}っていてくれます。"
+    "12{月|がつ}27{日|にち}、{宮崎県|みやざきけん}{日南市|にちなんし}の{鵜戸神宮|うどじんぐう}で、{新|あたら}しい{年|とし}を**{迎|むか}える**{準備|じゅんび}が{行|おこな}われました。",
+    "{職員|しょくいん}2{人|ふたり}が{海|うみ}のそばの{岩場|いわば}に{降|お}りて、「{亀石|かめいし}」という{岩|いわ}の{古|ふる}い**しめ{縄|なわ}**を**{外|はず}しました**。",
+    "{新|あたら}しいしめ{縄|なわ}は{神社|じんじゃ}の{田|た}んぼでとれた**わら**で{作|つく}ったもので、**{長|なが}さ**は7.2メートルあります。",
+    "しめ{縄|なわ}を**{取|と}り{替|か}えた**ばかりの{亀石|かめいし}に{向|む}かって、{観光客|かんこうきゃく}が{願|ねが}いを{込|こ}めて「{運玉|うんだま}」を**{投|な}げて**いました。"
    ],
    "chips": [
     "6문장",
@@ -91,51 +91,51 @@
     "N3 문법 2문장",
     "약 4분"
    ],
-   "answer": "12월 27일 아침, 큰 짐을 들고 도쿄역에서 고향으로 가는 신칸센을 탔습니다.",
+   "answer": "12월 27일, 미야자키현 니치난시의 우도 신궁에서 새해를 맞이하는 준비가 이루어졌습니다.",
    "words": [
     [
-     "{荷物|にもつ}",
-     "짐"
+     "{迎|むか}える",
+     "맞이하다"
     ],
     [
-     "{故郷|ふるさと}",
-     "고향"
+     "しめ{縄|なわ}",
+     "금줄"
     ],
     [
-     "{帰省|きせい}",
-     "귀성"
+     "{外|はず}す",
+     "떼다, 벗기다"
     ],
     [
-     "{混|こ}む",
-     "붐비다"
+     "わら",
+     "짚"
     ],
     [
-     "{景色|けしき}",
-     "경치, 풍경"
+     "{長|なが}さ",
+     "길이"
     ],
     [
-     "{積|つ}もる",
-     "(눈이) 쌓이다"
+     "{取|と}り{替|か}える",
+     "바꾸다, 교체하다"
     ],
     [
-     "{煮物|にもの}",
-     "조림"
+     "{投|な}げる",
+     "던지다"
     ],
     [
-     "{台所|だいどころ}",
-     "부엌"
+     "{穴|あな}",
+     "구멍"
     ],
     [
-     "{懐|なつ}かしい",
-     "그립다"
+     "{離|はな}れる",
+     "떨어지다"
     ],
     [
-     "{同級生|どうきゅうせい}",
-     "동창, 동급생"
+     "{初詣|はつもうで}",
+     "새해 첫 참배"
     ],
     [
-     "{久|ひさ}しぶり",
-     "오랜만"
+     "{予想|よそう}",
+     "예상"
     ]
    ],
    "review": {
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 61,
-   "latest": "2026-12-27",
-   "topic": "남은 음식",
+   "count": 62,
+   "latest": "2026-12-28",
+   "topic": "전동 킥보드 규칙",
    "sentences": [
-    "In den stillen Tagen zwischen den Jahren ist mein **Kühlschrank** noch voll mit **Resten** vom großen Weihnachtsessen meiner Familie.",
-    "Weil ich das gute Essen nicht **wegwerfen** möchte, lade ich meine **Nachbarin** ein, die über die Feiertage allein geblieben ist.",
-    "Aus Rotkohl, Klößen und dem übrigen Braten machen wir zusammen einen **Auflauf** und **reiben** viel Käse darüber.",
-    "Den Auflauf lassen wir eine halbe Stunde im **Ofen** backen, während es im **Treppenhaus** schon nach Plätzchen duftet."
+    "Im neuen Jahr ändern sich in Deutschland mehrere **Regeln** für E-Scooter, die in vielen Städten zum **Alltag** gehören.",
+    "Ab dem 1. März werden die Roller im **Straßenverkehr** weitgehend wie Fahrräder **behandelt**, berichtet die Nachrichtenagentur dpa.",
+    "Wer mit einem E-Scooter an einer roten **Ampel** steht, darf dann wie Radfahrer beim grünen **Pfeil** rechts **abbiegen**.",
+    "Außerdem werden alle ab 2027 neu zugelassenen Roller **Blinker** haben müssen, sodass Fahrer die Richtung nicht mehr mit dem Arm **anzeigen** müssen."
    ],
    "chips": [
     "6문장",
@@ -160,55 +160,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "연말연시 사이의 조용한 날들, 제 냉장고는 아직 우리 가족의 성대한 성탄 식사에서 남은 음식으로 가득합니다.",
+   "answer": "새해에 독일에서는 많은 도시에서 일상이 된 전동 킥보드에 관한 여러 규칙이 바뀝니다.",
    "words": [
     [
-     "Kühlschrank",
-     "냉장고 (남성 der, 복수 Kühlschränke)"
+     "Regel",
+     "규칙 (여성 die, 복수 Regeln)"
     ],
     [
-     "Rest",
-     "나머지, 남은 음식 (남성 der, 복수 Reste)"
+     "Alltag",
+     "일상 (남성 der)"
     ],
     [
-     "wegwerfen",
-     "버리다"
+     "Straßenverkehr",
+     "도로 교통 (남성 der)"
     ],
     [
-     "Nachbarin",
-     "(여자) 이웃 (여성 die, 복수 Nachbarinnen)"
+     "behandeln",
+     "다루다, 취급하다"
     ],
     [
-     "Auflauf",
-     "그라탱 (남성 der, 복수 Aufläufe)"
+     "Ampel",
+     "신호등 (여성 die, 복수 Ampeln)"
     ],
     [
-     "reiben",
-     "(강판에) 갈다"
+     "Pfeil",
+     "화살표 (남성 der, 복수 Pfeile)"
     ],
     [
-     "Ofen",
-     "오븐 (남성 der, 복수 Öfen)"
+     "abbiegen",
+     "방향을 틀다, 꺾다"
     ],
     [
-     "Treppenhaus",
-     "계단실 (중성 das, 복수 Treppenhäuser)"
+     "Blinker",
+     "방향 지시등 (남성 der, 복수 Blinker)"
     ],
     [
-     "Einladung",
-     "초대 (여성 die, 복수 Einladungen)"
+     "anzeigen",
+     "표시하다, 알리다"
     ],
     [
-     "Butterbrot",
-     "버터빵 (중성 das, 복수 Butterbrote)"
+     "Gehweg",
+     "인도, 보도 (남성 der, 복수 Gehwege)"
     ],
     [
-     "Abschied",
-     "작별 (남성 der, 복수 Abschiede)"
+     "Bußgeld",
+     "범칙금, 과태료 (중성 das, 복수 Bußgelder)"
     ],
     [
-     "verabreden",
-     "(만날) 약속을 하다"
+     "bisher",
+     "지금까지"
     ]
    ],
    "review": {
@@ -219,6 +219,21 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2026-12-28",
+   "topic": "로켓 회수"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-28",
+   "topic": "거북 바위 금줄"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-28",
+   "topic": "전동 킥보드 규칙"
+  },
   {
    "lang": "en",
    "day": "2026-12-27",
@@ -308,24 +323,9 @@
    "lang": "de",
    "day": "2026-12-22",
    "topic": "크리스트킨트"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-21",
-   "topic": "새 땃쥐"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-21",
-   "topic": "도쿄 첫눈"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-21",
-   "topic": "내 용기 포장"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-27/en/"
+  "en": "/ja/2026-12-28/en/"
  }
 }
