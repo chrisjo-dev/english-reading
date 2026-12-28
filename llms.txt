@@ -8,13 +8,13 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 87편, 기초 판 67편
+- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 88편, 기초 판 68편
 - [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 87편, 기초 판 62편
 - [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 63편, 기초 판 63편
 
 ## 분야별 지문
 - [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 20편
-- [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 18편
+- [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 19편
 - [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 16편
 - [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
 - [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 10편
@@ -28,13 +28,13 @@
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
 
 ## 최근 지문
+- [영어, 2026-12-29, 녹슬면서 따뜻해지는 손난로](https://dokhaehanip.com/en/2026-12-29/): 출처 How hand warmers work: It's all science (The Weather Network, 2024-01-23)
 - [영어, 2026-12-28, 통째로 회수한 스타십 로켓](https://dokhaehanip.com/en/2026-12-28/): 출처 SpaceX recovers its entire Starship launch vehicle for the first time (Engadget, 2026-12-22)
 - [영어, 2026-12-27, 연말에 맡은 새 동료 교육](https://dokhaehanip.com/en/2026-12-27/)
 - [영어, 2026-12-26, 옷장 정리 중 찾은 옛 편지 상자](https://dokhaehanip.com/en/2026-12-26/)
 - [영어, 2026-12-25, 1분 만에 되살아나는 헌 시멘트](https://dokhaehanip.com/en/2026-12-25/): 출처 Rice researchers give old cement second life in 60 seconds (Rice News, 2026-12-15)
 - [영어, 2026-12-24, 크리스마스의 겨우살이 풍습](https://dokhaehanip.com/en/2026-12-24/): 출처 Why We Kiss Under the Mistletoe (Almanac, 2026-12-10)
 - [영어, 2026-12-23, 시민이 이름 짓는 제설차](https://dokhaehanip.com/en/2026-12-23/): 출처 City of St. Louis Street Department Invites Residents to Vote on Favorite Snowplow Names (City of St. Louis, 2026-12-22)
-- [영어, 2026-12-22, 물 분자를 흔드는 전자레인지](https://dokhaehanip.com/en/2026-12-22/): 출처 This device causes water molecules to flip back and forth some 2.45 billion times a second. What is it? (McGill Office for Science and Society, 2017-03-20)
 - [일본어, 2026-12-29, 소원을 담은 설날 오세치 요리](https://dokhaehanip.com/ja/2026-12-29/): 출처 おせちは一年の幸を願う料理。おせちを知って作ってみよう！ (農林水産省)
 - [일본어, 2026-12-28, 거북 바위에 건 새해 금줄](https://dokhaehanip.com/ja/2026-12-28/): 출처 鵜戸神宮で新年を迎える準備 亀石のしめ縄を張り替え、巨大絵馬も設置 (日南テレビ!, 2026-12-27)
 - [일본어, 2026-12-27, 신칸센 타고 가는 연말 귀성길](https://dokhaehanip.com/ja/2026-12-27/)

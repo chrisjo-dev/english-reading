@@ -1,16 +1,16 @@
 {
  "date": "2026-12-29",
- "words_total": 2173,
+ "words_total": 2185,
  "langs": {
   "en": {
-   "count": 87,
-   "latest": "2026-12-28",
-   "topic": "로켓 회수",
+   "count": 88,
+   "latest": "2026-12-29",
+   "topic": "손난로",
    "sentences": [
-    "For the first time, SpaceX has **recovered** both parts of its giant Starship rocket after a single flight to space.",
-    "A few minutes after **liftoff**, the lower part, called the **booster**, flew back and was grabbed by two huge metal arms on the **launch tower**.",
-    "Meanwhile, the upper part, the ship itself, **released** 24 internet satellites and stayed in **orbit** around Earth for about 22 hours.",
-    "On December 22, it fired its engines to slow down, made a sharp turn, and **flipped** **upright** before the same tower arms caught it at its base in Texas."
+    "On a freezing morning, a small **packet** called a hand warmer can keep your fingers warm for hours without any electricity.",
+    "Inside, there is a dark **mixture** of iron **powder**, salt, water, charcoal, and a light mineral that **absorbs** water.",
+    "When you open the outer bag, **oxygen** reaches the iron, and the iron begins to **rust**, just like an old bike left outside.",
+    "Normally this **reaction** happens too slowly to notice, but the salt and water **speed up** the process, so the packet gives off enough heat to warm your hands."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "처음으로 스페이스X가 단 한 번의 우주 비행 뒤에 자사의 거대한 스타십 로켓의 두 부분을 모두 회수했다.",
+   "answer": "몹시 추운 아침, 손난로라고 불리는 작은 봉지 하나가 전기 없이도 몇 시간 동안 손가락을 따뜻하게 지켜 줄 수 있다.",
    "words": [
     [
-     "recover",
-     "회수하다, 되찾다"
+     "packet",
+     "봉지, 꾸러미"
     ],
     [
-     "liftoff",
-     "이륙, 발사"
+     "mixture",
+     "혼합물"
     ],
     [
-     "booster",
-     "부스터, 추진 로켓"
+     "powder",
+     "가루, 분말"
     ],
     [
-     "launch tower",
-     "발사탑"
+     "absorb",
+     "흡수하다"
     ],
     [
-     "release",
-     "내보내다, 놓아주다"
+     "oxygen",
+     "산소"
     ],
     [
-     "orbit",
-     "궤도"
+     "rust",
+     "녹슬다"
     ],
     [
-     "flip",
-     "뒤집다"
+     "reaction",
+     "반응"
     ],
     [
-     "upright",
-     "똑바로 선, 수직의"
+     "speed up",
+     "속도를 높이다"
     ],
     [
-     "significantly",
-     "상당히, 크게"
+     "tiny",
+     "아주 작은"
     ],
     [
-     "reduce",
-     "줄이다"
+     "remain",
+     "여전히 ~이다, 남다"
     ],
     [
-     "prove",
-     "증명하다"
+     "last",
+     "지속되다"
     ],
     [
-     "reusable",
-     "재사용할 수 있는"
+     "use up",
+     "다 써 버리다"
     ]
    ],
    "review": {
@@ -224,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-29",
+   "topic": "손난로"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-29",
    "topic": "오세치"
@@ -322,11 +327,6 @@
    "lang": "de",
    "day": "2026-12-23",
    "topic": "일요일 영업"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-22",
-   "topic": "전자레인지"
   }
  ],
  "hl": {
