@@ -1,0 +1,430 @@
+{
+  "date": "",
+  "category": "culture",
+  "topic": "단골 테이블",
+  "title_ko": "독일 술집의 단골 테이블",
+  "headline": "Der Stammtisch",
+  "summary_ko": "독일 술집의 단골 테이블 슈탐티슈 문화를 다룬 B1~B2 독일어 지문이에요. 예전에는 마을 유지들이 모여 정치를 논하던 자리였지만, 지금은 누구나 취미나 관심사로 모이는 정기 모임이 되었어요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 2문장",
+    "약 4분"
+  ],
+  "keywords": [
+    "단골 테이블",
+    "술집",
+    "단골손님",
+    "문화 소개"
+  ],
+  "sentences": [
+    {
+      "en": "In vielen deutschen Kneipen steht ein großer Tisch, auf dem ein kleines **Schild** mit dem Wort Stammtisch zu sehen ist.",
+      "b2": false,
+      "chunks": [
+        [
+          "In vielen deutschen Kneipen",
+          "많은 독일 술집에"
+        ],
+        [
+          "steht ein großer Tisch,",
+          "큰 테이블이 있다"
+        ],
+        [
+          "auf dem ein kleines **Schild**",
+          "그 위에 작은 팻말이"
+        ],
+        [
+          "mit dem Wort Stammtisch",
+          "슈탐티슈라는 글자가 적힌"
+        ],
+        [
+          "zu sehen ist.",
+          "보인다"
+        ]
+      ]
+    },
+    {
+      "en": "Dieser Tisch ist für **Stammgäste** reserviert, die sich regelmäßig, zum Beispiel jeden Freitagabend, in derselben Kneipe treffen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dieser Tisch ist",
+          "이 테이블은"
+        ],
+        [
+          "für **Stammgäste** reserviert,",
+          "단골손님을 위해 예약되어 있다"
+        ],
+        [
+          "die sich regelmäßig,",
+          "정기적으로"
+        ],
+        [
+          "zum Beispiel jeden Freitagabend,",
+          "예를 들어 매주 금요일 저녁에"
+        ],
+        [
+          "in derselben Kneipe treffen.",
+          "같은 술집에서 만나는"
+        ]
+      ]
+    },
+    {
+      "en": "Früher saßen dort vor allem Männer aus dem Dorf, etwa der Bürgermeister, der Lehrer oder der Arzt, und **diskutierten** über Politik.",
+      "b2": false,
+      "chunks": [
+        [
+          "Früher saßen dort",
+          "예전에는 거기에 앉았다"
+        ],
+        [
+          "vor allem Männer aus dem Dorf,",
+          "주로 마을의 남자들이"
+        ],
+        [
+          "etwa der Bürgermeister, der Lehrer oder der Arzt,",
+          "이를테면 시장, 교사나 의사가"
+        ],
+        [
+          "und **diskutierten** über Politik.",
+          "그리고 정치에 대해 토론했다"
+        ]
+      ]
+    },
+    {
+      "en": "Neben den Gesprächen gehörten auch Kartenspiele wie Skat dazu, und einen Fremden an den Tisch einzuladen, galt als besondere **Ehre**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Neben den Gesprächen",
+          "대화 말고도"
+        ],
+        [
+          "gehörten auch Kartenspiele wie Skat dazu,",
+          "스카트 같은 카드놀이도 함께였다"
+        ],
+        [
+          "und einen Fremden an den Tisch einzuladen,",
+          "그리고 낯선 사람을 테이블에 초대하는 것은"
+        ],
+        [
+          "galt als besondere **Ehre**.",
+          "특별한 영예로 여겨졌다"
+        ]
+      ]
+    },
+    {
+      "en": "Heute ist der früher nur von Männern besuchte Stammtisch für alle offen und hängt nicht mehr vom **Rang** ab.",
+      "b2": true,
+      "chunks": [
+        [
+          "Heute ist",
+          "오늘날은"
+        ],
+        [
+          "der früher nur von Männern besuchte Stammtisch",
+          "예전에 남자들만 찾던 단골 테이블이"
+        ],
+        [
+          "für alle offen",
+          "모두에게 열려 있다"
+        ],
+        [
+          "und hängt nicht mehr vom **Rang** ab.",
+          "그리고 더 이상 지위에 달려 있지 않다"
+        ]
+      ]
+    },
+    {
+      "en": "In Großstädten gibt es Stammtische für Eltern oder gemeinsame Hobbys, und wer neu in der Stadt ist, könnte dort **Anschluss** finden.",
+      "b2": true,
+      "chunks": [
+        [
+          "In Großstädten gibt es",
+          "대도시에는 있다"
+        ],
+        [
+          "Stammtische für Eltern",
+          "부모를 위한 단골 모임이"
+        ],
+        [
+          "oder gemeinsame Hobbys,",
+          "또는 같은 취미를 위한"
+        ],
+        [
+          "und wer neu in der Stadt ist,",
+          "그리고 도시에 새로 온 사람은"
+        ],
+        [
+          "könnte dort **Anschluss** finden.",
+          "거기서 어울릴 사람을 찾을 수도 있다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Schild",
+      "팻말, 표지판 (중성 das, 복수 Schilder)"
+    ],
+    [
+      "Stammgast",
+      "단골손님 (남성 der, 복수 Stammgäste)"
+    ],
+    [
+      "diskutieren",
+      "토론하다"
+    ],
+    [
+      "Ehre",
+      "영예, 명예 (여성 die)"
+    ],
+    [
+      "Rang",
+      "지위, 계급 (남성 der, 복수 Ränge)"
+    ],
+    [
+      "Anschluss",
+      "교류, 친분 (남성 der)"
+    ]
+  ],
+  "forms": {
+    "Stammgast": [
+      "Stammgäste"
+    ]
+  },
+  "syn": {
+    "Schild": [
+      "Tafel"
+    ],
+    "diskutieren": [
+      "debattieren"
+    ]
+  },
+  "points": [
+    {
+      "title": "분사 수식어 (Partizipialattribut)",
+      "body": "`der früher nur von Männern besuchte Stammtisch`는 '예전에 남자들만 찾던 단골 테이블'이에요. 관사와 명사 사이에 과거분사 besucht가 긴 꾸밈말로 들어가요."
+    },
+    {
+      "title": "könnte (Konjunktiv II)",
+      "body": "`könnte dort Anschluss finden`은 '거기서 어울릴 사람을 찾을 수도 있다'는 뜻이에요. kann보다 부드럽게 가능성을 말해요."
+    }
+  ],
+  "answers": [
+    "많은 독일 술집에는 슈탐티슈라는 글자가 적힌 작은 팻말이 놓인 큰 테이블이 있다.",
+    "이 테이블은 예를 들어 매주 금요일 저녁처럼 정기적으로 같은 술집에서 만나는 단골손님을 위해 예약되어 있다.",
+    "예전에는 주로 시장, 교사, 의사 같은 마을 남자들이 그곳에 앉아 정치에 대해 토론했다.",
+    "대화 말고도 스카트 같은 카드놀이를 했고, 낯선 사람을 테이블에 초대하는 것은 특별한 영예로 여겨졌다.",
+    "오늘날 예전에 남자들만 찾던 단골 테이블은 모두에게 열려 있고 더 이상 지위와 상관이 없다.",
+    "대도시에는 부모나 같은 취미를 가진 사람들의 단골 모임이 있어서, 도시에 새로 온 사람은 그곳에서 어울릴 사람을 찾을 수도 있다."
+  ],
+  "advanced": [
+    {
+      "word": "Geselligkeit",
+      "meaning": "사교, 어울림 (여성 die)",
+      "confuse": null,
+      "example": "Am Stammtisch geht es vor allem um **Geselligkeit**.",
+      "example_ko": "단골 테이블에서는 무엇보다 어울림이 중요합니다."
+    },
+    {
+      "word": "Tradition",
+      "meaning": "전통 (여성 die, 복수 Traditionen)",
+      "confuse": null,
+      "example": "Der Stammtisch ist eine alte **Tradition**.",
+      "example_ko": "단골 테이블은 오래된 전통입니다."
+    },
+    {
+      "word": "Wirt",
+      "meaning": "술집 주인 (남성 der, 복수 Wirte)",
+      "confuse": "Wirtschaft(경제)와 혼동 주의",
+      "example": "Der **Wirt** hält den Tisch jeden Freitag frei.",
+      "example_ko": "술집 주인은 매주 금요일 그 테이블을 비워 둡니다."
+    },
+    {
+      "word": "Ansehen",
+      "meaning": "명망, 평판 (중성 das)",
+      "confuse": "ansehen(바라보다)과 혼동 주의",
+      "example": "Früher hatten die Gäste im Dorf großes **Ansehen**.",
+      "example_ko": "예전에 그 손님들은 마을에서 큰 명망이 있었습니다."
+    },
+    {
+      "word": "Zugehörigkeit",
+      "meaning": "소속감 (여성 die)",
+      "confuse": null,
+      "example": "Ein Stammtisch gibt vielen ein Gefühl der **Zugehörigkeit**.",
+      "example_ko": "단골 모임은 많은 사람에게 소속감을 줍니다."
+    },
+    {
+      "word": "Austausch",
+      "meaning": "교환, 교류 (남성 der)",
+      "confuse": null,
+      "example": "Auf dem Land dient der Stammtisch dem **Austausch** von Neuigkeiten.",
+      "example_ko": "시골에서 단골 테이블은 소식을 나누는 자리 역할을 합니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "독일 술집에서는 예약 없이 앉을 수 없다",
+        "단골 테이블은 마을 남자들의 자리에서 모두의 정기 모임으로 바뀌었다",
+        "독일 대도시에서는 단골 테이블이 사라졌다"
+      ],
+      "answer": 1,
+      "ref": [
+        3,
+        5
+      ],
+      "why": "예전에는 마을 남자들이 정치를 논하던 자리였지만, 지금은 누구에게나 열린 모임이 되었어요."
+    },
+    {
+      "q": "예전 단골 테이블에서 함께 즐긴 놀이는?",
+      "options": [
+        "볼링",
+        "체스",
+        "스카트 같은 카드놀이"
+      ],
+      "answer": 2,
+      "ref": [
+        4
+      ],
+      "why": "4번 문장에 대화 말고도 스카트 같은 카드놀이를 했다고 나와요."
+    },
+    {
+      "q": "6번 문장에서 알 수 있는 것은?",
+      "options": [
+        "새로 이사 온 사람도 단골 모임으로 사람을 사귈 수 있다",
+        "단골 모임은 부모만 참여할 수 있다",
+        "대도시의 단골 모임은 정치 토론만 한다"
+      ],
+      "answer": 0,
+      "ref": [
+        6
+      ],
+      "why": "도시에 새로 온 사람이 그곳에서 어울릴 사람을 찾을 수 있다고 해요."
+    }
+  ],
+  "source": {
+    "title": "Stammtisch (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Stammtisch"
+  },
+  "photo_scene": "A heavy round wooden table in a cozy traditional German pub with a small carved wooden stand in the middle, two beer glasses and a deck of playing cards beside it, warm evening lamp light.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "In vielen Kneipen steht ein Tisch mit einem kleinen **Schild**.",
+          "chunks": [
+            [
+              "In vielen Kneipen",
+              "많은 술집에"
+            ],
+            [
+              "steht ein Tisch",
+              "테이블이 하나 있다"
+            ],
+            [
+              "mit einem kleinen **Schild**.",
+              "작은 팻말이 있는"
+            ]
+          ]
+        },
+        {
+          "en": "Dort treffen sich **Stammgäste** regelmäßig, zum Beispiel jeden Freitag.",
+          "chunks": [
+            [
+              "Dort treffen sich",
+              "거기서 만난다"
+            ],
+            [
+              "**Stammgäste** regelmäßig,",
+              "단골손님들이 정기적으로"
+            ],
+            [
+              "zum Beispiel jeden Freitag.",
+              "예를 들어 매주 금요일에"
+            ]
+          ]
+        },
+        {
+          "en": "Früher saßen dort Männer aus dem Dorf und **diskutierten** über Politik.",
+          "chunks": [
+            [
+              "Früher saßen dort",
+              "예전에는 거기에 앉았다"
+            ],
+            [
+              "Männer aus dem Dorf",
+              "마을 남자들이"
+            ],
+            [
+              "und **diskutierten** über Politik.",
+              "그리고 정치에 대해 토론했다"
+            ]
+          ]
+        },
+        {
+          "en": "Sie spielten auch Karten, und eine Einladung an den Tisch war eine **Ehre**.",
+          "chunks": [
+            [
+              "Sie spielten auch Karten,",
+              "그들은 카드놀이도 했다"
+            ],
+            [
+              "und eine Einladung an den Tisch",
+              "그리고 테이블로의 초대는"
+            ],
+            [
+              "war eine **Ehre**.",
+              "영예였다"
+            ]
+          ]
+        },
+        {
+          "en": "Heute sind alle willkommen, und der **Rang** spielt keine Rolle mehr.",
+          "chunks": [
+            [
+              "Heute sind alle willkommen,",
+              "오늘날은 모두 환영받는다"
+            ],
+            [
+              "und der **Rang**",
+              "그리고 지위는"
+            ],
+            [
+              "spielt keine Rolle mehr.",
+              "더 이상 중요하지 않다"
+            ]
+          ]
+        },
+        {
+          "en": "In Städten gibt es Stammtische für Eltern, dort findet man leicht **Anschluss**.",
+          "chunks": [
+            [
+              "In Städten gibt es",
+              "도시에는 있다"
+            ],
+            [
+              "Stammtische für Eltern,",
+              "부모를 위한 단골 모임이"
+            ],
+            [
+              "dort findet man leicht **Anschluss**.",
+              "거기서 쉽게 어울릴 사람을 찾는다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "많은 술집에는 작은 팻말이 있는 테이블이 하나 있다.",
+        "거기서 단골손님들이 예를 들어 매주 금요일에 정기적으로 만난다.",
+        "예전에는 마을 남자들이 거기에 앉아 정치에 대해 토론했다.",
+        "그들은 카드놀이도 했고, 테이블로 초대받는 것은 영예였다.",
+        "오늘날은 모두 환영받고, 지위는 더 이상 중요하지 않다.",
+        "도시에는 부모를 위한 단골 모임이 있어서 쉽게 어울릴 사람을 찾을 수 있다."
+      ]
+    }
+  }
+}
