@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-28
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-29
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 87편, 기초 판 67편
 - [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 86편, 기초 판 61편
-- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 62편, 기초 판 62편
+- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 63편, 기초 판 63편
 
 ## 분야별 지문
 - [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 20편
@@ -22,7 +22,7 @@
 - [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 53편
 - [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 22편
 - [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
-- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 32편
+- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 33편
 - [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 20편
 - [과학 독일어 독해 지문](https://dokhaehanip.com/de/science/): 9편
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
@@ -42,13 +42,13 @@
 - [일본어, 2026-12-24, 12월 29일부터 쉬는 일본의 관공서](https://dokhaehanip.com/ja/2026-12-24/): 출처 行政機関の休日に関する法律 (法令リード)
 - [일본어, 2026-12-23, 만담 최강자를 가린 M-1 그랑프리](https://dokhaehanip.com/ja/2026-12-23/): 출처 M―1、豪快キャプテンが優勝 (カナロコ 神奈川新聞・共同通信, 2026-12-20)
 - [일본어, 2026-12-22, 한 해를 보내는 해넘이 메밀국수](https://dokhaehanip.com/ja/2026-12-22/): 출처 お蕎麦を知って美味しい年越しそばを食べよう！ (農林水産省)
+- [독일어, 2026-12-29, 밀랍으로 바뀐 새해 납 붓기](https://dokhaehanip.com/de/2026-12-29/): 출처 EU-Gesetz: Bleigießen ist jetzt verboten (ÖKO-TEST)
 - [독일어, 2026-12-28, 새해에 바뀌는 전동 킥보드 규칙](https://dokhaehanip.com/de/2026-12-28/): 출처 Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr (news.de, dpa)
 - [독일어, 2026-12-27, 남은 성탄 음식으로 차린 저녁](https://dokhaehanip.com/de/2026-12-27/)
 - [독일어, 2026-12-26, 강 위에 선 밤베르크 옛 시청](https://dokhaehanip.com/de/2026-12-26/)
 - [독일어, 2026-12-25, 애벌레 속에서 자라는 파리 79종](https://dokhaehanip.com/de/2026-12-25/): 출처 Forscher entdecken 79 neue Arten parasitischer Fliegen in tropischen Wäldern (SWNS)
 - [독일어, 2026-12-24, 공휴일이 아닌 독일의 성탄 전야](https://dokhaehanip.com/de/2026-12-24/): 출처 Arbeiten an Heiligabend und Silvester: Was gilt? (Allianz Rechtsschutz)
 - [독일어, 2026-12-23, 오스트리아 대림절 일요일 영업](https://dokhaehanip.com/de/2026-12-23/): 출처 Österreichweite Umfrage: Zustimmung zur Sonntagsöffnung im Advent sinkt deutlich (Leadersnet)
-- [독일어, 2026-12-22, 선물을 가져오는 크리스트킨트](https://dokhaehanip.com/de/2026-12-22/): 출처 Wer ist eigentlich das Christkind? (Universität Hamburg)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-27](https://dokhaehanip.com/en/review/2026-12-27/): 그 주 지문의 주요 단어 78개
