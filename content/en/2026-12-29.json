@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-29",
+  "category": "tech",
+  "topic": "손난로",
+  "title_ko": "녹슬면서 따뜻해지는 손난로",
+  "headline": "How a Hand Warmer Gets Hot",
+  "summary_ko": "일회용 손난로가 열을 내는 원리를 다룬 B1~B2 영어 지문이에요. 봉투를 뜯으면 산소가 철가루에 닿아 녹이 슬고, 소금과 물이 이 반응을 빠르게 해서 열이 나요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 2문장",
+    "약 4분"
+  ],
+  "fit": "explain",
+  "grammar": {
+    "b": [
+      "b-second-conditional",
+      "b-will"
+    ],
+    "a": [
+      "a-relative-who"
+    ]
+  },
+  "keywords": [
+    "손난로",
+    "철가루",
+    "산화",
+    "원리 설명"
+  ],
+  "sentences": [
+    {
+      "en": "On a freezing morning, a small **packet** called a hand warmer can keep your fingers warm for hours without any electricity.",
+      "chunks": [
+        [
+          "On a freezing morning,",
+          "몹시 추운 아침에"
+        ],
+        [
+          "a small **packet** called a hand warmer",
+          "손난로라고 불리는 작은 봉지 하나가"
+        ],
+        [
+          "can keep your fingers warm",
+          "손가락을 따뜻하게 지켜 줄 수 있다"
+        ],
+        [
+          "for hours",
+          "몇 시간 동안"
+        ],
+        [
+          "without any electricity.",
+          "전기 없이도"
+        ]
+      ]
+    },
+    {
+      "en": "Inside, there is a dark **mixture** of iron **powder**, salt, water, charcoal, and a light mineral that **absorbs** water.",
+      "chunks": [
+        [
+          "Inside, there is",
+          "안에는 들어 있다"
+        ],
+        [
+          "a dark **mixture**",
+          "검은 혼합물이"
+        ],
+        [
+          "of iron **powder**, salt, water, charcoal,",
+          "철가루, 소금, 물, 숯,"
+        ],
+        [
+          "and a light mineral",
+          "그리고 가벼운 광물로 된"
+        ],
+        [
+          "that **absorbs** water.",
+          "물을 흡수하는"
+        ]
+      ]
+    },
+    {
+      "en": "When you open the outer bag, **oxygen** reaches the iron, and the iron begins to **rust**, just like an old bike left outside.",
+      "chunks": [
+        [
+          "When you open the outer bag,",
+          "바깥 봉투를 뜯으면"
+        ],
+        [
+          "**oxygen** reaches the iron,",
+          "산소가 철에 닿고"
+        ],
+        [
+          "and the iron begins to **rust**,",
+          "철이 녹슬기 시작한다"
+        ],
+        [
+          "just like an old bike",
+          "꼭 낡은 자전거처럼"
+        ],
+        [
+          "left outside.",
+          "밖에 놓아둔"
+        ]
+      ]
+    },
+    {
+      "en": "Normally this **reaction** happens too slowly to notice, but the salt and water **speed up** the process, so the packet gives off enough heat to warm your hands.",
+      "chunks": [
+        [
+          "Normally this **reaction** happens",
+          "보통 이 반응은 일어난다"
+        ],
+        [
+          "too slowly to notice,",
+          "너무 느려서 알아차릴 수 없게"
+        ],
+        [
+          "but the salt and water",
+          "하지만 소금과 물이"
+        ],
+        [
+          "**speed up** the process,",
+          "그 과정을 빠르게 한다"
+        ],
+        [
+          "so the packet gives off enough heat",
+          "그래서 봉지가 충분한 열을 내놓는다"
+        ],
+        [
+          "to warm your hands.",
+          "손을 데울 만큼"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "The inner bag has **tiny** holes, and if it had none, air could not get in and the packet would **remain** cold.",
+      "chunks": [
+        [
+          "The inner bag has **tiny** holes,",
+          "안쪽 봉지에는 아주 작은 구멍이 있다"
+        ],
+        [
+          "and if it had none,",
+          "그리고 만약 구멍이 하나도 없다면"
+        ],
+        [
+          "air could not get in",
+          "공기가 들어올 수 없고"
+        ],
+        [
+          "and the packet would **remain** cold.",
+          "봉지는 계속 차가운 채로 있을 것이다"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "Most hand warmers **last** about eight to ten hours, depending on the brand, and they will cool down once the iron is **used up**.",
+      "chunks": [
+        [
+          "Most hand warmers **last**",
+          "대부분의 손난로는 지속된다"
+        ],
+        [
+          "about eight to ten hours,",
+          "약 8~10시간 동안"
+        ],
+        [
+          "depending on the brand,",
+          "제품에 따라"
+        ],
+        [
+          "and they will cool down",
+          "그리고 식을 것이다"
+        ],
+        [
+          "once the iron is **used up**.",
+          "철이 다 쓰이고 나면"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "packet",
+      "봉지, 꾸러미"
+    ],
+    [
+      "mixture",
+      "혼합물"
+    ],
+    [
+      "powder",
+      "가루, 분말"
+    ],
+    [
+      "absorb",
+      "흡수하다"
+    ],
+    [
+      "oxygen",
+      "산소"
+    ],
+    [
+      "rust",
+      "녹슬다"
+    ],
+    [
+      "reaction",
+      "반응"
+    ],
+    [
+      "speed up",
+      "속도를 높이다"
+    ],
+    [
+      "tiny",
+      "아주 작은"
+    ],
+    [
+      "remain",
+      "여전히 ~이다, 남다"
+    ],
+    [
+      "last",
+      "지속되다"
+    ],
+    [
+      "use up",
+      "다 써 버리다"
+    ]
+  ],
+  "syn": {
+    "absorb": [
+      "soak up"
+    ],
+    "tiny": [
+      "small",
+      "little"
+    ],
+    "remain": [
+      "stay"
+    ],
+    "last": [
+      "continue"
+    ],
+    "speed up": [
+      "accelerate"
+    ]
+  },
+  "points": [
+    {
+      "title": "if it had none, ... would remain: 지금 사실과 반대로 가정하기",
+      "body": "5번 문장의 `if it had none, air could not get in and the packet would remain cold`는 if + 과거형(had), would/could + 동사원형으로 된 가정법 과거예요. 과거 이야기가 아니라 '실제로는 구멍이 있지만, 만약 없다면'이라는 현재 사실의 반대를 상상하는 말이에요. 6번 `they will cool down`의 will은 가정이 아니라 철이 다 쓰이면 실제로 일어날 일을 말할 때 써요."
+    },
+    {
+      "title": "depending on the brand: ~에 따라 다르다",
+      "body": "6번 문장의 `depending on the brand`는 '제품(상표)에 따라'라는 뜻으로, 앞의 `about eight to ten hours`가 항상 같지 않다는 단서예요. 문장 중간에 쉼표로 끼어 있으니 '대부분 8~10시간 가는데, 제품마다 다르다'로 앞에서부터 읽으면 돼요."
+    }
+  ],
+  "answers": [
+    "몹시 추운 아침, 손난로라고 불리는 작은 봉지 하나가 전기 없이도 몇 시간 동안 손가락을 따뜻하게 지켜 줄 수 있다.",
+    "안에는 철가루, 소금, 물, 숯, 그리고 물을 흡수하는 가벼운 광물이 섞인 검은 혼합물이 들어 있다.",
+    "바깥 봉투를 뜯으면 산소가 철에 닿고, 밖에 놓아둔 낡은 자전거처럼 철이 녹슬기 시작한다.",
+    "보통 이 반응은 너무 느리게 일어나서 알아차릴 수 없지만, 소금과 물이 그 과정을 빠르게 해서 봉지가 손을 데울 만큼 충분한 열을 낸다.",
+    "안쪽 봉지에는 아주 작은 구멍들이 있는데, 만약 구멍이 하나도 없다면 공기가 들어올 수 없어서 봉지는 계속 차가운 채로 있을 것이다.",
+    "대부분의 손난로는 제품에 따라 약 8~10시간 동안 지속되며, 철이 다 쓰이고 나면 식을 것이다."
+  ],
+  "advanced": [
+    {
+      "word": "oxidize",
+      "meaning": "산화하다",
+      "confuse": null,
+      "example": "The iron **oxidizes** as soon as oxygen reaches it.",
+      "example_ko": "산소가 닿자마자 철이 산화합니다."
+    },
+    {
+      "word": "exothermic",
+      "meaning": "발열의",
+      "confuse": null,
+      "example": "Rusting is an **exothermic** reaction, so it gives off heat.",
+      "example_ko": "녹스는 것은 발열 반응이라서 열을 냅니다."
+    },
+    {
+      "word": "porous",
+      "meaning": "구멍이 많은, 다공성의",
+      "confuse": "pious(경건한)와 혼동 주의",
+      "example": "The inner bag is **porous**, so air can pass through it slowly.",
+      "example_ko": "안쪽 봉지는 구멍이 많아서 공기가 천천히 통과할 수 있습니다."
+    },
+    {
+      "word": "accelerate",
+      "meaning": "가속하다, 촉진하다",
+      "confuse": null,
+      "example": "Salt and water **accelerate** the reaction inside the packet.",
+      "example_ko": "소금과 물이 봉지 안의 반응을 촉진합니다."
+    },
+    {
+      "word": "regulate",
+      "meaning": "조절하다",
+      "confuse": null,
+      "example": "The tiny holes **regulate** how much air gets in.",
+      "example_ko": "아주 작은 구멍들이 공기가 들어오는 양을 조절합니다."
+    },
+    {
+      "word": "deplete",
+      "meaning": "고갈시키다, 다 써 버리다",
+      "confuse": "delete(삭제하다)와 혼동 주의",
+      "example": "Once the iron is **depleted**, the hand warmer cools down.",
+      "example_ko": "철이 다 소모되면 손난로는 식습니다."
+    },
+    {
+      "word": "dissipate",
+      "meaning": "흩어지다, 소멸하다",
+      "confuse": null,
+      "example": "After about ten hours, the warmth slowly **dissipates**.",
+      "example_ko": "약 열 시간이 지나면 온기가 서서히 사라집니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글이 주로 설명하는 것은?",
+      "options": [
+        "철이 녹스는 것을 막는 방법",
+        "손난로가 열을 내는 원리",
+        "손난로를 안전하게 버리는 방법"
+      ],
+      "answer": 1,
+      "ref": [
+        2,
+        3,
+        4
+      ],
+      "why": "글은 철가루가 산소와 만나 녹슬고, 소금과 물이 그 반응을 빠르게 해서 열이 나는 과정을 설명해요. 녹을 막거나 버리는 방법은 나오지 않아요."
+    },
+    {
+      "q": "대부분의 손난로가 따뜻함을 유지하는 시간은?",
+      "options": [
+        "2~3시간",
+        "하루 종일",
+        "8~10시간"
+      ],
+      "answer": 2,
+      "ref": [
+        6
+      ],
+      "why": "6번 문장에서 대부분의 손난로가 제품에 따라 약 8~10시간(about eight to ten hours) 간다고 했어요."
+    },
+    {
+      "q": "5번 문장으로 보아, 안쪽 봉지에 구멍이 하나도 없다면?",
+      "options": [
+        "공기가 들어오지 않아 따뜻해지지 않는다",
+        "철이 더 빨리 녹슬어 더 뜨거워진다",
+        "소금과 물이 밖으로 새어 나온다"
+      ],
+      "answer": 0,
+      "ref": [
+        5
+      ],
+      "why": "구멍이 없으면 공기가 들어올 수 없어서 봉지가 계속 차가운 채로 있을 거라고 했어요. 반응에는 공기 속 산소가 필요해요."
+    }
+  ],
+  "source": {
+    "title": "How hand warmers work: It's all science (The Weather Network, 2024-01-23)",
+    "url": "https://www.theweathernetwork.com/en/news/science/explainers/how-hand-warmers-work"
+  },
+  "photo_scene": "Close-up of two hands in grey wool gloves holding a small plain white hand warmer packet outdoors, light snow falling, soft early morning light, a snowy park softly blurred behind.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "A hand warmer is a small **packet** which keeps your fingers warm for hours.",
+          "chunks": [
+            [
+              "A hand warmer is a small **packet**",
+              "손난로는 작은 봉지다"
+            ],
+            [
+              "which keeps your fingers warm",
+              "손가락을 따뜻하게 지켜 주는"
+            ],
+            [
+              "for hours.",
+              "몇 시간 동안"
+            ]
+          ]
+        },
+        {
+          "en": "Inside, there is a **mixture** of iron **powder**, salt, water, and charcoal.",
+          "chunks": [
+            [
+              "Inside, there is a **mixture**",
+              "안에는 혼합물이 들어 있다"
+            ],
+            [
+              "of iron **powder**, salt, water, and charcoal.",
+              "철가루, 소금, 물, 숯의"
+            ]
+          ]
+        },
+        {
+          "en": "When you open the bag, **oxygen** reaches the iron, and the iron starts to **rust**.",
+          "chunks": [
+            [
+              "When you open the bag,",
+              "봉투를 뜯으면"
+            ],
+            [
+              "**oxygen** reaches the iron,",
+              "산소가 철에 닿고"
+            ],
+            [
+              "and the iron starts to **rust**.",
+              "철이 녹슬기 시작한다"
+            ]
+          ]
+        },
+        {
+          "en": "Salt and water **speed up** this **reaction**, so the packet gets hot.",
+          "chunks": [
+            [
+              "Salt and water **speed up** this **reaction**,",
+              "소금과 물이 이 반응을 빠르게 한다"
+            ],
+            [
+              "so the packet gets hot.",
+              "그래서 봉지가 뜨거워진다"
+            ]
+          ]
+        },
+        {
+          "en": "The bag has **tiny** holes, and air comes in slowly through them.",
+          "chunks": [
+            [
+              "The bag has **tiny** holes,",
+              "봉지에는 아주 작은 구멍이 있고"
+            ],
+            [
+              "and air comes in slowly",
+              "공기가 천천히 들어온다"
+            ],
+            [
+              "through them.",
+              "그 구멍들을 통해"
+            ]
+          ]
+        },
+        {
+          "en": "It usually **lasts** eight to ten hours, and then it gets cold.",
+          "chunks": [
+            [
+              "It usually **lasts** eight to ten hours,",
+              "그것은 보통 8~10시간 지속되고"
+            ],
+            [
+              "and then it gets cold.",
+              "그 뒤에 차가워진다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "손난로는 손가락을 몇 시간 동안 따뜻하게 지켜 주는 작은 봉지다.",
+        "안에는 철가루, 소금, 물, 숯을 섞은 혼합물이 들어 있다.",
+        "봉투를 뜯으면 산소가 철에 닿고, 철이 녹슬기 시작한다.",
+        "소금과 물이 이 반응을 빠르게 해서 봉지가 뜨거워진다.",
+        "봉지에는 아주 작은 구멍이 있고, 공기가 그 구멍들로 천천히 들어온다.",
+        "손난로는 보통 8~10시간 동안 따뜻하고, 그 뒤에는 차가워진다."
+      ]
+    }
+  }
+}
