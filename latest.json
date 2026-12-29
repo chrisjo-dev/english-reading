@@ -1,16 +1,16 @@
 {
- "date": "2026-12-28",
- "words_total": 2149,
+ "date": "2026-12-29",
+ "words_total": 2185,
  "langs": {
   "en": {
-   "count": 87,
-   "latest": "2026-12-28",
-   "topic": "로켓 회수",
+   "count": 88,
+   "latest": "2026-12-29",
+   "topic": "손난로",
    "sentences": [
-    "For the first time, SpaceX has **recovered** both parts of its giant Starship rocket after a single flight to space.",
-    "A few minutes after **liftoff**, the lower part, called the **booster**, flew back and was grabbed by two huge metal arms on the **launch tower**.",
-    "Meanwhile, the upper part, the ship itself, **released** 24 internet satellites and stayed in **orbit** around Earth for about 22 hours.",
-    "On December 22, it fired its engines to slow down, made a sharp turn, and **flipped** **upright** before the same tower arms caught it at its base in Texas."
+    "On a freezing morning, a small **packet** called a hand warmer can keep your fingers warm for hours without any electricity.",
+    "Inside, there is a dark **mixture** of iron **powder**, salt, water, charcoal, and a light mineral that **absorbs** water.",
+    "When you open the outer bag, **oxygen** reaches the iron, and the iron begins to **rust**, just like an old bike left outside.",
+    "Normally this **reaction** happens too slowly to notice, but the salt and water **speed up** the process, so the packet gives off enough heat to warm your hands."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "처음으로 스페이스X가 단 한 번의 우주 비행 뒤에 자사의 거대한 스타십 로켓의 두 부분을 모두 회수했다.",
+   "answer": "몹시 추운 아침, 손난로라고 불리는 작은 봉지 하나가 전기 없이도 몇 시간 동안 손가락을 따뜻하게 지켜 줄 수 있다.",
    "words": [
     [
-     "recover",
-     "회수하다, 되찾다"
+     "packet",
+     "봉지, 꾸러미"
     ],
     [
-     "liftoff",
-     "이륙, 발사"
+     "mixture",
+     "혼합물"
     ],
     [
-     "booster",
-     "부스터, 추진 로켓"
+     "powder",
+     "가루, 분말"
     ],
     [
-     "launch tower",
-     "발사탑"
+     "absorb",
+     "흡수하다"
     ],
     [
-     "release",
-     "내보내다, 놓아주다"
+     "oxygen",
+     "산소"
     ],
     [
-     "orbit",
-     "궤도"
+     "rust",
+     "녹슬다"
     ],
     [
-     "flip",
-     "뒤집다"
+     "reaction",
+     "반응"
     ],
     [
-     "upright",
-     "똑바로 선, 수직의"
+     "speed up",
+     "속도를 높이다"
     ],
     [
-     "significantly",
-     "상당히, 크게"
+     "tiny",
+     "아주 작은"
     ],
     [
-     "reduce",
-     "줄이다"
+     "remain",
+     "여전히 ~이다, 남다"
     ],
     [
-     "prove",
-     "증명하다"
+     "last",
+     "지속되다"
     ],
     [
-     "reusable",
-     "재사용할 수 있는"
+     "use up",
+     "다 써 버리다"
     ]
    ],
    "review": {
@@ -76,14 +76,14 @@
    }
   },
   "ja": {
-   "count": 86,
-   "latest": "2026-12-28",
-   "topic": "거북 바위 금줄",
+   "count": 87,
+   "latest": "2026-12-29",
+   "topic": "오세치",
    "sentences": [
-    "12{月|がつ}27{日|にち}、{宮崎県|みやざきけん}{日南市|にちなんし}の{鵜戸神宮|うどじんぐう}で、{新|あたら}しい{年|とし}を**{迎|むか}える**{準備|じゅんび}が{行|おこな}われました。",
-    "{職員|しょくいん}2{人|ふたり}が{海|うみ}のそばの{岩場|いわば}に{降|お}りて、「{亀石|かめいし}」という{岩|いわ}の{古|ふる}い**しめ{縄|なわ}**を**{外|はず}しました**。",
-    "{新|あたら}しいしめ{縄|なわ}は{神社|じんじゃ}の{田|た}んぼでとれた**わら**で{作|つく}ったもので、**{長|なが}さ**は7.2メートルあります。",
-    "しめ{縄|なわ}を**{取|と}り{替|か}えた**ばかりの{亀石|かめいし}に{向|む}かって、{観光客|かんこうきゃく}が{願|ねが}いを{込|こ}めて「{運玉|うんだま}」を**{投|な}げて**いました。"
+    "おせち{料理|りょうり}は**もともと**、1{月|がつ}{7日|なのか}や3{月|がつ}{3日|みっか}など、1{年|ねん}に5{回|かい}ある「**{節句|せっく}**」の{料理|りょうり}{全体|ぜんたい}のことでした。",
+    "その{中|なか}で**{特|とく}に**{大切|たいせつ}なお{正月|しょうがつ}の{料理|りょうり}だけが、「おせち」と**{呼|よ}ばれる**ようになったそうです。",
+    "お{正月|しょうがつ}のおせちは、{家族|かぞく}が1{年間|ねんかん}**{病気|びょうき}**をしないで、{安全|あんぜん}に**{暮|く}らせる**ようにと{願|ねが}う{料理|りょうり}です。",
+    "{一|ひと}つ{一|ひと}つの{料理|りょうり}にも**{意味|いみ}**があり、{数|かず}の{子|こ}は**{卵|たまご}**が{多|おお}いので、{子孫|しそん}が**{増|ふ}える**ことを{願|ねが}って{食|た}べます。"
    ],
    "chips": [
     "6문장",
@@ -91,51 +91,55 @@
     "N3 문법 2문장",
     "약 4분"
    ],
-   "answer": "12월 27일, 미야자키현 니치난시의 우도 신궁에서 새해를 맞이하는 준비가 이루어졌습니다.",
+   "answer": "오세치 요리는 원래 1월 7일이나 3월 3일 등, 1년에 다섯 번 있는 '절구(명절)'의 요리 전체를 가리키는 말이었습니다.",
    "words": [
     [
-     "{迎|むか}える",
-     "맞이하다"
+     "もともと",
+     "원래, 본디"
     ],
     [
-     "しめ{縄|なわ}",
-     "금줄"
+     "{節句|せっく}",
+     "명절, 절기"
     ],
     [
-     "{外|はず}す",
-     "떼다, 벗기다"
+     "{特|とく}に",
+     "특히"
     ],
     [
-     "わら",
-     "짚"
+     "{呼|よ}ぶ",
+     "부르다"
     ],
     [
-     "{長|なが}さ",
-     "길이"
+     "{病気|びょうき}",
+     "병"
     ],
     [
-     "{取|と}り{替|か}える",
-     "바꾸다, 교체하다"
+     "{暮|く}らす",
+     "살다, 지내다"
     ],
     [
-     "{投|な}げる",
-     "던지다"
+     "{意味|いみ}",
+     "의미, 뜻"
     ],
     [
-     "{穴|あな}",
-     "구멍"
+     "{卵|たまご}",
+     "알, 달걀"
     ],
     [
-     "{離|はな}れる",
-     "떨어지다"
+     "{増|ふ}える",
+     "늘다, 늘어나다"
     ],
     [
-     "{初詣|はつもうで}",
-     "새해 첫 참배"
+     "{腰|こし}",
+     "허리"
     ],
     [
-     "{予想|よそう}",
-     "예상"
+     "{曲|ま}がる",
+     "굽다, 구부러지다"
+    ],
+    [
+     "{将来|しょうらい}",
+     "장래, 미래"
     ]
    ],
    "review": {
@@ -145,14 +149,14 @@
    }
   },
   "de": {
-   "count": 62,
-   "latest": "2026-12-28",
-   "topic": "전동 킥보드 규칙",
+   "count": 63,
+   "latest": "2026-12-29",
+   "topic": "납 붓기",
    "sentences": [
-    "Im neuen Jahr ändern sich in Deutschland mehrere **Regeln** für E-Scooter, die in vielen Städten zum **Alltag** gehören.",
-    "Ab dem 1. März werden die Roller im **Straßenverkehr** weitgehend wie Fahrräder **behandelt**, berichtet die Nachrichtenagentur dpa.",
-    "Wer mit einem E-Scooter an einer roten **Ampel** steht, darf dann wie Radfahrer beim grünen **Pfeil** rechts **abbiegen**.",
-    "Außerdem werden alle ab 2027 neu zugelassenen Roller **Blinker** haben müssen, sodass Fahrer die Richtung nicht mehr mit dem Arm **anzeigen** müssen."
+    "In vielen deutschen Familien gehörte das **Bleigießen** lange zum Silvesterabend, weil man darin einen Blick in das neue Jahr sah.",
+    "Dabei **schmolz** man ein kleines Stück Metall auf einem Löffel über einer **Kerze** und goss es schnell in kaltes Wasser.",
+    "Aus der **zufälligen** **Form**, die dabei im Wasser entstand, las man dann, was das kommende Jahr bringen würde.",
+    "Die in den Sets verkaufte **Mischung** bestand zu mehr als 70 Prozent aus Blei, das schon in kleinen Mengen der Gesundheit **schadet**."
    ],
    "chips": [
     "6문장",
@@ -160,55 +164,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "새해에 독일에서는 많은 도시에서 일상이 된 전동 킥보드에 관한 여러 규칙이 바뀝니다.",
+   "answer": "많은 독일 가정에서 납 붓기는 오랫동안 섣달그믐 저녁의 일부였는데, 사람들이 그 속에서 새해를 엿볼 수 있다고 여겼기 때문입니다.",
    "words": [
     [
-     "Regel",
-     "규칙 (여성 die, 복수 Regeln)"
+     "Bleigießen",
+     "납 붓기 (중성 das)"
     ],
     [
-     "Alltag",
-     "일상 (남성 der)"
+     "schmelzen",
+     "녹이다"
     ],
     [
-     "Straßenverkehr",
-     "도로 교통 (남성 der)"
+     "Kerze",
+     "초, 양초 (여성 die, 복수 Kerzen)"
     ],
     [
-     "behandeln",
-     "다루다, 취급하다"
+     "zufällig",
+     "우연한"
     ],
     [
-     "Ampel",
-     "신호등 (여성 die, 복수 Ampeln)"
+     "Form",
+     "모양, 형태 (여성 die, 복수 Formen)"
     ],
     [
-     "Pfeil",
-     "화살표 (남성 der, 복수 Pfeile)"
+     "Mischung",
+     "혼합물 (여성 die, 복수 Mischungen)"
     ],
     [
-     "abbiegen",
-     "방향을 틀다, 꺾다"
+     "schaden",
+     "해롭다, 해를 끼치다"
     ],
     [
-     "Blinker",
-     "방향 지시등 (남성 der, 복수 Blinker)"
+     "Grenzwert",
+     "한계치, 기준치 (남성 der, 복수 Grenzwerte)"
     ],
     [
-     "anzeigen",
-     "표시하다, 알리다"
+     "festlegen",
+     "정하다, 확정하다"
     ],
     [
-     "Gehweg",
-     "인도, 보도 (남성 der, 복수 Gehwege)"
+     "Wachs",
+     "밀랍, 왁스 (중성 das)"
     ],
     [
-     "Bußgeld",
-     "범칙금, 과태료 (중성 das, 복수 Bußgelder)"
+     "deuten",
+     "풀이하다, 해석하다"
     ],
     [
-     "bisher",
-     "지금까지"
+     "Schatten",
+     "그림자 (남성 der, 복수 Schatten)"
     ]
    ],
    "review": {
@@ -219,6 +223,21 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2026-12-29",
+   "topic": "손난로"
+  },
+  {
+   "lang": "ja",
+   "day": "2026-12-29",
+   "topic": "오세치"
+  },
+  {
+   "lang": "de",
+   "day": "2026-12-29",
+   "topic": "납 붓기"
+  },
   {
    "lang": "en",
    "day": "2026-12-28",
@@ -308,24 +327,9 @@
    "lang": "de",
    "day": "2026-12-23",
    "topic": "일요일 영업"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-22",
-   "topic": "전자레인지"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-22",
-   "topic": "해넘이 소바"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-22",
-   "topic": "크리스트킨트"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-28/en/"
+  "en": "/ja/2026-12-29/en/"
  }
 }

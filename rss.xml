@@ -6,7 +6,31 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>영어 독해 지문 B1~B2: 녹슬면서 따뜻해지는 손난로</title>
+    <link>https://dokhaehanip.com/en/2026-12-29/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/en/2026-12-29/</guid>
+    <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+    <category>영어</category>
+    <description>B1~B2 영어 읽기 — 녹슬면서 따뜻해지는 손난로. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
+  <item>
+    <title>일본어 독해 지문 JLPT N3: 소원을 담은 설날 오세치 요리</title>
+    <link>https://dokhaehanip.com/ja/2026-12-29/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-29/</guid>
+    <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+    <category>일본어</category>
+    <description>JLPT N3 일본어 읽기 — 소원을 담은 설날 오세치 요리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
+  <item>
+    <title>독일어 독해 지문 B1~B2: 밀랍으로 바뀐 새해 납 붓기</title>
+    <link>https://dokhaehanip.com/de/2026-12-29/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-29/</guid>
+    <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 밀랍으로 바뀐 새해 납 붓기. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>영어 독해 지문 B1~B2: 통째로 회수한 스타십 로켓</title>
     <link>https://dokhaehanip.com/en/2026-12-28/</link>
@@ -222,30 +246,6 @@
     <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
     <category>독일어</category>
     <description>B1~B2 독일어 읽기 — 천장에 닿은 크리스마스트리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>영어 독해 지문 B1~B2: 단골 이발소 대신 찾은 새 미용실</title>
-    <link>https://dokhaehanip.com/en/2026-12-19/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/en/2026-12-19/</guid>
-    <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-    <category>영어</category>
-    <description>B1~B2 영어 읽기 — 단골 이발소 대신 찾은 새 미용실. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>일본어 독해 지문 JLPT N3: 산사 숙소에서 보낸 겨울 하룻밤</title>
-    <link>https://dokhaehanip.com/ja/2026-12-19/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-19/</guid>
-    <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-    <category>일본어</category>
-    <description>JLPT N3 일본어 읽기 — 산사 숙소에서 보낸 겨울 하룻밤. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>독일어 독해 지문 B1~B2: 안개 걷힌 하이델베르크 성</title>
-    <link>https://dokhaehanip.com/de/2026-12-19/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-19/</guid>
-    <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 안개 걷힌 하이델베르크 성. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
