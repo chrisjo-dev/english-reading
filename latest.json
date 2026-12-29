@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "words_total": 2185,
+ "date": "2026-12-30",
+ "words_total": 2196,
  "langs": {
   "en": {
    "count": 88,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 63,
-   "latest": "2026-12-29",
-   "topic": "납 붓기",
+   "count": 64,
+   "latest": "2026-12-30",
+   "topic": "도이칠란트티켓",
    "sentences": [
-    "In vielen deutschen Familien gehörte das **Bleigießen** lange zum Silvesterabend, weil man darin einen Blick in das neue Jahr sah.",
-    "Dabei **schmolz** man ein kleines Stück Metall auf einem Löffel über einer **Kerze** und goss es schnell in kaltes Wasser.",
-    "Aus der **zufälligen** **Form**, die dabei im Wasser entstand, las man dann, was das kommende Jahr bringen würde.",
-    "Die in den Sets verkaufte **Mischung** bestand zu mehr als 70 Prozent aus Blei, das schon in kleinen Mengen der Gesundheit **schadet**."
+    "Ab dem 1. Januar kostet das Deutschlandticket, mit dem man bundesweit Busse und Bahnen im **Nahverkehr** nutzen kann, 66,80 Euro **monatlich**.",
+    "Im Jahr 2026 lag der Preis noch bei 63 Euro, und zur **Einführung** im Jahr 2023 waren es sogar nur 49 Euro.",
+    "Neu ist, dass der Preis zum ersten Mal mit einer vorher festgelegten **Formel** berechnet und nicht mehr politisch **verhandelt** wurde.",
+    "Diese Formel richtet sich nicht nur nach den Kosten für **Personal**, sondern auch nach den Preisen für **Energie**."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,51 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "많은 독일 가정에서 납 붓기는 오랫동안 섣달그믐 저녁의 일부였는데, 사람들이 그 속에서 새해를 엿볼 수 있다고 여겼기 때문입니다.",
+   "answer": "1월 1일부터 전국의 근거리 교통 버스와 열차를 이용할 수 있는 도이칠란트티켓은 매달 66.80유로입니다.",
    "words": [
     [
-     "Bleigießen",
-     "납 붓기 (중성 das)"
+     "Nahverkehr",
+     "근거리 교통, 대중교통 (남성 der)"
     ],
     [
-     "schmelzen",
-     "녹이다"
+     "monatlich",
+     "매달, 월간"
     ],
     [
-     "Kerze",
-     "초, 양초 (여성 die, 복수 Kerzen)"
+     "Einführung",
+     "도입 (여성 die, 복수 Einführungen)"
     ],
     [
-     "zufällig",
-     "우연한"
+     "Formel",
+     "공식 (여성 die, 복수 Formeln)"
     ],
     [
-     "Form",
-     "모양, 형태 (여성 die, 복수 Formen)"
+     "verhandeln",
+     "협상하다"
     ],
     [
-     "Mischung",
-     "혼합물 (여성 die, 복수 Mischungen)"
+     "Personal",
+     "인력, 직원 (중성 das)"
     ],
     [
-     "schaden",
-     "해롭다, 해를 끼치다"
+     "Energie",
+     "에너지 (여성 die, 복수 Energien)"
     ],
     [
-     "Grenzwert",
-     "한계치, 기준치 (남성 der, 복수 Grenzwerte)"
+     "Zuschuss",
+     "보조금 (남성 der, 복수 Zuschüsse)"
     ],
     [
-     "festlegen",
-     "정하다, 확정하다"
+     "Streit",
+     "다툼, 분쟁 (남성 der, 복수 Streitigkeiten)"
     ],
     [
-     "Wachs",
-     "밀랍, 왁스 (중성 das)"
+     "Fahrgast",
+     "승객 (남성 der, 복수 Fahrgäste)"
     ],
     [
-     "deuten",
-     "풀이하다, 해석하다"
-    ],
-    [
-     "Schatten",
-     "그림자 (남성 der, 복수 Schatten)"
+     "abonnieren",
+     "정기 구독하다"
     ]
    ],
    "review": {
@@ -223,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-30",
+   "topic": "도이칠란트티켓"
+  },
   {
    "lang": "en",
    "day": "2026-12-29",
@@ -322,14 +323,9 @@
    "lang": "ja",
    "day": "2026-12-23",
    "topic": "M-1 그랑프리"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-23",
-   "topic": "일요일 영업"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-29/en/"
+  "en": "/de/2026-12-30/en/"
  }
 }
