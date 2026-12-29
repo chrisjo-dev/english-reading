@@ -1,16 +1,16 @@
 {
  "date": "2026-12-30",
- "words_total": 2208,
+ "words_total": 2219,
  "langs": {
   "en": {
-   "count": 88,
-   "latest": "2026-12-29",
-   "topic": "손난로",
+   "count": 89,
+   "latest": "2026-12-30",
+   "topic": "새해 결심",
    "sentences": [
-    "On a freezing morning, a small **packet** called a hand warmer can keep your fingers warm for hours without any electricity.",
-    "Inside, there is a dark **mixture** of iron **powder**, salt, water, charcoal, and a light mineral that **absorbs** water.",
-    "When you open the outer bag, **oxygen** reaches the iron, and the iron begins to **rust**, just like an old bike left outside.",
-    "Normally this **reaction** happens too slowly to notice, but the salt and water **speed up** the process, so the packet gives off enough heat to warm your hands."
+    "In a few days, many Americans will be making **resolutions** for 2027, and a new **poll** shows that their goals are slowly changing.",
+    "Among people who plan to set goals, eating healthier is the most popular choice, with 75 percent saying they want to **improve** their **diet**.",
+    "However, only 54 percent plan to lose weight, a clear **drop** from 61 percent a year ago, so healthy eating and **weight loss** are not always the same goal.",
+    "Other popular plans include drinking more water, exercising more, and saving money, and two in three people also want to show more **gratitude**."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,51 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "몹시 추운 아침, 손난로라고 불리는 작은 봉지 하나가 전기 없이도 몇 시간 동안 손가락을 따뜻하게 지켜 줄 수 있다.",
+   "answer": "며칠 뒤면 많은 미국인이 2027년을 위한 새해 결심을 하고 있을 텐데, 새 여론 조사는 그들의 목표가 천천히 바뀌고 있음을 보여 준다.",
    "words": [
     [
-     "packet",
-     "봉지, 꾸러미"
+     "resolution",
+     "결심, 다짐"
     ],
     [
-     "mixture",
-     "혼합물"
+     "poll",
+     "여론 조사"
     ],
     [
-     "powder",
-     "가루, 분말"
+     "improve",
+     "개선하다, 향상시키다"
     ],
     [
-     "absorb",
-     "흡수하다"
+     "diet",
+     "식단, 식습관"
     ],
     [
-     "oxygen",
-     "산소"
+     "drop",
+     "감소, 하락"
     ],
     [
-     "rust",
-     "녹슬다"
+     "weight loss",
+     "체중 감량"
     ],
     [
-     "reaction",
-     "반응"
+     "gratitude",
+     "감사, 고마움"
     ],
     [
-     "speed up",
-     "속도를 높이다"
+     "rate",
+     "평가하다, 점수를 매기다"
     ],
     [
-     "tiny",
-     "아주 작은"
+     "average",
+     "평균의"
     ],
     [
-     "remain",
-     "여전히 ~이다, 남다"
+     "personal",
+     "개인의, 자신의"
     ],
     [
-     "last",
-     "지속되다"
-    ],
-    [
-     "use up",
-     "다 써 버리다"
+     "nation",
+     "국가, 나라"
     ]
    ],
    "review": {
@@ -220,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-30",
+   "topic": "새해 결심"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-30",
    "topic": "휴일 외출"
@@ -318,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-24",
    "topic": "성탄 전야 근무"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-23",
-   "topic": "제설차 이름"
   }
  ],
  "hl": {
