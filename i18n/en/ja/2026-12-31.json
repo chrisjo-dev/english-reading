@@ -1,0 +1,148 @@
+{
+ "title_ko": "The overtime cap for Japanese workers",
+ "summary_ko": "A JLPT N3 Japanese explanation passage about the legal limit on overtime in Japan. Since April 2019, overtime has in principle been capped at 45 hours a month and 360 hours a year.",
+ "topic": "Overtime cap",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "overtime",
+  "working hours",
+  "labor agreement",
+  "system explainer"
+ ],
+ "words": [
+  [
+   "{法律|ほうりつ}",
+   "law"
+  ],
+  [
+   "{原則|げんそく}",
+   "principle, general rule"
+  ],
+  [
+   "{決|き}める",
+   "to decide, to set"
+  ],
+  [
+   "{残業|ざんぎょう}",
+   "overtime"
+  ],
+  [
+   "{代表|だいひょう}",
+   "representative"
+  ],
+  [
+   "{結|むす}ぶ",
+   "to conclude (an agreement), to tie"
+  ],
+  [
+   "{届|とど}ける",
+   "to submit, to report (to an office)"
+  ],
+  [
+   "{上限|じょうげん}",
+   "upper limit, cap"
+  ],
+  [
+   "{特別|とくべつ}",
+   "special"
+  ],
+  [
+   "{超|こ}える",
+   "to exceed, to go over"
+  ],
+  [
+   "{守|まも}る",
+   "to obey, to keep (a rule)"
+  ],
+  [
+   "{罰金|ばっきん}",
+   "fine (penalty)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～なら (if you are going to ~)",
+   "body": "`{残業|ざんぎょう}させるなら` means \"if (a company) is going to make employees work overtime.\" Put the action someone plans to do before `なら`, and the condition or advice that must come first after it. `させる` in the same sentence is the causative form, \"to make/let someone do.\" Note the different subjects: `{残業|ざんぎょう}する` (I work overtime) vs. `{残業|ざんぎょう}させる` (the company has someone work overtime)."
+  },
+  {
+   "title": "～ことになっています (it is set by the rules)",
+   "body": "`6か{月|げつ}までということになっています` means \"it is set (by the rules) at up to six months.\" `ことになる` describes a decision made by others, and `ことになっている` shows that the decision continues as a current rule. `{働|はたら}ける` before it is the potential form of `{働|はたら}く`, and `のは` turns the preceding part into a subject: \"being able to work is ...\"."
+  }
+ ],
+ "answers": [
+  "Under Japanese law, working hours are in principle set at up to 8 hours a day and 40 hours a week.",
+  "If a company is going to make employees work longer than that, it must conclude a \"36 Agreement\" with a representative of the workers.",
+  "The agreement must be submitted to a government office, and only after that can the company have employees work overtime.",
+  "Since April 2019, even with an agreement, there has been a cap of 45 hours of overtime a month and 360 hours a year.",
+  "Even in special cases, working more than 45 hours in a month is allowed for only up to six months a year.",
+  "Companies that do not follow this rule face penalties such as a fine of up to 300,000 yen."
+ ],
+ "advanced": [
+  {
+   "word": "{協定|きょうてい}",
+   "meaning": "agreement (between groups)",
+   "confuse": "`{契約|けいやく}` (contract) is usually between two people or companies; `{協定|きょうてい}` is often used for agreements between groups or organizations.",
+   "example": "{会社|かいしゃ}と{社員|しゃいん}の{代表|だいひょう}が**{協定|きょうてい}**を{結|むす}びました。",
+   "example_ko": "The company and the employees' representative concluded an agreement."
+  },
+  {
+   "word": "{届|とど}け{出|で}",
+   "meaning": "notification, filing",
+   "confuse": null,
+   "example": "{残業|ざんぎょう}の{協定|きょうてい}は{役所|やくしょ}への**{届|とど}け{出|で}**が{必要|ひつよう}です。",
+   "example_ko": "An overtime agreement must be filed with a government office."
+  },
+  {
+   "word": "{違反|いはん}",
+   "meaning": "violation",
+   "confuse": null,
+   "example": "{上限|じょうげん}を{超|こ}えて{働|はたら}かせると、{法律|ほうりつ}**{違反|いはん}**になります。",
+   "example_ko": "Making people work beyond the cap is a violation of the law."
+  },
+  {
+   "word": "{制限|せいげん}",
+   "meaning": "restriction, limit",
+   "confuse": "`{上限|じょうげん}` is the top number itself; `{制限|せいげん}` is the act of keeping things within a range.",
+   "example": "{残業|ざんぎょう}の{時間|じかん}には**{制限|せいげん}**があります。",
+   "example_ko": "There is a limit on overtime hours."
+  },
+  {
+   "word": "{繁忙期|はんぼうき}",
+   "meaning": "busy season",
+   "confuse": null,
+   "example": "**{繁忙期|はんぼうき}**でも、{月|つき}45{時間|じかん}を{超|こ}えるのは{年|ねん}6か{月|げつ}までです。",
+   "example_ko": "Even in the busy season, going over 45 hours a month is allowed for up to six months a year."
+  },
+  {
+   "word": "{施行|しこう}",
+   "meaning": "enforcement (of a law)",
+   "confuse": "It has the same reading as `{試行|しこう}` (trial).",
+   "example": "{新|あたら}しいルールは2019{年|ねん}4{月|がつ}に**{施行|しこう}**されました。",
+   "example_ko": "The new rule took effect in April 2019."
+  },
+  {
+   "word": "{過労|かろう}",
+   "meaning": "overwork",
+   "confuse": null,
+   "example": "**{過労|かろう}**を{防|ふせ}ぐために、{残業|ざんぎょう}に{上限|じょうげん}があります。",
+   "example_ko": "There is a cap on overtime to prevent overwork."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Under Japanese law, work is up to 8 hours a day and 40 hours a week.",
+    "A company without an agreement must not make its employees work overtime.",
+    "The agreement paper is submitted to a government office.",
+    "Since April 2019, the overtime cap has been 45 hours a month and 360 hours a year.",
+    "Even in special times, months with more than 45 hours are limited to six a year.",
+    "Companies that break the rules face a fine."
+   ]
+  }
+ }
+}
