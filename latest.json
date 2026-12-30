@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "words_total": 2243,
+ "words_total": 2255,
  "langs": {
   "en": {
-   "count": 89,
-   "latest": "2026-12-30",
-   "topic": "새해 결심",
+   "count": 90,
+   "latest": "2026-12-31",
+   "topic": "볼 드롭",
    "sentences": [
-    "In a few days, many Americans will be making **resolutions** for 2027, and a new **poll** shows that their goals are slowly changing.",
-    "Among people who plan to set goals, eating healthier is the most popular choice, with 75 percent saying they want to **improve** their **diet**.",
-    "However, only 54 percent plan to lose weight, a clear **drop** from 61 percent a year ago, so healthy eating and **weight loss** are not always the same goal.",
-    "Other popular plans include drinking more water, exercising more, and saving money, and two in three people also want to show more **gratitude**."
+    "On New Year's Eve, huge **crowds** in New York's Times Square watch a shining ball come down a pole during the final **countdown** of the year.",
+    "The idea actually came from old **ports**, where a ball was dropped at the same time every day so that ship captains could **adjust** their **instruments**.",
+    "In 1904, a newspaper owner celebrated the new year there with **fireworks**, but the city **banned** them two years later.",
+    "Although he could no longer use fireworks, he still wanted a big **spectacle**, so his chief **electrician** came up with a lighted ball."
    ],
    "chips": [
     "6문장",
@@ -18,51 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "며칠 뒤면 많은 미국인이 2027년을 위한 새해 결심을 하고 있을 텐데, 새 여론 조사는 그들의 목표가 천천히 바뀌고 있음을 보여 준다.",
+   "answer": "새해 전날 밤, 뉴욕 타임스스퀘어에 모인 엄청난 인파는 한 해의 마지막 카운트다운 동안 빛나는 공이 기둥을 따라 내려오는 모습을 지켜본다.",
    "words": [
     [
-     "resolution",
-     "결심, 다짐"
+     "crowd",
+     "군중, 인파"
     ],
     [
-     "poll",
-     "여론 조사"
+     "countdown",
+     "카운트다운, 초읽기"
     ],
     [
-     "improve",
-     "개선하다, 향상시키다"
+     "port",
+     "항구"
     ],
     [
-     "diet",
-     "식단, 식습관"
+     "adjust",
+     "조정하다, 맞추다"
     ],
     [
-     "drop",
-     "감소, 하락"
+     "instrument",
+     "기구, 계기"
     ],
     [
-     "weight loss",
-     "체중 감량"
+     "firework",
+     "불꽃놀이, 폭죽"
     ],
     [
-     "gratitude",
-     "감사, 고마움"
+     "ban",
+     "금지하다"
     ],
     [
-     "rate",
-     "평가하다, 점수를 매기다"
+     "spectacle",
+     "볼거리, 구경거리"
     ],
     [
-     "average",
-     "평균의"
+     "electrician",
+     "전기 기술자"
     ],
     [
-     "personal",
-     "개인의, 자신의"
+     "weigh",
+     "무게가 ~이다"
     ],
     [
-     "nation",
-     "국가, 나라"
+     "bulb",
+     "전구"
+    ],
+    [
+     "except",
+     "~을 제외하고"
     ]
    ],
    "review": {
@@ -220,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2026-12-31",
+   "topic": "볼 드롭"
+  },
+  {
    "lang": "ja",
    "day": "2026-12-31",
    "topic": "잔업 상한"
@@ -318,11 +327,6 @@
    "lang": "de",
    "day": "2026-12-25",
    "topic": "기생파리 발견"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-24",
-   "topic": "겨우살이"
   }
  ],
  "hl": {
