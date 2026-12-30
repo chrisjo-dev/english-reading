@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "words_total": 2219,
+ "date": "2026-12-31",
+ "words_total": 2231,
  "langs": {
   "en": {
    "count": 89,
@@ -145,14 +145,14 @@
    }
   },
   "de": {
-   "count": 64,
-   "latest": "2026-12-30",
-   "topic": "도이칠란트티켓",
+   "count": 65,
+   "latest": "2026-12-31",
+   "topic": "최저임금",
    "sentences": [
-    "Ab dem 1. Januar kostet das Deutschlandticket, mit dem man bundesweit Busse und Bahnen im **Nahverkehr** nutzen kann, 66,80 Euro **monatlich**.",
-    "Im Jahr 2026 lag der Preis noch bei 63 Euro, und zur **Einführung** im Jahr 2023 waren es sogar nur 49 Euro.",
-    "Neu ist, dass der Preis zum ersten Mal mit einer vorher festgelegten **Formel** berechnet und nicht mehr politisch **verhandelt** wurde.",
-    "Diese Formel richtet sich nicht nur nach den Kosten für **Personal**, sondern auch nach den Preisen für **Energie**."
+    "Ab dem 1. Januar 2027 steigt der gesetzlich geregelte **Mindestlohn** in Deutschland auf 14,60 Euro **brutto** pro Stunde.",
+    "Die Höhe wird nicht direkt von der Regierung bestimmt, sondern von einer Kommission, in der **Arbeitgeber** und **Gewerkschaften** sitzen.",
+    "Die von der Kommission alle zwei Jahre **vorgeschlagene** **Erhöhung** wird danach von der Regierung per Verordnung **verbindlich** gemacht.",
+    "Bei ihrer Entscheidung achtet die Kommission darauf, dass Beschäftigte geschützt sind, aber keine **Arbeitsplätze** **gefährdet** werden."
    ],
    "chips": [
     "6문장",
@@ -160,51 +160,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "1월 1일부터 전국의 근거리 교통 버스와 열차를 이용할 수 있는 도이칠란트티켓은 매달 66.80유로입니다.",
+   "answer": "2027년 1월 1일부터 독일에서 법으로 정한 최저임금이 시간당 세전 14.60유로로 오릅니다.",
    "words": [
     [
-     "Nahverkehr",
-     "근거리 교통, 대중교통 (남성 der)"
+     "Mindestlohn",
+     "최저임금 (남성 der, 복수 Mindestlöhne)"
     ],
     [
-     "monatlich",
-     "매달, 월간"
+     "brutto",
+     "세전"
     ],
     [
-     "Einführung",
-     "도입 (여성 die, 복수 Einführungen)"
+     "Arbeitgeber",
+     "고용주 (남성 der, 복수 Arbeitgeber)"
     ],
     [
-     "Formel",
-     "공식 (여성 die, 복수 Formeln)"
+     "Gewerkschaft",
+     "노동조합 (여성 die, 복수 Gewerkschaften)"
     ],
     [
-     "verhandeln",
-     "협상하다"
+     "vorschlagen",
+     "제안하다"
     ],
     [
-     "Personal",
-     "인력, 직원 (중성 das)"
+     "Erhöhung",
+     "인상 (여성 die, 복수 Erhöhungen)"
     ],
     [
-     "Energie",
-     "에너지 (여성 die, 복수 Energien)"
+     "verbindlich",
+     "구속력 있는"
     ],
     [
-     "Zuschuss",
-     "보조금 (남성 der, 복수 Zuschüsse)"
+     "Arbeitsplatz",
+     "일자리 (남성 der, 복수 Arbeitsplätze)"
     ],
     [
-     "Streit",
-     "다툼, 분쟁 (남성 der, 복수 Streitigkeiten)"
+     "gefährden",
+     "위태롭게 하다"
     ],
     [
-     "Fahrgast",
-     "승객 (남성 der, 복수 Fahrgäste)"
+     "Grenze",
+     "한도 (여성 die, 복수 Grenzen)"
     ],
     [
-     "abonnieren",
-     "정기 구독하다"
+     "Ausbildung",
+     "직업 교육 (여성 die, 복수 Ausbildungen)"
+    ],
+    [
+     "Ehrenamt",
+     "자원봉사직 (중성 das, 복수 Ehrenämter)"
     ]
    ],
    "review": {
@@ -215,6 +219,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2026-12-31",
+   "topic": "최저임금"
+  },
   {
    "lang": "en",
    "day": "2026-12-30",
@@ -314,14 +323,9 @@
    "lang": "ja",
    "day": "2026-12-24",
    "topic": "관공서 연말 휴일"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-24",
-   "topic": "성탄 전야 근무"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-30/en/"
+  "en": "/de/2026-12-31/en/"
  }
 }
