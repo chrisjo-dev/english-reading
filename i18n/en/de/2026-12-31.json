@@ -1,0 +1,450 @@
+{
+  "title_ko": "How Germany sets its minimum wage",
+  "summary_ko": "This B1-B2 German text explains how Germany's statutory minimum wage is set. From 1 January 2027 it rises to 14.60 euros gross per hour, and the amount is proposed by a commission of employers and trade unions.",
+  "topic": "Minimum wage",
+  "chips": [
+    "6 sentences",
+    "Mostly B1",
+    "2 B2 sentences",
+    "About 4 min"
+  ],
+  "keywords": [
+    "minimum wage",
+    "minimum wage commission",
+    "mini-job",
+    "system explainer"
+  ],
+  "words": [
+    [
+      "Mindestlohn",
+      "minimum wage (masculine der, plural Mindestlöhne)"
+    ],
+    [
+      "brutto",
+      "gross, before tax"
+    ],
+    [
+      "Arbeitgeber",
+      "employer (masculine der, plural Arbeitgeber)"
+    ],
+    [
+      "Gewerkschaft",
+      "trade union (feminine die, plural Gewerkschaften)"
+    ],
+    [
+      "vorschlagen",
+      "to propose"
+    ],
+    [
+      "Erhöhung",
+      "increase (feminine die, plural Erhöhungen)"
+    ],
+    [
+      "verbindlich",
+      "binding"
+    ],
+    [
+      "Arbeitsplatz",
+      "job (masculine der, plural Arbeitsplätze)"
+    ],
+    [
+      "gefährden",
+      "to endanger"
+    ],
+    [
+      "Grenze",
+      "limit (feminine die, plural Grenzen)"
+    ],
+    [
+      "Ausbildung",
+      "vocational training (feminine die, plural Ausbildungen)"
+    ],
+    [
+      "Ehrenamt",
+      "volunteer position (neuter das, plural Ehrenämter)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Preposition + relative pronoun: in der ... sitzen",
+      "body": "`eine Kommission, in der Arbeitgeber und Gewerkschaften sitzen` means 'a commission in which employers and unions sit'. `Kommission` is feminine and `in` takes the dative for location, so the relative pronoun is `der`. The preposition comes before the relative pronoun, and the verb `sitzen` goes to the end of the clause."
+    },
+    {
+      "title": "darauf, dass: turning a verb's preposition into a clause",
+      "body": "Verbs like `achten auf` (to pay attention to) keep their preposition when followed by a whole clause: `auf` becomes `darauf`, then a `dass` clause follows. `achtet die Kommission darauf, dass ... keine Arbeitsplätze gefährdet werden` means 'the commission makes sure that no jobs are put at risk'. Note the extra r in `darauf` before a vowel."
+    }
+  ],
+  "answers": [
+    "From 1 January 2027, Germany's statutory minimum wage rises to 14.60 euros gross per hour.",
+    "The amount is not set directly by the government but by a commission in which employers and trade unions sit.",
+    "The increase proposed by the commission every two years is then made binding by the government through a regulation.",
+    "When deciding, the commission makes sure that workers are protected but no jobs are put at risk.",
+    "The limit for mini-jobs also rises to 633 euros, so that people in a mini-job can still work ten hours a week.",
+    "This rule does not apply to everyone: people doing vocational training or holding a volunteer position have no right to the minimum wage."
+  ],
+  "advanced": [
+    {
+      "word": "Lohnuntergrenze",
+      "meaning": "wage floor (feminine die)",
+      "confuse": null,
+      "example": "Der Mindestlohn ist eine gesetzliche **Lohnuntergrenze**.",
+      "example_ko": "The minimum wage is a legal wage floor."
+    },
+    {
+      "word": "anheben",
+      "meaning": "to raise, to increase",
+      "confuse": "`anheben` means raising an amount or level; `abheben` means withdrawing money or (a plane) taking off.",
+      "example": "Die Regierung will die Renten im Sommer **anheben**.",
+      "example_ko": "The government wants to raise pensions in the summer."
+    },
+    {
+      "word": "Kaufkraft",
+      "meaning": "purchasing power (feminine die)",
+      "confuse": null,
+      "example": "Höhere Löhne stärken die **Kaufkraft** der Haushalte.",
+      "example_ko": "Higher wages strengthen households' purchasing power."
+    },
+    {
+      "word": "Niedriglohnsektor",
+      "meaning": "low-wage sector (masculine der)",
+      "confuse": null,
+      "example": "Im **Niedriglohnsektor** arbeiten viele Menschen in der Gastronomie.",
+      "example_ko": "In the low-wage sector, many people work in restaurants and catering."
+    },
+    {
+      "word": "Tarifautonomie",
+      "meaning": "collective bargaining autonomy (feminine die)",
+      "confuse": null,
+      "example": "Die **Tarifautonomie** erlaubt Gewerkschaften und Arbeitgebern, Löhne selbst auszuhandeln.",
+      "example_ko": "Collective bargaining autonomy lets unions and employers negotiate wages themselves."
+    },
+    {
+      "word": "Beschäftigte",
+      "meaning": "employees, workers",
+      "confuse": "It is an adjectival noun: `der Beschäftigte`, `ein Beschäftigter`, plural `die Beschäftigten`, and `Beschäftigte` without an article.",
+      "example": "Rund sieben Millionen **Beschäftigte** könnten von der Erhöhung profitieren.",
+      "example_ko": "Around seven million employees could benefit from the increase."
+    },
+    {
+      "word": "Vollzeit",
+      "meaning": "full-time work (feminine die)",
+      "confuse": "`Vollzeit` is full-time; `Teilzeit` is part-time.",
+      "example": "Sie arbeitet seit dem Frühjahr wieder in **Vollzeit**.",
+      "example_ko": "She has been working full-time again since spring."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Ab dem 1. Januar 2027 steigt der gesetzlich geregelte **Mindestlohn** in Deutschland auf 14,60 Euro **brutto** pro Stunde.",
+      "b2": false,
+      "chunks": [
+        [
+          "Ab dem 1. Januar 2027",
+          "from 1 January 2027"
+        ],
+        [
+          "steigt",
+          "rises"
+        ],
+        [
+          "der gesetzlich geregelte **Mindestlohn**",
+          "the statutory minimum wage"
+        ],
+        [
+          "in Deutschland",
+          "in Germany"
+        ],
+        [
+          "auf 14,60 Euro **brutto**",
+          "to 14.60 euros gross"
+        ],
+        [
+          "pro Stunde.",
+          "per hour"
+        ]
+      ]
+    },
+    {
+      "en": "Die Höhe wird nicht direkt von der Regierung bestimmt, sondern von einer Kommission, in der **Arbeitgeber** und **Gewerkschaften** sitzen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Höhe",
+          "the amount"
+        ],
+        [
+          "wird nicht direkt",
+          "is not directly"
+        ],
+        [
+          "von der Regierung bestimmt,",
+          "determined by the government,"
+        ],
+        [
+          "sondern von einer Kommission,",
+          "but by a commission"
+        ],
+        [
+          "in der **Arbeitgeber** und **Gewerkschaften** sitzen.",
+          "in which employers and unions sit"
+        ]
+      ]
+    },
+    {
+      "en": "Die von der Kommission alle zwei Jahre **vorgeschlagene** **Erhöhung** wird danach von der Regierung per Verordnung **verbindlich** gemacht.",
+      "b2": true,
+      "chunks": [
+        [
+          "Die von der Kommission",
+          "by the commission"
+        ],
+        [
+          "alle zwei Jahre",
+          "every two years"
+        ],
+        [
+          "**vorgeschlagene** **Erhöhung**",
+          "the proposed increase"
+        ],
+        [
+          "wird danach",
+          "is then"
+        ],
+        [
+          "von der Regierung",
+          "by the government"
+        ],
+        [
+          "per Verordnung",
+          "by regulation"
+        ],
+        [
+          "**verbindlich** gemacht.",
+          "made binding"
+        ]
+      ]
+    },
+    {
+      "en": "Bei ihrer Entscheidung achtet die Kommission darauf, dass Beschäftigte geschützt sind, aber keine **Arbeitsplätze** **gefährdet** werden.",
+      "b2": false,
+      "chunks": [
+        [
+          "Bei ihrer Entscheidung",
+          "when deciding"
+        ],
+        [
+          "achtet die Kommission darauf,",
+          "the commission makes sure"
+        ],
+        [
+          "dass Beschäftigte geschützt sind,",
+          "that workers are protected"
+        ],
+        [
+          "aber keine **Arbeitsplätze**",
+          "but no jobs"
+        ],
+        [
+          "**gefährdet** werden.",
+          "are put at risk"
+        ]
+      ]
+    },
+    {
+      "en": "Auch die **Grenze** für Minijobs steigt auf 633 Euro, damit in einem Minijob weiterhin zehn Stunden pro Woche gearbeitet werden kann.",
+      "b2": true,
+      "chunks": [
+        [
+          "Auch die **Grenze**",
+          "the limit too"
+        ],
+        [
+          "für Minijobs",
+          "for mini-jobs"
+        ],
+        [
+          "steigt auf 633 Euro,",
+          "rises to 633 euros"
+        ],
+        [
+          "damit in einem Minijob",
+          "so that in a mini-job"
+        ],
+        [
+          "weiterhin zehn Stunden pro Woche",
+          "still ten hours a week"
+        ],
+        [
+          "gearbeitet werden kann.",
+          "can be worked"
+        ]
+      ]
+    },
+    {
+      "en": "Nicht für alle gilt diese Regel: Wer eine **Ausbildung** macht oder ein **Ehrenamt** ausübt, hat keinen Anspruch auf den Mindestlohn.",
+      "b2": false,
+      "chunks": [
+        [
+          "Nicht für alle",
+          "not for everyone"
+        ],
+        [
+          "gilt diese Regel:",
+          "does this rule apply:"
+        ],
+        [
+          "Wer eine **Ausbildung** macht",
+          "whoever is in vocational training"
+        ],
+        [
+          "oder ein **Ehrenamt** ausübt,",
+          "or holds a volunteer position"
+        ],
+        [
+          "hat keinen Anspruch",
+          "has no right"
+        ],
+        [
+          "auf den Mindestlohn.",
+          "to the minimum wage"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "From 1 January 2027, the minimum wage is 14.60 euros gross per hour.",
+        "A commission of employers and trade unions decides on the amount.",
+        "The commission proposes an increase, and the government makes it binding.",
+        "The commission must protect workers and must not put jobs at risk.",
+        "The mini-job limit is raised to 633 euros to allow ten hours of work a week.",
+        "People in vocational training or with a volunteer position do not get the minimum wage."
+      ],
+      "sentences": [
+        {
+          "en": "Ab dem 1. Januar 2027 ist der **Mindestlohn** 14,60 Euro **brutto** pro Stunde.",
+          "chunks": [
+            [
+              "Ab dem 1. Januar 2027",
+              "from 1 January 2027"
+            ],
+            [
+              "ist der **Mindestlohn**",
+              "the minimum wage is"
+            ],
+            [
+              "14,60 Euro **brutto**",
+              "14.60 euros gross"
+            ],
+            [
+              "pro Stunde.",
+              "per hour"
+            ]
+          ]
+        },
+        {
+          "en": "Eine Kommission mit **Arbeitgebern** und **Gewerkschaften** entscheidet über die Höhe.",
+          "chunks": [
+            [
+              "Eine Kommission",
+              "a commission"
+            ],
+            [
+              "mit **Arbeitgebern** und **Gewerkschaften**",
+              "with employers and unions"
+            ],
+            [
+              "entscheidet",
+              "decides"
+            ],
+            [
+              "über die Höhe.",
+              "on the amount"
+            ]
+          ]
+        },
+        {
+          "en": "Die Kommission **schlägt** eine **Erhöhung** vor, und die Regierung macht sie **verbindlich**.",
+          "chunks": [
+            [
+              "Die Kommission",
+              "the commission"
+            ],
+            [
+              "**schlägt** eine **Erhöhung** vor,",
+              "proposes an increase"
+            ],
+            [
+              "und die Regierung",
+              "and the government"
+            ],
+            [
+              "macht sie **verbindlich**.",
+              "makes it binding"
+            ]
+          ]
+        },
+        {
+          "en": "Die Kommission muss die Beschäftigten schützen und darf keine **Arbeitsplätze** **gefährden**.",
+          "chunks": [
+            [
+              "Die Kommission",
+              "the commission"
+            ],
+            [
+              "muss die Beschäftigten schützen",
+              "must protect workers"
+            ],
+            [
+              "und darf keine **Arbeitsplätze**",
+              "and may not ... jobs"
+            ],
+            [
+              "**gefährden**.",
+              "endanger"
+            ]
+          ]
+        },
+        {
+          "en": "Man hebt die **Grenze** für Minijobs auf 633 Euro an, um zehn Wochenstunden zu erlauben.",
+          "chunks": [
+            [
+              "Man hebt",
+              "people raise"
+            ],
+            [
+              "die **Grenze** für Minijobs",
+              "the limit for mini-jobs"
+            ],
+            [
+              "auf 633 Euro an,",
+              "to 633 euros"
+            ],
+            [
+              "um zehn Wochenstunden zu erlauben.",
+              "to allow ten hours a week"
+            ]
+          ]
+        },
+        {
+          "en": "Wer eine **Ausbildung** macht oder ein **Ehrenamt** hat, bekommt keinen Mindestlohn.",
+          "chunks": [
+            [
+              "Wer eine **Ausbildung** macht",
+              "whoever is in vocational training"
+            ],
+            [
+              "oder ein **Ehrenamt** hat,",
+              "or has a volunteer position"
+            ],
+            [
+              "bekommt keinen Mindestlohn.",
+              "gets no minimum wage"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
