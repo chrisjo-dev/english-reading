@@ -4,51 +4,51 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-29
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2026-12-30
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 88편, 기초 판 68편
-- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 87편, 기초 판 62편
-- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 63편, 기초 판 63편
+- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 89편, 기초 판 69편
+- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 88편, 기초 판 63편
+- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 64편, 기초 판 64편
 
 ## 분야별 지문
-- [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 20편
+- [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 21편
 - [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 19편
 - [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 16편
 - [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
 - [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 10편
 - [미래 영어 독해 지문](https://dokhaehanip.com/en/future/): 7편
 - [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 54편
-- [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 22편
+- [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 23편
 - [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
 - [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 33편
-- [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 20편
+- [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 21편
 - [과학 독일어 독해 지문](https://dokhaehanip.com/de/science/): 9편
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
 
 ## 최근 지문
+- [영어, 2026-12-30, 달라진 미국인의 새해 결심](https://dokhaehanip.com/en/2026-12-30/): 출처 New Year's resolutions shift as fewer Americans focus on losing weight (Scripps News, 2026-12-19)
 - [영어, 2026-12-29, 녹슬면서 따뜻해지는 손난로](https://dokhaehanip.com/en/2026-12-29/): 출처 How hand warmers work: It's all science (The Weather Network, 2024-01-23)
 - [영어, 2026-12-28, 통째로 회수한 스타십 로켓](https://dokhaehanip.com/en/2026-12-28/): 출처 SpaceX recovers its entire Starship launch vehicle for the first time (Engadget, 2026-12-22)
 - [영어, 2026-12-27, 연말에 맡은 새 동료 교육](https://dokhaehanip.com/en/2026-12-27/)
 - [영어, 2026-12-26, 옷장 정리 중 찾은 옛 편지 상자](https://dokhaehanip.com/en/2026-12-26/)
 - [영어, 2026-12-25, 1분 만에 되살아나는 헌 시멘트](https://dokhaehanip.com/en/2026-12-25/): 출처 Rice researchers give old cement second life in 60 seconds (Rice News, 2026-12-15)
 - [영어, 2026-12-24, 크리스마스의 겨우살이 풍습](https://dokhaehanip.com/en/2026-12-24/): 출처 Why We Kiss Under the Mistletoe (Almanac, 2026-12-10)
-- [영어, 2026-12-23, 시민이 이름 짓는 제설차](https://dokhaehanip.com/en/2026-12-23/): 출처 City of St. Louis Street Department Invites Residents to Vote on Favorite Snowplow Names (City of St. Louis, 2026-12-22)
+- [일본어, 2026-12-30, 절반 아래로 줄어든 휴일 외출](https://dokhaehanip.com/ja/2026-12-30/): 출처 平日の通勤による外出はコロナ禍前の水準へ回帰 ～休日の外出は特に20代において減少～ (国土交通省, 2026-12-22)
 - [일본어, 2026-12-29, 소원을 담은 설날 오세치 요리](https://dokhaehanip.com/ja/2026-12-29/): 출처 おせちは一年の幸を願う料理。おせちを知って作ってみよう！ (農林水産省)
 - [일본어, 2026-12-28, 거북 바위에 건 새해 금줄](https://dokhaehanip.com/ja/2026-12-28/): 출처 鵜戸神宮で新年を迎える準備 亀石のしめ縄を張り替え、巨大絵馬も設置 (日南テレビ!, 2026-12-27)
 - [일본어, 2026-12-27, 신칸센 타고 가는 연말 귀성길](https://dokhaehanip.com/ja/2026-12-27/)
 - [일본어, 2026-12-26, 사슴이 인사하는 나라 당일치기](https://dokhaehanip.com/ja/2026-12-26/)
 - [일본어, 2026-12-25, 달 표면에서 찾은 맨틀의 돌](https://dokhaehanip.com/ja/2026-12-25/): 출처 JAXAの小型月着陸機が月のマントル由来の岩石を初めて発見、最大4cmのかんらん石を確認 (TechnoEdge, 2026-12-21)
 - [일본어, 2026-12-24, 12월 29일부터 쉬는 일본의 관공서](https://dokhaehanip.com/ja/2026-12-24/): 출처 行政機関の休日に関する法律 (法令リード)
-- [일본어, 2026-12-23, 만담 최강자를 가린 M-1 그랑프리](https://dokhaehanip.com/ja/2026-12-23/): 출처 M―1、豪快キャプテンが優勝 (カナロコ 神奈川新聞・共同通信, 2026-12-20)
+- [독일어, 2026-12-30, 다시 오르는 도이칠란트티켓 값](https://dokhaehanip.com/de/2026-12-30/): 출처 Deutschlandticket kostet ab Januar 66,80 Euro (ZDFheute, dpa/AFP)
 - [독일어, 2026-12-29, 밀랍으로 바뀐 새해 납 붓기](https://dokhaehanip.com/de/2026-12-29/): 출처 EU-Gesetz: Bleigießen ist jetzt verboten (ÖKO-TEST)
 - [독일어, 2026-12-28, 새해에 바뀌는 전동 킥보드 규칙](https://dokhaehanip.com/de/2026-12-28/): 출처 Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr (news.de, dpa)
 - [독일어, 2026-12-27, 남은 성탄 음식으로 차린 저녁](https://dokhaehanip.com/de/2026-12-27/)
 - [독일어, 2026-12-26, 강 위에 선 밤베르크 옛 시청](https://dokhaehanip.com/de/2026-12-26/)
 - [독일어, 2026-12-25, 애벌레 속에서 자라는 파리 79종](https://dokhaehanip.com/de/2026-12-25/): 출처 Forscher entdecken 79 neue Arten parasitischer Fliegen in tropischen Wäldern (SWNS)
 - [독일어, 2026-12-24, 공휴일이 아닌 독일의 성탄 전야](https://dokhaehanip.com/de/2026-12-24/): 출처 Arbeiten an Heiligabend und Silvester: Was gilt? (Allianz Rechtsschutz)
-- [독일어, 2026-12-23, 오스트리아 대림절 일요일 영업](https://dokhaehanip.com/de/2026-12-23/): 출처 Österreichweite Umfrage: Zustimmung zur Sonntagsöffnung im Advent sinkt deutlich (Leadersnet)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-27](https://dokhaehanip.com/en/review/2026-12-27/): 그 주 지문의 주요 단어 78개

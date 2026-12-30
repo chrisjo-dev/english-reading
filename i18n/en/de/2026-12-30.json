@@ -1,0 +1,468 @@
+{
+ "title_ko": "The Deutschlandticket gets pricier again",
+ "summary_ko": "A B1-B2 German text about the price rise of the Deutschlandticket, Germany's public transport pass. From 1 January it costs 66.80 euros a month, and for the first time the price was calculated with a fixed formula.",
+ "topic": "Deutschlandticket",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "Deutschlandticket",
+  "transit pass",
+  "price formula",
+  "society news"
+ ],
+ "words": [
+  [
+   "Nahverkehr",
+   "local public transport (masculine der)"
+  ],
+  [
+   "monatlich",
+   "monthly, every month"
+  ],
+  [
+   "Einführung",
+   "introduction, launch (feminine die, plural Einführungen)"
+  ],
+  [
+   "Formel",
+   "formula (feminine die, plural Formeln)"
+  ],
+  [
+   "verhandeln",
+   "to negotiate"
+  ],
+  [
+   "Personal",
+   "staff, personnel (neuter das)"
+  ],
+  [
+   "Energie",
+   "energy (feminine die, plural Energien)"
+  ],
+  [
+   "Zuschuss",
+   "subsidy (masculine der, plural Zuschüsse)"
+  ],
+  [
+   "Streit",
+   "dispute, quarrel (masculine der, plural Streitigkeiten)"
+  ],
+  [
+   "Fahrgast",
+   "passenger (masculine der, plural Fahrgäste)"
+  ],
+  [
+   "abonnieren",
+   "to subscribe to"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Concessive obwohl — verb at the end, main clause starts with the verb",
+   "body": "`Obwohl das Ticket wieder teurer wird, haben es ... abonniert` means 'although the ticket is getting more expensive again, ... have subscribed to it'. In the `obwohl` clause the finite verb `wird` goes to the very end. Because the subordinate clause fills the first position, the main clause that follows starts directly with the finite verb `haben`. Use it to link an unexpected result."
+  },
+  {
+   "title": "nicht nur ... sondern auch — not only A but also B",
+   "body": "`nicht nur nach den Kosten für Personal, sondern auch nach den Preisen für Energie` means 'not only on staff costs but also on energy prices'. The preposition `nach` from `sich richten nach` (to be based on) is repeated before both items, so both are in the dative (`den Kosten`, `den Preisen`). Put a comma before `sondern`."
+  }
+ ],
+ "answers": [
+  "From 1 January, the Deutschlandticket, which lets you use buses and trains in local public transport across the country, costs 66.80 euros a month.",
+  "In 2026 the price was still 63 euros, and at its launch in 2023 it was only 49 euros.",
+  "What is new is that the price was calculated for the first time with a formula set in advance and was no longer negotiated politically.",
+  "This formula is based not only on staff costs but also on energy prices.",
+  "The subsidies from the federal and state governments stay the same, and the formula is meant to avoid a yearly dispute over funding.",
+  "Although the ticket is getting more expensive again, about 14.5 million passengers have subscribed to it, according to the industry association VDV."
+ ],
+ "advanced": [
+  {
+   "word": "bundesweit",
+   "meaning": "nationwide, across Germany",
+   "confuse": "`bundesweit` covers all of Germany; `landesweit` covers one federal state (or one whole country).",
+   "example": "Die neue Regel gilt **bundesweit** ab März.",
+   "example_ko": "The new rule applies nationwide from March."
+  },
+  {
+   "word": "Preiserhöhung",
+   "meaning": "price increase (feminine die)",
+   "confuse": null,
+   "example": "Viele Kunden ärgern sich über die **Preiserhöhung**.",
+   "example_ko": "Many customers are annoyed about the price increase."
+  },
+  {
+   "word": "Teuerung",
+   "meaning": "rise in prices, inflation (feminine die)",
+   "confuse": "`Teuerung` is prices rising in general; `Preiserhöhung` is raising the price of one product.",
+   "example": "Die **Teuerung** trifft vor allem Familien mit wenig Geld.",
+   "example_ko": "Inflation hits families with little money hardest."
+  },
+  {
+   "word": "kündigen",
+   "meaning": "to cancel (a contract)",
+   "confuse": "`kündigen` ends a contract; `ankündigen` means to announce in advance.",
+   "example": "Man kann das Abo jeden Monat **kündigen**.",
+   "example_ko": "You can cancel the subscription every month."
+  },
+  {
+   "word": "Verkehrsunternehmen",
+   "meaning": "transport company (neuter das)",
+   "confuse": null,
+   "example": "Die **Verkehrsunternehmen** müssen mehr für Strom bezahlen.",
+   "example_ko": "Transport companies have to pay more for electricity."
+  },
+  {
+   "word": "Finanzierung",
+   "meaning": "funding, financing (feminine die)",
+   "confuse": null,
+   "example": "Die **Finanzierung** des Projekts ist noch nicht gesichert.",
+   "example_ko": "The project's funding is not secured yet."
+  },
+  {
+   "word": "festlegen",
+   "meaning": "to set, to fix",
+   "confuse": "`festlegen` fixes a rule or value; `feststellen` means to find out or establish a fact.",
+   "example": "Der Termin wurde schon im Herbst **festgelegt**.",
+   "example_ko": "The date was already set in the autumn."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Ab dem 1. Januar kostet das Deutschlandticket, mit dem man bundesweit Busse und Bahnen im **Nahverkehr** nutzen kann, 66,80 Euro **monatlich**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Ab dem 1. Januar",
+     "From 1 January"
+    ],
+    [
+     "kostet das Deutschlandticket,",
+     "costs the Deutschlandticket"
+    ],
+    [
+     "mit dem man bundesweit",
+     "with which you nationwide"
+    ],
+    [
+     "Busse und Bahnen im **Nahverkehr**",
+     "buses and trains in local transport"
+    ],
+    [
+     "nutzen kann,",
+     "can use"
+    ],
+    [
+     "66,80 Euro **monatlich**.",
+     "66.80 euros a month"
+    ]
+   ]
+  },
+  {
+   "en": "Im Jahr 2026 lag der Preis noch bei 63 Euro, und zur **Einführung** im Jahr 2023 waren es sogar nur 49 Euro.",
+   "b2": false,
+   "chunks": [
+    [
+     "Im Jahr 2026",
+     "In 2026"
+    ],
+    [
+     "lag der Preis",
+     "the price was"
+    ],
+    [
+     "noch bei 63 Euro,",
+     "still 63 euros"
+    ],
+    [
+     "und zur **Einführung**",
+     "and at its launch"
+    ],
+    [
+     "im Jahr 2023",
+     "in 2023"
+    ],
+    [
+     "waren es sogar nur 49 Euro.",
+     "it was only 49 euros"
+    ]
+   ]
+  },
+  {
+   "en": "Neu ist, dass der Preis zum ersten Mal mit einer vorher festgelegten **Formel** berechnet und nicht mehr politisch **verhandelt** wurde.",
+   "b2": true,
+   "chunks": [
+    [
+     "Neu ist,",
+     "What's new is"
+    ],
+    [
+     "dass der Preis",
+     "that the price"
+    ],
+    [
+     "zum ersten Mal",
+     "for the first time"
+    ],
+    [
+     "mit einer vorher festgelegten **Formel**",
+     "with a formula set in advance"
+    ],
+    [
+     "berechnet",
+     "was calculated"
+    ],
+    [
+     "und nicht mehr politisch",
+     "and no longer politically"
+    ],
+    [
+     "**verhandelt** wurde.",
+     "was negotiated"
+    ]
+   ]
+  },
+  {
+   "en": "Diese Formel richtet sich nicht nur nach den Kosten für **Personal**, sondern auch nach den Preisen für **Energie**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Diese Formel richtet sich",
+     "This formula is based"
+    ],
+    [
+     "nicht nur nach den Kosten",
+     "not only on the costs"
+    ],
+    [
+     "für **Personal**,",
+     "for staff"
+    ],
+    [
+     "sondern auch nach den Preisen",
+     "but also on the prices"
+    ],
+    [
+     "für **Energie**.",
+     "for energy"
+    ]
+   ]
+  },
+  {
+   "en": "Die **Zuschüsse** von Bund und Ländern bleiben gleich, und mit der Formel soll ein jährlicher **Streit** über die Finanzierung vermieden werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die **Zuschüsse**",
+     "The subsidies"
+    ],
+    [
+     "von Bund und Ländern",
+     "from the federal and state governments"
+    ],
+    [
+     "bleiben gleich,",
+     "stay the same"
+    ],
+    [
+     "und mit der Formel",
+     "and with the formula"
+    ],
+    [
+     "soll ein jährlicher **Streit**",
+     "a yearly dispute"
+    ],
+    [
+     "über die Finanzierung",
+     "over funding"
+    ],
+    [
+     "vermieden werden.",
+     "should be avoided"
+    ]
+   ]
+  },
+  {
+   "en": "Obwohl das Ticket wieder teurer wird, haben es laut dem Branchenverband VDV rund 14,5 Millionen **Fahrgäste** **abonniert**.",
+   "b2": false,
+   "chunks": [
+    [
+     "Obwohl das Ticket",
+     "Although the ticket"
+    ],
+    [
+     "wieder teurer wird,",
+     "is getting more expensive again"
+    ],
+    [
+     "haben es",
+     "have it"
+    ],
+    [
+     "laut dem Branchenverband VDV",
+     "according to the industry association VDV"
+    ],
+    [
+     "rund 14,5 Millionen **Fahrgäste**",
+     "about 14.5 million passengers"
+    ],
+    [
+     "**abonniert**.",
+     "subscribed to"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "The ticket for local public transport costs 66.80 euros a month from January.",
+    "In 2026 it cost 63 euros, and at its launch only 49 euros.",
+    "The price is no longer negotiated; a formula calculates it.",
+    "The price is rising because staff and energy costs are rising.",
+    "The subsidy stays the same, and the formula is meant to prevent disputes about money.",
+    "Still, about 14.5 million passengers have subscribed to the ticket."
+   ],
+   "sentences": [
+    {
+     "en": "Das Ticket für den **Nahverkehr** kostet ab Januar 66,80 Euro **monatlich**.",
+     "b2": false,
+     "chunks": [
+      [
+       "Das Ticket",
+       "The ticket"
+      ],
+      [
+       "für den **Nahverkehr**",
+       "for local transport"
+      ],
+      [
+       "kostet",
+       "costs"
+      ],
+      [
+       "ab Januar",
+       "from January"
+      ],
+      [
+       "66,80 Euro **monatlich**.",
+       "66.80 euros a month"
+      ]
+     ]
+    },
+    {
+     "en": "2026 hat es 63 Euro gekostet, bei der **Einführung** nur 49 Euro.",
+     "b2": false,
+     "chunks": [
+      [
+       "2026 hat es",
+       "In 2026 it"
+      ],
+      [
+       "63 Euro gekostet,",
+       "cost 63 euros"
+      ],
+      [
+       "bei der **Einführung**",
+       "at the launch"
+      ],
+      [
+       "nur 49 Euro.",
+       "only 49 euros"
+      ]
+     ]
+    },
+    {
+     "en": "Der Preis wird nicht mehr **verhandelt**, eine **Formel** berechnet ihn.",
+     "b2": false,
+     "chunks": [
+      [
+       "Der Preis",
+       "The price"
+      ],
+      [
+       "wird nicht mehr **verhandelt**,",
+       "is no longer negotiated"
+      ],
+      [
+       "eine **Formel**",
+       "a formula"
+      ],
+      [
+       "berechnet ihn.",
+       "calculates it"
+      ]
+     ]
+    },
+    {
+     "en": "Der Preis steigt, weil die Kosten für **Personal** und **Energie** steigen.",
+     "b2": false,
+     "chunks": [
+      [
+       "Der Preis steigt,",
+       "The price rises"
+      ],
+      [
+       "weil die Kosten",
+       "because the costs"
+      ],
+      [
+       "für **Personal** und **Energie**",
+       "for staff and energy"
+      ],
+      [
+       "steigen.",
+       "rise"
+      ]
+     ]
+    },
+    {
+     "en": "Der **Zuschuss** bleibt gleich, und die Formel soll **Streit** um Geld verhindern.",
+     "b2": false,
+     "chunks": [
+      [
+       "Der **Zuschuss**",
+       "The subsidy"
+      ],
+      [
+       "bleibt gleich,",
+       "stays the same"
+      ],
+      [
+       "und die Formel soll",
+       "and the formula should"
+      ],
+      [
+       "**Streit** um Geld",
+       "a dispute about money"
+      ],
+      [
+       "verhindern.",
+       "prevent"
+      ]
+     ]
+    },
+    {
+     "en": "Trotzdem haben rund 14,5 Millionen **Fahrgäste** das Ticket **abonniert**.",
+     "b2": false,
+     "chunks": [
+      [
+       "Trotzdem haben",
+       "Still"
+      ],
+      [
+       "rund 14,5 Millionen **Fahrgäste**",
+       "about 14.5 million passengers"
+      ],
+      [
+       "das Ticket **abonniert**.",
+       "have subscribed to the ticket"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

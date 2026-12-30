@@ -1,0 +1,148 @@
+{
+ "title_ko": "Weekend outings drop below half",
+ "summary_ko": "A JLPT N3 Japanese news passage about a national survey showing that fewer people in Japan go out on their days off. Only 48.9% left home even once on a holiday, the first time below half, while weekday commuting has returned to pre-COVID levels.",
+ "topic": "Days off at home",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "holiday outings",
+  "outing rate",
+  "online shopping",
+  "society news"
+ ],
+ "words": [
+  [
+   "{移動|いどう}",
+   "movement, travel"
+  ],
+  [
+   "{調査|ちょうさ}",
+   "survey"
+  ],
+  [
+   "{世帯|せたい}",
+   "household"
+  ],
+  [
+   "{答|こた}える",
+   "to answer, to respond"
+  ],
+  [
+   "{休日|きゅうじつ}",
+   "holiday, day off"
+  ],
+  [
+   "{半分|はんぶん}",
+   "half"
+  ],
+  [
+   "{通|かよ}う",
+   "to go regularly (to work or school)"
+  ],
+  [
+   "{戻|もど}る",
+   "to return, to come back"
+  ],
+  [
+   "{外出|がいしゅつ}",
+   "going out"
+  ],
+  [
+   "{理由|りゆう}",
+   "reason"
+  ],
+  [
+   "{詳|くわ}しい",
+   "detailed"
+  ],
+  [
+   "{分析|ぶんせき}",
+   "analysis"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～予定です (be scheduled to ~)",
+   "body": "`{発表|はっぴょう}する{予定|よてい}です` means \"is scheduled to announce.\" Adding `{予定|よてい}です` to a verb's dictionary form describes a plan that has already been set. News reports often use it for the schedules of governments and companies. After a noun, add `の`, as in `{来月|らいげつ}{発表|はっぴょう}の{予定|よてい}です`."
+  },
+  {
+   "title": "～てきました (a change up to now)",
+   "body": "`{戻|もど}ってきました` is not just \"came back\"; it suggests a gradual return that has reached the present. `～てくる` shows a change that has been building from the past until now. In sentence 5, `らしいです` is a guess: it seems so, but it is not certain."
+  }
+ ],
+ "answers": [
+  "The national government announced the results of a survey that looked at how people move around in 70 cities across Japan.",
+  "The survey is held about once every five years, and this time about 43,000 households responded.",
+  "According to it, 48.9% of people went outside at least once on a holiday, which is less than half for the first time.",
+  "On the other hand, the movement of people commuting to work on weekdays has come back to about the same level as before COVID.",
+  "In particular, trips out for shopping are decreasing, and one reason seems to be that more people are buying online.",
+  "The drop is largest among people in their 20s, and the government plans to announce detailed results of its analysis during fiscal 2027."
+ ],
+ "advanced": [
+  {
+   "word": "{減少|げんしょう}",
+   "meaning": "decrease, decline",
+   "confuse": null,
+   "example": "{休日|きゅうじつ}の{外出|がいしゅつ}が**{減少|げんしょう}**しています。",
+   "example_ko": "Holiday outings are decreasing."
+  },
+  {
+   "word": "{回復|かいふく}",
+   "meaning": "recovery",
+   "confuse": null,
+   "example": "{平日|へいじつ}の{通勤|つうきん}はコロナの{前|まえ}の{水準|すいじゅん}まで**{回復|かいふく}**しました。",
+   "example_ko": "Weekday commuting has recovered to the pre-COVID level."
+  },
+  {
+   "word": "{通勤|つうきん}",
+   "meaning": "commuting (to work)",
+   "confuse": "`{通学|つうがく}` means going to school; `{通勤|つうきん}` means going to work.",
+   "example": "{会社|かいしゃ}へ**{通勤|つうきん}**する{人|ひと}が{増|ふ}えました。",
+   "example_ko": "More people now commute to their companies."
+  },
+  {
+   "word": "{割合|わりあい}",
+   "meaning": "proportion, ratio",
+   "confuse": null,
+   "example": "{休日|きゅうじつ}に{外出|がいしゅつ}した{人|ひと}の**{割合|わりあい}**は48.9%でした。",
+   "example_ko": "The proportion of people who went out on a holiday was 48.9%."
+  },
+  {
+   "word": "{過去最低|かこさいてい}",
+   "meaning": "record low",
+   "confuse": null,
+   "example": "1{日|にち}の{移動|いどう}の{回数|かいすう}は**{過去最低|かこさいてい}**になりました。",
+   "example_ko": "The number of trips per day hit a record low."
+  },
+  {
+   "word": "{傾向|けいこう}",
+   "meaning": "tendency, trend",
+   "confuse": null,
+   "example": "{若|わか}い{人|ひと}ほど{休日|きゅうじつ}に{出|で}かけない**{傾向|けいこう}**があります。",
+   "example_ko": "The younger people are, the more they tend not to go out on holidays."
+  },
+  {
+   "word": "{水準|すいじゅん}",
+   "meaning": "level, standard",
+   "confuse": "It is close to `レベル`, but news and survey reports use `{水準|すいじゅん}` more often.",
+   "example": "{通勤|つうきん}の{外出|がいしゅつ}はコロナの{前|まえ}の**{水準|すいじゅん}**に{戻|もど}りました。",
+   "example_ko": "Commuting trips have returned to the pre-COVID level."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "The government surveyed how people move around in 70 cities.",
+    "In the survey, done once every five years, 43,000 households answered.",
+    "Fewer than half of people went outside on a holiday.",
+    "The number of people going to work on weekdays went back to about the same as before.",
+    "Partly because people shop online, shopping trips decreased.",
+    "In fiscal 2027, the government will release more detailed results."
+   ]
+  }
+ }
+}
