@@ -1,0 +1,454 @@
+{
+  "title_ko": "Bird eggshells built to break",
+  "summary_ko": "A B1–B2 German reading about the hidden structure of bird eggshells. Small cones on the inside attach the shell to a membrane at only a few points, so the membrane can protect the chick even when the shell cracks.",
+  "topic": "Eggshells",
+  "chips": [
+    "6 sentences",
+    "Mostly B1",
+    "2 B2 sentences",
+    "About 4 min"
+  ],
+  "keywords": [
+    "eggshell",
+    "shell membrane",
+    "bird eggs",
+    "science news"
+  ],
+  "words": [
+    [
+      "Schale",
+      "shell (feminine die, plural Schalen)"
+    ],
+    [
+      "zerbrechlich",
+      "fragile"
+    ],
+    [
+      "Innenseite",
+      "inside, inner surface (feminine die, plural Innenseiten)"
+    ],
+    [
+      "Mikroskop",
+      "microscope (neuter das, plural Mikroskope)"
+    ],
+    [
+      "Kegel",
+      "cone (masculine der, plural Kegel)"
+    ],
+    [
+      "Membran",
+      "membrane (feminine die, plural Membranen)"
+    ],
+    [
+      "Fehler",
+      "flaw, defect (masculine der, plural Fehler)"
+    ],
+    [
+      "Spannung",
+      "stress, tension (feminine die, plural Spannungen)"
+    ],
+    [
+      "herstellen",
+      "to make, to produce"
+    ],
+    [
+      "stabil",
+      "sturdy, stable"
+    ],
+    [
+      "Riss",
+      "crack (masculine der, plural Risse)"
+    ],
+    [
+      "verformen",
+      "to deform"
+    ]
+  ],
+  "points": [
+    {
+      "title": "wegen + genitive — Wegen ihrer unregelmäßigen Form",
+      "body": "`Wegen ihrer unregelmäßigen Form` means 'because of their irregular shape'. `wegen` takes the genitive, so the feminine noun `Form` gets `ihrer` instead of `ihre`, and the adjective becomes `unregelmäßigen`. Because the `wegen` phrase starts the sentence, the finite verb `würden` comes right after it in second position. To give a reason as a full clause, use `weil` and send the verb to the end, as in `weil sich an ihnen die Spannung konzentriert`."
+    },
+    {
+      "title": "sodass — a clause that shows the result",
+      "body": "`..., sodass das Küken im Ei geschützt bleibt` means 'so that the chick in the egg stays protected'. `sodass` is a subordinating conjunction that introduces a result, so the finite verb `bleibt` goes to the end of the clause. Unlike `damit` (in order that), which states a purpose, `sodass` describes what actually happens as a consequence."
+    }
+  ],
+  "answers": [
+    "Researchers at Princeton University and the University of Pennsylvania have studied why a bird's eggshell is strong on the outside and fragile on the inside.",
+    "To do this, they examined the inner surface of eggs from emus, chickens and more than 60 other bird species under the microscope.",
+    "There, small irregular cones connect the shell to a thin membrane, but only at individual points and not everywhere.",
+    "Because of their irregular shape, engineers would normally consider these cones flaws, because stress concentrates on them.",
+    "But the eggs made in the lab without cones, in which the membrane stuck to the shell everywhere, were less sturdy.",
+    "When the shell gets a crack, the membrane stays intact and deforms, so the chick inside the egg stays protected."
+  ],
+  "advanced": [
+    {
+      "word": "Kalk",
+      "meaning": "lime, calcium carbonate (masculine der)",
+      "confuse": null,
+      "example": "Die Eierschale besteht zum größten Teil aus **Kalk**.",
+      "example_ko": "Eggshells are made mostly of calcium carbonate."
+    },
+    {
+      "word": "Belastung",
+      "meaning": "load, strain (feminine die)",
+      "confuse": null,
+      "example": "Die Brücke hält eine hohe **Belastung** aus.",
+      "example_ko": "The bridge can withstand a heavy load."
+    },
+    {
+      "word": "haften",
+      "meaning": "to stick, to adhere",
+      "confuse": "`haften` means to stick to something, while `haften für` means 'to be liable for'.",
+      "example": "Der Aufkleber **haftet** auch auf nassem Glas.",
+      "example_ko": "The sticker sticks even to wet glass."
+    },
+    {
+      "word": "Schwachstelle",
+      "meaning": "weak point (feminine die)",
+      "confuse": "`Schwachstelle` is a weak spot in an object or structure; `Schwäche` usually means a person's weakness.",
+      "example": "Die Ingenieure suchen nach jeder **Schwachstelle** im Material.",
+      "example_ko": "The engineers look for every weak point in the material."
+    },
+    {
+      "word": "brüten",
+      "meaning": "to brood, to sit on eggs",
+      "confuse": null,
+      "example": "Die Amsel **brütet** seit einer Woche auf ihren Eiern.",
+      "example_ko": "The blackbird has been sitting on her eggs for a week."
+    },
+    {
+      "word": "Werkstoff",
+      "meaning": "material (masculine der)",
+      "confuse": "`Werkstoff` is an industrial or building material; `Zutat` is a cooking ingredient.",
+      "example": "Holz ist ein leichter und stabiler **Werkstoff**.",
+      "example_ko": "Wood is a light and sturdy material."
+    },
+    {
+      "word": "zerspringen",
+      "meaning": "to shatter",
+      "confuse": null,
+      "example": "Das Glas ist beim Fallen in viele Stücke **zersprungen**.",
+      "example_ko": "The glass shattered into many pieces when it fell."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Forschende der Universitäten Princeton und Pennsylvania haben untersucht, warum die **Schale** eines Vogeleis außen stark und innen **zerbrechlich** ist.",
+      "b2": false,
+      "chunks": [
+        [
+          "Forschende der Universitäten Princeton und Pennsylvania",
+          "Researchers at the universities of Princeton and Pennsylvania"
+        ],
+        [
+          "haben untersucht,",
+          "have studied"
+        ],
+        [
+          "warum die **Schale** eines Vogeleis",
+          "why the shell of a bird's egg"
+        ],
+        [
+          "außen stark",
+          "is strong on the outside"
+        ],
+        [
+          "und innen **zerbrechlich** ist.",
+          "and fragile on the inside"
+        ]
+      ]
+    },
+    {
+      "en": "Dafür betrachteten sie die **Innenseite** von Eiern von Emus, Hühnern und mehr als 60 weiteren Vogelarten unter dem **Mikroskop**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dafür betrachteten sie",
+          "For this they examined"
+        ],
+        [
+          "die **Innenseite** von Eiern",
+          "the inner surface of eggs"
+        ],
+        [
+          "von Emus, Hühnern",
+          "from emus, chickens"
+        ],
+        [
+          "und mehr als 60 weiteren Vogelarten",
+          "and more than 60 other bird species"
+        ],
+        [
+          "unter dem **Mikroskop**.",
+          "under the microscope"
+        ]
+      ]
+    },
+    {
+      "en": "Dort verbinden kleine, unregelmäßige **Kegel** die Schale mit einer dünnen **Membran**, allerdings nur an einzelnen Punkten und nicht überall.",
+      "b2": false,
+      "chunks": [
+        [
+          "Dort verbinden",
+          "There ... connect"
+        ],
+        [
+          "kleine, unregelmäßige **Kegel**",
+          "small, irregular cones"
+        ],
+        [
+          "die Schale",
+          "the shell"
+        ],
+        [
+          "mit einer dünnen **Membran**,",
+          "to a thin membrane"
+        ],
+        [
+          "allerdings nur an einzelnen Punkten",
+          "but only at individual points"
+        ],
+        [
+          "und nicht überall.",
+          "and not everywhere"
+        ]
+      ]
+    },
+    {
+      "en": "Wegen ihrer unregelmäßigen Form würden Ingenieure diese Kegel normalerweise für **Fehler** halten, weil sich an ihnen die **Spannung** konzentriert.",
+      "b2": true,
+      "chunks": [
+        [
+          "Wegen ihrer unregelmäßigen Form",
+          "Because of their irregular shape"
+        ],
+        [
+          "würden Ingenieure",
+          "engineers would"
+        ],
+        [
+          "diese Kegel normalerweise",
+          "these cones normally"
+        ],
+        [
+          "für **Fehler** halten,",
+          "consider flaws"
+        ],
+        [
+          "weil sich an ihnen",
+          "because on them"
+        ],
+        [
+          "die **Spannung** konzentriert.",
+          "stress concentrates"
+        ]
+      ]
+    },
+    {
+      "en": "Doch die im Labor **hergestellten** Eier ohne Kegel, bei denen die Membran überall an der Schale haftete, waren weniger **stabil**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Doch die im Labor **hergestellten** Eier",
+          "But the eggs made in the lab"
+        ],
+        [
+          "ohne Kegel,",
+          "without cones"
+        ],
+        [
+          "bei denen die Membran",
+          "in which the membrane"
+        ],
+        [
+          "überall an der Schale haftete,",
+          "stuck to the shell everywhere"
+        ],
+        [
+          "waren weniger **stabil**.",
+          "were less sturdy"
+        ]
+      ]
+    },
+    {
+      "en": "Wenn die Schale einen **Riss** bekommt, bleibt die Membran ganz und **verformt** sich, sodass das Küken im Ei geschützt bleibt.",
+      "b2": false,
+      "chunks": [
+        [
+          "Wenn die Schale",
+          "When the shell"
+        ],
+        [
+          "einen **Riss** bekommt,",
+          "gets a crack"
+        ],
+        [
+          "bleibt die Membran ganz",
+          "the membrane stays intact"
+        ],
+        [
+          "und **verformt** sich,",
+          "and deforms"
+        ],
+        [
+          "sodass das Küken im Ei",
+          "so that the chick in the egg"
+        ],
+        [
+          "geschützt bleibt.",
+          "stays protected"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "Researchers say that the shell of an egg is strong on the outside but fragile on the inside.",
+        "They looked at the inner surface of eggs from over 60 bird species under the microscope.",
+        "Small cones connect the shell to the membrane at only a few points.",
+        "For engineers, such cones are actually a flaw, because a lot of stress builds up there.",
+        "The researchers made eggs without cones, but these were less sturdy.",
+        "When the shell cracks, the membrane deforms and protects the chick."
+      ],
+      "sentences": [
+        {
+          "en": "Forschende sagen: Die **Schale** eines Eis ist außen stark, aber innen **zerbrechlich**.",
+          "chunks": [
+            [
+              "Forschende sagen:",
+              "Researchers say"
+            ],
+            [
+              "Die **Schale** eines Eis",
+              "The shell of an egg"
+            ],
+            [
+              "ist außen stark,",
+              "is strong on the outside"
+            ],
+            [
+              "aber innen **zerbrechlich**.",
+              "but fragile on the inside"
+            ]
+          ]
+        },
+        {
+          "en": "Sie haben die **Innenseite** von Eiern aus über 60 Vogelarten unter dem **Mikroskop** angeschaut.",
+          "chunks": [
+            [
+              "Sie haben",
+              "They have"
+            ],
+            [
+              "die **Innenseite** von Eiern",
+              "the inner surface of eggs"
+            ],
+            [
+              "aus über 60 Vogelarten",
+              "from over 60 bird species"
+            ],
+            [
+              "unter dem **Mikroskop**",
+              "under the microscope"
+            ],
+            [
+              "angeschaut.",
+              "looked at"
+            ]
+          ]
+        },
+        {
+          "en": "Kleine **Kegel** verbinden die Schale nur an einigen Punkten mit der **Membran**.",
+          "chunks": [
+            [
+              "Kleine **Kegel**",
+              "Small cones"
+            ],
+            [
+              "verbinden die Schale",
+              "connect the shell"
+            ],
+            [
+              "nur an einigen Punkten",
+              "only at a few points"
+            ],
+            [
+              "mit der **Membran**.",
+              "to the membrane"
+            ]
+          ]
+        },
+        {
+          "en": "Für Ingenieure sind solche Kegel eigentlich ein **Fehler**, denn dort entsteht viel **Spannung**.",
+          "chunks": [
+            [
+              "Für Ingenieure",
+              "For engineers"
+            ],
+            [
+              "sind solche Kegel",
+              "such cones are"
+            ],
+            [
+              "eigentlich ein **Fehler**,",
+              "actually a flaw"
+            ],
+            [
+              "denn dort entsteht",
+              "because there arises"
+            ],
+            [
+              "viel **Spannung**.",
+              "a lot of stress"
+            ]
+          ]
+        },
+        {
+          "en": "Die Forschenden haben Eier ohne Kegel **hergestellt**, aber diese waren weniger **stabil**.",
+          "chunks": [
+            [
+              "Die Forschenden haben",
+              "The researchers have"
+            ],
+            [
+              "Eier ohne Kegel **hergestellt**,",
+              "made eggs without cones"
+            ],
+            [
+              "aber diese waren",
+              "but these were"
+            ],
+            [
+              "weniger **stabil**.",
+              "less sturdy"
+            ]
+          ]
+        },
+        {
+          "en": "Bei einem **Riss** in der Schale **verformt** sich die Membran und schützt das Küken.",
+          "chunks": [
+            [
+              "Bei einem **Riss**",
+              "With a crack"
+            ],
+            [
+              "in der Schale",
+              "in the shell"
+            ],
+            [
+              "**verformt** sich die Membran",
+              "the membrane deforms"
+            ],
+            [
+              "und schützt das Küken.",
+              "and protects the chick"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
