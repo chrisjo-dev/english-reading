@@ -1,16 +1,16 @@
 {
  "date": "2027-01-01",
- "words_total": 2279,
+ "words_total": 2291,
  "langs": {
   "en": {
-   "count": 90,
-   "latest": "2026-12-31",
-   "topic": "볼 드롭",
+   "count": 91,
+   "latest": "2027-01-01",
+   "topic": "나이 확인",
    "sentences": [
-    "On New Year's Eve, huge **crowds** in New York's Times Square watch a shining ball come down a pole during the final **countdown** of the year.",
-    "The idea actually came from old **ports**, where a ball was dropped at the same time every day so that ship captains could **adjust** their **instruments**.",
-    "In 1904, a newspaper owner celebrated the new year there with **fireworks**, but the city **banned** them two years later.",
-    "Although he could no longer use fireworks, he still wanted a big **spectacle**, so his chief **electrician** came up with a lighted ball."
+    "Starting today, anyone in California who sets up a new **device** will be asked to enter a **birth date**, an age, or both.",
+    "Under a new state law, the **operating system** then **sorts** each user into one of four age groups, from under 13 to 18 and older.",
+    "Apps can then receive this age **range** through a special signal, so they can show content that is **suitable** for that age.",
+    "Unlike some other age checks, the system does not require an ID card or other documents, because it simply **relies on** what the **account holder**, often a parent, reports."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "새해 전날 밤, 뉴욕 타임스스퀘어에 모인 엄청난 인파는 한 해의 마지막 카운트다운 동안 빛나는 공이 기둥을 따라 내려오는 모습을 지켜본다.",
+   "answer": "오늘부터 캘리포니아에서 새 기기를 설정하는 사람은 누구든 생년월일이나 나이, 또는 둘 다를 입력하라는 요청을 받게 된다.",
    "words": [
     [
-     "crowd",
-     "군중, 인파"
+     "device",
+     "기기, 장치"
     ],
     [
-     "countdown",
-     "카운트다운, 초읽기"
+     "birth date",
+     "생년월일"
     ],
     [
-     "port",
-     "항구"
+     "operating system",
+     "운영체제"
     ],
     [
-     "adjust",
-     "조정하다, 맞추다"
+     "sort",
+     "분류하다"
     ],
     [
-     "instrument",
-     "기구, 계기"
+     "range",
+     "범위"
     ],
     [
-     "firework",
-     "불꽃놀이, 폭죽"
+     "suitable",
+     "알맞은, 적합한"
     ],
     [
-     "ban",
-     "금지하다"
+     "rely on",
+     "의존하다, 믿다"
     ],
     [
-     "spectacle",
-     "볼거리, 구경거리"
+     "account holder",
+     "계정 소유자"
     ],
     [
-     "electrician",
-     "전기 기술자"
+     "existing",
+     "기존의"
     ],
     [
-     "weigh",
-     "무게가 ~이다"
+     "apply",
+     "적용되다"
     ],
     [
-     "bulb",
-     "전구"
+     "author",
+     "(법안) 발의자, 작성자"
     ],
     [
-     "except",
-     "~을 제외하고"
+     "control",
+     "지배력, 통제"
     ]
    ],
    "review": {
@@ -224,6 +224,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2027-01-01",
+   "topic": "나이 확인"
+  },
+  {
    "lang": "ja",
    "day": "2027-01-01",
    "topic": "첫 해돋이 예보"
@@ -322,11 +327,6 @@
    "lang": "de",
    "day": "2026-12-26",
    "topic": "밤베르크 옛 시청"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-25",
-   "topic": "시멘트 재활용"
   }
  ],
  "hl": {
