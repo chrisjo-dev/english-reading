@@ -1,0 +1,148 @@
+{
+ "title_ko": "Will We See the First Sunrise?",
+ "summary_ko": "A JLPT N3 Japanese news passage about whether people can see the first sunrise of 2027 on New Year's morning. A low-pressure system brings clouds, but the forecast says the sunrise is likely to be visible in places such as Tokyo and the Pacific side of southern Kyushu.",
+ "topic": "First sunrise forecast",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "1 N3 grammar sentence",
+  "About 4 min"
+ ],
+ "keywords": [
+  "first sunrise",
+  "sunrise time",
+  "strong wind",
+  "weather news"
+ ],
+ "words": [
+  [
+   "{低気圧|ていきあつ}",
+   "low pressure (system)"
+  ],
+  [
+   "{通|とお}る",
+   "to pass (through)"
+  ],
+  [
+   "{初日|はつひ}の{出|で}",
+   "first sunrise of the New Year"
+  ],
+  [
+   "{可能性|かのうせい}",
+   "possibility"
+  ],
+  [
+   "{一方|いっぽう}",
+   "on the other hand"
+  ],
+  [
+   "{難|むずか}しい",
+   "difficult"
+  ],
+  [
+   "{時刻|じこく}",
+   "time (of day)"
+  ],
+  [
+   "{地域|ちいき}",
+   "region, area"
+  ],
+  [
+   "{建物|たてもの}",
+   "building"
+  ],
+  [
+   "{遅|おそ}い",
+   "late, slow"
+  ],
+  [
+   "{暴風|ぼうふう}",
+   "storm, violent wind"
+  ],
+  [
+   "{注意|ちゅうい}",
+   "caution, attention"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～によると、～そうです (reported information)",
+   "body": "`ウェザーニュースによると` means \"according to Weathernews\" and names the source. The ending `{多|おお}くなるそうです` means \"(they say) it will become cloudy,\" marking it as something heard from others. In this use, `そうです` follows the plain form (`なる`). Don't confuse it with the \"looks like\" `そうです`, which attaches to a stem, as in `{多|おお}そうです` (looks like a lot)."
+  },
+  {
+   "title": "～ほど (the more ..., the more ...)",
+   "body": "`{南東|なんとう}の{地域|ちいき}ほど{早|はや}く` means \"the further southeast the region, the earlier.\" Putting `ほど` after a noun makes a comparison: the more something has that quality, the more the following is true. `{早|はや}く` is the connecting form of the adjective `{早|はや}い`, used to link to the rest of the sentence."
+  }
+ ],
+ "answers": [
+  "According to Weathernews, there will be a lot of clouds on New Year's morning because a low-pressure system will pass near Japan.",
+  "Even so, in places such as Tokyo, Kanagawa and the Pacific side of southern Kyushu, there is a good chance of seeing the first sunrise of the year.",
+  "On the other hand, in Hokkaido and on the Sea of Japan side, it will probably be cloudy and hard to see the sunrise.",
+  "Sunrise is earlier the further southeast you are: about 6:50 in Tokyo and about 7:06 in Sapporo.",
+  "However, in places with mountains or buildings to the east, the sun will appear later than that time.",
+  "Also, winds will grow strong across the country, and there is a risk of violent winds at capes and on mountaintops, so caution is needed."
+ ],
+ "advanced": [
+  {
+   "word": "{発達|はったつ}",
+   "meaning": "development, intensification",
+   "confuse": null,
+   "example": "{低気圧|ていきあつ}が{急|きゅう}に**{発達|はったつ}**して、{日本|にほん}の{近|ちか}くを{通|とお}ります。",
+   "example_ko": "The low-pressure system suddenly intensifies and passes near Japan."
+  },
+  {
+   "word": "{見込|みこ}み",
+   "meaning": "outlook, expectation",
+   "confuse": "`{予想|よそう}` is the act of predicting a result, while `{見込|みこ}み` is often used for an outlook that something is likely to happen.",
+   "example": "{元日|がんじつ}は{雲|くも}が{多|おお}くなる**{見込|みこ}み**です。",
+   "example_ko": "New Year's Day is expected to become cloudy."
+  },
+  {
+   "word": "{警戒|けいかい}",
+   "meaning": "vigilance, (be on) alert",
+   "confuse": "Used when the danger is greater than with `{注意|ちゅうい}`. In weather reports, a `{警報|けいほう}` (warning) is stronger than a `{注意報|ちゅういほう}` (advisory).",
+   "example": "{岬|みさき}や{山頂|さんちょう}では{暴風|ぼうふう}に**{警戒|けいかい}**してください。",
+   "example_ko": "Be on alert for violent winds at capes and mountaintops."
+  },
+  {
+   "word": "{山頂|さんちょう}",
+   "meaning": "mountaintop, summit",
+   "confuse": null,
+   "example": "**{山頂|さんちょう}**では{風|かぜ}がとても{強|つよ}くなりそうです。",
+   "example_ko": "The wind is likely to become very strong at the summit."
+  },
+  {
+   "word": "{沿岸|えんがん}",
+   "meaning": "coast, coastal area",
+   "confuse": null,
+   "example": "**{沿岸|えんがん}**では{高|たか}い{波|なみ}にも{気|き}をつけてください。",
+   "example_ko": "Please also watch out for high waves along the coast."
+  },
+  {
+   "word": "{冬型|ふゆがた}",
+   "meaning": "winter-type (pressure pattern)",
+   "confuse": null,
+   "example": "{元日|がんじつ}の{後半|こうはん}は**{冬型|ふゆがた}**の{気圧配置|きあつはいち}になります。",
+   "example_ko": "In the latter half of New Year's Day, a winter-type pressure pattern will set in."
+  },
+  {
+   "word": "{離島|りとう}",
+   "meaning": "remote island",
+   "confuse": null,
+   "example": "{全国|ぜんこく}で{一番|いちばん}{早|はや}い{日|ひ}の{出|で}は、**{離島|りとう}**の{南鳥島|みなみとりしま}です。",
+   "example_ko": "The earliest sunrise in Japan is on Minamitorishima, a remote island."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On New Year's morning, a low-pressure system passes near Japan.",
+    "In Tokyo and southern Kyushu, it looks like the first sunrise will be visible.",
+    "Hokkaido will be cloudy, so it will probably be hard to see.",
+    "In Tokyo, the sunrise is at about 6:50.",
+    "If there is a building to the east, the sun appears late.",
+    "Strong winds blow on mountaintops, so please be careful."
+   ]
+  }
+ }
+}

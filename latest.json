@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "words_total": 2255,
+ "date": "2027-01-01",
+ "words_total": 2279,
  "langs": {
   "en": {
    "count": 90,
@@ -76,70 +76,70 @@
    }
   },
   "ja": {
-   "count": 89,
-   "latest": "2026-12-31",
-   "topic": "잔업 상한",
+   "count": 90,
+   "latest": "2027-01-01",
+   "topic": "첫 해돋이 예보",
    "sentences": [
-    "{日本|にほん}の**{法律|ほうりつ}**では、{働|はたら}く{時間|じかん}は**{原則|げんそく}**として1{日|にち}8{時間|じかん}、1{週間|しゅうかん}に40{時間|じかん}までと**{決|き}められて**います。",
-    "{会社|かいしゃ}が{社員|しゃいん}にそれより{長|なが}く**{残業|ざんぎょう}**させるなら、{働|はたら}く{人|ひと}の**{代表|だいひょう}**と「36{協定|きょうてい}」を**{結|むす}ばなければ**なりません。",
-    "{結|むす}んだ{協定|きょうてい}は{国|くに}の{役所|やくしょ}に**{届|とど}けて**、それから{初|はじ}めて{社員|しゃいん}に{残業|ざんぎょう}をさせることができます。",
-    "2019{年|ねん}4{月|がつ}からは、{協定|きょうてい}があっても{残業|ざんぎょう}は{月|つき}45{時間|じかん}、{年|ねん}360{時間|じかん}までという**{上限|じょうげん}**ができました。"
+    "ウェザーニュースによると、{元日|がんじつ}の{朝|あさ}は**{低気圧|ていきあつ}**が{日本|にほん}の{近|ちか}くを**{通|とお}る**ため、{雲|くも}が{多|おお}くなるそうです。",
+    "それでも、{東京|とうきょう}や{神奈川|かながわ}、{九州|きゅうしゅう}{南部|なんぶ}の{太平洋側|たいへいようがわ}などでは、**{初日|はつひ}の{出|で}**が{見|み}える**{可能性|かのうせい}**が{高|たか}いです。",
+    "**{一方|いっぽう}**、{北海道|ほっかいどう}や{日本海側|にほんかいがわ}では{雲|くも}が{多|おお}くて、{日|ひ}の{出|で}を{見|み}るのは**{難|むずか}しい**でしょう。",
+    "{日|ひ}の{出|で}の**{時刻|じこく}**は{南東|なんとう}の**{地域|ちいき}**ほど{早|はや}く、{東京|とうきょう}は6{時|じ}50{分|ぷん}、{札幌|さっぽろ}は7{時|じ}6{分|ふん}ごろです。"
    ],
    "chips": [
     "6문장",
     "N3 위주",
-    "N3 문법 2문장",
+    "N3 문법 1문장",
     "약 4분"
    ],
-   "answer": "일본 법률에서는 일하는 시간이 원칙적으로 하루 8시간, 1주일에 40시간까지로 정해져 있습니다.",
+   "answer": "웨더뉴스에 따르면, 설날 아침에는 저기압이 일본 근처를 지나가기 때문에 구름이 많아진다고 합니다.",
    "words": [
     [
-     "{法律|ほうりつ}",
-     "법률, 법"
+     "{低気圧|ていきあつ}",
+     "저기압"
     ],
     [
-     "{原則|げんそく}",
-     "원칙"
+     "{通|とお}る",
+     "지나가다, 통과하다"
     ],
     [
-     "{決|き}める",
-     "정하다"
+     "{初日|はつひ}の{出|で}",
+     "새해 첫 해돋이"
     ],
     [
-     "{残業|ざんぎょう}",
-     "잔업, 야근"
+     "{可能性|かのうせい}",
+     "가능성"
     ],
     [
-     "{代表|だいひょう}",
-     "대표"
+     "{一方|いっぽう}",
+     "한편"
     ],
     [
-     "{結|むす}ぶ",
-     "맺다"
+     "{難|むずか}しい",
+     "어렵다"
     ],
     [
-     "{届|とど}ける",
-     "신고하다, 제출하다"
+     "{時刻|じこく}",
+     "시각"
     ],
     [
-     "{上限|じょうげん}",
-     "상한"
+     "{地域|ちいき}",
+     "지역"
     ],
     [
-     "{特別|とくべつ}",
-     "특별"
+     "{建物|たてもの}",
+     "건물"
     ],
     [
-     "{超|こ}える",
-     "넘다"
+     "{遅|おそ}い",
+     "늦다"
     ],
     [
-     "{守|まも}る",
-     "지키다"
+     "{暴風|ぼうふう}",
+     "폭풍"
     ],
     [
-     "{罰金|ばっきん}",
-     "벌금"
+     "{注意|ちゅうい}",
+     "주의"
     ]
    ],
    "review": {
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 65,
-   "latest": "2026-12-31",
-   "topic": "최저임금",
+   "count": 66,
+   "latest": "2027-01-01",
+   "topic": "알 껍데기",
    "sentences": [
-    "Ab dem 1. Januar 2027 steigt der gesetzlich geregelte **Mindestlohn** in Deutschland auf 14,60 Euro **brutto** pro Stunde.",
-    "Die Höhe wird nicht direkt von der Regierung bestimmt, sondern von einer Kommission, in der **Arbeitgeber** und **Gewerkschaften** sitzen.",
-    "Die von der Kommission alle zwei Jahre **vorgeschlagene** **Erhöhung** wird danach von der Regierung per Verordnung **verbindlich** gemacht.",
-    "Bei ihrer Entscheidung achtet die Kommission darauf, dass Beschäftigte geschützt sind, aber keine **Arbeitsplätze** **gefährdet** werden."
+    "Forschende der Universitäten Princeton und Pennsylvania haben untersucht, warum die **Schale** eines Vogeleis außen stark und innen **zerbrechlich** ist.",
+    "Dafür betrachteten sie die **Innenseite** von Eiern von Emus, Hühnern und mehr als 60 weiteren Vogelarten unter dem **Mikroskop**.",
+    "Dort verbinden kleine, unregelmäßige **Kegel** die Schale mit einer dünnen **Membran**, allerdings nur an einzelnen Punkten und nicht überall.",
+    "Wegen ihrer unregelmäßigen Form würden Ingenieure diese Kegel normalerweise für **Fehler** halten, weil sich an ihnen die **Spannung** konzentriert."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "2027년 1월 1일부터 독일에서 법으로 정한 최저임금이 시간당 세전 14.60유로로 오릅니다.",
+   "answer": "프린스턴 대학과 펜실베이니아 대학의 연구자들이 새알 껍데기가 왜 바깥은 튼튼하고 안은 깨지기 쉬운지 조사했습니다.",
    "words": [
     [
-     "Mindestlohn",
-     "최저임금 (남성 der, 복수 Mindestlöhne)"
+     "Schale",
+     "껍데기 (여성 die, 복수 Schalen)"
     ],
     [
-     "brutto",
-     "세전"
+     "zerbrechlich",
+     "깨지기 쉬운"
     ],
     [
-     "Arbeitgeber",
-     "고용주 (남성 der, 복수 Arbeitgeber)"
+     "Innenseite",
+     "안쪽 면 (여성 die, 복수 Innenseiten)"
     ],
     [
-     "Gewerkschaft",
-     "노동조합 (여성 die, 복수 Gewerkschaften)"
+     "Mikroskop",
+     "현미경 (중성 das, 복수 Mikroskope)"
     ],
     [
-     "vorschlagen",
-     "제안하다"
+     "Kegel",
+     "원뿔 (남성 der, 복수 Kegel)"
     ],
     [
-     "Erhöhung",
-     "인상 (여성 die, 복수 Erhöhungen)"
+     "Membran",
+     "막 (여성 die, 복수 Membranen)"
     ],
     [
-     "verbindlich",
-     "구속력 있는"
+     "Fehler",
+     "결함, 잘못 (남성 der, 복수 Fehler)"
     ],
     [
-     "Arbeitsplatz",
-     "일자리 (남성 der, 복수 Arbeitsplätze)"
+     "Spannung",
+     "응력, 긴장 (여성 die, 복수 Spannungen)"
     ],
     [
-     "gefährden",
-     "위태롭게 하다"
+     "herstellen",
+     "만들다, 제작하다"
     ],
     [
-     "Grenze",
-     "한도 (여성 die, 복수 Grenzen)"
+     "stabil",
+     "튼튼한, 안정된"
     ],
     [
-     "Ausbildung",
-     "직업 교육 (여성 die, 복수 Ausbildungen)"
+     "Riss",
+     "금, 균열 (남성 der, 복수 Risse)"
     ],
     [
-     "Ehrenamt",
-     "자원봉사직 (중성 das, 복수 Ehrenämter)"
+     "verformen",
+     "변형시키다"
     ]
    ],
    "review": {
@@ -223,6 +223,16 @@
   }
  },
  "recent": [
+  {
+   "lang": "ja",
+   "day": "2027-01-01",
+   "topic": "첫 해돋이 예보"
+  },
+  {
+   "lang": "de",
+   "day": "2027-01-01",
+   "topic": "알 껍데기"
+  },
   {
    "lang": "en",
    "day": "2026-12-31",
@@ -317,19 +327,9 @@
    "lang": "en",
    "day": "2026-12-25",
    "topic": "시멘트 재활용"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-25",
-   "topic": "맨틀 암석 발견"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-25",
-   "topic": "기생파리 발견"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-31/en/"
+  "en": "/ja/2027-01-01/en/"
  }
 }

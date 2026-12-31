@@ -6,7 +6,23 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 31 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>일본어 독해 지문 JLPT N3: 새해 첫 해돋이 날씨</title>
+    <link>https://dokhaehanip.com/ja/2027-01-01/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/ja/2027-01-01/</guid>
+    <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+    <category>일본어</category>
+    <description>JLPT N3 일본어 읽기 — 새해 첫 해돋이 날씨. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
+  <item>
+    <title>독일어 독해 지문 B1~B2: 잘 깨지도록 만든 새알 껍데기</title>
+    <link>https://dokhaehanip.com/de/2027-01-01/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2027-01-01/</guid>
+    <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 잘 깨지도록 만든 새알 껍데기. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>영어 독해 지문 B1~B2: 타임스스퀘어 새해 공의 유래</title>
     <link>https://dokhaehanip.com/en/2026-12-31/</link>
@@ -230,22 +246,6 @@
     <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
     <category>영어</category>
     <description>B1~B2 영어 읽기 — 물 분자를 흔드는 전자레인지. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>일본어 독해 지문 JLPT N3: 한 해를 보내는 해넘이 메밀국수</title>
-    <link>https://dokhaehanip.com/ja/2026-12-22/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/ja/2026-12-22/</guid>
-    <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-    <category>일본어</category>
-    <description>JLPT N3 일본어 읽기 — 한 해를 보내는 해넘이 메밀국수. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>독일어 독해 지문 B1~B2: 선물을 가져오는 크리스트킨트</title>
-    <link>https://dokhaehanip.com/de/2026-12-22/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-22/</guid>
-    <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 선물을 가져오는 크리스트킨트. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>
