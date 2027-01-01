@@ -1,7 +1,7 @@
 // node --test worker/watch.test.mjs : 사이트 감시와 Slack 알림(watch.js)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkUp, checkPublished, kstDate, CRON_PUBLISHED, scheduled, probe, slack } from './watch.js';
+import { checkUp, checkPublished, kstDate, CRON_PUBLISHED, scheduled, probe, slack, post, ALERT_TRIES } from './watch.js';
 
 const HOOK = 'https://hooks.slack.example/T/B/x';
 function kv() {
@@ -198,6 +198,96 @@ test('checkUp: 돌려주는 값이 저장한 상태와 같다', async () => {
   assert.deepEqual(await checkUp(env, fakeFetch({ home: 200, latest: { langs: {} } }, sent), T0), { fails: 0, down: false });
   const r = await checkUp(env, fakeFetch({ home: 500, latest: { langs: {} } }, sent), T0 + 1);
   assert.deepEqual(r, JSON.parse(env.ALERTS.m.get('up')));
+});
+
+// ---- 장애 알림 전달 상태(#441): 5분 간격, Slack 응답을 점검마다 정한다 ----
+// codes[i]: i 번째 Slack 호출의 응답. 숫자는 그 상태로 응답, 'throw' 는 응답 유실
+function slackSeq(site, codes) {
+  const calls = [], delivered = [];
+  const base = fakeFetch(site, []);
+  const f = async (url, opts) => {
+    if (url !== HOOK) return base(url, opts);
+    const text = JSON.parse(opts.body).text;
+    const c = codes[calls.length] ?? 200;
+    calls.push(text);
+    if (c === 'throw') throw Object.assign(new Error('lost'), { name: 'TimeoutError' });
+    if (c >= 200 && c < 300) delivered.push(text);
+    return new Response('x', { status: c });
+  };
+  return { f, calls, delivered };
+}
+async function run(env, site, f, homes) {
+  const states = [];
+  for (let i = 0; i < homes.length; i++) {
+    site.home = homes[i];
+    states.push(await checkUp(env, f, T0 + i * 5 * 60000));
+  }
+  return states;
+}
+const DOWN = /열리지 않아요/, UP = /다시 열려요/;
+
+test('checkUp: 503,503,503,200,200 에서 두 번째 점검 429, 세 번째 성공이면 장애와 복구가 한 번씩 전달된다', async () => {
+  const env = { SLACK_WEBHOOK_URL: HOOK, ALERTS: kv() }, site = { home: 503, latest: { langs: {} } };
+  const s = slackSeq(site, [429, 200, 200]);
+  const states = await run(env, site, s.f, [503, 503, 503, 200, 200]);
+  assert.equal(states[0].down, false, '첫 실패에는 알리지 않는다');
+  assert.equal(states[1].alert, 'rejected');
+  assert.equal(states[2].alert, 'sent');
+  assert.equal(s.calls.length, 3);
+  assert.equal(s.delivered.length, 2);
+  assert.match(s.delivered[0], DOWN);
+  assert.match(s.delivered[1], UP);
+  assert.match(s.delivered[1], /약 10분/, '장애 감지 시각(두 번째 점검)부터 센다');
+  assert.deepEqual(states[4], { fails: 0, down: false });
+});
+
+test('checkUp: 장애 알림이 계속 거절된 채 복구하면 복구 알림만 보내지 않고, 다음 장애는 새로 감지한다', async () => {
+  const env = { SLACK_WEBHOOK_URL: HOOK, ALERTS: kv() }, site = { home: 503, latest: { langs: {} } };
+  const s = slackSeq(site, [429, 429, 429, 429]);
+  const states = await run(env, site, s.f, [503, 503, 503, 503, 503, 503, 200]);
+  assert.equal(s.calls.length, 3, `거절된 알림은 ALERT_TRIES(${ALERT_TRIES})번까지만 보낸다`);
+  assert.ok(s.calls.every((t) => DOWN.test(t)), '복구 알림을 단독으로 보내지 않는다');
+  assert.equal(s.delivered.length, 0);
+  assert.deepEqual(states[6], { fails: 0, down: false });
+  // 다음 장애: 첫 실패는 조용히, 두 번째에 새로 알리고 복구도 알린다
+  const s2 = slackSeq(site, [200, 200]);
+  const t = T0 + 60 * 60000;
+  site.home = 503; await checkUp(env, s2.f, t);
+  assert.equal(s2.calls.length, 0);
+  await checkUp(env, s2.f, t + 5 * 60000);
+  site.home = 200; await checkUp(env, s2.f, t + 10 * 60000);
+  assert.equal(s2.delivered.length, 2);
+  assert.match(s2.delivered[0], DOWN);
+  assert.match(s2.delivered[1], UP);
+});
+
+test('checkUp: 첫 장애 알림이 전달되면 장애가 이어져도 다시 보내지 않는다', async () => {
+  const env = { SLACK_WEBHOOK_URL: HOOK, ALERTS: kv() }, site = { home: 503, latest: { langs: {} } };
+  const s = slackSeq(site, [200, 200, 200]);
+  await run(env, site, s.f, [503, 503, 503, 503, 503, 200, 200]);
+  assert.equal(s.calls.length, 2);
+  assert.match(s.calls[0], DOWN);
+  assert.match(s.calls[1], UP);
+});
+
+test('checkUp: 응답 유실은 거절로 보지 않아 다시 보내지 않고, 전달됐을 수 있어 복구는 알린다', async () => {
+  const env = { SLACK_WEBHOOK_URL: HOOK, ALERTS: kv() }, site = { home: 503, latest: { langs: {} } };
+  const s = slackSeq(site, ['throw', 200, 200]);
+  const states = await run(env, site, s.f, [503, 503, 503, 503, 200]);
+  assert.equal(states[1].alert, 'unknown');
+  assert.equal(s.calls.length, 2);
+  assert.match(s.calls[0], DOWN);
+  assert.match(s.calls[1], UP);
+});
+
+test('post: 받음, 거절, 결과 불명, 웹훅 없음을 가른다', async () => {
+  const env = { SLACK_WEBHOOK_URL: HOOK };
+  assert.equal(await post(env, 'a', async () => new Response('ok')), 'sent');
+  assert.equal(await post(env, 'a', async () => new Response('x', { status: 429 })), 'rejected');
+  assert.equal(await post(env, 'a', async () => { throw new Error('lost'); }), 'unknown');
+  let called = 0;
+  assert.equal(await post({}, 'a', async () => { called++; return new Response('ok'); }), 'off');
+  assert.equal(called, 0);
 });
 
 test('checkPublished: fetch 가 던지면 ["?"] 와 읽지 못했다는 알림', async () => {
