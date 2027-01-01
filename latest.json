@@ -1,16 +1,16 @@
 {
  "date": "2027-01-02",
- "words_total": 2313,
+ "words_total": 2325,
  "langs": {
   "en": {
-   "count": 91,
-   "latest": "2027-01-01",
-   "topic": "나이 확인",
+   "count": 92,
+   "latest": "2027-01-02",
+   "topic": "새 모이통",
    "sentences": [
-    "Starting today, anyone in California who sets up a new **device** will be asked to enter a **birth date**, an age, or both.",
-    "Under a new state law, the **operating system** then **sorts** each user into one of four age groups, from under 13 to 18 and older.",
-    "Apps can then receive this age **range** through a special signal, so they can show content that is **suitable** for that age.",
-    "Unlike some other age checks, the system does not require an ID card or other documents, because it simply **relies on** what the **account holder**, often a parent, reports."
+    "On the first morning of the new year, I hung a plastic bird **feeder** outside my kitchen window and filled it with sunflower **seeds**.",
+    "For two whole days, nothing happened, and I began to **doubt** my neighbor, who had suggested the idea over a cup of tea.",
+    "Then, on the third morning, a **flock** of small brown birds landed on the window **ledge** and **pecked** at the seeds for almost ten minutes.",
+    "I used to hurry past birds on my way to work without even a **glance**, but now I wish I knew the name of every visitor at my window."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "오늘부터 캘리포니아에서 새 기기를 설정하는 사람은 누구든 생년월일이나 나이, 또는 둘 다를 입력하라는 요청을 받게 된다.",
+   "answer": "새해 첫날 아침, 나는 부엌 창밖에 플라스틱 새 모이통을 걸고 해바라기씨로 채웠다.",
    "words": [
     [
-     "device",
-     "기기, 장치"
+     "feeder",
+     "모이통"
     ],
     [
-     "birth date",
-     "생년월일"
+     "seed",
+     "씨앗"
     ],
     [
-     "operating system",
-     "운영체제"
+     "doubt",
+     "의심하다"
     ],
     [
-     "sort",
-     "분류하다"
+     "flock",
+     "(새의) 무리, 떼"
     ],
     [
-     "range",
-     "범위"
+     "ledge",
+     "창턱, 선반"
     ],
     [
-     "suitable",
-     "알맞은, 적합한"
+     "peck",
+     "쪼다, 쪼아 먹다"
     ],
     [
-     "rely on",
-     "의존하다, 믿다"
+     "glance",
+     "힐끗 봄, 눈길"
     ],
     [
-     "account holder",
-     "계정 소유자"
+     "identify",
+     "알아보다, 식별하다"
     ],
     [
-     "existing",
-     "기존의"
+     "sparrow",
+     "참새"
     ],
     [
-     "apply",
-     "적용되다"
+     "occasional",
+     "가끔의, 이따금의"
     ],
     [
-     "author",
-     "(법안) 발의자, 작성자"
+     "routine",
+     "일과, 습관"
     ],
     [
-     "control",
-     "지배력, 통제"
+     "peaceful",
+     "평화로운, 고요한"
     ]
    ],
    "review": {
@@ -216,6 +216,11 @@
  },
  "recent": [
   {
+   "lang": "en",
+   "day": "2027-01-02",
+   "topic": "새 모이통"
+  },
+  {
    "lang": "ja",
    "day": "2027-01-02",
    "topic": "오르골 만들기"
@@ -314,11 +319,6 @@
    "lang": "de",
    "day": "2026-12-27",
    "topic": "남은 음식"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-26",
-   "topic": "옷장 정리"
   }
  ],
  "hl": {
