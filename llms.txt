@@ -8,13 +8,13 @@
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 90편, 기초 판 70편
+- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 91편, 기초 판 71편
 - [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 90편, 기초 판 65편
 - [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 66편, 기초 판 66편
 
 ## 분야별 지문
 - [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 21편
-- [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 19편
+- [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 20편
 - [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 17편
 - [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
 - [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 10편
@@ -28,13 +28,13 @@
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
 
 ## 최근 지문
+- [영어, 2027-01-01, 휴대폰이 묻는 내 나이](https://dokhaehanip.com/en/2027-01-01/): 출처 Your phone could soon be asking how old you are. Here's why (Fast Company, 2026-12-28)
 - [영어, 2026-12-31, 타임스스퀘어 새해 공의 유래](https://dokhaehanip.com/en/2026-12-31/): 출처 Why do we drop a ball on New Year's Eve? The Times Square tradition, explained (NPR, 2024-12-31)
 - [영어, 2026-12-30, 달라진 미국인의 새해 결심](https://dokhaehanip.com/en/2026-12-30/): 출처 New Year's resolutions shift as fewer Americans focus on losing weight (Scripps News, 2026-12-19)
 - [영어, 2026-12-29, 녹슬면서 따뜻해지는 손난로](https://dokhaehanip.com/en/2026-12-29/): 출처 How hand warmers work: It's all science (The Weather Network, 2024-01-23)
 - [영어, 2026-12-28, 통째로 회수한 스타십 로켓](https://dokhaehanip.com/en/2026-12-28/): 출처 SpaceX recovers its entire Starship launch vehicle for the first time (Engadget, 2026-12-22)
 - [영어, 2026-12-27, 연말에 맡은 새 동료 교육](https://dokhaehanip.com/en/2026-12-27/)
 - [영어, 2026-12-26, 옷장 정리 중 찾은 옛 편지 상자](https://dokhaehanip.com/en/2026-12-26/)
-- [영어, 2026-12-25, 1분 만에 되살아나는 헌 시멘트](https://dokhaehanip.com/en/2026-12-25/): 출처 Rice researchers give old cement second life in 60 seconds (Rice News, 2026-12-15)
 - [일본어, 2027-01-01, 새해 첫 해돋이 날씨](https://dokhaehanip.com/ja/2027-01-01/): 출처 初日の出が見られるエリアは? 東京など一部でバッチリ 岬や山頂は暴風に警戒 (ウェザーニュース, 2026-12-28)
 - [일본어, 2026-12-31, 일본 회사원의 잔업 시간 상한](https://dokhaehanip.com/ja/2026-12-31/): 출처 時間外労働の上限規制 わかりやすい解説 (厚生労働省)
 - [일본어, 2026-12-30, 절반 아래로 줄어든 휴일 외출](https://dokhaehanip.com/ja/2026-12-30/): 출처 平日の通勤による外出はコロナ禍前の水準へ回帰 ～休日の外出は特に20代において減少～ (国土交通省, 2026-12-22)
