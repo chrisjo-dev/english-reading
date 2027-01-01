@@ -1,0 +1,430 @@
+{
+  "date": "",
+  "category": "science",
+  "topic": "비행기 귀 먹먹함",
+  "title_ko": "비행기에서 귀가 먹먹해지는 이유",
+  "headline": "Why Your Ears Pop on a Plane",
+  "summary_ko": "비행기가 뜨고 내릴 때 귀가 먹먹해지는 까닭을 다룬 B1 영어 지문이에요. 바깥 기압이 빨리 바뀌는데 귀와 코를 잇는 관이 제때 열리지 못해 고막이 눌리기 때문이에요.",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 1문장",
+    "약 4분"
+  ],
+  "keywords": [
+    "귀",
+    "기압",
+    "비행기",
+    "몸의 반응"
+  ],
+  "sentences": [
+    {
+      "en": "If you have ever flown in a plane, you may have felt your ears become blocked as it climbed after **takeoff** or came down to land.",
+      "b2": false,
+      "chunks": [
+        [
+          "If you have ever flown in a plane,",
+          "비행기를 타 본 적이 있다면"
+        ],
+        [
+          "you may have felt your ears",
+          "귀가 ~하는 것을 느꼈을 것이다"
+        ],
+        [
+          "become blocked",
+          "막히는 것을"
+        ],
+        [
+          "as it climbed after **takeoff**",
+          "비행기가 이륙 후 올라갈 때"
+        ],
+        [
+          "or came down to land.",
+          "또는 착륙하려고 내려올 때"
+        ]
+      ]
+    },
+    {
+      "en": "This happens because the air **pressure** outside your body changes quickly, while the air inside your middle ear stays the same for a moment.",
+      "b2": false,
+      "chunks": [
+        [
+          "This happens because the air **pressure**",
+          "이 일은 기압 때문에 생긴다"
+        ],
+        [
+          "outside your body changes quickly,",
+          "몸 밖의 (기압이) 빨리 바뀌는"
+        ],
+        [
+          "while the air inside your middle ear",
+          "반면 가운데귀 속 공기는"
+        ],
+        [
+          "stays the same for a moment.",
+          "잠시 그대로 있다"
+        ]
+      ]
+    },
+    {
+      "en": "The difference pushes on your thin **eardrum**, which is why sounds can seem muffled and your ears may feel full or even hurt.",
+      "b2": false,
+      "chunks": [
+        [
+          "The difference pushes",
+          "그 차이가 누른다"
+        ],
+        [
+          "on your thin **eardrum**,",
+          "얇은 고막을"
+        ],
+        [
+          "which is why sounds can seem muffled",
+          "그래서 소리가 먹먹하게 들릴 수 있다"
+        ],
+        [
+          "and your ears may feel full",
+          "그리고 귀가 꽉 찬 느낌이 들 수 있다"
+        ],
+        [
+          "or even hurt.",
+          "또는 아프기까지 할 수 있다"
+        ]
+      ]
+    },
+    {
+      "en": "A narrow passage called the eustachian **tube**, which connects the middle ear to the back of the nose, normally lets air in or out to balance the pressure.",
+      "b2": true,
+      "chunks": [
+        [
+          "A narrow passage",
+          "좁은 통로가"
+        ],
+        [
+          "called the eustachian **tube**,",
+          "유스타키오관이라 불리는"
+        ],
+        [
+          "which connects the middle ear",
+          "가운데귀를 잇는"
+        ],
+        [
+          "to the back of the nose,",
+          "코 뒤쪽과"
+        ],
+        [
+          "normally lets air in or out",
+          "평소에는 공기를 들여보내거나 내보낸다"
+        ],
+        [
+          "to balance the pressure.",
+          "압력을 맞추려고"
+        ]
+      ]
+    },
+    {
+      "en": "However, when the pressure changes fast, this tube often cannot react in time, so doctors suggest that you **swallow** or yawn to help it open.",
+      "b2": false,
+      "chunks": [
+        [
+          "However,",
+          "하지만"
+        ],
+        [
+          "when the pressure changes fast,",
+          "압력이 빨리 바뀌면"
+        ],
+        [
+          "this tube often cannot react in time,",
+          "이 관은 자주 제때 반응하지 못한다"
+        ],
+        [
+          "so doctors suggest",
+          "그래서 의사들은 권한다"
+        ],
+        [
+          "that you **swallow** or yawn",
+          "침을 삼키거나 하품을 하라고"
+        ],
+        [
+          "to help it open.",
+          "관이 열리도록 돕기 위해"
+        ]
+      ]
+    },
+    {
+      "en": "Chewing gum makes swallowing easier, and it is also a good idea to stay **awake** during landing, since a sleeping person swallows less often.",
+      "b2": false,
+      "chunks": [
+        [
+          "Chewing gum makes swallowing easier,",
+          "껌을 씹으면 삼키기가 쉬워진다"
+        ],
+        [
+          "and it is also a good idea",
+          "그리고 ~도 좋은 생각이다"
+        ],
+        [
+          "to stay **awake** during landing,",
+          "착륙하는 동안 깨어 있는 것"
+        ],
+        [
+          "since a sleeping person",
+          "왜냐하면 자는 사람은"
+        ],
+        [
+          "swallows less often.",
+          "덜 자주 삼키기 때문에"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "takeoff",
+      "이륙"
+    ],
+    [
+      "pressure",
+      "압력"
+    ],
+    [
+      "eardrum",
+      "고막"
+    ],
+    [
+      "tube",
+      "관"
+    ],
+    [
+      "swallow",
+      "삼키다"
+    ],
+    [
+      "awake",
+      "깨어 있는"
+    ]
+  ],
+  "syn": {
+    "takeoff": [
+      "departure"
+    ]
+  },
+  "points": [
+    {
+      "title": "which is why",
+      "body": "`which is why sounds can seem muffled`는 '그래서 소리가 먹먹하게 들릴 수 있다'는 뜻이에요. 앞 문장 전체를 which가 받아서, 그 결과를 이어 말해요."
+    },
+    {
+      "title": "suggest that + 동사원형",
+      "body": "`doctors suggest that you swallow`처럼 suggest 뒤 that 절에는 동사원형을 써요. '~하라고 권하다'라는 뜻이에요."
+    }
+  ],
+  "answers": [
+    "비행기를 타 본 적이 있다면, 비행기가 이륙 후 올라가거나 착륙하려고 내려올 때 귀가 막히는 느낌을 받았을지도 모른다.",
+    "이것은 몸 밖의 기압은 빨리 바뀌는데 가운데귀 속 공기는 잠시 그대로 있기 때문에 생긴다.",
+    "그 차이가 얇은 고막을 누르기 때문에 소리가 먹먹하게 들리고 귀가 꽉 찬 느낌이 들거나 아프기까지 할 수 있다.",
+    "가운데귀와 코 뒤쪽을 잇는 유스타키오관이라는 좁은 통로가 평소에는 공기를 들여보내거나 내보내 압력을 맞춘다.",
+    "하지만 압력이 빨리 바뀌면 이 관이 제때 반응하지 못할 때가 많아서, 의사들은 관이 열리도록 침을 삼키거나 하품을 하라고 권한다.",
+    "껌을 씹으면 삼키기가 쉬워지고, 자는 사람은 덜 자주 삼키므로 착륙하는 동안 깨어 있는 것도 좋다."
+  ],
+  "advanced": [
+    {
+      "word": "equalize",
+      "meaning": "같게 하다, 균형을 맞추다",
+      "confuse": "equal(같은)과 혼동 주의",
+      "example": "Swallowing helps **equalize** the pressure in your ears.",
+      "example_ko": "침을 삼키면 귀의 압력을 맞추는 데 도움이 됩니다."
+    },
+    {
+      "word": "descend",
+      "meaning": "내려가다, 하강하다",
+      "confuse": "descent(하강)와 혼동 주의",
+      "example": "Your ears may hurt as the plane **descends**.",
+      "example_ko": "비행기가 내려갈 때 귀가 아플 수 있습니다."
+    },
+    {
+      "word": "muffled",
+      "meaning": "(소리가) 먹먹한, 잘 안 들리는",
+      "confuse": null,
+      "example": "Voices sounded **muffled** after the flight.",
+      "example_ko": "비행 뒤에 목소리가 먹먹하게 들렸습니다."
+    },
+    {
+      "word": "discomfort",
+      "meaning": "불편함",
+      "confuse": "comfort(편안함)와 혼동 주의",
+      "example": "Chewing gum can ease the **discomfort**.",
+      "example_ko": "껌을 씹으면 불편함이 덜해질 수 있습니다."
+    },
+    {
+      "word": "passage",
+      "meaning": "통로",
+      "confuse": "passenger(승객)와 혼동 주의",
+      "example": "A narrow **passage** links the ear and the nose.",
+      "example_ko": "좁은 통로가 귀와 코를 잇습니다."
+    },
+    {
+      "word": "altitude",
+      "meaning": "고도",
+      "confuse": "attitude(태도)와 혼동 주의",
+      "example": "The air pressure drops at high **altitude**.",
+      "example_ko": "높은 고도에서는 기압이 낮아집니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용은?",
+      "options": [
+        "비행기 소음 때문에 고막이 다친다",
+        "기압이 빨리 바뀌어 귀가 먹먹해지고, 삼키기로 줄일 수 있다",
+        "비행 중에는 잠을 자야 귀가 편하다"
+      ],
+      "answer": 1,
+      "ref": [
+        2,
+        5
+      ],
+      "why": "바깥 기압이 빨리 바뀌는데 귀 속 공기는 그대로라 고막이 눌리고, 침을 삼키거나 하품하면 관이 열려 나아져요."
+    },
+    {
+      "q": "유스타키오관은 가운데귀를 어디와 잇는가?",
+      "options": [
+        "코 뒤쪽",
+        "입술",
+        "바깥귀"
+      ],
+      "answer": 0,
+      "ref": [
+        4
+      ],
+      "why": "4번 문장에 가운데귀와 코 뒤쪽을 잇는 통로라고 나와요."
+    },
+    {
+      "q": "6번 문장에서 알 수 있는 것은?",
+      "options": [
+        "껌을 씹으면 삼키기가 어려워진다",
+        "착륙 때 자면 귀 압력을 맞추기 쉽다",
+        "자는 동안에는 삼키는 횟수가 줄어든다"
+      ],
+      "answer": 2,
+      "ref": [
+        6
+      ],
+      "why": "자는 사람은 덜 자주 삼키므로, 착륙할 때 깨어 있는 것이 좋다고 해요."
+    }
+  ],
+  "source": {
+    "title": "Airplane ear: Symptoms and causes (Mayo Clinic)",
+    "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701"
+  },
+  "photo_scene": "Close-up of a young woman in an airplane window seat gently pressing her fingers to one ear while chewing gum, clouds visible through the window behind her, soft morning light.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Your ears can feel blocked after **takeoff** or before landing.",
+          "chunks": [
+            [
+              "Your ears can feel blocked",
+              "귀가 막힌 느낌이 들 수 있다"
+            ],
+            [
+              "after **takeoff** or before landing.",
+              "이륙 후나 착륙 전에"
+            ]
+          ]
+        },
+        {
+          "en": "The air **pressure** outside changes fast, but the air inside your ear does not.",
+          "chunks": [
+            [
+              "The air **pressure** outside changes fast,",
+              "바깥 기압은 빨리 바뀐다"
+            ],
+            [
+              "but the air inside your ear does not.",
+              "하지만 귀 속 공기는 그렇지 않다"
+            ]
+          ]
+        },
+        {
+          "en": "This pushes on your **eardrum**, so sounds seem quiet and your ears may hurt.",
+          "chunks": [
+            [
+              "This pushes on your **eardrum**,",
+              "이것이 고막을 누른다"
+            ],
+            [
+              "so sounds seem quiet",
+              "그래서 소리가 작게 들린다"
+            ],
+            [
+              "and your ears may hurt.",
+              "그리고 귀가 아플 수 있다"
+            ]
+          ]
+        },
+        {
+          "en": "A small **tube** connects your ear to your nose and moves air in and out.",
+          "chunks": [
+            [
+              "A small **tube** connects your ear",
+              "작은 관이 귀를 잇는다"
+            ],
+            [
+              "to your nose",
+              "코와"
+            ],
+            [
+              "and moves air in and out.",
+              "그리고 공기를 들이고 내보낸다"
+            ]
+          ]
+        },
+        {
+          "en": "When pressure changes fast, the tube is too slow, so try to **swallow** or yawn.",
+          "chunks": [
+            [
+              "When pressure changes fast,",
+              "압력이 빨리 바뀌면"
+            ],
+            [
+              "the tube is too slow,",
+              "관이 너무 느리다"
+            ],
+            [
+              "so try to **swallow** or yawn.",
+              "그러니 삼키거나 하품을 해 보자"
+            ]
+          ]
+        },
+        {
+          "en": "Chewing gum helps, and it is better to stay **awake** during landing.",
+          "chunks": [
+            [
+              "Chewing gum helps,",
+              "껌을 씹으면 도움이 된다"
+            ],
+            [
+              "and it is better to stay **awake**",
+              "그리고 깨어 있는 것이 더 낫다"
+            ],
+            [
+              "during landing.",
+              "착륙하는 동안"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "이륙 후나 착륙 전에 귀가 막힌 느낌이 들 수 있다.",
+        "바깥 기압은 빨리 바뀌지만 귀 속 공기는 그렇지 않다.",
+        "이것이 고막을 눌러서 소리가 작게 들리고 귀가 아플 수 있다.",
+        "작은 관이 귀와 코를 이어서 공기를 들이고 내보낸다.",
+        "압력이 빨리 바뀌면 관이 너무 느리니, 침을 삼키거나 하품을 해 보자.",
+        "껌을 씹으면 도움이 되고, 착륙하는 동안에는 깨어 있는 것이 더 낫다."
+      ]
+    }
+  }
+}

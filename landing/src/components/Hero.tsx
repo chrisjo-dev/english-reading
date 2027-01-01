@@ -44,7 +44,7 @@ export default function Hero() {
   const words = en?.words ?? [];
   const answer = en?.answer ?? "";
   const draft = answer.split(" ").slice(0, 4).join(" ");
-  const stats = `EN ${en?.count ?? 0}편 / JA ${ja?.count ?? 0}편 / DE ${de?.count ?? 0}편 / 단어 ${d.words_total ?? 0}개, 언제든 해지할 수 있어요`;
+  const stats = `EN ${en?.count ?? 0}편 / JA ${ja?.count ?? 0}편 / DE ${de?.count ?? 0}편 / 단어 ${d.words_total ?? 0}개`;
   const topics = d.recent;
 
   return (
@@ -98,18 +98,14 @@ export default function Hero() {
           </a>
         )}
 
-        <div className="frag f-mail" role="img" aria-label={`메일 알림: 매일 영어 읽기, 오늘은 ${en?.topic} 이야기예요, 07:02`}>
-          <span className="ic">
-            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
-              <rect x="2.5" y="4.5" width="15" height="11" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-              <path d="M3 5.5l7 5.5 7-5.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-            </svg>
-          </span>
+        {/* 앱 알림 조각(시안 design/no-mail N01): 예전 메일 알림 자리 */}
+        <div className="frag f-mail" role="img" aria-label={`앱 알림: 독해한입, 오늘은 ${en?.topic} 이야기예요, 07:00`}>
+          <img className="ic app" src="/assets/brand/app-icon-96.png" alt="" width={32} height={32} />
           <div>
-            <b>매일 영어 읽기</b>
+            <b>독해한입</b>
             <span className="t">오늘은 {en?.topic} 이야기예요</span>
           </div>
-          <span className="mono">07:02</span>
+          <span className="mono">07:00</span>
         </div>
 
         {words.length > 0 && (
@@ -132,7 +128,7 @@ export default function Hero() {
         )}
 
         <div className="frag f-sun">
-          <b>일요일, 주간 단어 복습 메일</b>
+          <b>일요일, 주간 단어 복습</b>
           <span className="mono">SUN 07:00</span>
         </div>
 

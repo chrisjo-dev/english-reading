@@ -307,6 +307,11 @@ input {
   --dy: -12px;
 }
 
+.f-mail .ic.app {
+  background: none;
+  object-fit: cover;
+}
+
 .f-mail .ic {
   width: 40px;
   height: 40px;
@@ -536,6 +541,7 @@ html:not(.js) .sw {
 
 .join-cta {
   display: block;
+  margin-top: 14px;
   text-align: center;
   background: var(--blue);
   color: #fff;
@@ -557,6 +563,66 @@ html:not(.js) .sw {
   font-size: 13px;
   line-height: 1.5;
   color: var(--ink2);
+}
+
+/* 앱 받기 줄(시안 design/no-mail N02): 첫 화면 폼과 아래 칸 */
+.app-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--line, #e5e8eb);
+  border-radius: 16px;
+  background: #fff;
+  text-align: left;
+}
+.app-row .ic {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex: none;
+}
+.app-row .tx {
+  flex: 1;
+  min-width: 0;
+}
+.app-row .tx b {
+  display: block;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.app-row .tx span {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink2);
+}
+.app-row .store {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #000;
+  color: #fff;
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.app-row .store svg {
+  width: 15px;
+  height: 15px;
+  fill: #fff;
+}
+.app-soon {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--mute);
 }
 
 /* 확인 메일 안내: 첫 화면 폼과 구독 섹션 */
@@ -2107,3 +2173,8 @@ html:not(.js) .sw {
 .oc-go:focus-visible, .oc-x:focus-visible, .oc-later:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 @keyframes oc-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .oc-dim { animation: none; } }
+
+.words-note a {
+  color: var(--blue);
+  font-weight: 700;
+}

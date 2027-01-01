@@ -1,0 +1,62 @@
+{
+ "title_ko": "A New Sacred Rope for the Turtle Rock",
+ "summary_ko": "A JLPT N3 Japanese news reading about New Year preparations at Udo Jingu Shrine in Miyazaki. On December 27, a new 7.2-meter sacred rope was hung on the seaside Turtle Rock, and visitors threw lucky clay balls while making wishes.",
+ "topic": "Turtle Rock rope",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "shimenawa",
+  "Turtle Rock",
+  "undama lucky balls",
+  "holiday preparation news"
+ ],
+ "words": [
+  ["{迎|むか}える", "to welcome, to greet (a new year)"],
+  ["しめ{縄|なわ}", "shimenawa (sacred straw rope)"],
+  ["{外|はず}す", "to remove, to take off"],
+  ["わら", "straw"],
+  ["{長|なが}さ", "length"],
+  ["{取|と}り{替|か}える", "to replace, to swap"],
+  ["{投|な}げる", "to throw"],
+  ["{穴|あな}", "hole"],
+  ["{離|はな}れる", "to be away from, to be apart"],
+  ["{初詣|はつもうで}", "first shrine visit of the year"],
+  ["{予想|よそう}", "expectation, forecast"]
+ ],
+ "points": [
+  {"title": "～たばかり (just did ~)", "body": "`{取|と}り{替|か}えたばかりの{亀石|かめいし}` means \"the Turtle Rock whose rope had just been replaced.\" Adding `ばかり` to the た-form of a verb shows that something happened only a short time ago. Use `～たばかりの + noun` to describe a noun, and `～たばかりです` at the end of a sentence."},
+  {"title": "Reading numbers: 7.2メートル and 13万5千人", "body": "`7.2メートル` is read `ななてんにメートル`; the decimal point is `てん`. `13{万|まん}5{千|せん}{人|にん}` is `じゅうさんまんごせんにん`: Japanese groups large numbers by four digits, so 135,000 is \"13 man and 5 thousand.\" Also note that the 3 in `3{日間|みっかかん}` is read `みっか`, not `さんにち`."}
+ ],
+ "answers": [
+  "On December 27, preparations to welcome the new year were held at Udo Jingu Shrine in Nichinan City, Miyazaki Prefecture.",
+  "Two staff members climbed down to the rocks by the sea and removed the old sacred rope from a rock called the \"Turtle Rock.\"",
+  "The new sacred rope is made from straw harvested in the shrine's rice field, and it is 7.2 meters long.",
+  "Toward the Turtle Rock, whose rope had just been replaced, visitors were throwing \"undama\" lucky balls with their wishes.",
+  "The hole on top of the Turtle Rock is about 60 centimeters across, and it is about 12 meters away from where people throw the balls.",
+  "During the first three days of the New Year, about 135,000 people are expected to visit for their first shrine visit of the year."
+ ],
+ "advanced": [
+  {"word": "{張|は}り{替|か}える", "meaning": "to re-hang, to replace (a rope, paper, cloth)", "confuse": "`{取|と}り{替|か}える` means replacing things in general; `{張|は}り{替|か}える` is for replacing something stretched or hung, like a rope, paper or cloth.", "example": "{職員|しょくいん}が{亀石|かめいし}のしめ{縄|なわ}を**{張|は}り{替|か}えました**。", "example_ko": "The staff re-hung the sacred rope on the Turtle Rock."},
+  {"word": "{磯|いそ}", "meaning": "rocky shore", "confuse": null, "example": "{職員|しょくいん}2{人|ふたり}が**{磯|いそ}**に{降|お}りました。", "example_ko": "Two staff members went down to the rocky shore."},
+  {"word": "{直径|ちょっけい}", "meaning": "diameter", "confuse": null, "example": "{亀石|かめいし}の{穴|あな}は**{直径|ちょっけい}**{約|やく}60センチです。", "example_ko": "The hole in the Turtle Rock is about 60 centimeters in diameter."},
+  {"word": "{清|きよ}める", "meaning": "to purify", "confuse": null, "example": "{新|あたら}しいしめ{縄|なわ}は、{前|まえ}もって**{清|きよ}められ**ました。", "example_ko": "The new sacred rope was purified in advance."},
+  {"word": "{参拝|さんぱい}", "meaning": "visit to worship (at a shrine or temple)", "confuse": null, "example": "{多|おお}くの{人|ひと}がお{正月|しょうがつ}に**{参拝|さんぱい}**に{訪|おとず}れます。", "example_ko": "Many people come to worship at New Year."},
+  {"word": "{見込|みこ}み", "meaning": "projection, outlook", "confuse": "`{予想|よそう}` is any guess about the future; `{見込|みこ}み` is an outlook based on evidence or data.", "example": "{初詣|はつもうで}{客|きゃく}は{約|やく}13{万|まん}5{千|せん}{人|にん}の**{見込|みこ}み**です。", "example_ko": "About 135,000 first-visit worshippers are projected."}
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On December 27, Udo Jingu Shrine got ready to welcome the new year.",
+    "The staff went to the rock and removed the old sacred rope.",
+    "The new sacred rope is 7.2 meters long.",
+    "Visitors threw \"undama\" lucky balls at the Turtle Rock.",
+    "The hole in the rock is 12 meters ahead.",
+    "At New Year, about 135,000 people come for their first shrine visit."
+   ]
+  }
+ }
+}

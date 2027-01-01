@@ -1,0 +1,149 @@
+{
+ "title_ko": "Japan's government offices close from December 29",
+ "summary_ko": "This JLPT N3 Japanese passage explains the law that sets the holidays of Japan's national government offices. Besides weekends and national holidays, December 29 to January 3 are holidays, and when a deadline falls on one, the next day usually becomes the deadline.",
+ "topic": "Year-end office holidays",
+ "chips": [
+  "10 sentences",
+  "Mostly N3",
+  "3 N3 grammar sentences",
+  "About 7 min"
+ ],
+ "keywords": [
+  "government offices",
+  "year-end holidays",
+  "application deadlines",
+  "system explained"
+ ],
+ "words": [
+  [
+   "{役所|やくしょ}",
+   "government office, public office"
+  ],
+  [
+   "{行政機関|ぎょうせいきかん}",
+   "administrative agency"
+  ],
+  [
+   "{祝日|しゅくじつ}",
+   "national holiday"
+  ],
+  [
+   "{休日|きゅうじつ}",
+   "holiday, day off"
+  ],
+  [
+   "{原則|げんそく}",
+   "principle, general rule"
+  ],
+  [
+   "{書類|しょるい}",
+   "document, paperwork"
+  ],
+  [
+   "{窓口|まどぐち}",
+   "service counter, window"
+  ],
+  [
+   "{期限|きげん}",
+   "deadline, time limit"
+  ],
+  [
+   "{手続|てつづ}き",
+   "procedure, formalities"
+  ],
+  [
+   "{当|あ}たる",
+   "(of a date) fall on"
+  ],
+  [
+   "{延|の}びる",
+   "be extended, be postponed"
+  ],
+  [
+   "{済|す}ませる",
+   "finish, get done"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～はずです (should be, must be)",
+   "body": "`{閉|し}まっているはずです` means 'the counters should be closed', because the law fixes these days as holidays. Use `はず` for a confident guess that has a clear reason behind it. For a vaguer guess without a firm basis, `～と{思|おも}います` or `～かもしれません` sounds more natural."
+  },
+  {
+   "title": "～わけではありません (not all, not necessarily)",
+   "body": "`すべての{期限|きげん}が{延|の}びるわけではありません` means 'not every deadline is extended', so some are and some are not. This is a partial negative. Saying `{延|の}びません` would mean 'deadlines are not extended' at all, which is very different. Also note that January 3 is read `{3日|みっか}`."
+  }
+ ],
+ "answers": [
+  "As the end of the year approaches, many people probably wonder when the national government offices close.",
+  "Japan has a law that sets the days when national administrative agencies are closed, and it was made in 1988.",
+  "Under that law, Saturdays, Sundays and national holidays are days off.",
+  "In addition, the days from December 29 to January 3 of the next year are also set as holidays for the offices.",
+  "The law clearly says that, as a rule, the offices do not do their work during this period.",
+  "So if you go to hand in documents over the New Year holidays, the counters of the national offices should be closed.",
+  "However, since a deadline falling on a day off would cause trouble for some people, the law also has a special rule.",
+  "When the deadline for a procedure with the national government falls on a holiday, the following day becomes the deadline.",
+  "But other rules may apply in some cases, so not every deadline is extended.",
+  "If you have business at a government office at the end of the year, you can feel safe by finishing it by the 28th."
+ ],
+ "advanced": [
+  {
+   "word": "{申請|しんせい}",
+   "meaning": "application, filing",
+   "confuse": "`{申|もう}し{込|こ}み` is used for everyday sign-ups such as events or classes, while `{申請|しんせい}` is a formal request to a government office for permission or approval.",
+   "example": "{役所|やくしょ}への**{申請|しんせい}**は、12{月|がつ}28{日|にち}までに{出|だ}しましょう。",
+   "example_ko": "Let's submit applications to the government office by December 28."
+  },
+  {
+   "word": "{届|とど}け{出|で}",
+   "meaning": "notification, official report",
+   "confuse": null,
+   "example": "{引|ひ}っ{越|こ}しの**{届|とど}け{出|で}**は、{役所|やくしょ}が{開|あ}いている{日|ひ}にします。",
+   "example_ko": "You file a moving notification on a day when the office is open."
+  },
+  {
+   "word": "{翌日|よくじつ}",
+   "meaning": "the next day, the following day",
+   "confuse": "`{明日|あした}` means tomorrow, counted from today. `{翌日|よくじつ}` means the day after some other day mentioned in the story.",
+   "example": "{期限|きげん}が{休日|きゅうじつ}に{当|あ}たるときは、その**{翌日|よくじつ}**が{期限|きげん}になります。",
+   "example_ko": "When a deadline falls on a holiday, the next day becomes the deadline."
+  },
+  {
+   "word": "{業務|ぎょうむ}",
+   "meaning": "business, work, operations",
+   "confuse": null,
+   "example": "{年末年始|ねんまつねんし}は、{役所|やくしょ}の**{業務|ぎょうむ}**が{休|やす}みになります。",
+   "example_ko": "Over the New Year period, the offices' work stops."
+  },
+  {
+   "word": "{該当|がいとう}する",
+   "meaning": "fall under, apply to",
+   "confuse": null,
+   "example": "12{月|がつ}29{日|にち}から1{月|がつ}3{日|か}までの{日|ひ}は、{休日|きゅうじつ}に**{該当|がいとう}します**。",
+   "example_ko": "The days from December 29 to January 3 count as holidays."
+  },
+  {
+   "word": "{仕事納|しごとおさ}め",
+   "meaning": "last working day of the year",
+   "confuse": null,
+   "example": "{今年|ことし}の{国|くに}の{役所|やくしょ}の**{仕事納|しごとおさ}め**は、12{月|がつ}28{日|にち}です。",
+   "example_ko": "This year, the last working day of the national government offices is December 28."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "At the end of the year, when do the national government offices close?",
+    "The offices' holidays were set by a law from 1988.",
+    "Saturdays, Sundays and national holidays are days off.",
+    "The days from December 29 to January 3 are also days off.",
+    "During this time, the offices usually do not work.",
+    "Even if you go to hand in documents, the counters are not open.",
+    "It is a problem if a deadline is on a day off, isn't it?",
+    "In that case, the next day becomes the deadline.",
+    "Many deadlines are extended, but sometimes it is different.",
+    "Let's finish our business by the 28th."
+   ]
+  }
+ }
+}

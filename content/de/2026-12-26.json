@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-26",
+  "category": "culture",
+  "topic": "밤베르크 옛 시청",
+  "title_ko": "강 위에 선 밤베르크 옛 시청",
+  "headline": "Drei Tage in Bamberg",
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 6분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-perfekt",
+      "b-je-desto"
+    ],
+    "a": [
+      "a-perfekt-sein"
+    ]
+  },
+  "keywords": [
+    "옛 시청",
+    "구유 길",
+    "훈연 맥주",
+    "연말 소도시 나들이"
+  ],
+  "summary_ko": "연말 휴가에 독일 밤베르크로 떠난 사흘을 지어낸 여행기로 쓴 B1~B2 독일어 지문이에요. 강 한가운데 선 옛 시청, 어부의 집들, 교회의 성탄 구유, 햄 맛이 나는 훈연 맥주까지 이어져요.",
+  "photo_scene": "Close-up on a crisp winter afternoon of a colorful old town hall with painted walls standing on a tiny island in a calm river, an old stone bridge running through its arched gateway, soft golden light.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Zwischen Weihnachten und Neujahr habe ich mir drei freie Tage genommen und bin mit dem Zug nach Bamberg in Franken gefahren.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zwischen Weihnachten und Neujahr",
+          "크리스마스와 새해 사이에"
+        ],
+        [
+          "habe ich mir drei freie Tage genommen",
+          "나는 사흘 휴가를 냈다"
+        ],
+        [
+          "und bin mit dem Zug",
+          "그리고 기차를 타고"
+        ],
+        [
+          "nach Bamberg in Franken gefahren.",
+          "프랑켄 지방의 밤베르크로 갔다"
+        ]
+      ]
+    },
+    {
+      "en": "Gleich am ersten Morgen bin ich durch die engen **Gassen** der Altstadt gelaufen, deren Boden aus altem **Kopfsteinpflaster** besteht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Gleich am ersten Morgen",
+          "첫날 아침 바로"
+        ],
+        [
+          "bin ich durch die engen **Gassen**",
+          "나는 좁은 골목들을 지나"
+        ],
+        [
+          "der Altstadt gelaufen,",
+          "구시가지의 (걸었다)"
+        ],
+        [
+          "deren Boden",
+          "그 바닥은"
+        ],
+        [
+          "aus altem **Kopfsteinpflaster** besteht.",
+          "오래된 돌 포장으로 되어 있다"
+        ]
+      ]
+    },
+    {
+      "en": "Besonders überrascht hat mich das Alte **Rathaus**, das nicht auf einem Platz, sondern mitten im Fluss steht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Besonders überrascht hat mich",
+          "특히 나를 놀라게 한 것은"
+        ],
+        [
+          "das Alte **Rathaus**,",
+          "옛 시청이었다"
+        ],
+        [
+          "das nicht auf einem Platz,",
+          "그것은 광장 위가 아니라"
+        ],
+        [
+          "sondern mitten im Fluss steht.",
+          "강 한가운데에 서 있다"
+        ]
+      ]
+    },
+    {
+      "en": "Man erreicht das an den Außenwänden mit bunten **Malereien** verzierte Gebäude über eine alte Brücke, die direkt hindurchführt.",
+      "b2": true,
+      "chunks": [
+        [
+          "Man erreicht",
+          "사람들은 닿는다"
+        ],
+        [
+          "das an den Außenwänden",
+          "바깥벽에"
+        ],
+        [
+          "mit bunten **Malereien** verzierte Gebäude",
+          "알록달록한 그림으로 장식된 그 건물에"
+        ],
+        [
+          "über eine alte Brücke,",
+          "오래된 다리를 건너"
+        ],
+        [
+          "die direkt hindurchführt.",
+          "그 다리는 건물을 곧장 통과한다"
+        ]
+      ]
+    },
+    {
+      "en": "Danach bin ich am Ufer entlang nach Klein-Venedig spaziert, wo bunte **Fischerhäuser** dicht am Wasser stehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Danach bin ich",
+          "그다음 나는"
+        ],
+        [
+          "am Ufer entlang",
+          "강가를 따라"
+        ],
+        [
+          "nach Klein-Venedig spaziert,",
+          "작은 베네치아로 산책했다"
+        ],
+        [
+          "wo bunte **Fischerhäuser**",
+          "그곳에는 알록달록한 어부의 집들이"
+        ],
+        [
+          "dicht am Wasser stehen.",
+          "물가에 바짝 붙어 서 있다"
+        ]
+      ]
+    },
+    {
+      "en": "In der Weihnachtszeit kann man außerdem einem Krippenweg folgen, der zu vielen geschmückten **Krippen** in Kirchen und Museen führt.",
+      "b2": false,
+      "chunks": [
+        [
+          "In der Weihnachtszeit",
+          "성탄 시기에는"
+        ],
+        [
+          "kann man außerdem",
+          "또 ~할 수 있다"
+        ],
+        [
+          "einem Krippenweg folgen,",
+          "구유 길을 따라가는 것을"
+        ],
+        [
+          "der zu vielen geschmückten **Krippen**",
+          "그 길은 꾸며진 많은 구유로 이어진다"
+        ],
+        [
+          "in Kirchen und Museen führt.",
+          "교회와 박물관 안의"
+        ]
+      ]
+    },
+    {
+      "en": "Je länger ich die kleinen Figuren **betrachtet** habe, desto mehr **Einzelheiten** habe ich entdeckt, etwa winzige Brote beim Bäcker.",
+      "b2": true,
+      "chunks": [
+        [
+          "Je länger ich",
+          "내가 오래 ~할수록"
+        ],
+        [
+          "die kleinen Figuren **betrachtet** habe,",
+          "작은 인형들을 바라보았다"
+        ],
+        [
+          "desto mehr **Einzelheiten**",
+          "더 많은 세부를"
+        ],
+        [
+          "habe ich entdeckt,",
+          "나는 발견했다"
+        ],
+        [
+          "etwa winzige Brote beim Bäcker.",
+          "예를 들면 빵집 앞의 아주 작은 빵들을"
+        ]
+      ]
+    },
+    {
+      "en": "Am Nachmittag bin ich zum Dom mit seinen vier **Türmen** hinaufgestiegen, von wo man über die roten Dächer schauen kann.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am Nachmittag",
+          "오후에"
+        ],
+        [
+          "bin ich zum Dom",
+          "나는 대성당으로"
+        ],
+        [
+          "mit seinen vier **Türmen** hinaufgestiegen,",
+          "네 개의 탑이 있는 (올라갔다)"
+        ],
+        [
+          "von wo man",
+          "그곳에서는 사람들이"
+        ],
+        [
+          "über die roten Dächer schauen kann.",
+          "붉은 지붕들 너머를 바라볼 수 있다"
+        ]
+      ]
+    },
+    {
+      "en": "Abends im Gasthaus hätte ich ohne die Empfehlung des Kellners das berühmte **Rauchbier** nie probiert, das tatsächlich ein bisschen nach Schinken schmeckt.",
+      "b2": true,
+      "chunks": [
+        [
+          "Abends im Gasthaus",
+          "저녁에 식당에서"
+        ],
+        [
+          "hätte ich ohne die Empfehlung des Kellners",
+          "종업원의 추천이 없었다면 나는"
+        ],
+        [
+          "das berühmte **Rauchbier**",
+          "그 유명한 훈연 맥주를"
+        ],
+        [
+          "nie probiert,",
+          "결코 맛보지 않았을 것이다"
+        ],
+        [
+          "das tatsächlich ein bisschen",
+          "그것은 정말로 조금"
+        ],
+        [
+          "nach Schinken schmeckt.",
+          "햄 맛이 난다"
+        ]
+      ]
+    },
+    {
+      "en": "Auf der Rückfahrt habe ich **beschlossen**, im Sommer wiederzukommen, um die Stadt auch einmal ohne Mantel und Mütze zu erleben.",
+      "b2": false,
+      "chunks": [
+        [
+          "Auf der Rückfahrt",
+          "돌아오는 길에"
+        ],
+        [
+          "habe ich **beschlossen**,",
+          "나는 결심했다"
+        ],
+        [
+          "im Sommer wiederzukommen,",
+          "여름에 다시 오기로"
+        ],
+        [
+          "um die Stadt auch einmal",
+          "그 도시를 한 번쯤은"
+        ],
+        [
+          "ohne Mantel und Mütze zu erleben.",
+          "외투와 모자 없이 경험하려고"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Gasse",
+      "골목 (여성 die, 복수 Gassen)"
+    ],
+    [
+      "Kopfsteinpflaster",
+      "돌 포장길 (중성 das)"
+    ],
+    [
+      "Rathaus",
+      "시청 (중성 das, 복수 Rathäuser)"
+    ],
+    [
+      "Malerei",
+      "그림, 벽화 (여성 die, 복수 Malereien)"
+    ],
+    [
+      "Fischerhaus",
+      "어부의 집 (중성 das, 복수 Fischerhäuser)"
+    ],
+    [
+      "Krippe",
+      "(성탄) 구유 (여성 die, 복수 Krippen)"
+    ],
+    [
+      "betrachten",
+      "바라보다, 관찰하다"
+    ],
+    [
+      "Einzelheit",
+      "세부, 세부 사항 (여성 die, 복수 Einzelheiten)"
+    ],
+    [
+      "Turm",
+      "탑 (남성 der, 복수 Türme)"
+    ],
+    [
+      "Rauchbier",
+      "훈연 맥주 (중성 das)"
+    ],
+    [
+      "beschließen",
+      "결심하다, 정하다"
+    ]
+  ],
+  "forms": {
+    "Fischerhaus": [
+      "Fischerhäuser",
+      "Fischerhäusern"
+    ],
+    "Turm": [
+      "Türmen"
+    ],
+    "beschließen": [
+      "beschlossen"
+    ]
+  },
+  "syn": {
+    "betrachten": [
+      "anschauen",
+      "ansehen"
+    ],
+    "Einzelheit": [
+      "Detail"
+    ],
+    "beschließen": [
+      "entscheiden"
+    ],
+    "Malerei": [
+      "Bild",
+      "Gemälde"
+    ]
+  },
+  "points": [
+    {
+      "title": "Perfekt — haben과 sein 고르기",
+      "body": "이 글은 여행 일기처럼 현재완료(Perfekt)로 씁니다. `habe ... genommen`, `habe ... entdeckt`처럼 대부분의 동사는 `haben`을 쓰지만, 장소를 옮기는 동사는 `sein`을 씁니다: `bin ... gefahren`, `bin ... gelaufen`, `bin ... spaziert`, `bin ... hinaufgestiegen`. 조동사는 두 번째 자리에, 과거분사는 문장 끝에 와서 틀(Verbklammer)을 만들어요."
+    },
+    {
+      "title": "2격 관계대명사 deren — 그것의",
+      "body": "`die engen Gassen ..., deren Boden aus altem Kopfsteinpflaster besteht`에서 `deren`은 앞의 `Gassen`(복수)을 받아 '그 골목들의 바닥'이라는 뜻이에요. 앞 명사가 남성이나 중성이면 `dessen`, 여성이나 복수이면 `deren`을 씁니다. 뒤에 오는 `Boden`은 관사 없이 바로 붙고, 부문장이라 `besteht`가 끝에 와요."
+    }
+  ],
+  "answers": [
+    "크리스마스와 새해 사이에 저는 사흘 휴가를 내고 기차를 타고 프랑켄 지방의 밤베르크에 다녀왔습니다.",
+    "첫날 아침 바로 구시가지의 좁은 골목들을 걸었는데, 골목 바닥은 오래된 돌로 포장되어 있습니다.",
+    "특히 놀라웠던 것은 옛 시청이었는데, 광장이 아니라 강 한가운데에 서 있습니다.",
+    "바깥벽이 알록달록한 그림으로 장식된 이 건물에는 오래된 다리를 건너 닿는데, 그 다리가 건물을 곧장 통과합니다.",
+    "그다음 강가를 따라 '작은 베네치아'까지 산책했는데, 그곳에는 알록달록한 어부의 집들이 물가에 바짝 붙어 서 있습니다.",
+    "성탄 시기에는 또 '구유 길'을 따라가 볼 수 있는데, 이 길은 교회와 박물관에 꾸며 놓은 여러 구유로 이어집니다.",
+    "작은 인형들을 오래 들여다볼수록 빵집 앞의 아주 작은 빵 같은 세부가 더 많이 눈에 들어왔습니다.",
+    "오후에는 네 개의 탑이 있는 대성당까지 올라갔는데, 그곳에서는 붉은 지붕들 너머로 시내를 내려다볼 수 있습니다.",
+    "저녁에 식당에서 종업원이 추천해 주지 않았다면 저는 그 유명한 훈연 맥주를 결코 맛보지 않았을 텐데, 정말로 살짝 햄 맛이 납니다.",
+    "돌아오는 기차에서 저는 외투와 모자 없이도 이 도시를 한번 느껴 보려고 여름에 다시 오기로 마음먹었습니다."
+  ],
+  "advanced": [
+    {
+      "word": "Wahrzeichen",
+      "meaning": "상징물, 랜드마크 (중성 das, 복수 Wahrzeichen)",
+      "confuse": "`Zeichen`은 일반적인 '기호, 신호'",
+      "example": "Das Rathaus ist das **Wahrzeichen** der Stadt.",
+      "example_ko": "그 시청은 이 도시의 상징물입니다."
+    },
+    {
+      "word": "verwinkelt",
+      "meaning": "구불구불한, 꼬불꼬불한",
+      "confuse": null,
+      "example": "Die Altstadt hat viele **verwinkelte** Gassen.",
+      "example_ko": "구시가지에는 구불구불한 골목이 많습니다."
+    },
+    {
+      "word": "schlendern",
+      "meaning": "거닐다, 어슬렁거리다",
+      "confuse": "`spazieren`은 그냥 산책하다, `schlendern`은 목적 없이 느긋하게 걷는 느낌",
+      "example": "Wir sind am Abend durch die Stadt **geschlendert**.",
+      "example_ko": "우리는 저녁에 시내를 느긋하게 거닐었습니다."
+    },
+    {
+      "word": "Abstecher",
+      "meaning": "잠깐 들르기 (남성 der, 복수 Abstecher)",
+      "confuse": null,
+      "example": "Auf dem Weg nach Nürnberg machten wir einen **Abstecher** nach Bamberg.",
+      "example_ko": "뉘른베르크로 가는 길에 우리는 밤베르크에 잠깐 들렀습니다."
+    },
+    {
+      "word": "unverwechselbar",
+      "meaning": "독특한, 틀림없는",
+      "confuse": null,
+      "example": "Das Bier hat einen **unverwechselbaren** Geschmack.",
+      "example_ko": "그 맥주는 다른 것과 헷갈릴 수 없는 독특한 맛이 납니다."
+    },
+    {
+      "word": "Vorgeschmack",
+      "meaning": "맛보기, 예고 (남성 der)",
+      "confuse": null,
+      "example": "Der kurze Besuch war ein **Vorgeschmack** auf den Sommer.",
+      "example_ko": "짧은 방문은 여름을 미리 맛보는 시간이었습니다."
+    },
+    {
+      "word": "sich lohnen",
+      "meaning": "보람이 있다, ~할 만하다",
+      "confuse": "`sich lohnen`은 들인 수고만큼 가치가 있을 때, `belohnen`은 '보상하다'",
+      "example": "Der Aufstieg zum Dom **lohnt sich**.",
+      "example_ko": "대성당까지 올라가 볼 만합니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "밤베르크 옛 시청을 고치는 공사 소식",
+        "연말 휴가에 밤베르크를 여행한 이야기",
+        "밤베르크에서 맥주 만드는 법을 배운 이야기"
+      ],
+      "answer": 1,
+      "ref": [
+        1,
+        10
+      ],
+      "why": "글쓴이는 크리스마스와 새해 사이에 사흘 휴가를 내고 밤베르크에 가서 골목, 시청, 대성당, 식당을 둘러봤어요."
+    },
+    {
+      "q": "옛 시청은 어디에 서 있나요?",
+      "options": [
+        "넓은 광장 한가운데",
+        "대성당 바로 옆",
+        "강 한가운데"
+      ],
+      "answer": 2,
+      "ref": [
+        3
+      ],
+      "why": "3번 문장에서 옛 시청은 광장이 아니라 강 한가운데(mitten im Fluss)에 서 있다고 해요."
+    },
+    {
+      "q": "9번 문장에서 알 수 있는 것은?",
+      "options": [
+        "글쓴이는 종업원의 추천을 듣고 훈연 맥주를 맛보았다",
+        "글쓴이는 훈연 맥주를 끝내 맛보지 않았다",
+        "종업원은 훈연 맥주 대신 햄을 추천했다"
+      ],
+      "answer": 0,
+      "ref": [
+        9
+      ],
+      "why": "'추천이 없었다면 결코 맛보지 않았을 것'(hätte ... nie probiert)이라는 말은 실제로는 추천을 듣고 맛보았다는 뜻이에요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Nach Weihnachten bin ich mit dem Zug nach Bamberg gefahren.",
+          "chunks": [
+            [
+              "Nach Weihnachten",
+              "크리스마스가 지나고"
+            ],
+            [
+              "bin ich mit dem Zug",
+              "나는 기차를 타고"
+            ],
+            [
+              "nach Bamberg gefahren.",
+              "밤베르크에 갔습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Ich bin durch enge **Gassen** mit altem **Kopfsteinpflaster** gelaufen.",
+          "chunks": [
+            [
+              "Ich bin",
+              "나는"
+            ],
+            [
+              "durch enge **Gassen**",
+              "좁은 골목을 지나"
+            ],
+            [
+              "mit altem **Kopfsteinpflaster**",
+              "오래된 돌 포장이 깔린"
+            ],
+            [
+              "gelaufen.",
+              "걸었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Das alte **Rathaus** steht nicht auf einem Platz, sondern mitten im Fluss.",
+          "chunks": [
+            [
+              "Das alte **Rathaus**",
+              "옛 시청은"
+            ],
+            [
+              "steht nicht auf einem Platz,",
+              "광장 위에 서 있지 않고"
+            ],
+            [
+              "sondern mitten im Fluss.",
+              "강 한가운데에 서 있습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Das Gebäude hat bunte **Malereien**, und eine Brücke führt hindurch.",
+          "chunks": [
+            [
+              "Das Gebäude",
+              "그 건물에는"
+            ],
+            [
+              "hat bunte **Malereien**,",
+              "알록달록한 그림이 있고"
+            ],
+            [
+              "und eine Brücke",
+              "다리 하나가"
+            ],
+            [
+              "führt hindurch.",
+              "건물을 통과합니다"
+            ]
+          ]
+        },
+        {
+          "en": "Dann bin ich zu den bunten **Fischerhäusern** in Klein-Venedig spaziert.",
+          "chunks": [
+            [
+              "Dann bin ich",
+              "그다음 나는"
+            ],
+            [
+              "zu den bunten **Fischerhäusern**",
+              "알록달록한 어부의 집들까지"
+            ],
+            [
+              "in Klein-Venedig spaziert.",
+              "작은 베네치아에서 산책했습니다"
+            ]
+          ]
+        },
+        {
+          "en": "In der Weihnachtszeit gibt es in vielen Kirchen schöne **Krippen**.",
+          "chunks": [
+            [
+              "In der Weihnachtszeit",
+              "성탄 시기에는"
+            ],
+            [
+              "gibt es",
+              "있습니다"
+            ],
+            [
+              "in vielen Kirchen",
+              "많은 교회에"
+            ],
+            [
+              "schöne **Krippen**.",
+              "아름다운 구유가"
+            ]
+          ]
+        },
+        {
+          "en": "Ich habe die kleinen Figuren lange **betrachtet** und viele **Einzelheiten** gesehen.",
+          "chunks": [
+            [
+              "Ich habe",
+              "나는"
+            ],
+            [
+              "die kleinen Figuren",
+              "작은 인형들을"
+            ],
+            [
+              "lange **betrachtet**",
+              "오래 바라보았고"
+            ],
+            [
+              "und viele **Einzelheiten** gesehen.",
+              "많은 세부를 보았습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Am Nachmittag bin ich zum Dom mit vier **Türmen** gegangen.",
+          "chunks": [
+            [
+              "Am Nachmittag",
+              "오후에"
+            ],
+            [
+              "bin ich zum Dom",
+              "나는 대성당에"
+            ],
+            [
+              "mit vier **Türmen**",
+              "네 개의 탑이 있는"
+            ],
+            [
+              "gegangen.",
+              "갔습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Abends habe ich **Rauchbier** probiert, und es schmeckt ein bisschen nach Schinken.",
+          "chunks": [
+            [
+              "Abends habe ich",
+              "저녁에 나는"
+            ],
+            [
+              "**Rauchbier** probiert,",
+              "훈연 맥주를 맛보았고"
+            ],
+            [
+              "und es schmeckt",
+              "그것은 맛이 납니다"
+            ],
+            [
+              "ein bisschen nach Schinken.",
+              "조금 햄 같은"
+            ]
+          ]
+        },
+        {
+          "en": "Auf der Rückfahrt habe ich **beschlossen**: Im Sommer komme ich wieder.",
+          "chunks": [
+            [
+              "Auf der Rückfahrt",
+              "돌아오는 길에"
+            ],
+            [
+              "habe ich **beschlossen**:",
+              "나는 결심했습니다"
+            ],
+            [
+              "Im Sommer",
+              "여름에"
+            ],
+            [
+              "komme ich wieder.",
+              "다시 옵니다"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "크리스마스가 지나고 저는 기차를 타고 밤베르크에 갔습니다.",
+        "저는 오래된 돌로 포장된 좁은 골목을 걸었습니다.",
+        "옛 시청은 광장이 아니라 강 한가운데에 서 있습니다.",
+        "그 건물에는 알록달록한 그림이 있고, 다리 하나가 건물을 통과합니다.",
+        "그다음 저는 작은 베네치아의 알록달록한 어부의 집들까지 산책했습니다.",
+        "성탄 시기에는 많은 교회에 아름다운 구유가 있습니다.",
+        "저는 작은 인형들을 오래 바라보며 많은 세부를 보았습니다.",
+        "오후에는 탑이 네 개 있는 대성당에 갔습니다.",
+        "저녁에 저는 훈연 맥주를 맛보았는데, 조금 햄 같은 맛이 납니다.",
+        "돌아오는 길에 저는 여름에 다시 오기로 마음먹었습니다."
+      ]
+    }
+  }
+}

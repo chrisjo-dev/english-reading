@@ -1,6 +1,6 @@
 #!/bin/bash
 # 맥 미니에서 english-reading 워크플로를 시간에 맞춰 trigger 하는 스크립트.
-# LaunchAgent 의 StartCalendarInterval 로 07:15, 07:45, 08:00, (일요일 08:30) KST 에 실행된다.
+# LaunchAgent 의 StartCalendarInterval 로 07:15, 07:45, (일요일 08:30) KST 에 실행된다. 08:00 슬롯은 할 일이 없다.
 # 실행 시각을 읽어 어느 워크플로를 실행할지 판단한다.
 #
 # 사전 조건: gh auth login --scopes workflow (GitHub workflow 권한 포함)
@@ -29,14 +29,10 @@ run() {
 if [ "$hour" = "07" ]; then
   run fallback.yml
 
-# 08:00 KST → catchup.yml
-# 아침 본 메일을 받지 못한 구독자에게 보충 발송한다.
-# send_email.catchup 은 이미 받은 구독자를 건너뛰므로 중복 실행에 안전하다.
-elif [ "$hour" = "08" ] && [ "${min#0}" -lt 15 ]; then  # 몇 분 늦게 깨어나도 놓치지 않게 범위로
-  run catchup.yml
+# 08:00 KST 보충 메일(catchup.yml)은 아침 메일을 끝내며 뺐다(2026-12)
 
 # 08:30 KST 일요일 → weekly.yml
-# 주간 단어 복습 메일. send_email.send 의 중복 발송 방지 로직으로 안전하다.
+# 주간 단어 복습 페이지(메일 발송은 2026-12 에 뺐다).
 # GitHub 크론(30 23 * * 6 UTC = 08:30 KST 일요일)이 백업으로 남아 있으므로,
 # 미니 트리거가 먼저 실행돼도 GitHub 크론이 나중에 실행해도 중복 발송이 없다.
 elif [ "$hour" = "08" ] && [ "${min#0}" -ge 30 ] && [ "$dow" = "7" ]; then

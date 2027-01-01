@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-26",
+  "category": "culture",
+  "topic": "옷장 정리",
+  "title_ko": "옷장 정리 중 찾은 옛 편지 상자",
+  "summary_ko": "크리스마스 다음 날 옷장을 정리하다 오래된 편지 상자를 발견한 일을 담은 B1~B2 영어 지문이에요. 학습용으로 지어낸 이야기로, 나는 중학교 단짝의 편지를 읽고 오래 연락하지 않은 친구에게 메시지를 보내요.",
+  "headline": "Old Letters at the Back of My Closet",
+  "fit": "life",
+  "grammar": {
+    "b": [
+      "b-gerund-subject",
+      "b-modal-perfect"
+    ],
+    "a": [
+      "a-present-perfect"
+    ]
+  },
+  "keywords": [
+    "옷장 정리",
+    "옛 편지",
+    "중고 가게",
+    "혼자 하는 대청소"
+  ],
+  "example": true,
+  "chips": [
+    "10문장",
+    "B1 위주",
+    "B2 3문장",
+    "약 5분"
+  ],
+  "sentences": [
+    {
+      "en": "On the day after Christmas, I finally opened my **closet** and decided to clear out everything I had not touched in a year.",
+      "chunks": [
+        [
+          "On the day after Christmas,",
+          "크리스마스 다음 날"
+        ],
+        [
+          "I finally opened my **closet**",
+          "나는 마침내 옷장을 열었다"
+        ],
+        [
+          "and decided to clear out everything",
+          "그리고 모든 것을 치우기로 했다"
+        ],
+        [
+          "I had not touched in a year.",
+          "1년 동안 손대지 않은"
+        ]
+      ]
+    },
+    {
+      "en": "I gathered everything onto the floor and made three **piles**: one to keep, one to give away, and one to throw out.",
+      "chunks": [
+        [
+          "I gathered everything onto the floor",
+          "나는 모든 것을 바닥에 모았다"
+        ],
+        [
+          "and made three **piles**:",
+          "그리고 세 더미를 만들었다"
+        ],
+        [
+          "one to keep,",
+          "하나는 남길 것"
+        ],
+        [
+          "one to give away,",
+          "하나는 남에게 줄 것"
+        ],
+        [
+          "and one to throw out.",
+          "그리고 하나는 버릴 것"
+        ]
+      ]
+    },
+    {
+      "en": "Throwing away old clothes turned out to be harder than I expected, because almost every shirt **reminded** me of a trip, a party, or a person.",
+      "chunks": [
+        [
+          "Throwing away old clothes",
+          "헌 옷을 버리는 것은"
+        ],
+        [
+          "turned out to be harder",
+          "더 어려운 것으로 드러났다"
+        ],
+        [
+          "than I expected,",
+          "내가 예상한 것보다"
+        ],
+        [
+          "because almost every shirt",
+          "거의 모든 셔츠가"
+        ],
+        [
+          "**reminded** me of a trip,",
+          "나에게 여행을 떠올리게 했기 때문에"
+        ],
+        [
+          "a party, or a person.",
+          "파티나 사람을"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "I hesitated over a thick winter coat for a long time, even though it had not **fit** me for years.",
+      "chunks": [
+        [
+          "I hesitated over a thick winter coat",
+          "나는 두꺼운 겨울 코트 앞에서 망설였다"
+        ],
+        [
+          "for a long time,",
+          "오랫동안"
+        ],
+        [
+          "even though it had not **fit** me",
+          "그것이 나에게 맞지 않았는데도"
+        ],
+        [
+          "for years.",
+          "몇 년 동안"
+        ]
+      ]
+    },
+    {
+      "en": "At the very back of the top shelf, I found a shoebox full of **faded** **envelopes** that I did not remember at all.",
+      "chunks": [
+        [
+          "At the very back",
+          "맨 안쪽에서"
+        ],
+        [
+          "of the top shelf,",
+          "맨 위 선반의"
+        ],
+        [
+          "I found a shoebox",
+          "나는 신발 상자를 찾았다"
+        ],
+        [
+          "full of **faded** **envelopes**",
+          "빛바랜 봉투로 가득한"
+        ],
+        [
+          "that I did not remember at all.",
+          "내가 전혀 기억하지 못하는"
+        ]
+      ]
+    },
+    {
+      "en": "Inside were letters from my middle school friends, and **judging by** the dates, I must have kept them for almost fifteen years without opening the box once.",
+      "chunks": [
+        [
+          "Inside were letters",
+          "안에는 편지들이 있었다"
+        ],
+        [
+          "from my middle school friends,",
+          "중학교 친구들에게서 온"
+        ],
+        [
+          "and **judging by** the dates,",
+          "그리고 날짜로 보아"
+        ],
+        [
+          "I must have kept them",
+          "나는 그것들을 보관해 왔던 게 틀림없다"
+        ],
+        [
+          "for almost fifteen years",
+          "거의 15년 동안"
+        ],
+        [
+          "without opening the box once.",
+          "상자를 한 번도 열지 않고"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "One letter was from my old best friend, Jiwoo, and her messy **handwriting** made me laugh out loud in my empty room.",
+      "chunks": [
+        [
+          "One letter was",
+          "편지 하나는"
+        ],
+        [
+          "from my old best friend, Jiwoo,",
+          "옛 단짝 지우에게서 온 것이었다"
+        ],
+        [
+          "and her messy **handwriting**",
+          "그리고 그녀의 엉망인 손글씨가"
+        ],
+        [
+          "made me laugh out loud",
+          "나를 소리 내어 웃게 했다"
+        ],
+        [
+          "in my empty room.",
+          "텅 빈 내 방에서"
+        ]
+      ]
+    },
+    {
+      "en": "In it, she promised that we would still be friends at thirty, and I suddenly **realized** that we had not talked in more than two years.",
+      "chunks": [
+        [
+          "In it,",
+          "그 편지에서"
+        ],
+        [
+          "she promised",
+          "그녀는 약속했다"
+        ],
+        [
+          "that we would still be friends at thirty,",
+          "우리가 서른 살에도 여전히 친구일 거라고"
+        ],
+        [
+          "and I suddenly **realized**",
+          "그리고 나는 문득 깨달았다"
+        ],
+        [
+          "that we had not talked",
+          "우리가 이야기를 나누지 않았다는 것을"
+        ],
+        [
+          "in more than two years.",
+          "2년 넘게"
+        ]
+      ]
+    },
+    {
+      "en": "I eventually filled two bags for a **secondhand** shop nearby, but I put the shoebox back on the shelf, where it will probably stay for years.",
+      "chunks": [
+        [
+          "I eventually filled two bags",
+          "나는 결국 두 봉지를 채웠다"
+        ],
+        [
+          "for a **secondhand** shop nearby,",
+          "근처 중고 가게에 줄"
+        ],
+        [
+          "but I put the shoebox back",
+          "하지만 신발 상자는 다시 올려 두었다"
+        ],
+        [
+          "on the shelf,",
+          "선반 위에"
+        ],
+        [
+          "where it will probably stay for years.",
+          "그곳에 그것은 아마 몇 년 더 있을 것이다"
+        ]
+      ],
+      "b2": true
+    },
+    {
+      "en": "Before going to bed, I took a photo of Jiwoo's letter and sent it to her with a short message: \"Do you remember this?\"",
+      "chunks": [
+        [
+          "Before going to bed,",
+          "잠자리에 들기 전에"
+        ],
+        [
+          "I took a photo of Jiwoo's letter",
+          "나는 지우의 편지 사진을 찍었다"
+        ],
+        [
+          "and sent it to her",
+          "그리고 그녀에게 보냈다"
+        ],
+        [
+          "with a short message:",
+          "짧은 메시지와 함께"
+        ],
+        [
+          "\"Do you remember this?\"",
+          "\"이거 기억나?\""
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "closet",
+      "옷장"
+    ],
+    [
+      "pile",
+      "더미"
+    ],
+    [
+      "remind",
+      "떠올리게 하다, 상기시키다"
+    ],
+    [
+      "fit",
+      "(크기가) 맞다"
+    ],
+    [
+      "faded",
+      "빛바랜"
+    ],
+    [
+      "envelope",
+      "봉투"
+    ],
+    [
+      "judging by",
+      "~로 보아, ~로 판단하건대"
+    ],
+    [
+      "handwriting",
+      "손글씨, 필체"
+    ],
+    [
+      "realize",
+      "깨닫다"
+    ],
+    [
+      "secondhand",
+      "중고의"
+    ]
+  ],
+  "syn": {
+    "closet": [
+      "wardrobe"
+    ],
+    "pile": [
+      "heap",
+      "stack"
+    ],
+    "secondhand": [
+      "used"
+    ]
+  },
+  "points": [
+    {
+      "title": "must have + 과거분사: 과거 일에 대한 강한 추측",
+      "body": "6번 문장 `I must have kept them for almost fifteen years`는 '나는 그것들을 거의 15년 동안 간직해 온 게 틀림없다'는 뜻이에요. 정확히 기억하지는 못하지만 근거(`judging by the dates`, 편지의 날짜)를 보고 과거 일을 확신에 가깝게 짐작할 때 `must have + 과거분사`를 써요. '간직해야 했다'로 옮기면 의무가 되어 틀린 해석이에요. 비슷하게 생긴 `must keep`은 '지금 간직해야 한다'는 의무라서 뜻이 전혀 달라요."
+    },
+    {
+      "title": "-ing 주어와 turned out to be",
+      "body": "3번 문장은 `Throwing away old clothes`까지가 주어예요. 동사에 -ing를 붙여 '헌 옷을 버리는 것'이라는 하나의 덩어리를 만들었고, 진짜 동사는 그 뒤의 `turned out`이에요. `turn out to be + 형용사`는 '(해 보니) ~인 것으로 드러나다'라는 뜻이라, 전체는 '헌 옷을 버리는 것은 생각보다 어려웠다'가 됩니다. 주어가 길어도 -ing 덩어리 하나라서 동사는 단수 취급해요."
+    }
+  ],
+  "answers": [
+    "크리스마스 다음 날, 나는 마침내 옷장을 열고 1년 동안 손대지 않은 것을 모두 치우기로 했다.",
+    "나는 모든 것을 바닥에 모아 세 더미로 나눴다. 하나는 남길 것, 하나는 남에게 줄 것, 하나는 버릴 것이었다.",
+    "헌 옷을 버리는 일은 생각보다 어려웠다. 거의 모든 셔츠가 어떤 여행이나 파티, 혹은 사람을 떠올리게 했기 때문이다.",
+    "나는 두꺼운 겨울 코트 앞에서 한참을 망설였다. 몇 년째 몸에 맞지 않는 코트였는데도 말이다.",
+    "맨 위 선반 맨 안쪽에서, 나는 전혀 기억나지 않는 빛바랜 봉투가 가득 든 신발 상자를 찾았다.",
+    "안에는 중학교 친구들이 보낸 편지가 들어 있었고, 날짜로 보아 나는 상자를 한 번도 열지 않은 채 거의 15년 동안 그것들을 간직해 온 게 틀림없었다.",
+    "편지 하나는 옛 단짝 지우가 보낸 것이었는데, 엉망인 그녀의 손글씨에 나는 텅 빈 방에서 소리 내어 웃었다.",
+    "편지에서 그녀는 우리가 서른 살에도 여전히 친구일 거라고 약속했고, 나는 문득 우리가 2년 넘게 연락하지 않았다는 것을 깨달았다.",
+    "나는 결국 근처 중고 가게에 보낼 옷을 두 봉지 채웠지만, 신발 상자는 다시 선반에 올려 두었다. 아마 그 상자는 앞으로도 몇 년은 그 자리에 있을 것이다.",
+    "잠자리에 들기 전, 나는 지우의 편지를 사진으로 찍어 짧은 메시지와 함께 그녀에게 보냈다. \"이거 기억나?\""
+  ],
+  "advanced": [
+    {
+      "word": "declutter",
+      "meaning": "(물건을) 정리하다, 치우다",
+      "confuse": null,
+      "example": "On the day after Christmas, I finally **decluttered** my closet.",
+      "example_ko": "크리스마스 다음 날, 나는 마침내 옷장을 정리했습니다."
+    },
+    {
+      "word": "discard",
+      "meaning": "버리다, 폐기하다",
+      "confuse": null,
+      "example": "**Discarding** old clothes was harder than I expected.",
+      "example_ko": "헌 옷을 버리는 일은 예상보다 어려웠습니다."
+    },
+    {
+      "word": "sentimental",
+      "meaning": "정서적인, 추억이 담긴",
+      "confuse": "sensitive(민감한)와 혼동 주의",
+      "example": "Almost every shirt had some **sentimental** value.",
+      "example_ko": "거의 모든 셔츠에 어떤 추억이 담겨 있었습니다."
+    },
+    {
+      "word": "belongings",
+      "meaning": "소지품, 소유물",
+      "confuse": "belong(속하다)과 혼동 주의",
+      "example": "I sorted my **belongings** into three piles.",
+      "example_ko": "나는 내 물건들을 세 더미로 나눴습니다."
+    },
+    {
+      "word": "memento",
+      "meaning": "기념품, 추억거리",
+      "confuse": "moment(순간)와 혼동 주의",
+      "example": "The old letters were a **memento** of my middle school days.",
+      "example_ko": "그 옛 편지들은 중학교 시절의 추억거리였습니다."
+    },
+    {
+      "word": "cherish",
+      "meaning": "소중히 여기다, 간직하다",
+      "confuse": null,
+      "example": "I decided to **cherish** the shoebox of letters.",
+      "example_ko": "나는 편지가 든 신발 상자를 소중히 간직하기로 했습니다."
+    },
+    {
+      "word": "reconnect",
+      "meaning": "(관계를) 다시 잇다",
+      "confuse": null,
+      "example": "A photo of an old letter helped me **reconnect** with Jiwoo.",
+      "example_ko": "옛 편지 사진 한 장이 지우와 다시 연락하는 계기가 되었습니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글의 중심 내용으로 알맞은 것은?",
+      "options": [
+        "옷장을 정리하다가 옛 친구의 편지를 발견한 이야기",
+        "친구에게 크리스마스 선물로 편지를 받은 이야기",
+        "중고 가게에서 겨울 코트를 산 이야기"
+      ],
+      "answer": 0,
+      "ref": [
+        1,
+        5,
+        10
+      ],
+      "why": "나는 옷장을 정리하다 신발 상자 속 옛 편지를 찾았고, 지우에게 편지 사진을 보냈어요. 편지는 이번 크리스마스에 받은 것이 아니에요."
+    },
+    {
+      "q": "나는 편지 상자를 얼마나 오래 간직해 왔나요?",
+      "options": [
+        "2년쯤",
+        "30년쯤",
+        "15년쯤"
+      ],
+      "answer": 2,
+      "ref": [
+        6
+      ],
+      "why": "`for almost fifteen years`는 거의 15년 동안이라는 뜻이에요. 2년은 지우와 연락하지 않은 기간이고, 30(thirty)은 편지 속 약속에 나온 나이예요."
+    },
+    {
+      "q": "9번 문장을 읽고 알 수 있는 것은?",
+      "options": [
+        "편지 상자도 중고 가게에 보냈다",
+        "편지 상자는 버리지 않고 계속 두기로 했다",
+        "편지를 모두 지우에게 돌려주었다"
+      ],
+      "answer": 1,
+      "ref": [
+        9
+      ],
+      "why": "옷은 두 봉지를 중고 가게에 보냈지만 `put the shoebox back on the shelf`, 즉 상자는 선반에 다시 올려 두었어요. 아마 몇 년 더 그 자리에 있을 거라고 했어요."
+    }
+  ],
+  "source": null,
+  "photo_scene": "Close-up of an open brown cardboard shoebox filled with old pale yellow paper envelopes, resting on a wooden floor beside a stack of folded sweaters, soft warm afternoon light from a window.",
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "The day after Christmas, I opened my **closet** to clean it out.",
+          "chunks": [
+            [
+              "The day after Christmas,",
+              "크리스마스 다음 날"
+            ],
+            [
+              "I opened my **closet**",
+              "나는 옷장을 열었다"
+            ],
+            [
+              "to clean it out.",
+              "그것을 정리하려고"
+            ]
+          ]
+        },
+        {
+          "en": "I put everything on the floor in three **piles**: keep, give away, throw out.",
+          "chunks": [
+            [
+              "I put everything on the floor",
+              "나는 모든 것을 바닥에 놓았다"
+            ],
+            [
+              "in three **piles**:",
+              "세 더미로"
+            ],
+            [
+              "keep, give away, throw out.",
+              "남길 것, 줄 것, 버릴 것"
+            ]
+          ]
+        },
+        {
+          "en": "Throwing away clothes was hard, because each shirt **reminded** me of something.",
+          "chunks": [
+            [
+              "Throwing away clothes was hard,",
+              "옷을 버리는 것은 어려웠다"
+            ],
+            [
+              "because each shirt",
+              "셔츠마다"
+            ],
+            [
+              "**reminded** me of something.",
+              "나에게 무언가를 떠올리게 했기 때문에"
+            ]
+          ]
+        },
+        {
+          "en": "My old winter coat did not **fit** me, but I still wanted to keep it.",
+          "chunks": [
+            [
+              "My old winter coat",
+              "내 오래된 겨울 코트는"
+            ],
+            [
+              "did not **fit** me,",
+              "나에게 맞지 않았다"
+            ],
+            [
+              "but I still wanted to keep it.",
+              "하지만 나는 여전히 그것을 갖고 싶었다"
+            ]
+          ]
+        },
+        {
+          "en": "On the top shelf, I found a shoebox full of old **envelopes**.",
+          "chunks": [
+            [
+              "On the top shelf,",
+              "맨 위 선반에서"
+            ],
+            [
+              "I found a shoebox",
+              "나는 신발 상자를 찾았다"
+            ],
+            [
+              "full of old **envelopes**.",
+              "오래된 봉투로 가득한"
+            ]
+          ]
+        },
+        {
+          "en": "The letters were from school friends, and I have kept them for fifteen years.",
+          "chunks": [
+            [
+              "The letters were from school friends,",
+              "편지들은 학교 친구들에게서 온 것이었다"
+            ],
+            [
+              "and I have kept them",
+              "그리고 나는 그것들을 간직해 왔다"
+            ],
+            [
+              "for fifteen years.",
+              "15년 동안"
+            ]
+          ]
+        },
+        {
+          "en": "One letter was from my best friend, Jiwoo, and her **handwriting** made me laugh.",
+          "chunks": [
+            [
+              "One letter was",
+              "편지 하나는"
+            ],
+            [
+              "from my best friend, Jiwoo,",
+              "단짝 지우에게서 온 것이었다"
+            ],
+            [
+              "and her **handwriting**",
+              "그리고 그녀의 손글씨가"
+            ],
+            [
+              "made me laugh.",
+              "나를 웃게 했다"
+            ]
+          ]
+        },
+        {
+          "en": "Then I **realized** that we have not talked in over two years.",
+          "chunks": [
+            [
+              "Then I **realized**",
+              "그때 나는 깨달았다"
+            ],
+            [
+              "that we have not talked",
+              "우리가 이야기하지 않았다는 것을"
+            ],
+            [
+              "in over two years.",
+              "2년 넘게"
+            ]
+          ]
+        },
+        {
+          "en": "I gave two bags of clothes to a **secondhand** shop, but I kept the box.",
+          "chunks": [
+            [
+              "I gave two bags of clothes",
+              "나는 옷 두 봉지를 주었다"
+            ],
+            [
+              "to a **secondhand** shop,",
+              "중고 가게에"
+            ],
+            [
+              "but I kept the box.",
+              "하지만 상자는 간직했다"
+            ]
+          ]
+        },
+        {
+          "en": "That night, I sent Jiwoo a photo of her letter with a short message.",
+          "chunks": [
+            [
+              "That night,",
+              "그날 밤"
+            ],
+            [
+              "I sent Jiwoo",
+              "나는 지우에게 보냈다"
+            ],
+            [
+              "a photo of her letter",
+              "그녀의 편지 사진을"
+            ],
+            [
+              "with a short message.",
+              "짧은 메시지와 함께"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "크리스마스 다음 날, 나는 옷장을 정리하려고 열었다.",
+        "나는 모든 것을 바닥에 남길 것, 줄 것, 버릴 것의 세 더미로 놓았다.",
+        "셔츠마다 무언가를 떠올리게 해서 옷을 버리는 것은 어려웠다.",
+        "내 오래된 겨울 코트는 몸에 맞지 않았지만, 나는 여전히 그것을 갖고 싶었다.",
+        "맨 위 선반에서 나는 오래된 봉투가 가득 든 신발 상자를 찾았다.",
+        "편지들은 학교 친구들이 보낸 것이었고, 나는 그것들을 15년 동안 간직해 왔다.",
+        "편지 하나는 단짝 지우가 보낸 것이었고, 그녀의 손글씨에 나는 웃음이 났다.",
+        "그때 나는 우리가 2년 넘게 이야기하지 않았다는 것을 깨달았다.",
+        "나는 옷 두 봉지를 중고 가게에 주었지만, 상자는 간직했다.",
+        "그날 밤, 나는 지우에게 그녀의 편지 사진을 짧은 메시지와 함께 보냈다."
+      ]
+    }
+  }
+}

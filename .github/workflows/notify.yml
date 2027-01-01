@@ -5,7 +5,7 @@ name: notify
 
 on:
   workflow_run:
-    workflows: [publish, de-audio, weekly, catchup, fallback, resend, backfill-word-audio, announce, pages, ci, sync-members]
+    workflows: [publish, de-audio, weekly, fallback, backfill-word-audio, pages, ci]
     types: [completed]
 
 permissions:

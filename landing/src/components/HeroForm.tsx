@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { fireGtag } from "@/lib/gtag";
-import { MEMBER_CTA, joinNote, useJoinHref, useMailFull, useMember } from "./forms";
+import { AppRow, readHref, useToday } from "./forms";
 
 const HELP = {
   en: "영어 지문 / CEFR B1~B2, 최근 소식과 생활 글을 번갈아 읽어요",
@@ -31,24 +31,21 @@ const LEVELS_BY_LANG: Record<string, { value: Level; title: string; range: strin
   ],
 };
 
-// 첫 화면 메일 받기(시안 K20). 언어와 수준을 고르면 가입 화면(/join/?mail=1)으로 그대로 넘긴다.
-// en, de, ja 선택 시 수준 선택 카드(기초/중급)가 표시된다. 기본 선택은 세 언어 모두 중급.
-// 스크립트가 없으면 전환 버튼은 숨겨지고 영어 중급으로 가입 화면에 간다.
+// 첫 화면 오늘 지문 고르기(시안 design/no-mail N02). 언어와 수준을 고르면 그 오늘 지문을 바로 연다(가입 없이).
+// 기본 선택은 세 언어 모두 중급. 스크립트가 없으면 전환 버튼은 숨겨지고 영어 중급 오늘 지문으로 간다.
 export default function HeroForm({ stats }: { stats: string }) {
   const [lang, setLang] = useState<Lang>("en");
   const [level, setLevel] = useState<Level>("b");
   const hasLevels = LEVELS_LANGS.includes(lang);
   const levels = LEVELS_BY_LANG[lang] ?? [];
-  const href = useJoinHref(lang, level);
-  const full = useMailFull();
-  const member = useMember();
+  const href = readHref(lang, level, useToday(lang));
   return (
     <div className="c3-form">
       <div className="c3-form-top">
         <span className="mono">
-          매일 아침 메일 / 07:00 전후
+          오늘의 지문
         </span>
-        <div className="sw" role="group" aria-label="받을 언어">
+        <div className="sw" role="group" aria-label="읽을 언어">
           {(["en", "ja", "de"] as const).map((l) => (
             <button
               key={l}
@@ -86,11 +83,11 @@ export default function HeroForm({ stats }: { stats: string }) {
           ))}
         </fieldset>
       )}
-      <span className="seat-pill">선착순 100명 무료</span>
-      <a className="join-cta" href={href} onClick={() => fireGtag("subscribe_submit", { lang, level, placement: "hero" })}>
-        {member ? MEMBER_CTA : "가입하고 아침 메일 받기"}
+      <a className="join-cta" href={href} data-track="hero.read" onClick={() => fireGtag("read_today", { lang, level, placement: "hero" })}>
+        오늘 지문 바로 읽기
       </a>
-      <p className="join-note">{joinNote(full, member)}</p>
+      <p className="join-note">가입 없이 바로 읽어요. 무료예요.</p>
+      <AppRow where="hero.app" />
       <p className="mono c3-help" aria-live="polite">
         {HELP[lang]}
       </p>

@@ -1,327 +1,335 @@
 {
- "date": "2026-12-23",
- "words_total": 1980,
+ "date": "2027-01-01",
+ "words_total": 2291,
  "langs": {
   "en": {
-   "count": 82,
-   "latest": "2026-12-23",
-   "topic": "제설차 이름",
+   "count": 91,
+   "latest": "2027-01-01",
+   "topic": "나이 확인",
    "sentences": [
-    "Every winter, St. Louis sends out **snowplows** to clear its roads, and this year some of them will get fun new names.",
-    "Earlier this month, the city's street department asked residents to **suggest** names for eight vehicles in its snow-fighting fleet.",
-    "The rules were simple: each person could send only one name, and it had to be 30 **characters** or fewer, including spaces.",
-    "Names that were rude, political, or based on real people or brands were not **allowed**."
+    "Starting today, anyone in California who sets up a new **device** will be asked to enter a **birth date**, an age, or both.",
+    "Under a new state law, the **operating system** then **sorts** each user into one of four age groups, from under 13 to 18 and older.",
+    "Apps can then receive this age **range** through a special signal, so they can show content that is **suitable** for that age.",
+    "Unlike some other age checks, the system does not require an ID card or other documents, because it simply **relies on** what the **account holder**, often a parent, reports."
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "B1 위주",
-    "B2 3문장",
-    "약 5분"
+    "B2 2문장",
+    "약 4분"
    ],
-   "answer": "매년 겨울 세인트루이스는 도로를 치우려고 제설차를 내보내는데, 올해는 그중 몇 대가 재미있는 새 이름을 얻게 된다.",
+   "answer": "오늘부터 캘리포니아에서 새 기기를 설정하는 사람은 누구든 생년월일이나 나이, 또는 둘 다를 입력하라는 요청을 받게 된다.",
    "words": [
     [
-     "snowplow",
-     "제설차"
+     "device",
+     "기기, 장치"
     ],
     [
-     "suggest",
-     "제안하다"
+     "birth date",
+     "생년월일"
     ],
     [
-     "character",
-     "글자, 문자"
+     "operating system",
+     "운영체제"
     ],
     [
-     "allow",
-     "허용하다"
+     "sort",
+     "분류하다"
     ],
     [
-     "committee",
-     "위원회"
+     "range",
+     "범위"
     ],
     [
-     "shortlist",
-     "최종 후보 명단"
+     "suitable",
+     "알맞은, 적합한"
     ],
     [
-     "vote",
-     "투표하다"
+     "rely on",
+     "의존하다, 믿다"
     ],
     [
-     "announce",
-     "발표하다"
+     "account holder",
+     "계정 소유자"
     ],
     [
-     "crew",
-     "작업반, 작업자들"
+     "existing",
+     "기존의"
     ],
     [
-     "pride",
-     "자부심"
+     "apply",
+     "적용되다"
     ],
     [
-     "come up with",
-     "생각해 내다 (과거 came up with)"
+     "author",
+     "(법안) 발의자, 작성자"
+    ],
+    [
+     "control",
+     "지배력, 통제"
     ]
    ],
    "review": {
-    "day": "2026-12-20",
-    "words": 81,
-    "desc": "영어 단어 81개를 다시 봐요"
+    "day": "2026-12-27",
+    "words": 78,
+    "desc": "영어 단어 78개를 다시 봐요"
    }
   },
   "ja": {
-   "count": 81,
-   "latest": "2026-12-23",
-   "topic": "M-1 그랑프리",
+   "count": 90,
+   "latest": "2027-01-01",
+   "topic": "첫 해돋이 예보",
    "sentences": [
-    "12{月|がつ}20{日|はつか}の{夜|よる}、**{漫才|まんざい}**の{日本一|にっぽんいち}を{決|き}める「M-1グランプリ」の**{決勝|けっしょう}**が{行|おこな}われました。",
-    "{会場|かいじょう}は{東京|とうきょう}の{六本木|ろっぽんぎ}にあるテレビ{朝日|あさひ}で、10{組|くみ}のコンビが{最後|さいご}の{舞台|ぶたい}に{立|た}ちました。",
-    "{漫才|まんざい}は、ふつう2{人|ふたり}が{舞台|ぶたい}の{上|うえ}で{面白|おもしろ}い{会話|かいわ}をして、{客|きゃく}を**{笑|わら}わせる**{芸|げい}です。",
-    "{今年|ことし}は、プロとアマチュアを{合|あ}わせて、これまでで{一番|いちばん}{多|おお}い1{万|まん}2663{組|くみ}が**{申|もう}し{込|こ}み**ました。"
+    "ウェザーニュースによると、{元日|がんじつ}の{朝|あさ}は**{低気圧|ていきあつ}**が{日本|にほん}の{近|ちか}くを**{通|とお}る**ため、{雲|くも}が{多|おお}くなるそうです。",
+    "それでも、{東京|とうきょう}や{神奈川|かながわ}、{九州|きゅうしゅう}{南部|なんぶ}の{太平洋側|たいへいようがわ}などでは、**{初日|はつひ}の{出|で}**が{見|み}える**{可能性|かのうせい}**が{高|たか}いです。",
+    "**{一方|いっぽう}**、{北海道|ほっかいどう}や{日本海側|にほんかいがわ}では{雲|くも}が{多|おお}くて、{日|ひ}の{出|で}を{見|み}るのは**{難|むずか}しい**でしょう。",
+    "{日|ひ}の{出|で}の**{時刻|じこく}**は{南東|なんとう}の**{地域|ちいき}**ほど{早|はや}く、{東京|とうきょう}は6{時|じ}50{分|ぷん}、{札幌|さっぽろ}は7{時|じ}6{分|ふん}ごろです。"
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "N3 위주",
-    "N3 문법 3문장",
-    "약 7분"
+    "N3 문법 1문장",
+    "약 4분"
    ],
-   "answer": "12월 20일 밤, 만담 일본 1위를 가리는 'M-1 그랑프리' 결승이 열렸습니다.",
+   "answer": "웨더뉴스에 따르면, 설날 아침에는 저기압이 일본 근처를 지나가기 때문에 구름이 많아진다고 합니다.",
    "words": [
     [
-     "{漫才|まんざい}",
-     "만담, 만자이"
+     "{低気圧|ていきあつ}",
+     "저기압"
     ],
     [
-     "{決勝|けっしょう}",
-     "결승"
+     "{通|とお}る",
+     "지나가다, 통과하다"
     ],
     [
-     "{笑|わら}わせる",
-     "웃기다"
+     "{初日|はつひ}の{出|で}",
+     "새해 첫 해돋이"
     ],
     [
-     "{申|もう}し{込|こ}む",
-     "신청하다"
+     "{可能性|かのうせい}",
+     "가능성"
     ],
     [
-     "{結成|けっせい}する",
-     "결성하다"
+     "{一方|いっぽう}",
+     "한편"
     ],
     [
-     "{条件|じょうけん}",
-     "조건"
+     "{難|むずか}しい",
+     "어렵다"
     ],
     [
-     "{予選|よせん}",
-     "예선"
+     "{時刻|じこく}",
+     "시각"
     ],
     [
-     "{敗者復活戦|はいしゃふっかつせん}",
-     "패자 부활전"
+     "{地域|ちいき}",
+     "지역"
     ],
     [
-     "{優勝|ゆうしょう}する",
-     "우승하다"
+     "{建物|たてもの}",
+     "건물"
     ],
     [
-     "{賞金|しょうきん}",
-     "상금"
+     "{遅|おそ}い",
+     "늦다"
     ],
     [
-     "{感動|かんどう}する",
-     "감동하다"
+     "{暴風|ぼうふう}",
+     "폭풍"
+    ],
+    [
+     "{注意|ちゅうい}",
+     "주의"
     ]
    ],
    "review": {
-    "day": "2026-12-20",
-    "words": 80,
-    "desc": "일본어 단어 80개를 다시 봐요"
+    "day": "2026-12-27",
+    "words": 79,
+    "desc": "일본어 단어 79개를 다시 봐요"
    }
   },
   "de": {
-   "count": 57,
-   "latest": "2026-12-23",
-   "topic": "일요일 영업",
+   "count": 66,
+   "latest": "2027-01-01",
+   "topic": "알 껍데기",
    "sentences": [
-    "Im Advent stellt sich in Österreich die Frage, ob **Geschäfte** auch an den Sonntagen vor Weihnachten öffnen sollen.",
-    "Eine im November 2026 von der Universität Linz durchgeführte **Umfrage** zeigt nun, dass die **Zustimmung** dazu deutlich gesunken ist.",
-    "Für die Studie wurden rund 1.000 Menschen zwischen 16 und 74 Jahren online **befragt**, genau wie schon zwei Jahre zuvor.",
-    "Inzwischen wünscht sich eine **Mehrheit** von 56 Prozent, dass die Läden an allen Adventsonntagen geschlossen bleiben; 2024 waren es nur 47 Prozent."
+    "Forschende der Universitäten Princeton und Pennsylvania haben untersucht, warum die **Schale** eines Vogeleis außen stark und innen **zerbrechlich** ist.",
+    "Dafür betrachteten sie die **Innenseite** von Eiern von Emus, Hühnern und mehr als 60 weiteren Vogelarten unter dem **Mikroskop**.",
+    "Dort verbinden kleine, unregelmäßige **Kegel** die Schale mit einer dünnen **Membran**, allerdings nur an einzelnen Punkten und nicht überall.",
+    "Wegen ihrer unregelmäßigen Form würden Ingenieure diese Kegel normalerweise für **Fehler** halten, weil sich an ihnen die **Spannung** konzentriert."
    ],
    "chips": [
-    "10문장",
+    "6문장",
     "B1 위주",
-    "B2 3문장",
-    "약 6분"
+    "B2 2문장",
+    "약 4분"
    ],
-   "answer": "대림절이 되면 오스트리아에서는 성탄절 전 일요일에도 가게가 문을 열어야 하는지라는 질문이 나옵니다.",
+   "answer": "프린스턴 대학과 펜실베이니아 대학의 연구자들이 새알 껍데기가 왜 바깥은 튼튼하고 안은 깨지기 쉬운지 조사했습니다.",
    "words": [
     [
-     "Geschäft",
-     "가게, 상점 (중성 das, 복수 Geschäfte)"
+     "Schale",
+     "껍데기 (여성 die, 복수 Schalen)"
     ],
     [
-     "Umfrage",
-     "설문 조사 (여성 die, 복수 Umfragen)"
+     "zerbrechlich",
+     "깨지기 쉬운"
     ],
     [
-     "Zustimmung",
-     "찬성, 동의 (여성 die)"
+     "Innenseite",
+     "안쪽 면 (여성 die, 복수 Innenseiten)"
     ],
     [
-     "befragen",
-     "묻다, 조사하다"
+     "Mikroskop",
+     "현미경 (중성 das, 복수 Mikroskope)"
     ],
     [
-     "Mehrheit",
-     "다수, 과반수 (여성 die, 복수 Mehrheiten)"
+     "Kegel",
+     "원뿔 (남성 der, 복수 Kegel)"
     ],
     [
-     "Unterschied",
-     "차이 (남성 der, 복수 Unterschiede)"
+     "Membran",
+     "막 (여성 die, 복수 Membranen)"
     ],
     [
-     "Alter",
-     "나이 (중성 das)"
+     "Fehler",
+     "결함, 잘못 (남성 der, 복수 Fehler)"
     ],
     [
-     "tatsächlich",
-     "실제로"
+     "Spannung",
+     "응력, 긴장 (여성 die, 복수 Spannungen)"
     ],
     [
-     "gesellschaftlich",
-     "사회적인"
+     "herstellen",
+     "만들다, 제작하다"
     ],
     [
-     "verweisen",
-     "가리키다, 언급하다"
+     "stabil",
+     "튼튼한, 안정된"
     ],
     [
-     "verschieben",
-     "옮기다, 미루다"
+     "Riss",
+     "금, 균열 (남성 der, 복수 Risse)"
     ],
     [
-     "Gewinn",
-     "이익, 수익 (남성 der, 복수 Gewinne)"
+     "verformen",
+     "변형시키다"
     ]
    ],
    "review": {
-    "day": "2026-12-20",
-    "words": 82,
-    "desc": "독일어 단어 82개를 다시 봐요"
+    "day": "2026-12-27",
+    "words": 79,
+    "desc": "독일어 단어 79개를 다시 봐요"
    }
   }
  },
  "recent": [
   {
    "lang": "en",
-   "day": "2026-12-23",
-   "topic": "제설차 이름"
+   "day": "2027-01-01",
+   "topic": "나이 확인"
   },
   {
    "lang": "ja",
-   "day": "2026-12-23",
-   "topic": "M-1 그랑프리"
+   "day": "2027-01-01",
+   "topic": "첫 해돋이 예보"
   },
   {
    "lang": "de",
-   "day": "2026-12-23",
-   "topic": "일요일 영업"
+   "day": "2027-01-01",
+   "topic": "알 껍데기"
   },
   {
    "lang": "en",
-   "day": "2026-12-22",
-   "topic": "전자레인지"
+   "day": "2026-12-31",
+   "topic": "볼 드롭"
   },
   {
    "lang": "ja",
-   "day": "2026-12-22",
-   "topic": "해넘이 소바"
+   "day": "2026-12-31",
+   "topic": "잔업 상한"
   },
   {
    "lang": "de",
-   "day": "2026-12-22",
-   "topic": "크리스트킨트"
+   "day": "2026-12-31",
+   "topic": "최저임금"
   },
   {
    "lang": "en",
-   "day": "2026-12-21",
-   "topic": "새 땃쥐"
+   "day": "2026-12-30",
+   "topic": "새해 결심"
   },
   {
    "lang": "ja",
-   "day": "2026-12-21",
-   "topic": "도쿄 첫눈"
+   "day": "2026-12-30",
+   "topic": "휴일 외출"
   },
   {
    "lang": "de",
-   "day": "2026-12-21",
-   "topic": "내 용기 포장"
+   "day": "2026-12-30",
+   "topic": "도이칠란트티켓"
   },
   {
    "lang": "en",
-   "day": "2026-12-20",
-   "topic": "선물 교환"
+   "day": "2026-12-29",
+   "topic": "손난로"
   },
   {
    "lang": "ja",
-   "day": "2026-12-20",
-   "topic": "야외 스케이트"
+   "day": "2026-12-29",
+   "topic": "오세치"
   },
   {
    "lang": "de",
-   "day": "2026-12-20",
-   "topic": "크리스마스트리"
+   "day": "2026-12-29",
+   "topic": "납 붓기"
   },
   {
    "lang": "en",
-   "day": "2026-12-19",
-   "topic": "새 미용실"
+   "day": "2026-12-28",
+   "topic": "로켓 회수"
   },
   {
    "lang": "ja",
-   "day": "2026-12-19",
-   "topic": "절에서 하룻밤"
+   "day": "2026-12-28",
+   "topic": "거북 바위 금줄"
   },
   {
    "lang": "de",
-   "day": "2026-12-19",
-   "topic": "하이델베르크 성"
+   "day": "2026-12-28",
+   "topic": "전동 킥보드 규칙"
   },
   {
    "lang": "en",
-   "day": "2026-12-18",
-   "topic": "피겨 채점"
+   "day": "2026-12-27",
+   "topic": "후배 가르치기"
   },
   {
    "lang": "ja",
-   "day": "2026-12-18",
-   "topic": "동굴 신종"
+   "day": "2026-12-27",
+   "topic": "귀성길"
   },
   {
    "lang": "de",
-   "day": "2026-12-18",
-   "topic": "영구동토 탄소"
+   "day": "2026-12-27",
+   "topic": "남은 음식"
   },
   {
    "lang": "en",
-   "day": "2026-12-17",
-   "topic": "딸꾹질"
+   "day": "2026-12-26",
+   "topic": "옷장 정리"
   },
   {
    "lang": "ja",
-   "day": "2026-12-17",
-   "topic": "취업 활동 일정"
+   "day": "2026-12-26",
+   "topic": "사슴 공원"
   },
   {
    "lang": "de",
-   "day": "2026-12-17",
-   "topic": "남은 휴가"
+   "day": "2026-12-26",
+   "topic": "밤베르크 옛 시청"
   }
  ],
  "hl": {
-  "en": "/ja/2026-12-23/en/"
+  "en": "/ja/2027-01-01/en/"
  }
 }

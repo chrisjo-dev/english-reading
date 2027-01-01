@@ -1,8 +1,8 @@
 """모든 페이지가 같이 쓰는 위 메뉴(GNB). 승인 시안 A(design/gnb-mobile G01, G02, G03, 2026-11-03).
 
-- 휴대폰: 화면 위에 붙은 흰 바. 왼쪽 오리+독해한입(→ /), 오른쪽 언어 칩 "<언어> ▾"와 "메일로 받기".
+- 휴대폰: 화면 위에 붙은 흰 바. 왼쪽 오리+독해한입(→ /), 오른쪽 언어 칩 "<언어> ▾"와 "앱 받기".
   언어 칩을 누르면 아래 시트가 열린다(언어 3개, 언어별 지난 지문, 그 언어 이번 주 단어 복습). 햄버거 버튼은 없다.
-- PC(768px 이상): 언어 세그먼트 탭 + "지난 지문" + "메일로 받기". 칩과 시트는 쓰지 않는다.
+- PC(768px 이상): 언어 세그먼트 탭 + "지난 지문" + "앱 받기". 칩과 시트는 쓰지 않는다.
 - 언어 링크는 처음에 언어 첫 화면(/<언어>/)을 가리키고, 스크립트가 /latest.json 을 읽어 그 언어 오늘 지문으로 바꾼다.
   지난 페이지를 매일 다시 만들지 않아도 "오늘 지문"이 맞게 된다.
 
@@ -103,7 +103,7 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gs-review > svg { width: 20px; height: 20px; color: #6b7684; }
 /* 키보드 포커스 테두리는 줄 모양(둥근 16px) 안쪽에 그린다 */
 .gnb-sheet .gs-tx:focus-visible, .gnb-sheet .gs-review:focus-visible { outline-offset: -2px; border-radius: 16px; }
-/* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 메일로 받기는 위 메뉴에 그대로 */
+/* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 앱 받기는 위 메뉴에 그대로 */
 .gnb-burger .gnb-pill { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; color: #191f28; }
 .gnb-burger .gnb-pill svg { width: 22px; height: 22px; }
 .gnb-burger:hover .gnb-pill, .gnb-burger[aria-expanded="true"] .gnb-pill { background: #f2f4f6; }
@@ -125,7 +125,6 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gnb-menu .gnb-me .gm-t { display: block; }
 .gnb-menu .gnb-me:not(.in) .gm-t::after { content: "단어 기록을 여러 기기에서 이어 봐요"; display: block; margin-top: 2px; font-size: 12.5px; font-weight: 500; color: #6b7684; }
 .gnb-menu .gnb-me.in .gnb-pill { background: none; }
-.gm-acct #gnb-mailset { padding-left: 64px; border-top: 1px solid #eceef1; }
 .gnb-menu .gnb-me.in .gm-ic { display: none; }
 .gnb-menu .gnb-me .gm-av { width: 36px; height: 36px; }
 .gnb-menu .gnb-me .gm-b { position: static; margin-left: auto; height: 22px; padding: 0 8px; gap: 3px; border: 0; box-shadow: none; background: #ffeeee; font-size: 12px; }
@@ -238,6 +237,10 @@ def review_desc(lang, words):
     return f"{langs.LANGS[lang]['name']} 단어 {words}개를 다시 봐요"
 
 
+# 위 메뉴 "앱 받기"(시안 design/no-mail N01). 안드로이드 앱은 준비 중이라 iOS 앱 스토어로만 보낸다
+APP_URL = "https://apps.apple.com/kr/app/id6848535254"
+
+
 def header_html(lang=None, mail="#subscribe", on_archive=False):
     """위 메뉴 바와 언어 시트. lang=None 이면 언어가 정해지지 않은 페이지(랜딩)."""
     codes = public_langs(lang)
@@ -278,7 +281,7 @@ def header_html(lang=None, mail="#subscribe", on_archive=False):
         '<button class="gnb-tap gnb-chip" id="gnb-chip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-sheet"'
         f' aria-label="{chip_label}">'
         f'<span class="gnb-pill">{chip}{ICON_DOWN}</span></button>'
-        f'<a class="gnb-tap gnb-mail" href="{mail}"><span class="gnb-pill">메일로 받기</span></a>'
+        f'<a class="gnb-tap gnb-mail" href="{APP_URL}" data-track="gnb.app"><span class="gnb-pill">앱 받기</span></a>'
         '<button class="gnb-tap gnb-burger" id="gnb-burger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gnb-menu"'
         f' aria-label="메뉴"><span class="gnb-pill">{ICON_MENU}</span></button>'
         "</div></header>\n"
@@ -291,9 +294,8 @@ def header_html(lang=None, mail="#subscribe", on_archive=False):
         "</div>\n"
         '<div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden>\n'
         f'  <div class="gm-head"><p id="gnb-menu-h">메뉴</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="메뉴 닫기">{ICON_X}</button></div>\n'
-        '  <div class="gm-acct">' + ME_HTML + "\n"
-        # 시안 G21, G22: 로그인 뒤 아침 메일 설정, 학습 묶음(오늘 지문, 오늘 복습할 단어, 이번 주 단어 복습, 지난 지문, 내 해석 노트)
-        f'  <a class="gm-row" id="gnb-mailset" href="/me/#mailcard" hidden><span>아침 메일 설정<small class="gm-d" id="gnb-mailset-d"></small></span>{ICON_RIGHT}</a></div>\n'
+        # 학습 묶음(오늘 지문, 오늘 복습할 단어, 이번 주 단어 복습, 지난 지문, 내 해석 노트). 아침 메일 설정은 메일을 끝내며 뺐다(2026-12)
+        '  <div class="gm-acct">' + ME_HTML + "</div>\n"
         '  <p class="gm-sec">학습</p>\n'
         + (f'  <a class="gm-row" data-today="{lang}" href="/{lang}/"><span>오늘 지문<small class="gm-d" data-ds-today="{lang}">'
            f'{langs.LANGS[lang]["name"]}</small></span>{ICON_RIGHT}</a>\n' if lang else "")
@@ -329,11 +331,6 @@ SCRIPT = r"""<script id="gnb-js">(function(){
       me.querySelector('.gm-av').textContent=nick?nick.charAt(0):'나';
       me.querySelector('.gm-t').textContent='마이페이지';
       var b=me.querySelector('.gm-b');if(n){b.textContent=n+'일';b.hidden=false;}
-      // 메일을 이미 받는 중이면 위 메뉴의 메일로 받기를 뺀다(설정은 메뉴 계정 칸 안, 시안 U02)
-      if(info.mo===true)[].forEach.call(document.querySelectorAll('.gnb-mail'),function(a){a.hidden=true;});
-      var ms=document.getElementById('gnb-mailset');if(ms){ms.hidden=false;
-        // 설명은 마이페이지가 이 기기에 남긴 메일 설정(dkh-me 의 ml, mo)으로. 모르면 비워 둔다
-        var md=document.getElementById('gnb-mailset-d');if(md&&typeof info.mo==='boolean')md.textContent=info.mo?({en:'영어',ja:'일본어',de:'독일어'}[info.ml]||'영어')+', 매일 아침':'받지 않는 중';}
     }else if(/^\/[A-Za-z0-9._\/-]*$/.test(location.pathname)&&location.pathname.indexOf('/join/')!==0&&location.pathname.indexOf('/login/')!==0){
       me.href='/login/?next='+encodeURIComponent(location.pathname);
     }
@@ -341,15 +338,6 @@ SCRIPT = r"""<script id="gnb-js">(function(){
   var chip=document.getElementById('gnb-chip'),sheet=document.getElementById('gnb-sheet'),scrim=document.getElementById('gnb-scrim');
   var burger=document.getElementById('gnb-burger'),menu=document.getElementById('gnb-menu');
   if(!chip||!sheet||!scrim)return;
-  // 메일로 받기(시안 K28b): 아래 메일 칸으로 내리지 않고 바로 가입 화면으로. 이 지문의 언어와 수준을 채운다. 로그인했으면 마이페이지 메일 칸
-  [].forEach.call(document.querySelectorAll('.gnb-mail'),function(a){a.addEventListener('click',function(e){try{
-    var p=location.pathname,l=p.split('/')[1];
-    if(p.indexOf('/me/')===0){var mc=document.getElementById('mailcard');if(mc){e.preventDefault();mc.scrollIntoView({behavior:'smooth',block:'start'});return;}}
-    var q={mail:'1',lang:/^(en|ja|de)$/.test(l)?l:'en',level:document.documentElement.classList.contains('level-a')?'a':'b'};
-    if(localStorage.getItem('dkh-auth')!==null){e.preventDefault();location.href='/me/?'+new URLSearchParams(q)+'#mailcard';return;}
-    q.next=/^\/[A-Za-z0-9._\/-]*$/.test(p)&&p.indexOf('/join/')!==0&&p.length<=100?p:'/';q.from='gnb';
-    e.preventDefault();location.href='/join/?'+new URLSearchParams(q);
-  }catch(x){}});});
   var root=document.documentElement;
   // 시트가 열린 동안 iOS 상태 표시줄도 어둡게: 흰 바탕 위 rgba(16,24,40,.40) 합성색. 닫으면 원래대로(없었으면 지운다)
   var tm=null,tprev=null;
@@ -492,7 +480,7 @@ def refresh(page):
     if _BLOCK_RE.search(page):
         page = apply_css(page, day)
     if 'id="gnb-me"' not in page:
-        page = page.replace('<span class="gnb-pill">메일로 받기</span></a>', '<span class="gnb-pill">메일로 받기</span></a>' + ME_HTML, 1)
+        page = page.replace('<span class="gnb-pill">앱 받기</span></a>', '<span class="gnb-pill">앱 받기</span></a>' + ME_HTML, 1)
     # 스크립트는 제자리에서 바꾼다(다른 스크립트와 순서가 바뀌지 않게)
     page = re.sub(r'<script id="gnb-js">.*?</script>\n', lambda m: SCRIPT, page, count=1, flags=re.S)
     return page

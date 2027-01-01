@@ -1,0 +1,62 @@
+{
+ "title_ko": "Going Home for New Year by Shinkansen",
+ "summary_ko": "A JLPT N3 Japanese reading about a year-end trip home by shinkansen. It is a made-up story for learners: every time the narrator goes home, their mother makes the simmered dish they loved as a child and waits for them.",
+ "topic": "Trip home",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "going home for the holidays",
+  "shinkansen",
+  "mother's simmered dish",
+  "the way home"
+ ],
+ "words": [
+  ["{荷物|にもつ}", "luggage, bags"],
+  ["{故郷|ふるさと}", "hometown"],
+  ["{帰省|きせい}", "going back to one's hometown"],
+  ["{混|こ}む", "to be crowded"],
+  ["{景色|けしき}", "scenery, view"],
+  ["{積|つ}もる", "to pile up (snow)"],
+  ["{煮物|にもの}", "simmered dish"],
+  ["{台所|だいどころ}", "kitchen"],
+  ["{懐|なつ}かしい", "nostalgic, dearly missed"],
+  ["{同級生|どうきゅうせい}", "classmate"],
+  ["{久|ひさ}しぶり", "after a long time"]
+ ],
+ "points": [
+  {"title": "～たびに (every time ~)", "body": "`{帰|かえ}るたびに` means \"every time I go home.\" It shows that the same thing happens each time you do something. Attach it to the dictionary form of a verb or to `noun + の` (`{旅行|りょこう}のたびに`). The rest of the sentence usually describes a repeated habit in the present tense, like `{待|ま}っていてくれます`."},
+  {"title": "～てくれます (someone does ~ for me)", "body": "`{作|つく}って{待|ま}っていてくれます` means my mother \"makes it and waits for me\" as a kindness to me. Use `～てくれる` when someone does something for you, and `～てあげる` when you do something for someone else. In sentence 6, `{話|はなし}をするつもりです` means \"I plan to talk,\" a plan for the future."}
+ ],
+ "answers": [
+  "On the morning of December 27, I carried my big bag and got on a shinkansen from Tokyo Station heading to my hometown.",
+  "Since it was the year-end season for going home, the platform was very crowded with families carrying bags of gifts.",
+  "The view outside the window slowly changed from tall buildings to snow-covered rice fields.",
+  "Every time I go back to my parents' home, my mother makes the simmered dish I loved as a child and waits for me.",
+  "This year too, when I opened the front door, a familiar smell came from the kitchen, and I felt relieved to hear my mother say \"Welcome home.\"",
+  "During the New Year holidays, I plan to meet old classmates for the first time in a long while and have a relaxed talk."
+ ],
+ "advanced": [
+  {"word": "{賑|にぎ}わう", "meaning": "to be lively, to bustle", "confuse": "`{混|こ}む` means crowded in an uncomfortable way; `{賑|にぎ}わう` means busy in a lively, cheerful way.", "example": "{年末|ねんまつ}の{駅|えき}は、{帰省|きせい}する{人|ひと}で**{賑|にぎ}わって**いました。", "example_ko": "The year-end station was bustling with people going home."},
+  {"word": "{車窓|しゃそう}", "meaning": "train window", "confuse": null, "example": "**{車窓|しゃそう}**から{雪|ゆき}の{積|つ}もった{田|た}んぼが{見|み}えました。", "example_ko": "Snow-covered rice fields could be seen from the train window."},
+  {"word": "{年末年始|ねんまつねんし}", "meaning": "the year-end and New Year holidays", "confuse": null, "example": "**{年末年始|ねんまつねんし}**は{実家|じっか}でゆっくり{過|す}ごします。", "example_ko": "I spend the year-end and New Year holidays relaxing at my parents' home."},
+  {"word": "{郷土料理|きょうどりょうり}", "meaning": "local traditional dish", "confuse": null, "example": "{母|はは}の{煮物|にもの}は、この{町|まち}の**{郷土料理|きょうどりょうり}**です。", "example_ko": "My mother's simmered dish is a traditional dish of this town."},
+  {"word": "{和|なご}む", "meaning": "to calm down, to feel at ease", "confuse": null, "example": "{母|はは}の{声|こえ}を{聞|き}いて、{心|こころ}が**{和|なご}みました**。", "example_ko": "Hearing my mother's voice put my heart at ease."},
+  {"word": "{再会|さいかい}する", "meaning": "to meet again, to reunite", "confuse": "It sounds the same as `{再開|さいかい}する` (to resume), so watch the kanji.", "example": "お{正月|しょうがつ}に{同級生|どうきゅうせい}と**{再会|さいかい}する**のが{楽|たの}しみです。", "example_ko": "I'm looking forward to reuniting with my classmates at New Year."}
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "On the morning of December 27, I carried my bag and went back to my hometown.",
+    "The station at the end of the year was crowded with lots of people.",
+    "I could see snowy scenery from the window.",
+    "When I go home, my mother always makes a simmered dish.",
+    "A familiar smell came from the kitchen.",
+    "At New Year, I plan to meet my classmates."
+   ]
+  }
+ }
+}

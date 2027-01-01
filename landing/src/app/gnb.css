@@ -83,7 +83,7 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gs-review > svg { width: 20px; height: 20px; color: #6b7684; }
 /* 키보드 포커스 테두리는 줄 모양(둥근 16px) 안쪽에 그린다 */
 .gnb-sheet .gs-tx:focus-visible, .gnb-sheet .gs-review:focus-visible { outline-offset: -2px; border-radius: 16px; }
-/* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 메일로 받기는 위 메뉴에 그대로 */
+/* 메뉴(☰, 시안 C design/gnb-mobile G13, G14): 로그인, 지난 지문, 단어 복습, 해설 언어, 안내 페이지. 언어 칩과 앱 받기는 위 메뉴에 그대로 */
 .gnb-burger .gnb-pill { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; color: #191f28; }
 .gnb-burger .gnb-pill svg { width: 22px; height: 22px; }
 .gnb-burger:hover .gnb-pill, .gnb-burger[aria-expanded="true"] .gnb-pill { background: #f2f4f6; }
@@ -105,7 +105,6 @@ html.gnb-lock, html.gnb-lock body { overflow: hidden; }
 .gnb-menu .gnb-me .gm-t { display: block; }
 .gnb-menu .gnb-me:not(.in) .gm-t::after { content: "단어 기록을 여러 기기에서 이어 봐요"; display: block; margin-top: 2px; font-size: 12.5px; font-weight: 500; color: #6b7684; }
 .gnb-menu .gnb-me.in .gnb-pill { background: none; }
-.gm-acct #gnb-mailset { padding-left: 64px; border-top: 1px solid #eceef1; }
 .gnb-menu .gnb-me.in .gm-ic { display: none; }
 .gnb-menu .gnb-me .gm-av { width: 36px; height: 36px; }
 .gnb-menu .gnb-me .gm-b { position: static; margin-left: auto; height: 22px; padding: 0 8px; gap: 3px; border: 0; box-shadow: none; background: #ffeeee; font-size: 12px; }

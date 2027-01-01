@@ -1,0 +1,438 @@
+{
+ "title_ko": "New Year's lead pouring, now done with wax",
+ "summary_ko": "A B1 to B2 German text about Bleigießen, the New Year's Eve custom of pouring melted lead. Because of an EU limit, lead-heavy sets have not been sold since 2018, so many people now use wax instead.",
+ "topic": "Lead pouring",
+ "chips": [
+  "6 sentences",
+  "Mostly B1",
+  "2 B2 sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "lead pouring",
+  "New Year's Eve",
+  "wax",
+  "culture explainer"
+ ],
+ "words": [
+  [
+   "Bleigießen",
+   "lead pouring (neuter das)"
+  ],
+  [
+   "schmelzen",
+   "to melt"
+  ],
+  [
+   "Kerze",
+   "candle (feminine die, plural Kerzen)"
+  ],
+  [
+   "zufällig",
+   "random, accidental"
+  ],
+  [
+   "Form",
+   "shape, form (feminine die, plural Formen)"
+  ],
+  [
+   "Mischung",
+   "mixture (feminine die, plural Mischungen)"
+  ],
+  [
+   "schaden",
+   "to harm, to be harmful"
+  ],
+  [
+   "Grenzwert",
+   "limit value (masculine der, plural Grenzwerte)"
+  ],
+  [
+   "festlegen",
+   "to set, to fix"
+  ],
+  [
+   "Wachs",
+   "wax (neuter das)"
+  ],
+  [
+   "deuten",
+   "to interpret"
+  ],
+  [
+   "Schatten",
+   "shadow (masculine der, plural Schatten)"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Time clauses with bevor: the verb goes to the end",
+   "body": "In sentence 6, `bevor sie eine Figur deuten` means 'before they interpret a shape'. Clauses with `bevor`, `nachdem` and `während` are subordinate clauses, so the finite verb `deuten` moves to the end. If the time clause comes first, the main clause starts with the verb: `Bevor sie deuten, schauen sie sich ... an`. Use `nachdem` with the perfect tense for something already finished (`Nachdem das Wachs hart geworden ist, ...`)."
+  },
+  {
+   "title": "Long participle phrases between article and noun",
+   "body": "In sentence 4, `Die in den Sets verkaufte Mischung` puts `in den Sets verkaufte` ('sold in the sets') between the article `Die` and the noun `Mischung`. As a relative clause it would be `die Mischung, die in den Sets verkauft wurde`. In sentence 5, `dürfen ... nicht mehr verkauft werden` combines a modal verb with the passive: 'may no longer be sold'."
+  }
+ ],
+ "answers": [
+  "In many German families, lead pouring was part of New Year's Eve for a long time, because people believed it gave them a glimpse of the new year.",
+  "People melted a small piece of metal on a spoon over a candle and then quickly poured it into cold water.",
+  "From the random shape that formed in the water, they then read what the coming year would bring.",
+  "The mixture sold in the sets consisted of more than 70 percent lead, which is harmful to health even in small amounts.",
+  "Because the EU has set a limit of 0.3 percent lead, such sets may no longer be sold since 2018.",
+  "Today many people pour wax instead, and before they interpret a shape, they look at its shadow on the wall."
+ ],
+ "advanced": [
+  {
+   "word": "Aberglaube",
+   "meaning": "superstition (masculine der)",
+   "confuse": "It is a weak masculine noun, so accusative and dative are `den/dem Aberglauben`.",
+   "example": "Viele Silvesterbräuche haben mit **Aberglauben** zu tun.",
+   "example_ko": "Many New Year's Eve customs have to do with superstition."
+  },
+  {
+   "word": "Vorhersage",
+   "meaning": "forecast, prediction (feminine die, plural Vorhersagen)",
+   "confuse": null,
+   "example": "Niemand nimmt die **Vorhersage** aus dem Wachs ganz ernst.",
+   "example_ko": "Nobody takes the prediction from the wax very seriously."
+  },
+  {
+   "word": "gesundheitsschädlich",
+   "meaning": "harmful to health",
+   "confuse": "As a verb, use `schaden` with the dative: `der Gesundheit schaden`.",
+   "example": "Blei ist schon in kleinen Mengen **gesundheitsschädlich**.",
+   "example_ko": "Lead is harmful to health even in small amounts."
+  },
+  {
+   "word": "Verbot",
+   "meaning": "ban (neuter das, plural Verbote)",
+   "confuse": "Don't mix it up with the adjective `verboten` (forbidden).",
+   "example": "Das **Verbot** gilt in der ganzen EU.",
+   "example_ko": "The ban applies throughout the EU."
+  },
+  {
+   "word": "erstarren",
+   "meaning": "to solidify, to harden",
+   "confuse": "Different from `starren` (to stare).",
+   "example": "Im kalten Wasser **erstarrt** das Wachs sofort.",
+   "example_ko": "In cold water the wax hardens immediately."
+  },
+  {
+   "word": "Glücksbringer",
+   "meaning": "good-luck charm (masculine der, plural Glücksbringer)",
+   "confuse": null,
+   "example": "Ein kleines Schwein gilt in Deutschland als **Glücksbringer**.",
+   "example_ko": "In Germany a little pig is seen as a good-luck charm."
+  },
+  {
+   "word": "Brauchtum",
+   "meaning": "customs, traditions (neuter das)",
+   "confuse": "`Brauch` is one custom; `Brauchtum` means customs as a whole.",
+   "example": "Zum **Brauchtum** an Silvester gehört auch das Feuerwerk.",
+   "example_ko": "Fireworks are also part of New Year's Eve traditions."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "In vielen deutschen Familien gehörte das **Bleigießen** lange zum Silvesterabend, weil man darin einen Blick in das neue Jahr sah.",
+   "b2": false,
+   "chunks": [
+    [
+     "In vielen deutschen Familien",
+     "in many German families"
+    ],
+    [
+     "gehörte das **Bleigießen**",
+     "lead pouring belonged"
+    ],
+    [
+     "lange zum Silvesterabend,",
+     "for a long time to New Year's Eve,"
+    ],
+    [
+     "weil man darin",
+     "because in it people"
+    ],
+    [
+     "einen Blick in das neue Jahr sah.",
+     "saw a glimpse of the new year."
+    ]
+   ]
+  },
+  {
+   "en": "Dabei **schmolz** man ein kleines Stück Metall auf einem Löffel über einer **Kerze** und goss es schnell in kaltes Wasser.",
+   "b2": false,
+   "chunks": [
+    [
+     "Dabei **schmolz** man",
+     "Then people melted"
+    ],
+    [
+     "ein kleines Stück Metall",
+     "a small piece of metal"
+    ],
+    [
+     "auf einem Löffel",
+     "on a spoon"
+    ],
+    [
+     "über einer **Kerze**",
+     "over a candle"
+    ],
+    [
+     "und goss es schnell",
+     "and quickly poured it"
+    ],
+    [
+     "in kaltes Wasser.",
+     "into cold water."
+    ]
+   ]
+  },
+  {
+   "en": "Aus der **zufälligen** **Form**, die dabei im Wasser entstand, las man dann, was das kommende Jahr bringen würde.",
+   "b2": false,
+   "chunks": [
+    [
+     "Aus der **zufälligen** **Form**,",
+     "From the random shape"
+    ],
+    [
+     "die dabei im Wasser entstand,",
+     "that formed in the water,"
+    ],
+    [
+     "las man dann,",
+     "people then read"
+    ],
+    [
+     "was das kommende Jahr",
+     "what the coming year"
+    ],
+    [
+     "bringen würde.",
+     "would bring."
+    ]
+   ]
+  },
+  {
+   "en": "Die in den Sets verkaufte **Mischung** bestand zu mehr als 70 Prozent aus Blei, das schon in kleinen Mengen der Gesundheit **schadet**.",
+   "b2": true,
+   "chunks": [
+    [
+     "Die in den Sets verkaufte **Mischung**",
+     "The mixture sold in the sets"
+    ],
+    [
+     "bestand",
+     "consisted"
+    ],
+    [
+     "zu mehr als 70 Prozent",
+     "of more than 70 percent"
+    ],
+    [
+     "aus Blei,",
+     "lead,"
+    ],
+    [
+     "das schon in kleinen Mengen",
+     "which even in small amounts"
+    ],
+    [
+     "der Gesundheit **schadet**.",
+     "harms your health."
+    ]
+   ]
+  },
+  {
+   "en": "Weil die EU einen **Grenzwert** von 0,3 Prozent Blei **festgelegt** hat, dürfen solche Sets seit 2018 nicht mehr verkauft werden.",
+   "b2": true,
+   "chunks": [
+    [
+     "Weil die EU",
+     "Because the EU"
+    ],
+    [
+     "einen **Grenzwert** von 0,3 Prozent Blei",
+     "a limit of 0.3 percent lead"
+    ],
+    [
+     "**festgelegt** hat,",
+     "has set,"
+    ],
+    [
+     "dürfen solche Sets",
+     "such sets may"
+    ],
+    [
+     "seit 2018 nicht mehr",
+     "since 2018 no longer"
+    ],
+    [
+     "verkauft werden.",
+     "be sold."
+    ]
+   ]
+  },
+  {
+   "en": "Heute gießen viele Menschen **Wachs**, und bevor sie eine Figur **deuten**, schauen sie sich ihren **Schatten** an der Wand an.",
+   "b2": false,
+   "chunks": [
+    [
+     "Heute gießen viele Menschen **Wachs**,",
+     "Today many people pour wax,"
+    ],
+    [
+     "und bevor sie eine Figur **deuten**,",
+     "and before they interpret a shape,"
+    ],
+    [
+     "schauen sie sich",
+     "they look at"
+    ],
+    [
+     "ihren **Schatten**",
+     "its shadow"
+    ],
+    [
+     "an der Wand an.",
+     "on the wall."
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "In the past, many families did lead pouring on New Year's Eve.",
+    "People melted metal over a candle and poured it into cold water.",
+    "The random shape said something about the new year.",
+    "But the mixture contained a lot of lead, and lead is bad for your health.",
+    "Because of a limit, the sets have not been available since 2018.",
+    "Today people use wax and look at the shadow on the wall."
+   ],
+   "sentences": [
+    {
+     "en": "Früher gab es an Silvester in vielen Familien das **Bleigießen**.",
+     "chunks": [
+      [
+       "Früher gab es",
+       "In the past there was"
+      ],
+      [
+       "an Silvester",
+       "on New Year's Eve"
+      ],
+      [
+       "in vielen Familien",
+       "in many families"
+      ],
+      [
+       "das **Bleigießen**.",
+       "lead pouring."
+      ]
+     ]
+    },
+    {
+     "en": "Man **schmolz** Metall über einer **Kerze** und goss es in kaltes Wasser.",
+     "chunks": [
+      [
+       "Man **schmolz** Metall",
+       "People melted metal"
+      ],
+      [
+       "über einer **Kerze**",
+       "over a candle"
+      ],
+      [
+       "und goss es",
+       "and poured it"
+      ],
+      [
+       "in kaltes Wasser.",
+       "into cold water."
+      ]
+     ]
+    },
+    {
+     "en": "Die **zufällige** **Form** sagte etwas über das neue Jahr.",
+     "chunks": [
+      [
+       "Die **zufällige** **Form**",
+       "The random shape"
+      ],
+      [
+       "sagte etwas",
+       "said something"
+      ],
+      [
+       "über das neue Jahr.",
+       "about the new year."
+      ]
+     ]
+    },
+    {
+     "en": "Aber die **Mischung** hatte sehr viel Blei, und Blei **schadet** der Gesundheit.",
+     "chunks": [
+      [
+       "Aber die **Mischung**",
+       "But the mixture"
+      ],
+      [
+       "hatte sehr viel Blei,",
+       "had a lot of lead,"
+      ],
+      [
+       "und Blei **schadet**",
+       "and lead harms"
+      ],
+      [
+       "der Gesundheit.",
+       "your health."
+      ]
+     ]
+    },
+    {
+     "en": "Wegen eines **Grenzwerts** gibt es die Sets seit 2018 nicht mehr.",
+     "chunks": [
+      [
+       "Wegen eines **Grenzwerts**",
+       "Because of a limit"
+      ],
+      [
+       "gibt es die Sets",
+       "the sets have not existed"
+      ],
+      [
+       "seit 2018 nicht mehr.",
+       "since 2018."
+      ]
+     ]
+    },
+    {
+     "en": "Heute nimmt man **Wachs** und sieht den **Schatten** an der Wand an.",
+     "chunks": [
+      [
+       "Heute nimmt man **Wachs**",
+       "Today people use wax"
+      ],
+      [
+       "und sieht",
+       "and look at"
+      ],
+      [
+       "den **Schatten**",
+       "the shadow"
+      ],
+      [
+       "an der Wand an.",
+       "on the wall."
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

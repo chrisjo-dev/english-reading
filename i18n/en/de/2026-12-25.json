@@ -1,0 +1,618 @@
+{
+  "title_ko": "79 fly species that grow inside caterpillars",
+  "summary_ko": "A B1–B2 German reading about 79 previously unknown parasitic fly species found in a nature reserve in Costa Rica. Thanks to more than 750,000 caterpillars collected and reared over four decades, the number of known species in this group has nearly doubled.",
+  "topic": "Parasitic flies",
+  "chips": [
+    "10 sentences",
+    "Mostly B1",
+    "3 B2 sentences",
+    "About 6 min"
+  ],
+  "keywords": [
+    "parasitic flies",
+    "caterpillars",
+    "Costa Rica",
+    "science news"
+  ],
+  "words": [
+    [
+      "Larve",
+      "larva (feminine die, plural Larven)"
+    ],
+    [
+      "Raupe",
+      "caterpillar (feminine die, plural Raupen)"
+    ],
+    [
+      "verdoppeln",
+      "to double"
+    ],
+    [
+      "sammeln",
+      "to collect"
+    ],
+    [
+      "Futterpflanze",
+      "food plant (feminine die, plural Futterpflanzen)"
+    ],
+    [
+      "schlüpfen",
+      "to hatch, to emerge"
+    ],
+    [
+      "auswerten",
+      "to analyze, to evaluate"
+    ],
+    [
+      "unterscheiden",
+      "to distinguish, to tell apart"
+    ],
+    [
+      "ähnlich",
+      "similar"
+    ],
+    [
+      "Exemplar",
+      "specimen (neuter das, plural Exemplare)"
+    ],
+    [
+      "benennen",
+      "to name"
+    ]
+  ],
+  "points": [
+    {
+      "title": "Simple past passive — wurden ... benannt, wurde ... veröffentlicht",
+      "body": "In sentence 10, `Viele der neuen Arten wurden nach costa-ricanischen Mitarbeitenden benannt` uses the past form of werden, `wurden`, plus the past participle `benannt` (from benennen): 'were named'. The subject is plural (`Arten`), so it is `wurden`; the singular `die Studie` takes `wurde ... veröffentlicht`. The participle goes to the end. In a subordinate clause such as sentence 5, `wo sie gefunden wurde`, `wurde` moves to the very end, after the participle. In the basic text, sentence 3, `Vorher waren nur 84 Arten bekannt` uses `waren`, the simple past of sein."
+    },
+    {
+      "title": "Indirect questions — wo, welche, ob",
+      "body": "Sentence 5, `notieren, wo sie gefunden wurde und welche Futterpflanze sie gefressen hat`, and sentence 6, `halten sie fest, ob ... schlüpft`, contain indirect questions introduced by a question word (`wo`, `welche`) or by `ob` ('whether'). They are subordinate clauses, so the verb goes to the end (`gefressen hat`, `schlüpft`). Yes/no questions are joined with `ob`. In sentence 6, `halten ... fest` is the separable verb festhalten, 'to record'."
+    }
+  ],
+  "answers": [
+    "In a nature reserve in northwestern Costa Rica, researchers have discovered 79 previously unknown species of small flies.",
+    "The flies belong to the genus Lespesia, and their larvae develop as parasites inside the bodies of caterpillars.",
+    "Since only 84 species were known before in all of North and South America, the number of known species has now nearly doubled.",
+    "The study is based on a project that has been running for more than forty years, in which local specialists collect wild caterpillars.",
+    "They keep each caterpillar separately and note where it was found and which food plant it ate.",
+    "They also record whether a butterfly or moth, or a parasitic fly, later emerges from the caterpillar.",
+    "In total, more than 750,000 caterpillars have been collected, reared and analyzed in this way in the project.",
+    "According to Professor Alex Smith, the small grey flies look remarkably alike, so you could hardly tell the species apart with the naked eye.",
+    "That is why the team also used DNA barcodes and compared the flies with specimens from museum collections.",
+    "Many of the new species were named after Costa Rican assistants, and the study was published in the Biodiversity Data Journal."
+  ],
+  "advanced": [
+    {
+      "word": "Gattung",
+      "meaning": "genus (feminine die, plural Gattungen)",
+      "confuse": "`Art` is the level below: species",
+      "example": "Die neuen Fliegen gehören alle zu derselben **Gattung**.",
+      "example_ko": "The new flies all belong to the same genus."
+    },
+    {
+      "word": "Wirt",
+      "meaning": "host (of a parasite) (masculine der, plural Wirte)",
+      "confuse": "In everyday German it also means 'innkeeper' or 'landlord'",
+      "example": "Die Raupe dient der Fliegenlarve als **Wirt**.",
+      "example_ko": "The caterpillar serves as a host for the fly larva."
+    },
+    {
+      "word": "Artenvielfalt",
+      "meaning": "biodiversity, species diversity (feminine die)",
+      "confuse": null,
+      "example": "Tropische Wälder haben eine enorme **Artenvielfalt**.",
+      "example_ko": "Tropical forests have enormous biodiversity."
+    },
+    {
+      "word": "Erbgut",
+      "meaning": "genetic material, genome (neuter das)",
+      "confuse": null,
+      "example": "Das **Erbgut** der Fliegen wurde im Labor untersucht.",
+      "example_ko": "The flies' genetic material was examined in the lab."
+    },
+    {
+      "word": "nachweisen",
+      "meaning": "to detect, to prove, to confirm",
+      "confuse": "`beweisen` is mainly used for proving a claim is true",
+      "example": "Die Art wurde bisher nur in einer Raupenart **nachgewiesen**.",
+      "example_ko": "So far the species has only been recorded in one caterpillar species."
+    },
+    {
+      "word": "Bestimmung",
+      "meaning": "identification (of a species) (feminine die)",
+      "confuse": "`Bestimmung` can also mean 'regulation' or 'destiny'",
+      "example": "Die **Bestimmung** kleiner Insekten ist oft schwierig.",
+      "example_ko": "Identifying small insects is often difficult."
+    },
+    {
+      "word": "Sammlung",
+      "meaning": "collection (feminine die, plural Sammlungen)",
+      "confuse": null,
+      "example": "Das Museum besitzt eine große **Sammlung** von Insekten.",
+      "example_ko": "The museum has a large collection of insects."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "In einem Schutzgebiet im Nordwesten von Costa Rica haben Forschende 79 bisher unbekannte Arten von kleinen Fliegen entdeckt.",
+      "b2": false,
+      "chunks": [
+        [
+          "In einem Schutzgebiet",
+          "In a nature reserve"
+        ],
+        [
+          "im Nordwesten von Costa Rica",
+          "in northwestern Costa Rica"
+        ],
+        [
+          "haben Forschende",
+          "researchers have"
+        ],
+        [
+          "79 bisher unbekannte Arten",
+          "79 previously unknown species"
+        ],
+        [
+          "von kleinen Fliegen",
+          "of small flies"
+        ],
+        [
+          "entdeckt.",
+          "discovered."
+        ]
+      ]
+    },
+    {
+      "en": "Die Fliegen gehören zur Gattung Lespesia, und ihre **Larven** entwickeln sich als Parasiten im Körper von **Raupen**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Die Fliegen gehören",
+          "The flies belong"
+        ],
+        [
+          "zur Gattung Lespesia,",
+          "to the genus Lespesia,"
+        ],
+        [
+          "und ihre **Larven**",
+          "and their larvae"
+        ],
+        [
+          "entwickeln sich",
+          "develop"
+        ],
+        [
+          "als Parasiten",
+          "as parasites"
+        ],
+        [
+          "im Körper von **Raupen**.",
+          "inside caterpillars' bodies."
+        ]
+      ]
+    },
+    {
+      "en": "Da vorher in ganz Nord- und Südamerika nur 84 Arten bekannt waren, hat sich die Zahl der bekannten Arten damit fast **verdoppelt**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Da vorher",
+          "Since before"
+        ],
+        [
+          "in ganz Nord- und Südamerika",
+          "in all of North and South America"
+        ],
+        [
+          "nur 84 Arten bekannt waren,",
+          "only 84 species were known,"
+        ],
+        [
+          "hat sich die Zahl der bekannten Arten",
+          "the number of known species has"
+        ],
+        [
+          "damit fast **verdoppelt**.",
+          "thereby nearly doubled."
+        ]
+      ]
+    },
+    {
+      "en": "Grundlage der Studie ist ein seit mehr als vierzig Jahren laufendes Projekt, in dem einheimische Fachkräfte wilde Raupen **sammeln**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Grundlage der Studie ist",
+          "The basis of the study is"
+        ],
+        [
+          "ein seit mehr als vierzig Jahren laufendes Projekt,",
+          "a project running for more than forty years,"
+        ],
+        [
+          "in dem einheimische Fachkräfte",
+          "in which local specialists"
+        ],
+        [
+          "wilde Raupen **sammeln**.",
+          "collect wild caterpillars."
+        ]
+      ]
+    },
+    {
+      "en": "Sie halten jede Raupe einzeln und notieren, wo sie gefunden wurde und welche **Futterpflanze** sie gefressen hat.",
+      "b2": false,
+      "chunks": [
+        [
+          "Sie halten",
+          "They keep"
+        ],
+        [
+          "jede Raupe einzeln",
+          "each caterpillar separately"
+        ],
+        [
+          "und notieren,",
+          "and note"
+        ],
+        [
+          "wo sie gefunden wurde",
+          "where it was found"
+        ],
+        [
+          "und welche **Futterpflanze**",
+          "and which food plant"
+        ],
+        [
+          "sie gefressen hat.",
+          "it ate."
+        ]
+      ]
+    },
+    {
+      "en": "Außerdem halten sie fest, ob später ein Schmetterling oder eine parasitische Fliege aus der Raupe **schlüpft**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Außerdem halten sie fest,",
+          "They also record"
+        ],
+        [
+          "ob später",
+          "whether later"
+        ],
+        [
+          "ein Schmetterling",
+          "a butterfly or moth"
+        ],
+        [
+          "oder eine parasitische Fliege",
+          "or a parasitic fly"
+        ],
+        [
+          "aus der Raupe **schlüpft**.",
+          "emerges from the caterpillar."
+        ]
+      ]
+    },
+    {
+      "en": "Insgesamt konnten in dem Projekt auf diese Weise bereits mehr als 750.000 Raupen gesammelt, aufgezogen und **ausgewertet** werden.",
+      "b2": true,
+      "chunks": [
+        [
+          "Insgesamt konnten",
+          "In total, could"
+        ],
+        [
+          "in dem Projekt",
+          "in the project"
+        ],
+        [
+          "auf diese Weise",
+          "in this way"
+        ],
+        [
+          "bereits mehr als 750.000 Raupen",
+          "already more than 750,000 caterpillars"
+        ],
+        [
+          "gesammelt, aufgezogen und **ausgewertet** werden.",
+          "be collected, reared and analyzed."
+        ]
+      ]
+    },
+    {
+      "en": "Mit bloßem Auge könnte man die Arten kaum **unterscheiden**, denn die kleinen grauen Fliegen sehen sich laut Professor Alex Smith bemerkenswert **ähnlich**.",
+      "b2": true,
+      "chunks": [
+        [
+          "Mit bloßem Auge",
+          "With the naked eye"
+        ],
+        [
+          "könnte man die Arten",
+          "one could"
+        ],
+        [
+          "kaum **unterscheiden**,",
+          "hardly tell the species apart,"
+        ],
+        [
+          "denn die kleinen grauen Fliegen",
+          "because the small grey flies"
+        ],
+        [
+          "sehen sich",
+          "look"
+        ],
+        [
+          "laut Professor Alex Smith",
+          "according to Professor Alex Smith"
+        ],
+        [
+          "bemerkenswert **ähnlich**.",
+          "remarkably alike."
+        ]
+      ]
+    },
+    {
+      "en": "Deshalb nutzte das Team zusätzlich DNA-Barcodes und verglich die Fliegen mit **Exemplaren** aus den Sammlungen von Museen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Deshalb nutzte das Team",
+          "That is why the team used"
+        ],
+        [
+          "zusätzlich DNA-Barcodes",
+          "DNA barcodes as well"
+        ],
+        [
+          "und verglich die Fliegen",
+          "and compared the flies"
+        ],
+        [
+          "mit **Exemplaren**",
+          "with specimens"
+        ],
+        [
+          "aus den Sammlungen von Museen.",
+          "from museum collections."
+        ]
+      ]
+    },
+    {
+      "en": "Viele der neuen Arten wurden nach costa-ricanischen Mitarbeitenden **benannt**, und die Studie wurde im Biodiversity Data Journal veröffentlicht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Viele der neuen Arten",
+          "Many of the new species"
+        ],
+        [
+          "wurden nach costa-ricanischen Mitarbeitenden **benannt**,",
+          "were named after Costa Rican assistants,"
+        ],
+        [
+          "und die Studie",
+          "and the study"
+        ],
+        [
+          "wurde im Biodiversity Data Journal",
+          "was in the Biodiversity Data Journal"
+        ],
+        [
+          "veröffentlicht.",
+          "published."
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "In Costa Rica, researchers have discovered 79 new species of flies.",
+        "The larvae of these flies live inside caterpillars.",
+        "Before, only 84 species were known; now the number has nearly doubled.",
+        "For over forty years, local helpers have been collecting wild caterpillars.",
+        "They write down where the caterpillar lives and which food plant it eats.",
+        "Later they see whether a butterfly or a fly hatches.",
+        "In this way the team has already carefully examined more than 750,000 caterpillars.",
+        "The small grey flies look very similar, so you can hardly tell them apart.",
+        "That is why the team checked the DNA and compared the flies with specimens from museums.",
+        "Many species were named after helpers from Costa Rica."
+      ],
+      "sentences": [
+        {
+          "en": "In Costa Rica haben Forscher 79 neue Arten von Fliegen entdeckt.",
+          "chunks": [
+            [
+              "In Costa Rica",
+              "In Costa Rica"
+            ],
+            [
+              "haben Forscher",
+              "researchers have"
+            ],
+            [
+              "79 neue Arten von Fliegen",
+              "79 new species of flies"
+            ],
+            [
+              "entdeckt.",
+              "discovered."
+            ]
+          ]
+        },
+        {
+          "en": "Die **Larven** dieser Fliegen leben im Körper von **Raupen**.",
+          "chunks": [
+            [
+              "Die **Larven** dieser Fliegen",
+              "The larvae of these flies"
+            ],
+            [
+              "leben",
+              "live"
+            ],
+            [
+              "im Körper von **Raupen**.",
+              "inside caterpillars."
+            ]
+          ]
+        },
+        {
+          "en": "Vorher waren nur 84 Arten bekannt, jetzt hat sich die Zahl fast **verdoppelt**.",
+          "chunks": [
+            [
+              "Vorher waren",
+              "Before, there were"
+            ],
+            [
+              "nur 84 Arten bekannt,",
+              "only 84 known species,"
+            ],
+            [
+              "jetzt hat sich die Zahl",
+              "now the number has"
+            ],
+            [
+              "fast **verdoppelt**.",
+              "nearly doubled."
+            ]
+          ]
+        },
+        {
+          "en": "Seit über vierzig Jahren **sammeln** Helfer vor Ort wilde Raupen.",
+          "chunks": [
+            [
+              "Seit über vierzig Jahren",
+              "For over forty years"
+            ],
+            [
+              "**sammeln** Helfer vor Ort",
+              "local helpers have collected"
+            ],
+            [
+              "wilde Raupen.",
+              "wild caterpillars."
+            ]
+          ]
+        },
+        {
+          "en": "Sie schreiben auf, wo die Raupe lebt und welche **Futterpflanze** sie frisst.",
+          "chunks": [
+            [
+              "Sie schreiben auf,",
+              "They write down"
+            ],
+            [
+              "wo die Raupe lebt",
+              "where the caterpillar lives"
+            ],
+            [
+              "und welche **Futterpflanze** sie frisst.",
+              "and which food plant it eats."
+            ]
+          ]
+        },
+        {
+          "en": "Später sehen sie, ob ein Schmetterling oder eine Fliege **schlüpft**.",
+          "chunks": [
+            [
+              "Später sehen sie,",
+              "Later they see"
+            ],
+            [
+              "ob ein Schmetterling oder eine Fliege",
+              "whether a butterfly or a fly"
+            ],
+            [
+              "**schlüpft**.",
+              "hatches."
+            ]
+          ]
+        },
+        {
+          "en": "So hat das Team schon mehr als 750.000 Raupen genau **untersucht**.",
+          "chunks": [
+            [
+              "So hat das Team",
+              "So the team has"
+            ],
+            [
+              "schon mehr als 750.000 Raupen",
+              "already more than 750,000 caterpillars"
+            ],
+            [
+              "genau **untersucht**.",
+              "carefully examined."
+            ]
+          ]
+        },
+        {
+          "en": "Die kleinen grauen Fliegen sehen sehr **ähnlich** aus, man kann sie kaum **unterscheiden**.",
+          "chunks": [
+            [
+              "Die kleinen grauen Fliegen",
+              "The small grey flies"
+            ],
+            [
+              "sehen sehr **ähnlich** aus,",
+              "look very similar,"
+            ],
+            [
+              "man kann sie",
+              "you can"
+            ],
+            [
+              "kaum **unterscheiden**.",
+              "hardly tell them apart."
+            ]
+          ]
+        },
+        {
+          "en": "Deshalb hat das Team die DNA geprüft und **Exemplare** aus Museen verglichen.",
+          "chunks": [
+            [
+              "Deshalb hat das Team",
+              "That is why the team"
+            ],
+            [
+              "die DNA geprüft",
+              "checked the DNA"
+            ],
+            [
+              "und **Exemplare** aus Museen",
+              "and specimens from museums"
+            ],
+            [
+              "verglichen.",
+              "compared."
+            ]
+          ]
+        },
+        {
+          "en": "Viele Arten wurden nach Helfern aus Costa Rica **benannt**.",
+          "chunks": [
+            [
+              "Viele Arten",
+              "Many species"
+            ],
+            [
+              "wurden nach Helfern aus Costa Rica",
+              "were after helpers from Costa Rica"
+            ],
+            [
+              "**benannt**.",
+              "named."
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

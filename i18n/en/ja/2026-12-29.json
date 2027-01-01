@@ -1,0 +1,63 @@
+{
+ "title_ko": "Osechi: New Year Food Full of Wishes",
+ "summary_ko": "A JLPT N3 Japanese reading that explains the meaning of osechi, the traditional New Year food. The word first meant the dishes for all five seasonal festival days a year, and now it means only the New Year dishes, each carrying its own wish.",
+ "topic": "Osechi",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "osechi",
+  "herring roe",
+  "lotus root",
+  "meaning of holiday dishes"
+ ],
+ "words": [
+  ["もともと", "originally"],
+  ["{節句|せっく}", "seasonal festival day"],
+  ["{特|とく}に", "especially"],
+  ["{呼|よ}ぶ", "to call"],
+  ["{病気|びょうき}", "illness, sickness"],
+  ["{暮|く}らす", "to live, to get by"],
+  ["{意味|いみ}", "meaning"],
+  ["{卵|たまご}", "egg, roe"],
+  ["{増|ふ}える", "to increase, to grow in number"],
+  ["{腰|こし}", "lower back, waist"],
+  ["{曲|ま}がる", "to bend"],
+  ["{将来|しょうらい}", "the future"]
+ ],
+ "points": [
+  {"title": "～ために for purpose", "body": "`{長生|ながい}きするために{食|た}べる` means \"eat in order to live a long life.\" Put `ために` after the dictionary form of a verb to show a purpose. It is used when both parts share the same subject and the first verb is something done on purpose. After a noun, add `の`: `{健康|けんこう}のために` (for one's health)."},
+  {"title": "～と呼ばれるようになったそうです", "body": "`{呼|よ}ばれるようになったそうです` stacks three pieces: `{呼|よ}ばれる` (to be called, passive) + `ようになった` (came to be, a change from before) + `そうです` (I hear / it is said). Together: \"it is said that it came to be called ~.\""}
+ ],
+ "answers": [
+  "Osechi originally meant all the dishes for the sekku, the seasonal festival days that come five times a year, such as January 7 and March 3.",
+  "Among them, only the especially important New Year dishes came to be called \"osechi,\" it is said.",
+  "New Year osechi is food that wishes for the family to live safely through the year without getting sick.",
+  "Each dish also has a meaning: kazunoko (herring roe) has many eggs, so people eat it wishing for many descendants.",
+  "Shrimp is said to be eaten so that you live long, until you are old enough for your back to bend.",
+  "Also, lotus root has holes you can see through, so it carries the wish for a clear view of the future."
+ ],
+ "advanced": [
+  {"word": "{由来|ゆらい}", "meaning": "origin (of a name or custom)", "confuse": null, "example": "「おせち」という{名前|なまえ}は「{節句|せっく}」に**{由来|ゆらい}**します。", "example_ko": "The name \"osechi\" comes from \"sekku.\""},
+  {"word": "{子孫|しそん}", "meaning": "descendants", "confuse": null, "example": "{数|かず}の{子|こ}には**{子孫|しそん}**が{増|ふ}えるようにという{願|ねが}いがあります。", "example_ko": "Herring roe carries the wish for more descendants."},
+  {"word": "{繁栄|はんえい}", "meaning": "prosperity", "confuse": null, "example": "{数|かず}の{子|こ}は{家|いえ}の**{繁栄|はんえい}**を{願|ねが}う{料理|りょうり}です。", "example_ko": "Herring roe is a dish that wishes for the family's prosperity."},
+  {"word": "{込|こ}める", "meaning": "to put in (feelings, wishes)", "confuse": "`{入|い}れる` is for putting objects inside something; `{込|こ}める` is mostly for putting feelings or wishes into something.", "example": "おせちには{家族|かぞく}への{願|ねが}いが**{込|こ}められて**います。", "example_ko": "Osechi is filled with wishes for the family."},
+  {"word": "{見通|みとお}し", "meaning": "outlook, prospects", "confuse": null, "example": "れんこんを{食|た}べて、{来年|らいねん}の**{見通|みとお}し**がよくなるように{願|ねが}います。", "example_ko": "People eat lotus root and wish for good prospects next year."},
+  {"word": "{祈願|きがん}", "meaning": "prayer (for something)", "confuse": "`{願|ねが}い` is an everyday wish; `{祈願|きがん}` is a formal word for praying to gods or Buddha for something.", "example": "えびは{長生|ながい}きの**{祈願|きがん}**として{食|た}べられます。", "example_ko": "Shrimp is eaten as a prayer for long life."}
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "Osechi was originally the food for the sekku, festival days that come five times a year.",
+    "The New Year dishes are especially important, so we call them \"osechi.\"",
+    "It is food for the family to live well without getting sick.",
+    "Herring roe has many eggs, so it means more children.",
+    "Shrimp means living a long time, until your back bends.",
+    "Lotus root lets you see through its holes, so it means a good future."
+   ]
+  }
+ }
+}

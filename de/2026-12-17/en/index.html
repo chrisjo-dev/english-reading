@@ -425,13 +425,13 @@
   <p class="gs-title" id="gnb-sheet-h">Which language are you learning?</p>
   <p class="gs-hint">Tap a language to open today’s reading with English notes</p>
   <div class="gs-row"><a class="gs-tx" href="/ja/2026-12-23/en/"><span class="gs-badge" aria-hidden="true">JA</span><span class="gs-tt"><span class="gs-nm">Japanese</span><span class="gs-ds">JLPT N3, today: M-1 Grand Prix: Japan&#x27;s Top Manzai Duo</span></span></a></div>
-  <div class="gs-row on"><a class="gs-tx" href="/de/2026-12-23/en/" aria-current="true"><span class="gs-badge" aria-hidden="true">DE</span><span class="gs-tt"><span class="gs-nm">German<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="gs-ds">B1~B2, today: Sunday shopping in Advent in Austria</span></span></a></div>
+  <div class="gs-row on"><a class="gs-tx" href="/de/2026-12-24/en/" aria-current="true"><span class="gs-badge" aria-hidden="true">DE</span><span class="gs-tt"><span class="gs-nm">German<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="gs-ds">B1~B2, today: Christmas Eve: not a public holiday in Germany</span></span></a></div>
 </div>
 <div class="gnb-menu" id="gnb-menu" role="dialog" aria-modal="true" aria-labelledby="gnb-menu-h" tabindex="-1" hidden lang="en">
   <div class="gm-head"><p id="gnb-menu-h">Menu</p><button class="gm-x" id="gnb-menu-x" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <p class="gm-sec">German with English notes</p>
-  <a class="gm-row" href="/de/2026-12-23/en/"><span>Latest reading<small class="gm-d">Dec 23, Sunday shopping in Advent in Austria</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-  <a class="gm-row" href="/de/archive/en/"><span>Past readings<small class="gm-d">All 31 readings with English notes</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  <a class="gm-row" href="/de/2026-12-24/en/"><span>Latest reading<small class="gm-d">Dec 24, Christmas Eve: not a public holiday in Germany</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  <a class="gm-row" href="/de/archive/en/"><span>Past readings<small class="gm-d">All 32 readings with English notes</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   <div class="gm-hl" id="gnb-hl"><p class="gm-sec"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Language</p><nav class="gm-lang" aria-label="Language"><a data-hl="ko" lang="ko" href="/de/2026-12-17/">한국어<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a data-hl="en" lang="en" href="/de/2026-12-17/en/" aria-current="true">English<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a></nav></div>
   <p class="gm-foot"><a href="/about/">About</a><a href="/privacy/">Privacy policy</a><a href="/contact/">Contact</a><small style="flex-basis: 100%; padding: 0 12px; font-size: 12px; color: #6b7684;">These pages are in Korean.</small></p>
 </div>
@@ -749,8 +749,16 @@
   }
   var _playMode = ''; // 'full' | 'single' | 'word'
   var _fullI = 0;    // current sentence index during full passage play
+  // 행동 기록(assets/track.js). 없으면(끔, 로컬) 아무 일도 하지 않는다
+  function dk(n, p) { try { if (window.dkhT) window.dkhT(n, p); } catch (e) {} }
+  var _t0 = 0;
+  player.addEventListener('playing', function () { if (_t0) { window.__dkhAudioReady = window.__dkhAudioReady || Date.now() - _t0; _t0 = 0; } });
+  player.addEventListener('error', function () { if (player.src) dk('media_fail', { media: new URL(player.src, location.href).pathname, code: 'audio' }); });
   function next() {
-    if (!queue.length) { stop(); return; }
+    if (!queue.length) {
+      if (_playMode === 'full') { dk('listen_done', { speed: rate }); if (window.dkhTrack && window.dkhTrack.passageDone) window.dkhTrack.passageDone(); }
+      stop(); return;
+    }
     var i = queue.shift(), t = token; mark(i); _seekI = i; if (!_seekDrag) seekShow(_playMode === 'full' ? i / rows.length : 0);
     if (_playMode === 'full') { _fullI = i; pbarLabel.textContent = 'Play all ' + (i + 1) + '/' + rows.length; }
     if (!_gaPlayed) { _gaPlayed = true; gaEvent('audio_play', {lang: _gaLang, day: _gaDay}); }
@@ -765,8 +773,8 @@
     } else stop();
   }
   playBtn.addEventListener('click', function () {
-    if (playBtn.classList.contains('on')) { stop(); return; }
-    stop(); _playMode = 'full'; _fullI = 0;
+    if (playBtn.classList.contains('on')) { dk('pause', { sent: _fullI + 1 }); stop(); return; }
+    stop(); _playMode = 'full'; _fullI = 0; _t0 = Date.now(); dk('play', { sent: 1 });
     queue = rows.map(function (_, i) { return i; });
     playBtnSetPlaying(true);
     pbarShow('Playing all 1/' + rows.length); pbarSetPlaying(true); next();
@@ -774,7 +782,8 @@
   rows.forEach(function (r, i) {
     r.querySelector('.no').addEventListener('click', function () {
       var same = r.classList.contains('playing'); stop();
-      if (!same) { _playMode = 'single'; queue = [i]; pbarShow('Playing sentence ' + (i + 1)); pbarSetPlaying(true); next(); }
+      if (same) dk('pause', { sent: i + 1 });
+      if (!same) { _playMode = 'single'; queue = [i]; _t0 = Date.now(); dk('play', { sent: i + 1 }); pbarShow('Playing sentence ' + (i + 1)); pbarSetPlaying(true); next(); }
     });
   });
   // ── 플레이어 바 ────────────────────────────────────────────────────────────
@@ -1030,7 +1039,7 @@
         if (same) return;
         var kind = btn.dataset.kind, i = parseInt(btn.dataset.i, 10), word = btn.dataset.word;
         var src = (kind === 'v' ? ADV_AUDIO : WORD_AUDIO)[i] || null;
-        gaEvent('word_audio', { lang: _gaLang, day: _gaDay });
+        gaEvent('word_audio', { lang: _gaLang, day: _gaDay, word: word });
         curWbtn = btn; btn.classList.add('playing');
         _playMode = 'word'; pbarShow('Word pronunciation'); pbarSetPlaying(true);
         function done() {

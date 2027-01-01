@@ -1,0 +1,610 @@
+{
+ "title_ko": "Bamberg's old town hall on the river",
+ "summary_ko": "A B1–B2 German reading written as an invented travel diary about three days in Bamberg over the year-end holidays. It moves from the old town hall standing in the middle of the river to the fishermen's houses, church nativity scenes and a smoked beer that tastes a little like ham.",
+ "topic": "Bamberg's old town hall",
+ "chips": [
+  "10 sentences",
+  "Mostly B1",
+  "3 B2 sentences",
+  "About 6 min"
+ ],
+ "keywords": [
+  "old town hall",
+  "nativity trail",
+  "smoked beer",
+  "year-end small-town trip"
+ ],
+ "words": [
+  [
+   "Gasse",
+   "alley, lane (feminine die, plural Gassen)"
+  ],
+  [
+   "Kopfsteinpflaster",
+   "cobblestones (neuter das)"
+  ],
+  [
+   "Rathaus",
+   "town hall (neuter das, plural Rathäuser)"
+  ],
+  [
+   "Malerei",
+   "painting, mural (feminine die, plural Malereien)"
+  ],
+  [
+   "Fischerhaus",
+   "fisherman's house (neuter das, plural Fischerhäuser)"
+  ],
+  [
+   "Krippe",
+   "nativity scene, crib (feminine die, plural Krippen)"
+  ],
+  [
+   "betrachten",
+   "to look at, to observe"
+  ],
+  [
+   "Einzelheit",
+   "detail (feminine die, plural Einzelheiten)"
+  ],
+  [
+   "Turm",
+   "tower (masculine der, plural Türme)"
+  ],
+  [
+   "Rauchbier",
+   "smoked beer (neuter das)"
+  ],
+  [
+   "beschließen",
+   "to decide, to resolve"
+  ]
+ ],
+ "points": [
+  {
+   "title": "Perfekt — choosing haben or sein",
+   "body": "The text is written like a travel diary in the present perfect (Perfekt). Most verbs take `haben`, as in `habe ... genommen` and `habe ... entdeckt`, but verbs of moving from place to place take `sein`: `bin ... gefahren`, `bin ... gelaufen`, `bin ... spaziert`, `bin ... hinaufgestiegen`. The auxiliary sits in second position and the past participle goes to the end, forming a verb bracket."
+  },
+  {
+   "title": "Genitive relative pronoun deren — whose",
+   "body": "In `die engen Gassen ..., deren Boden aus altem Kopfsteinpflaster besteht`, `deren` refers back to `Gassen` (plural) and means 'whose ground'. Use `dessen` after a masculine or neuter noun and `deren` after a feminine or plural noun. The following noun `Boden` takes no article, and because it is a subordinate clause, `besteht` goes to the end."
+  }
+ ],
+ "answers": [
+  "Between Christmas and New Year I took three days off and went by train to Bamberg in Franconia.",
+  "On the very first morning I walked through the narrow lanes of the old town, which are paved with old cobblestones.",
+  "What surprised me most was the Old Town Hall, which stands not on a square but in the middle of the river.",
+  "You reach the building, whose outer walls are decorated with colourful paintings, by an old bridge that runs straight through it.",
+  "After that I strolled along the riverbank to Little Venice, where colourful fishermen's houses stand right by the water.",
+  "During the Christmas season you can also follow a nativity trail that leads to many decorated nativity scenes in churches and museums.",
+  "The longer I looked at the little figures, the more details I discovered, such as tiny loaves of bread at the baker's.",
+  "In the afternoon I climbed up to the cathedral with its four towers, from where you can look out over the red roofs.",
+  "In the inn that evening, I would never have tried the famous smoked beer without the waiter's recommendation, and it really does taste a little like ham.",
+  "On the way home I decided to come back in summer so that I can experience the town without a coat and hat for once."
+ ],
+ "advanced": [
+  {
+   "word": "Wahrzeichen",
+   "meaning": "landmark, symbol (neuter das, plural Wahrzeichen)",
+   "confuse": "`Zeichen` on its own is a general 'sign' or 'signal'",
+   "example": "Das Rathaus ist das **Wahrzeichen** der Stadt.",
+   "example_ko": "The town hall is the city's landmark."
+  },
+  {
+   "word": "verwinkelt",
+   "meaning": "winding, full of nooks",
+   "confuse": null,
+   "example": "Die Altstadt hat viele **verwinkelte** Gassen.",
+   "example_ko": "The old town has many winding lanes."
+  },
+  {
+   "word": "schlendern",
+   "meaning": "to stroll",
+   "confuse": "`spazieren` is simply to go for a walk; `schlendern` suggests walking slowly with no particular goal",
+   "example": "Wir sind am Abend durch die Stadt **geschlendert**.",
+   "example_ko": "We strolled through the town in the evening."
+  },
+  {
+   "word": "Abstecher",
+   "meaning": "short detour, side trip (masculine der, plural Abstecher)",
+   "confuse": null,
+   "example": "Auf dem Weg nach Nürnberg machten wir einen **Abstecher** nach Bamberg.",
+   "example_ko": "On the way to Nuremberg we made a short detour to Bamberg."
+  },
+  {
+   "word": "unverwechselbar",
+   "meaning": "unmistakable, distinctive",
+   "confuse": null,
+   "example": "Das Bier hat einen **unverwechselbaren** Geschmack.",
+   "example_ko": "The beer has an unmistakable taste."
+  },
+  {
+   "word": "Vorgeschmack",
+   "meaning": "foretaste (masculine der)",
+   "confuse": null,
+   "example": "Der kurze Besuch war ein **Vorgeschmack** auf den Sommer.",
+   "example_ko": "The short visit was a foretaste of summer."
+  },
+  {
+   "word": "sich lohnen",
+   "meaning": "to be worth it",
+   "confuse": "`sich lohnen` means something is worth the effort; `belohnen` means 'to reward'",
+   "example": "Der Aufstieg zum Dom **lohnt sich**.",
+   "example_ko": "The climb up to the cathedral is worth it."
+  }
+ ],
+ "sentences": [
+  {
+   "en": "Zwischen Weihnachten und Neujahr habe ich mir drei freie Tage genommen und bin mit dem Zug nach Bamberg in Franken gefahren.",
+   "b2": false,
+   "chunks": [
+    [
+     "Zwischen Weihnachten und Neujahr",
+     "Between Christmas and New Year"
+    ],
+    [
+     "habe ich mir drei freie Tage genommen",
+     "I took three days off"
+    ],
+    [
+     "und bin mit dem Zug",
+     "and by train"
+    ],
+    [
+     "nach Bamberg in Franken gefahren.",
+     "went to Bamberg in Franconia"
+    ]
+   ]
+  },
+  {
+   "en": "Gleich am ersten Morgen bin ich durch die engen **Gassen** der Altstadt gelaufen, deren Boden aus altem **Kopfsteinpflaster** besteht.",
+   "b2": false,
+   "chunks": [
+    [
+     "Gleich am ersten Morgen",
+     "Right on the first morning"
+    ],
+    [
+     "bin ich durch die engen **Gassen**",
+     "I walked through the narrow lanes"
+    ],
+    [
+     "der Altstadt gelaufen,",
+     "of the old town"
+    ],
+    [
+     "deren Boden",
+     "whose ground"
+    ],
+    [
+     "aus altem **Kopfsteinpflaster** besteht.",
+     "is made of old cobblestones"
+    ]
+   ]
+  },
+  {
+   "en": "Besonders überrascht hat mich das Alte **Rathaus**, das nicht auf einem Platz, sondern mitten im Fluss steht.",
+   "b2": false,
+   "chunks": [
+    [
+     "Besonders überrascht hat mich",
+     "What especially surprised me"
+    ],
+    [
+     "das Alte **Rathaus**,",
+     "was the Old Town Hall"
+    ],
+    [
+     "das nicht auf einem Platz,",
+     "which not on a square"
+    ],
+    [
+     "sondern mitten im Fluss steht.",
+     "but stands in the middle of the river"
+    ]
+   ]
+  },
+  {
+   "en": "Man erreicht das an den Außenwänden mit bunten **Malereien** verzierte Gebäude über eine alte Brücke, die direkt hindurchführt.",
+   "b2": true,
+   "chunks": [
+    [
+     "Man erreicht",
+     "You reach"
+    ],
+    [
+     "das an den Außenwänden",
+     "on its outer walls"
+    ],
+    [
+     "mit bunten **Malereien** verzierte Gebäude",
+     "the building decorated with colourful paintings"
+    ],
+    [
+     "über eine alte Brücke,",
+     "via an old bridge"
+    ],
+    [
+     "die direkt hindurchführt.",
+     "which runs straight through it"
+    ]
+   ]
+  },
+  {
+   "en": "Danach bin ich am Ufer entlang nach Klein-Venedig spaziert, wo bunte **Fischerhäuser** dicht am Wasser stehen.",
+   "b2": false,
+   "chunks": [
+    [
+     "Danach bin ich",
+     "After that I"
+    ],
+    [
+     "am Ufer entlang",
+     "along the riverbank"
+    ],
+    [
+     "nach Klein-Venedig spaziert,",
+     "strolled to Little Venice"
+    ],
+    [
+     "wo bunte **Fischerhäuser**",
+     "where colourful fishermen's houses"
+    ],
+    [
+     "dicht am Wasser stehen.",
+     "stand right by the water"
+    ]
+   ]
+  },
+  {
+   "en": "In der Weihnachtszeit kann man außerdem einem Krippenweg folgen, der zu vielen geschmückten **Krippen** in Kirchen und Museen führt.",
+   "b2": false,
+   "chunks": [
+    [
+     "In der Weihnachtszeit",
+     "During the Christmas season"
+    ],
+    [
+     "kann man außerdem",
+     "you can also"
+    ],
+    [
+     "einem Krippenweg folgen,",
+     "follow a nativity trail"
+    ],
+    [
+     "der zu vielen geschmückten **Krippen**",
+     "which to many decorated nativity scenes"
+    ],
+    [
+     "in Kirchen und Museen führt.",
+     "in churches and museums leads"
+    ]
+   ]
+  },
+  {
+   "en": "Je länger ich die kleinen Figuren **betrachtet** habe, desto mehr **Einzelheiten** habe ich entdeckt, etwa winzige Brote beim Bäcker.",
+   "b2": true,
+   "chunks": [
+    [
+     "Je länger ich",
+     "The longer I"
+    ],
+    [
+     "die kleinen Figuren **betrachtet** habe,",
+     "looked at the little figures"
+    ],
+    [
+     "desto mehr **Einzelheiten**",
+     "the more details"
+    ],
+    [
+     "habe ich entdeckt,",
+     "I discovered"
+    ],
+    [
+     "etwa winzige Brote beim Bäcker.",
+     "such as tiny loaves at the baker's"
+    ]
+   ]
+  },
+  {
+   "en": "Am Nachmittag bin ich zum Dom mit seinen vier **Türmen** hinaufgestiegen, von wo man über die roten Dächer schauen kann.",
+   "b2": false,
+   "chunks": [
+    [
+     "Am Nachmittag",
+     "In the afternoon"
+    ],
+    [
+     "bin ich zum Dom",
+     "I to the cathedral"
+    ],
+    [
+     "mit seinen vier **Türmen** hinaufgestiegen,",
+     "with its four towers climbed up"
+    ],
+    [
+     "von wo man",
+     "from where you"
+    ],
+    [
+     "über die roten Dächer schauen kann.",
+     "can look over the red roofs"
+    ]
+   ]
+  },
+  {
+   "en": "Abends im Gasthaus hätte ich ohne die Empfehlung des Kellners das berühmte **Rauchbier** nie probiert, das tatsächlich ein bisschen nach Schinken schmeckt.",
+   "b2": true,
+   "chunks": [
+    [
+     "Abends im Gasthaus",
+     "In the evening at the inn"
+    ],
+    [
+     "hätte ich ohne die Empfehlung des Kellners",
+     "without the waiter's recommendation I would"
+    ],
+    [
+     "das berühmte **Rauchbier**",
+     "the famous smoked beer"
+    ],
+    [
+     "nie probiert,",
+     "never have tried"
+    ],
+    [
+     "das tatsächlich ein bisschen",
+     "which really a little"
+    ],
+    [
+     "nach Schinken schmeckt.",
+     "tastes of ham"
+    ]
+   ]
+  },
+  {
+   "en": "Auf der Rückfahrt habe ich **beschlossen**, im Sommer wiederzukommen, um die Stadt auch einmal ohne Mantel und Mütze zu erleben.",
+   "b2": false,
+   "chunks": [
+    [
+     "Auf der Rückfahrt",
+     "On the way home"
+    ],
+    [
+     "habe ich **beschlossen**,",
+     "I decided"
+    ],
+    [
+     "im Sommer wiederzukommen,",
+     "to come back in summer"
+    ],
+    [
+     "um die Stadt auch einmal",
+     "to the town also once"
+    ],
+    [
+     "ohne Mantel und Mütze zu erleben.",
+     "experience without coat and hat"
+    ]
+   ]
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "After Christmas I went to Bamberg by train.",
+    "I walked through narrow lanes with old cobblestones.",
+    "The old town hall does not stand on a square but in the middle of the river.",
+    "The building has colourful paintings, and a bridge goes through it.",
+    "Then I strolled to the colourful fishermen's houses in Little Venice.",
+    "During the Christmas season there are beautiful nativity scenes in many churches.",
+    "I looked at the little figures for a long time and saw many details.",
+    "In the afternoon I went to the cathedral with four towers.",
+    "In the evening I tried smoked beer, and it tastes a little like ham.",
+    "On the way home I decided: I will come back in summer."
+   ],
+   "sentences": [
+    {
+     "en": "Nach Weihnachten bin ich mit dem Zug nach Bamberg gefahren.",
+     "chunks": [
+      [
+       "Nach Weihnachten",
+       "After Christmas"
+      ],
+      [
+       "bin ich mit dem Zug",
+       "I went by train"
+      ],
+      [
+       "nach Bamberg gefahren.",
+       "to Bamberg"
+      ]
+     ]
+    },
+    {
+     "en": "Ich bin durch enge **Gassen** mit altem **Kopfsteinpflaster** gelaufen.",
+     "chunks": [
+      [
+       "Ich bin",
+       "I"
+      ],
+      [
+       "durch enge **Gassen**",
+       "through narrow lanes"
+      ],
+      [
+       "mit altem **Kopfsteinpflaster**",
+       "with old cobblestones"
+      ],
+      [
+       "gelaufen.",
+       "walked"
+      ]
+     ]
+    },
+    {
+     "en": "Das alte **Rathaus** steht nicht auf einem Platz, sondern mitten im Fluss.",
+     "chunks": [
+      [
+       "Das alte **Rathaus**",
+       "The old town hall"
+      ],
+      [
+       "steht nicht auf einem Platz,",
+       "does not stand on a square"
+      ],
+      [
+       "sondern mitten im Fluss.",
+       "but in the middle of the river"
+      ]
+     ]
+    },
+    {
+     "en": "Das Gebäude hat bunte **Malereien**, und eine Brücke führt hindurch.",
+     "chunks": [
+      [
+       "Das Gebäude",
+       "The building"
+      ],
+      [
+       "hat bunte **Malereien**,",
+       "has colourful paintings"
+      ],
+      [
+       "und eine Brücke",
+       "and a bridge"
+      ],
+      [
+       "führt hindurch.",
+       "goes through it"
+      ]
+     ]
+    },
+    {
+     "en": "Dann bin ich zu den bunten **Fischerhäusern** in Klein-Venedig spaziert.",
+     "chunks": [
+      [
+       "Dann bin ich",
+       "Then I"
+      ],
+      [
+       "zu den bunten **Fischerhäusern**",
+       "to the colourful fishermen's houses"
+      ],
+      [
+       "in Klein-Venedig spaziert.",
+       "strolled in Little Venice"
+      ]
+     ]
+    },
+    {
+     "en": "In der Weihnachtszeit gibt es in vielen Kirchen schöne **Krippen**.",
+     "chunks": [
+      [
+       "In der Weihnachtszeit",
+       "During the Christmas season"
+      ],
+      [
+       "gibt es",
+       "there are"
+      ],
+      [
+       "in vielen Kirchen",
+       "in many churches"
+      ],
+      [
+       "schöne **Krippen**.",
+       "beautiful nativity scenes"
+      ]
+     ]
+    },
+    {
+     "en": "Ich habe die kleinen Figuren lange **betrachtet** und viele **Einzelheiten** gesehen.",
+     "chunks": [
+      [
+       "Ich habe",
+       "I have"
+      ],
+      [
+       "die kleinen Figuren",
+       "the little figures"
+      ],
+      [
+       "lange **betrachtet**",
+       "looked at for a long time"
+      ],
+      [
+       "und viele **Einzelheiten** gesehen.",
+       "and seen many details"
+      ]
+     ]
+    },
+    {
+     "en": "Am Nachmittag bin ich zum Dom mit vier **Türmen** gegangen.",
+     "chunks": [
+      [
+       "Am Nachmittag",
+       "In the afternoon"
+      ],
+      [
+       "bin ich zum Dom",
+       "I to the cathedral"
+      ],
+      [
+       "mit vier **Türmen**",
+       "with four towers"
+      ],
+      [
+       "gegangen.",
+       "went"
+      ]
+     ]
+    },
+    {
+     "en": "Abends habe ich **Rauchbier** probiert, und es schmeckt ein bisschen nach Schinken.",
+     "chunks": [
+      [
+       "Abends habe ich",
+       "In the evening I"
+      ],
+      [
+       "**Rauchbier** probiert,",
+       "tried smoked beer"
+      ],
+      [
+       "und es schmeckt",
+       "and it tastes"
+      ],
+      [
+       "ein bisschen nach Schinken.",
+       "a little of ham"
+      ]
+     ]
+    },
+    {
+     "en": "Auf der Rückfahrt habe ich **beschlossen**: Im Sommer komme ich wieder.",
+     "chunks": [
+      [
+       "Auf der Rückfahrt",
+       "On the way home"
+      ],
+      [
+       "habe ich **beschlossen**:",
+       "I decided"
+      ],
+      [
+       "Im Sommer",
+       "In summer"
+      ],
+      [
+       "komme ich wieder.",
+       "I will come back"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

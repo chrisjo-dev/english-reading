@@ -205,6 +205,7 @@ def check(path):
 
 B2_FROM = dt.date(2026, 12, 3)  # 이날 지문부터 B2(일본어는 N3 문법) 문장 3개 안팎(2~4개). 일본어, 독일어는 사용자 결정으로 같은 날부터
 QUIZ_FROM = dt.date(2026, 12, 2)  # 이날 지문부터 중급 8~10문장과 내용 확인 문제 3개(시안 design/reading-habit H01~H03)
+SHORT_FROM = dt.date(2026, 12, 27)  # 이날 지문부터 중급 5~6문장, B2 2개 안팎(1~3개)으로 되돌림(2026-12-27 사용자 결정)
 
 
 def check_quiz(c, path):
@@ -215,11 +216,13 @@ def check_quiz(c, path):
     except ValueError:
         new = False
     n = len(c.get("sentences", []))
-    if new and not 8 <= n <= 10:
-        warnings.append(f"중급 지문은 8~10문장이에요(지금 {n}문장).")
+    short = new and dt.date.fromisoformat(path.stem) >= SHORT_FROM
+    lo, hi = (5, 6) if short else (8, 10)
+    if new and not lo <= n <= hi:
+        warnings.append(f"중급 지문은 {lo}~{hi}문장이에요(지금 {n}문장).")
     b2 = sum(1 for s in c.get("sentences", []) if isinstance(s, dict) and s.get("b2"))
-    if new and dt.date.fromisoformat(path.stem) >= B2_FROM and not 2 <= b2 <= 4:
-        warnings.append(f"중급 지문의 B2(일본어는 N3 문법) 문장은 3개 안팎(2~4개)이에요(지금 {b2}개).")
+    if new and dt.date.fromisoformat(path.stem) >= B2_FROM and not (1 <= b2 <= 3 if short else 2 <= b2 <= 4):
+        warnings.append(f"중급 지문의 B2(일본어는 N3 문법) 문장은 {'2개 안팎(1~3개)' if short else '3개 안팎(2~4개)'}이에요(지금 {b2}개).")
     quiz = c.get("quiz")
     if quiz is None:
         if new:
@@ -782,6 +785,20 @@ def _ja_common(folder):
     return common
 
 
+def _article_key(url):
+    """같은 기사인지 비교할 때만 쓰는 주소 열쇠. 추적용 utm_* 쿼리와 텍스트 조각(#:~:text=)만 떼고
+    나머지 표기는 그대로 둔다. 빈 주소는 None 이라 어떤 주소와도 같지 않다. 원본 source.url 은 바꾸지 않는다."""
+    url = (url or "").strip()
+    if not url:
+        return None
+    url, hash_, frag = url.partition("#")
+    frag = frag.split(":~:", 1)[0]
+    base, q, query = url.partition("?")
+    kept = [p for p in query.split("&") if p and not p.split("=", 1)[0].lower().startswith("utm_")] if q else []
+    key = base + ("?" + "&".join(kept) if kept else "")
+    return key + ("#" + frag if hash_ and frag else "")
+
+
 def overlap(path, c, days=OVERLAP_DAYS):
     """content/<언어>/YYYY-MM-DD.json 을 앞선 days일 지문과 비교해 같은 이야기를 반복하면 오류 문구를 돌려준다."""
     try:
@@ -791,7 +808,7 @@ def overlap(path, c, days=OVERLAP_DAYS):
     if path.parent.parent.name != "content":
         return []
     lang = path.parent.name
-    url = (c.get("source") or {}).get("url")
+    url = _article_key((c.get("source") or {}).get("url"))
     mine_w = _de_content_words(c) if lang == "de" else _content_words(c)
     mine_k = _keywords(c)
     if lang == "ja":
@@ -807,7 +824,7 @@ def overlap(path, c, days=OVERLAP_DAYS):
             continue
         o = json.loads(q.read_text(encoding="utf-8"))
         tag = f"{q.stem} {o.get('topic', '')}"
-        if url and url == (o.get("source") or {}).get("url"):
+        if url and url == _article_key((o.get("source") or {}).get("url")):
             out.append(f"최근 지문({tag})과 같은 기사예요. 다른 소식으로 바꾸세요.")
             continue
         shared = sorted(mine_k & _keywords(o))

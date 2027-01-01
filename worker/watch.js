@@ -9,17 +9,24 @@ const ACTIONS = 'https://github.com/chrisjo-dev/english-reading/actions';
 export const DAILY = { en: '영어', ja: '일본어', de: '독일어' };
 export const CRON_PUBLISHED = '40 23 * * *'; // 08:40 KST
 const FAILS_TO_ALERT = 2;
+export const ALERT_TRIES = 3; // 장애 알림이 거절되면 다음 정기 점검에서 다시 보낸다. 처음 한 번을 더해 모두 이만큼
 
-export async function slack(env, text, fetchImpl = fetch) {
-  if (!env.SLACK_WEBHOOK_URL) return false;
+// 전달 결과: 'sent' 받음, 'rejected' Slack 이 응답으로 거절(429 등), 'unknown' 응답을 못 받음(전달됐을 수도 있다), 'off' 웹훅 없음
+export async function post(env, text, fetchImpl = fetch) {
+  if (!env.SLACK_WEBHOOK_URL) return 'off';
+  let r;
   try {
-    const r = await fetchImpl(env.SLACK_WEBHOOK_URL, {
+    r = await fetchImpl(env.SLACK_WEBHOOK_URL, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text }),
     });
-    return r.ok;
   } catch (e) {
-    return false;
+    return 'unknown';
   }
+  return r.ok ? 'sent' : 'rejected';
+}
+
+export async function slack(env, text, fetchImpl = fetch) {
+  return (await post(env, text, fetchImpl)) === 'sent';
 }
 
 function get(url, fetchImpl) {
@@ -45,16 +52,23 @@ export async function checkUp(env, fetchImpl = fetch, now = Date.now()) {
   const why = await probe(fetchImpl, now);
   let prev = { fails: 0, down: false };
   try { prev = { ...prev, ...JSON.parse((await env.ALERTS.get('up')) || '{}') }; } catch (e) {}
+  // down 은 장애 감지, alert 는 장애 알림 전달 결과. 거절됐을 때만 tries 가 ALERT_TRIES 에 닿을 때까지 다시 보낸다
   let next;
   if (why) {
     next = { ...prev, fails: prev.fails + 1, why };
-    if (!prev.down && next.fails >= FAILS_TO_ALERT) {
+    const first = !prev.down && next.fails >= FAILS_TO_ALERT;
+    const retry = prev.down && prev.alert === 'rejected' && (prev.tries || 0) < ALERT_TRIES;
+    if (first) {
       next.down = true;
       next.since = now;
-      await slack(env, `🔴 독해한입 사이트가 열리지 않아요: ${why}. 5분마다 다시 확인하고 열리면 알려 드릴게요. ${SITE}/`, fetchImpl);
+    }
+    if (first || retry) {
+      next.alert = await post(env, `🔴 독해한입 사이트가 열리지 않아요: ${why}. 5분마다 다시 확인하고 열리면 알려 드릴게요. ${SITE}/`, fetchImpl);
+      next.tries = (first ? 0 : prev.tries || 0) + 1;
     }
   } else {
-    if (prev.down) {
+    // 장애 알림이 끝내 거절됐으면 복구 알림만 따로 보내지 않는다. 응답을 못 받은 경우는 전달됐을 수 있어 보낸다
+    if (prev.down && prev.alert !== 'rejected') {
       const min = Math.max(1, Math.round((now - (prev.since || now)) / 60000));
       await slack(env, `🟢 독해한입 사이트가 다시 열려요. 약 ${min}분 동안 열리지 않았어요(${prev.why || '이유 모름'}).`, fetchImpl);
     }
@@ -136,15 +150,10 @@ export async function checkTrack(env, fetchImpl = fetch, now = Date.now()) {
   if (s.people >= 20 && s.err_people >= 3 && rate >= 2 * Math.max(before, 0.01)) {
     if (await once(env, 'errrate', `🟠 오류를 겪은 사람 비율이 ${Math.round(rate * 100)}%예요(지난주 같은 시간 ${Math.round(before * 100)}%). ${ADMIN}#A08`, fetchImpl)) sent.push('errrate');
   }
-  // 4) 8~23시 한 시간 줄 수가 지난주 같은 시간의 70% 미만. 메일 시간(7시)은 지난주와만 견주고, 발행이 늦은 날은 건너뛴다
+  // 4) 8~23시 한 시간 줄 수가 지난주 같은 시간의 70% 미만. 7시 따로 보기는 아침 메일을 끝내며 뺐다(2026-12)
   const drop = (x) => x.rows_week >= 50 && x.rows < 0.7 * x.rows_week;
   if (kh >= 8 && kh <= 23 && drop(s)) {
     if (await once(env, 'rows', `🔴 행동 기록이 줄었어요: ${kh}시 ${s.rows}줄(지난주 같은 시간 ${s.rows_week}줄). 수집 스크립트나 Worker /track 을 봐 주세요.`, fetchImpl)) sent.push('rows');
-  }
-  if (kh === 9) {
-    const late = await env.ALERTS.get('late:' + kstDate(hour.getTime())).catch(() => null);
-    const s7 = late ? null : await rpc(env, 'dkh_alert_stats', { p_hour: new Date(hour.getTime() - 2 * 3600e3).toISOString() }, fetchImpl);
-    if (s7 && drop(s7) && await once(env, 'rows7', `🔴 메일 시간(7시) 행동 기록이 줄었어요: ${s7.rows}줄(지난주 같은 시간 ${s7.rows_week}줄). 메일 발송과 수집을 봐 주세요.`, fetchImpl)) sent.push('rows7');
   }
   // 3) 퍼널 한 단계 비율이 7일 평균보다 30% 넘게 떨어짐(그날 방문 100 이상). 한국 시간 9시에 어제 하루를 본다
   if (kh === 9) {

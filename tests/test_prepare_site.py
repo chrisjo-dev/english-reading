@@ -124,8 +124,9 @@ class WorkflowWiringTest(unittest.TestCase):
         first = text[text.index("name: Deploy pages"):i_retry]
         self.assertIn("id: deploy\n", first)
         self.assertIn("continue-on-error: true", first)
-        self.assertNotIn("continue-on-error", text[i_retry:])
-        self.assertIn("if: steps.deploy.outcome == 'failure'", text[i_retry:])
+        retry = text[i_retry:].split("- name:")[0]  # 다시 배포 단계만(뒤의 IndexNow 알림 단계는 실패해도 된다)
+        self.assertNotIn("continue-on-error", retry)
+        self.assertIn("if: steps.deploy.outcome == 'failure'", retry)
 
 
 if __name__ == "__main__":

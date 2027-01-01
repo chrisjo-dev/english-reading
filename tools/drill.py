@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = "23"  # 23: 복습 방식 고르기(카드, 문제 3종), 기록에 빈칸 예문과 관사 저장(이슈 #77). 22: 22: 설명 문장과 단어 칩을 뺐다(STEP 2 주요 단어와 같아서, design/page-declutter D02)
+VERSION = "24"  # 24: 잠금 칸에 이미 가입한 사람의 로그인 링크. 23: 복습 방식 고르기(카드, 문제 3종), 기록에 빈칸 예문과 관사 저장(이슈 #77). 22: 22: 설명 문장과 단어 칩을 뺐다(STEP 2 주요 단어와 같아서, design/page-declutter D02)
 SPEECH = {"en": "en-US", "ja": "ja-JP", "de": "de-DE"}
 DAYS = "월화수목금토일"
 
@@ -541,6 +541,7 @@ CSS = """  .dr-card .desc { font-size: 14px; color: var(--sub); line-height: 1.6
   .dr-kbtn { background: #fee500; color: rgba(0,0,0,.85); }
   .dr-gbtn { margin-top: 8px; background: #fff; border: 1px solid #747775; color: #1f1f1f; font-weight: 600; }
   .dr-kbtn svg, .dr-gbtn svg { width: 18px; height: 18px; flex: none; }
+  .dr-login { display: block; margin-top: 12px; text-align: center; font-size: 14px; color: var(--sub); }
   .dr-later { font: inherit; display: block; width: 100%; border: 0; background: none; cursor: pointer; text-align: center; font-size: 13.5px; color: var(--muted); font-weight: 600; margin-top: 10px; padding: 4px 0; }
   .dr-ntype.lk { cursor: default; }
   .dr-ntype.lk .go { color: var(--muted); }
@@ -596,7 +597,8 @@ def card_html(lang, day, items, step):
         '<button class="dr-qt" type="button" data-qt="cloze" aria-pressed="false">빈칸 채우기<small>예문 보고 입력</small><span class="dr-lk">🔒 로그인</span></button></div></div>\n'
         '    <div class="dr-gate" id="dr-gate" hidden><b>문제 풀기는 로그인하면 열려요</b><p>푼 기록과 복습 날짜가 저장돼서 내일 어느 기기에서든 이어서 풀 수 있어요. 무료예요.</p>'
         f'<a class="dr-kbtn" data-login="kakao" href="/join/">{KAKAO_ICON}카카오로 시작하고 {n}문제 풀기</a>'
-        f'<a class="dr-gbtn" data-login="google" href="/join/">{GOOGLE_ICON}Google로 시작하기</a></div>\n'
+        f'<a class="dr-gbtn" data-login="google" href="/join/">{GOOGLE_ICON}Google로 시작하기</a>'
+        '<a class="dr-login" href="/login/">이미 가입했다면 로그인</a></div>\n'
         f'    <button class="dr-btn" type="button" id="dr-start">{n}개 외우기 시작</button>\n'
         f'    <p class="dr-foot" id="dr-foot">약 {mins}분 걸려요. 고른 방식과 기록은 이 기기에만 남아요.</p>\n'
         "  </section>\n"

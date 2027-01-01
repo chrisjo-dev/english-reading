@@ -59,7 +59,8 @@ class TestOldPageToNewGnb(unittest.TestCase):
         self.assertLess(p.index('id="gnb-sheet"'), p.index("<main>"))
         # 복습 띠는 본문 맨 위에 그대로
         self.assertLess(p.index("<main>"), p.index('id="dr-due"'))
-        self.assertIn('<a class="gnb-tap gnb-mail" href="#subscribe">', p)
+        self.assertIn('<a class="gnb-tap gnb-mail" href="https://apps.apple.com/kr/app/id6848535254" data-track="gnb.app"><span class="gnb-pill">앱 받기</span></a>', p)
+        self.assertNotIn('메일로 받기</span>', p)
 
     def test_level_segment_at_card_bottom(self):
         p = self.once
@@ -172,10 +173,11 @@ class TestMenuMarkup(unittest.TestCase):
         self.assertLess(nav.index('id="gnb-menu"'), nav.index("<MeButton />"))
 
     def test_menu_more_rows(self):
-        """시안 G21, G22: 학습 묶음(오늘 지문, 오늘 복습할 단어, 내 해석 노트), 로그인 뒤 아침 메일 설정. 언어 없는 페이지는 특정 언어 줄을 두지 않는다."""
+        """시안 G21, G22: 학습 묶음(오늘 지문, 오늘 복습할 단어, 내 해석 노트), 아침 메일 설정 줄은 메일을 끝내며 뺐다(2026-12). 언어 없는 페이지는 특정 언어 줄을 두지 않는다."""
         h = gnb.header_html("ja")
         menu = h[h.index('id="gnb-menu"'):]
-        for x in ('id="gnb-mailset" href="/me/#mailcard" hidden', 'data-today="ja" href="/ja/"', 'data-ds-today="ja"',
+        self.assertNotIn('gnb-mailset', menu)
+        for x in ('data-today="ja" href="/ja/"', 'data-ds-today="ja"',
                   'id="gnb-due" href="/me/" hidden', 'href="/ja/archive/">지난 지문', 'href="/me/notes/">내 해석 노트'):
             self.assertIn(x, menu)
         self.assertLess(menu.index("오늘 지문"), menu.index("오늘 복습할 단어"))
@@ -188,12 +190,11 @@ class TestMenuMarkup(unittest.TestCase):
         for f in ("me/index.html", "privacy/index.html", "login/index.html"):
             page = (ROOT / f).read_text(encoding="utf-8")
             self.assertNotIn('class="gm-row" href="/en/archive/"', page, f)
-        self.assertIn("ms.hidden=false", gnb.SCRIPT)  # 로그인이면 메일 설정
         self.assertIn("dg.href='/'+dl+'/'+d.langs[dl].latest+'/#drill'", gnb.SCRIPT)  # 가장 많은 언어의 최신 지문 단어 카드
         self.assertIn("textContent=dn[dl]", gnb.SCRIPT)  # 개수도 그 언어의 것(마이페이지 단추와 같다)
 
     def test_ui_polish(self):
-        """시안 U01~U05(2026-11-30): 움직임과 움직임 줄이기, PC 펼침 창, 스크롤 숨김, 메일 받는 중이면 메일로 받기 숨김, 브랜드색."""
+        """시안 U01~U05(2026-11-30): 움직임과 움직임 줄이기, PC 펼침 창, 스크롤 숨김, 브랜드색."""
         c, js = gnb.CSS, gnb.SCRIPT
         for x in (".gnb-menu:not([hidden]) { animation: gm-in", ".gnb-sheet:not([hidden]) { animation: gs-in",
                   "@media (prefers-reduced-motion: reduce)", "right: max(16px, calc(50vw - 380px))",
@@ -202,7 +203,7 @@ class TestMenuMarkup(unittest.TestCase):
             self.assertIn(x, c)
         self.assertNotIn("#1b64da", c)
         self.assertNotIn("\\ud83d\\udd25", js)  # 연속 학습일은 이모지 대신 그림(CSS)
-        self.assertIn("if(info.mo===true)", js)
+        self.assertNotIn("info.mo", js)  # 메일 받는 중 숨김은 메일을 끝내며 뺐다
         self.assertIn("gh.classList.toggle('gnb-up'", js)
         self.assertIn("document.getElementById('passage')", js)  # 스크롤 숨김은 지문 페이지만
         h = gnb.header_html("ja")

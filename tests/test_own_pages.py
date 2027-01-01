@@ -151,6 +151,17 @@ class DeployTest(unittest.TestCase):
             for d in INFO:
                 self.assertTrue((out / d / "index.html").is_file(), d)
 
+    def test_app_privacy_covers_android_and_deletion(self):
+        """스토어 심사가 여는 두 주소: 앱 방침은 Android 도 다루고, 계정 삭제 안내는 로그인 없이 열린다."""
+        with tempfile.TemporaryDirectory() as t:
+            out = prepare_site.prepare(ROOT, Path(t) / "_site")
+            app = (out / "privacy/app/index.html").read_text(encoding="utf-8")
+            self.assertIn("Android", app)
+            self.assertIn('href="/privacy/delete/"', app)
+            delete = (out / "privacy/delete/index.html").read_text(encoding="utf-8")
+            for x in ("독해한입", "계정 삭제", "지워지는 것", "남는 것", "mailto:hello@dokhaehanip.com"):
+                self.assertIn(x, delete)
+
     def test_sitemap_and_llms(self):
         sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         for d in INFO:
