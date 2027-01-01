@@ -1,0 +1,497 @@
+{
+  "date": "2027-01-02",
+  "category": "culture",
+  "topic": "잘츠부르크 겨울",
+  "title_ko": "철 간판이 걸린 겨울 잘츠부르크",
+  "headline": "Ein Wintertag in Salzburg",
+  "chips": [
+    "6문장",
+    "B1 위주",
+    "B2 2문장",
+    "약 4분"
+  ],
+  "fit": "life",
+  "example": true,
+  "grammar": {
+    "b": [
+      "b-konjunktiv-irreal",
+      "b-damit"
+    ],
+    "a": [
+      "a-als-past"
+    ]
+  },
+  "keywords": [
+    "철 간판",
+    "모차르트 생가",
+    "요새",
+    "새해 첫 주말 구경"
+  ],
+  "summary_ko": "새해 첫 주말 오스트리아 잘츠부르크를 찾은 하루를 지어낸 여행기로 쓴 B1~B2 독일어 지문이에요. 철 간판이 걸린 골목과 모차르트 생가, 푸니쿨라로 오르는 요새, 모차르트쿠겔까지 이어져요.",
+  "photo_scene": "Close-up on a snowy winter afternoon of ornate black wrought-iron shop signs with gilded flowers and animal shapes hanging above a narrow old street, pastel facades softly blurred behind, soft grey light.",
+  "source": null,
+  "sentences": [
+    {
+      "en": "Am ersten Wochenende des Jahres bin ich mit dem Zug nach Salzburg gefahren, um mir die **Altstadt** im Winter anzusehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am ersten Wochenende des Jahres",
+          "새해 첫 주말에"
+        ],
+        [
+          "bin ich mit dem Zug",
+          "나는 기차를 타고"
+        ],
+        [
+          "nach Salzburg gefahren,",
+          "잘츠부르크에 갔다"
+        ],
+        [
+          "um mir die **Altstadt**",
+          "구시가지를"
+        ],
+        [
+          "im Winter anzusehen.",
+          "겨울에 구경하려고"
+        ]
+      ]
+    },
+    {
+      "en": "In der Getreidegasse hängen über fast jedem Geschäft kunstvolle **Schilder** aus **Eisen**, damit man schon von Weitem erkennt, was dort verkauft wird.",
+      "b2": false,
+      "chunks": [
+        [
+          "In der Getreidegasse",
+          "게트라이데 거리에는"
+        ],
+        [
+          "hängen",
+          "걸려 있다"
+        ],
+        [
+          "über fast jedem Geschäft",
+          "거의 모든 가게 위에"
+        ],
+        [
+          "kunstvolle **Schilder** aus **Eisen**,",
+          "정교한 철 간판들이"
+        ],
+        [
+          "damit man schon von Weitem erkennt,",
+          "멀리서도 알아볼 수 있도록"
+        ],
+        [
+          "was dort verkauft wird.",
+          "거기서 무엇을 파는지"
+        ]
+      ]
+    },
+    {
+      "en": "Im gelben Haus Nummer neun wurde Mozart geboren, und vor dem **Eingang** standen trotz der Kälte viele Besucher in einer langen **Schlange**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Im gelben Haus Nummer neun",
+          "9번지 노란 집에서"
+        ],
+        [
+          "wurde Mozart geboren,",
+          "모차르트가 태어났다"
+        ],
+        [
+          "und vor dem **Eingang**",
+          "그리고 입구 앞에는"
+        ],
+        [
+          "standen trotz der Kälte",
+          "추위에도 서 있었다"
+        ],
+        [
+          "viele Besucher",
+          "많은 방문객이"
+        ],
+        [
+          "in einer langen **Schlange**.",
+          "긴 줄을 지어"
+        ]
+      ]
+    },
+    {
+      "en": "Statt zu warten, bin ich mit der **Standseilbahn** zur **Festung** gefahren, von der man auf die mit frischem Schnee bedeckten Dächer blickt.",
+      "b2": true,
+      "chunks": [
+        [
+          "Statt zu warten,",
+          "기다리는 대신"
+        ],
+        [
+          "bin ich mit der **Standseilbahn**",
+          "나는 푸니쿨라를 타고"
+        ],
+        [
+          "zur **Festung** gefahren,",
+          "요새로 올라갔다"
+        ],
+        [
+          "von der man",
+          "그곳에서는 사람들이"
+        ],
+        [
+          "auf die mit frischem Schnee bedeckten Dächer",
+          "갓 내린 눈으로 덮인 지붕들을"
+        ],
+        [
+          "blickt.",
+          "내려다본다"
+        ]
+      ]
+    },
+    {
+      "en": "Oben wehte ein eisiger Wind, und wenn ich meinen dicken **Schal** nicht dabeigehabt hätte, wäre ich nicht lange auf der **Mauer** geblieben.",
+      "b2": true,
+      "chunks": [
+        [
+          "Oben wehte",
+          "위에서는 불었다"
+        ],
+        [
+          "ein eisiger Wind,",
+          "얼음장 같은 바람이"
+        ],
+        [
+          "und wenn ich meinen dicken **Schal**",
+          "그리고 내가 두꺼운 목도리를"
+        ],
+        [
+          "nicht dabeigehabt hätte,",
+          "가지고 있지 않았다면"
+        ],
+        [
+          "wäre ich nicht lange",
+          "나는 오래 ~지 못했을 것이다"
+        ],
+        [
+          "auf der **Mauer** geblieben.",
+          "성벽 위에 머무르지"
+        ]
+      ]
+    },
+    {
+      "en": "Zum **Abschluss** habe ich am Ufer der Salzach eine Mozartkugel probiert, die unter der dunklen Schokolade aus Marzipan und Nougat besteht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zum **Abschluss**",
+          "마무리로"
+        ],
+        [
+          "habe ich am Ufer der Salzach",
+          "나는 잘차흐강 강가에서"
+        ],
+        [
+          "eine Mozartkugel probiert,",
+          "모차르트쿠겔을 맛보았다"
+        ],
+        [
+          "die unter der dunklen Schokolade",
+          "그것은 다크 초콜릿 아래가"
+        ],
+        [
+          "aus Marzipan und Nougat besteht.",
+          "마르치판과 누가로 되어 있다"
+        ]
+      ]
+    }
+  ],
+  "words": [
+    [
+      "Altstadt",
+      "구시가지 (여성 die, 복수 Altstädte)"
+    ],
+    [
+      "Schild",
+      "간판 (중성 das, 복수 Schilder)"
+    ],
+    [
+      "Eisen",
+      "철, 쇠 (중성 das)"
+    ],
+    [
+      "Eingang",
+      "입구 (남성 der, 복수 Eingänge)"
+    ],
+    [
+      "Schlange",
+      "(대기) 줄 (여성 die, 복수 Schlangen)"
+    ],
+    [
+      "Standseilbahn",
+      "푸니쿨라, 강삭 철도 (여성 die, 복수 Standseilbahnen)"
+    ],
+    [
+      "Festung",
+      "요새 (여성 die, 복수 Festungen)"
+    ],
+    [
+      "Schal",
+      "목도리 (남성 der, 복수 Schals)"
+    ],
+    [
+      "Mauer",
+      "성벽, 담 (여성 die, 복수 Mauern)"
+    ],
+    [
+      "Abschluss",
+      "마무리, 끝 (남성 der, 복수 Abschlüsse)"
+    ]
+  ],
+  "forms": {
+    "Schild": [
+      "Schilder"
+    ]
+  },
+  "syn": {
+    "Schlange": [
+      "Warteschlange"
+    ],
+    "Abschluss": [
+      "Schluss",
+      "Ende"
+    ],
+    "Eisen": [
+      "Schmiedeeisen"
+    ]
+  },
+  "points": [
+    {
+      "title": "wenn ... hätte, wäre ... — 실제와 반대인 지난 일",
+      "body": "`wenn ich meinen dicken Schal nicht dabeigehabt hätte, wäre ich nicht lange auf der Mauer geblieben`은 '목도리가 없었다면 오래 못 있었을 것'이라는 뜻으로, 실제로는 목도리가 있어서 오래 머물렀다는 말이에요. 지난 일의 가정은 `hätte`/`wäre` + 과거분사로 만들고, 완료형에서 `sein`을 쓰는 동사(`bleiben`)는 `wäre ... geblieben`이 됩니다. wenn절은 부문장이라 `hätte`가 끝에 오고, 뒤 주문장은 `wäre`로 바로 시작해요."
+    },
+    {
+      "title": "목적 damit — 주어가 다를 때",
+      "body": "`kunstvolle Schilder ..., damit man schon von Weitem erkennt`에서 `damit`은 '~하도록'이라는 목적을 나타내요. 주문장의 주어(`Schilder`)와 부문장의 주어(`man`)가 다르면 `um ... zu`를 쓸 수 없어서 `damit`을 씁니다. 1번 문장 `um mir die Altstadt ... anzusehen`처럼 주어가 같으면 `um ... zu`가 자연스러워요. `damit`절도 부문장이라 동사 `erkennt`가 끝에 옵니다."
+    }
+  ],
+  "answers": [
+    "새해 첫 주말에 저는 겨울의 구시가지를 구경하려고 기차를 타고 잘츠부르크에 갔습니다.",
+    "게트라이데 거리에는 거의 모든 가게 위에 정교한 철 간판이 걸려 있는데, 멀리서도 그곳에서 무엇을 파는지 알아볼 수 있게 하려는 것입니다.",
+    "9번지 노란 집에서 모차르트가 태어났는데, 추운 날씨에도 입구 앞에는 많은 방문객이 길게 줄을 서 있었습니다.",
+    "저는 기다리는 대신 푸니쿨라를 타고 요새로 올라갔는데, 그곳에서는 갓 내린 눈에 덮인 지붕들이 내려다보입니다.",
+    "위에서는 얼음장 같은 바람이 불어서, 두꺼운 목도리를 챙기지 않았다면 성벽 위에 오래 있지 못했을 겁니다.",
+    "마무리로 저는 잘차흐강 강가에서 모차르트쿠겔을 맛보았는데, 다크 초콜릿 속은 마르치판과 누가로 되어 있습니다."
+  ],
+  "advanced": [
+    {
+      "word": "schmiedeeisern",
+      "meaning": "연철로 만든, 단철의",
+      "confuse": "`eisern`은 그냥 '철로 된'",
+      "example": "Über der Tür hängt ein **schmiedeeisernes** Schild.",
+      "example_ko": "문 위에 연철로 만든 간판이 걸려 있습니다."
+    },
+    {
+      "word": "Zunftzeichen",
+      "meaning": "길드 표지 (중성 das, 복수 Zunftzeichen)",
+      "confuse": null,
+      "example": "Ein Brot war früher das **Zunftzeichen** der Bäcker.",
+      "example_ko": "빵은 예전에 제빵사 길드의 표지였습니다."
+    },
+    {
+      "word": "Geburtshaus",
+      "meaning": "생가 (중성 das, 복수 Geburtshäuser)",
+      "confuse": null,
+      "example": "Das **Geburtshaus** des Komponisten ist heute ein Museum.",
+      "example_ko": "그 작곡가의 생가는 오늘날 박물관입니다."
+    },
+    {
+      "word": "sich anstellen",
+      "meaning": "줄을 서다",
+      "confuse": "`anstellen`(재귀 없이)은 '고용하다, (기계를) 켜다'",
+      "example": "Wir mussten uns eine halbe Stunde **anstellen**.",
+      "example_ko": "우리는 30분 동안 줄을 서야 했습니다."
+    },
+    {
+      "word": "verschneit",
+      "meaning": "눈 덮인",
+      "confuse": null,
+      "example": "Die **verschneiten** Berge glänzen in der Sonne.",
+      "example_ko": "눈 덮인 산들이 햇빛에 반짝입니다."
+    },
+    {
+      "word": "Aussicht",
+      "meaning": "전망 (여성 die, 복수 Aussichten)",
+      "confuse": "`Ansicht`는 '의견, 견해'",
+      "example": "Von der Festung hat man eine herrliche **Aussicht**.",
+      "example_ko": "요새에서는 멋진 전망이 펼쳐집니다."
+    },
+    {
+      "word": "Gedränge",
+      "meaning": "북새통, 붐빔 (중성 das)",
+      "confuse": null,
+      "example": "Am Samstag herrscht in der Altstadt großes **Gedränge**.",
+      "example_ko": "토요일에는 구시가지가 몹시 붐빕니다."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "이 글은 주로 무엇에 관한 이야기인가요?",
+      "options": [
+        "겨울 주말에 잘츠부르크를 둘러본 이야기",
+        "잘츠부르크에서 철 간판 만드는 법을 배운 이야기",
+        "모차르트 생가에서 일한 이야기"
+      ],
+      "answer": 0,
+      "ref": [
+        1,
+        6
+      ],
+      "why": "글쓴이는 새해 첫 주말 잘츠부르크에 가서 게트라이데 거리, 모차르트 생가, 요새를 둘러보고 모차르트쿠겔을 맛봤어요."
+    },
+    {
+      "q": "글쓴이는 요새에 어떻게 올라갔나요?",
+      "options": [
+        "긴 줄을 선 뒤 걸어서",
+        "푸니쿨라를 타고",
+        "버스를 타고"
+      ],
+      "answer": 1,
+      "ref": [
+        4
+      ],
+      "why": "4번 문장에서 기다리는 대신 푸니쿨라(Standseilbahn)를 타고 요새로 갔다고 해요. 긴 줄은 모차르트 생가 앞의 줄이에요."
+    },
+    {
+      "q": "5번 문장에서 알 수 있는 것은?",
+      "options": [
+        "글쓴이는 목도리를 잊고 와서 금방 내려왔다",
+        "성벽 위에는 바람이 전혀 불지 않았다",
+        "글쓴이는 목도리 덕분에 성벽 위에 꽤 오래 있었다"
+      ],
+      "answer": 2,
+      "ref": [
+        5
+      ],
+      "why": "'목도리가 없었다면 오래 있지 못했을 것'(wenn ... nicht dabeigehabt hätte, wäre ... nicht lange geblieben)은 실제로는 목도리가 있어서 오래 머물렀다는 뜻이에요."
+    }
+  ],
+  "levels": {
+    "a": {
+      "sentences": [
+        {
+          "en": "Am Wochenende bin ich nach Salzburg gefahren und habe die **Altstadt** besucht.",
+          "chunks": [
+            [
+              "Am Wochenende",
+              "주말에"
+            ],
+            [
+              "bin ich nach Salzburg gefahren",
+              "나는 잘츠부르크에 갔고"
+            ],
+            [
+              "und habe die **Altstadt** besucht.",
+              "구시가지를 둘러보았습니다"
+            ]
+          ]
+        },
+        {
+          "en": "In der Getreidegasse hängen schöne **Schilder** aus **Eisen** über den Geschäften.",
+          "chunks": [
+            [
+              "In der Getreidegasse",
+              "게트라이데 거리에는"
+            ],
+            [
+              "hängen",
+              "걸려 있습니다"
+            ],
+            [
+              "schöne **Schilder** aus **Eisen**",
+              "아름다운 철 간판들이"
+            ],
+            [
+              "über den Geschäften.",
+              "가게들 위에"
+            ]
+          ]
+        },
+        {
+          "en": "Am **Eingang** von Mozarts Geburtshaus war eine lange **Schlange**.",
+          "chunks": [
+            [
+              "Am **Eingang**",
+              "입구에"
+            ],
+            [
+              "von Mozarts Geburtshaus",
+              "모차르트 생가의"
+            ],
+            [
+              "war eine lange **Schlange**.",
+              "긴 줄이 있었습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Ich bin mit der **Standseilbahn** zur **Festung** gefahren und habe die verschneiten Dächer gesehen.",
+          "chunks": [
+            [
+              "Ich bin mit der **Standseilbahn**",
+              "나는 푸니쿨라를 타고"
+            ],
+            [
+              "zur **Festung** gefahren",
+              "요새에 갔고"
+            ],
+            [
+              "und habe die verschneiten Dächer gesehen.",
+              "눈 덮인 지붕들을 보았습니다"
+            ]
+          ]
+        },
+        {
+          "en": "Als ich auf der **Mauer** stand, war ich froh über meinen dicken **Schal**.",
+          "chunks": [
+            [
+              "Als ich auf der **Mauer** stand,",
+              "내가 성벽 위에 섰을 때"
+            ],
+            [
+              "war ich froh",
+              "나는 기뻤습니다"
+            ],
+            [
+              "über meinen dicken **Schal**.",
+              "두꺼운 목도리가 있어서"
+            ]
+          ]
+        },
+        {
+          "en": "Zum **Abschluss** habe ich eine Mozartkugel mit Marzipan und Nougat probiert.",
+          "chunks": [
+            [
+              "Zum **Abschluss**",
+              "마무리로"
+            ],
+            [
+              "habe ich eine Mozartkugel",
+              "나는 모차르트쿠겔을"
+            ],
+            [
+              "mit Marzipan und Nougat probiert.",
+              "마르치판과 누가가 든 (맛보았습니다)"
+            ]
+          ]
+        }
+      ],
+      "answers": [
+        "주말에 저는 잘츠부르크에 가서 구시가지를 둘러보았습니다.",
+        "게트라이데 거리에는 가게들 위에 아름다운 철 간판이 걸려 있습니다.",
+        "모차르트 생가 입구에는 긴 줄이 있었습니다.",
+        "저는 푸니쿨라를 타고 요새에 가서 눈 덮인 지붕들을 보았습니다.",
+        "성벽 위에 섰을 때 저는 두꺼운 목도리가 있어서 다행이라고 생각했습니다.",
+        "마무리로 저는 마르치판과 누가가 든 모차르트쿠겔을 맛보았습니다."
+      ]
+    }
+  }
+}
