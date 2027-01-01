@@ -4,13 +4,13 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2027-01-01
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2027-01-02
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
 - [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 91편, 기초 판 71편
 - [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 90편, 기초 판 65편
-- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 66편, 기초 판 66편
+- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 67편, 기초 판 67편
 
 ## 분야별 지문
 - [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 21편
@@ -22,7 +22,7 @@
 - [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 55편
 - [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 24편
 - [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
-- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 33편
+- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 34편
 - [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 22편
 - [과학 독일어 독해 지문](https://dokhaehanip.com/de/science/): 10편
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
@@ -42,13 +42,13 @@
 - [일본어, 2026-12-28, 거북 바위에 건 새해 금줄](https://dokhaehanip.com/ja/2026-12-28/): 출처 鵜戸神宮で新年を迎える準備 亀石のしめ縄を張り替え、巨大絵馬も設置 (日南テレビ!, 2026-12-27)
 - [일본어, 2026-12-27, 신칸센 타고 가는 연말 귀성길](https://dokhaehanip.com/ja/2026-12-27/)
 - [일본어, 2026-12-26, 사슴이 인사하는 나라 당일치기](https://dokhaehanip.com/ja/2026-12-26/)
+- [독일어, 2027-01-02, 철 간판이 걸린 겨울 잘츠부르크](https://dokhaehanip.com/de/2027-01-02/)
 - [독일어, 2027-01-01, 잘 깨지도록 만든 새알 껍데기](https://dokhaehanip.com/de/2027-01-01/): 출처 Außen stark, innen zerbrechlich: Geheimnis der Eierschalen entschlüsselt (wissenschaft.de)
 - [독일어, 2026-12-31, 독일 최저임금이 정해지는 방법](https://dokhaehanip.com/de/2026-12-31/): 출처 So hoch liegt der Mindestlohn 2027 (Bundesregierung)
 - [독일어, 2026-12-30, 다시 오르는 도이칠란트티켓 값](https://dokhaehanip.com/de/2026-12-30/): 출처 Deutschlandticket kostet ab Januar 66,80 Euro (ZDFheute, dpa/AFP)
 - [독일어, 2026-12-29, 밀랍으로 바뀐 새해 납 붓기](https://dokhaehanip.com/de/2026-12-29/): 출처 EU-Gesetz: Bleigießen ist jetzt verboten (ÖKO-TEST)
 - [독일어, 2026-12-28, 새해에 바뀌는 전동 킥보드 규칙](https://dokhaehanip.com/de/2026-12-28/): 출처 Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr (news.de, dpa)
 - [독일어, 2026-12-27, 남은 성탄 음식으로 차린 저녁](https://dokhaehanip.com/de/2026-12-27/)
-- [독일어, 2026-12-26, 강 위에 선 밤베르크 옛 시청](https://dokhaehanip.com/de/2026-12-26/)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-27](https://dokhaehanip.com/en/review/2026-12-27/): 그 주 지문의 주요 단어 78개

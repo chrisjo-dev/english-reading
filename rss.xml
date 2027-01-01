@@ -6,7 +6,15 @@
   <atom:link href="https://dokhaehanip.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침 새로 올라오는 영어, 일본어, 독일어 독해 지문</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>독일어 독해 지문 B1~B2: 철 간판이 걸린 겨울 잘츠부르크</title>
+    <link>https://dokhaehanip.com/de/2027-01-02/</link>
+    <guid isPermaLink="true">https://dokhaehanip.com/de/2027-01-02/</guid>
+    <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+    <category>독일어</category>
+    <description>B1~B2 독일어 읽기 — 철 간판이 걸린 겨울 잘츠부르크. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
+  </item>
   <item>
     <title>영어 독해 지문 B1~B2: 휴대폰이 묻는 내 나이</title>
     <link>https://dokhaehanip.com/en/2027-01-01/</link>
@@ -238,14 +246,6 @@
     <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
     <category>일본어</category>
     <description>JLPT N3 일본어 읽기 — 만담 최강자를 가린 M-1 그랑프리. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
-  </item>
-  <item>
-    <title>독일어 독해 지문 B1~B2: 오스트리아 대림절 일요일 영업</title>
-    <link>https://dokhaehanip.com/de/2026-12-23/</link>
-    <guid isPermaLink="true">https://dokhaehanip.com/de/2026-12-23/</guid>
-    <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
-    <category>독일어</category>
-    <description>B1~B2 독일어 읽기 — 오스트리아 대림절 일요일 영업. 문장별 음성과 모범 해석으로 하루 한 단락을 공부해요.</description>
   </item>
 </channel>
 </rss>

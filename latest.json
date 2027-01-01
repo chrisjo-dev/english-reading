@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "words_total": 2291,
+ "date": "2027-01-02",
+ "words_total": 2301,
  "langs": {
   "en": {
    "count": 91,
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 66,
-   "latest": "2027-01-01",
-   "topic": "알 껍데기",
+   "count": 67,
+   "latest": "2027-01-02",
+   "topic": "잘츠부르크 겨울",
    "sentences": [
-    "Forschende der Universitäten Princeton und Pennsylvania haben untersucht, warum die **Schale** eines Vogeleis außen stark und innen **zerbrechlich** ist.",
-    "Dafür betrachteten sie die **Innenseite** von Eiern von Emus, Hühnern und mehr als 60 weiteren Vogelarten unter dem **Mikroskop**.",
-    "Dort verbinden kleine, unregelmäßige **Kegel** die Schale mit einer dünnen **Membran**, allerdings nur an einzelnen Punkten und nicht überall.",
-    "Wegen ihrer unregelmäßigen Form würden Ingenieure diese Kegel normalerweise für **Fehler** halten, weil sich an ihnen die **Spannung** konzentriert."
+    "Am ersten Wochenende des Jahres bin ich mit dem Zug nach Salzburg gefahren, um mir die **Altstadt** im Winter anzusehen.",
+    "In der Getreidegasse hängen über fast jedem Geschäft kunstvolle **Schilder** aus **Eisen**, damit man schon von Weitem erkennt, was dort verkauft wird.",
+    "Im gelben Haus Nummer neun wurde Mozart geboren, und vor dem **Eingang** standen trotz der Kälte viele Besucher in einer langen **Schlange**.",
+    "Statt zu warten, bin ich mit der **Standseilbahn** zur **Festung** gefahren, von der man auf die mit frischem Schnee bedeckten Dächer blickt."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,47 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "프린스턴 대학과 펜실베이니아 대학의 연구자들이 새알 껍데기가 왜 바깥은 튼튼하고 안은 깨지기 쉬운지 조사했습니다.",
+   "answer": "새해 첫 주말에 저는 겨울의 구시가지를 구경하려고 기차를 타고 잘츠부르크에 갔습니다.",
    "words": [
     [
-     "Schale",
-     "껍데기 (여성 die, 복수 Schalen)"
+     "Altstadt",
+     "구시가지 (여성 die, 복수 Altstädte)"
     ],
     [
-     "zerbrechlich",
-     "깨지기 쉬운"
+     "Schild",
+     "간판 (중성 das, 복수 Schilder)"
     ],
     [
-     "Innenseite",
-     "안쪽 면 (여성 die, 복수 Innenseiten)"
+     "Eisen",
+     "철, 쇠 (중성 das)"
     ],
     [
-     "Mikroskop",
-     "현미경 (중성 das, 복수 Mikroskope)"
+     "Eingang",
+     "입구 (남성 der, 복수 Eingänge)"
     ],
     [
-     "Kegel",
-     "원뿔 (남성 der, 복수 Kegel)"
+     "Schlange",
+     "(대기) 줄 (여성 die, 복수 Schlangen)"
     ],
     [
-     "Membran",
-     "막 (여성 die, 복수 Membranen)"
+     "Standseilbahn",
+     "푸니쿨라, 강삭 철도 (여성 die, 복수 Standseilbahnen)"
     ],
     [
-     "Fehler",
-     "결함, 잘못 (남성 der, 복수 Fehler)"
+     "Festung",
+     "요새 (여성 die, 복수 Festungen)"
     ],
     [
-     "Spannung",
-     "응력, 긴장 (여성 die, 복수 Spannungen)"
+     "Schal",
+     "목도리 (남성 der, 복수 Schals)"
     ],
     [
-     "herstellen",
-     "만들다, 제작하다"
+     "Mauer",
+     "성벽, 담 (여성 die, 복수 Mauern)"
     ],
     [
-     "stabil",
-     "튼튼한, 안정된"
-    ],
-    [
-     "Riss",
-     "금, 균열 (남성 der, 복수 Risse)"
-    ],
-    [
-     "verformen",
-     "변형시키다"
+     "Abschluss",
+     "마무리, 끝 (남성 der, 복수 Abschlüsse)"
     ]
    ],
    "review": {
@@ -223,6 +215,11 @@
   }
  },
  "recent": [
+  {
+   "lang": "de",
+   "day": "2027-01-02",
+   "topic": "잘츠부르크 겨울"
+  },
   {
    "lang": "en",
    "day": "2027-01-01",
@@ -322,14 +319,9 @@
    "lang": "ja",
    "day": "2026-12-26",
    "topic": "사슴 공원"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-26",
-   "topic": "밤베르크 옛 시청"
   }
  ],
  "hl": {
-  "en": "/ja/2027-01-01/en/"
+  "en": "/de/2027-01-02/en/"
  }
 }
