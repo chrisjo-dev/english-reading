@@ -785,6 +785,20 @@ def _ja_common(folder):
     return common
 
 
+def _article_key(url):
+    """같은 기사인지 비교할 때만 쓰는 주소 열쇠. 추적용 utm_* 쿼리와 텍스트 조각(#:~:text=)만 떼고
+    나머지 표기는 그대로 둔다. 빈 주소는 None 이라 어떤 주소와도 같지 않다. 원본 source.url 은 바꾸지 않는다."""
+    url = (url or "").strip()
+    if not url:
+        return None
+    url, hash_, frag = url.partition("#")
+    frag = frag.split(":~:", 1)[0]
+    base, q, query = url.partition("?")
+    kept = [p for p in query.split("&") if p and not p.split("=", 1)[0].lower().startswith("utm_")] if q else []
+    key = base + ("?" + "&".join(kept) if kept else "")
+    return key + ("#" + frag if hash_ and frag else "")
+
+
 def overlap(path, c, days=OVERLAP_DAYS):
     """content/<언어>/YYYY-MM-DD.json 을 앞선 days일 지문과 비교해 같은 이야기를 반복하면 오류 문구를 돌려준다."""
     try:
@@ -794,7 +808,7 @@ def overlap(path, c, days=OVERLAP_DAYS):
     if path.parent.parent.name != "content":
         return []
     lang = path.parent.name
-    url = (c.get("source") or {}).get("url")
+    url = _article_key((c.get("source") or {}).get("url"))
     mine_w = _de_content_words(c) if lang == "de" else _content_words(c)
     mine_k = _keywords(c)
     if lang == "ja":
@@ -810,7 +824,7 @@ def overlap(path, c, days=OVERLAP_DAYS):
             continue
         o = json.loads(q.read_text(encoding="utf-8"))
         tag = f"{q.stem} {o.get('topic', '')}"
-        if url and url == (o.get("source") or {}).get("url"):
+        if url and url == _article_key((o.get("source") or {}).get("url")):
             out.append(f"최근 지문({tag})과 같은 기사예요. 다른 소식으로 바꾸세요.")
             continue
         shared = sorted(mine_k & _keywords(o))

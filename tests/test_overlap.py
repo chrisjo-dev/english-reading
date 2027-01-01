@@ -72,6 +72,72 @@ class OverlapTest(unittest.TestCase):
         self.assertEqual(cc.overlap(p, c), [])
 
 
+STORY = "https://news.example/story?id=42"
+
+
+class SameArticleUrlTest(unittest.TestCase):
+    """추적 매개변수(utm_*)나 텍스트 조각(#:~:text=)만 다른 주소는 같은 기사. 본문과 단어는 일부러 다르게 쓴다."""
+
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp()) / "content" / "en"
+        self.dir.mkdir(parents=True)
+        self.base = self.dir / "2026-10-17.json"
+        self.base.write_text(json.dumps(doc("수리 카페", REPAIR_A, ["repair", "volunteers", "reduce"], STORY), ensure_ascii=False))
+
+    def check(self, day, url):
+        c = doc("문어의 뇌", OTHER, ["octopus", "loops"], url)
+        if url == "":
+            c["source"] = {"title": "t", "url": ""}
+        p = self.dir / f"{day}.json"
+        p.write_text(json.dumps(c, ensure_ascii=False))
+        before = json.dumps(c, ensure_ascii=False)
+        base_before = self.base.read_text()
+        errs = cc.overlap(p, c)
+        self.assertEqual(json.dumps(c, ensure_ascii=False), before)  # 원본 주소 표기는 그대로
+        self.assertEqual(self.base.read_text(), base_before)
+        p.unlink()  # 다음 검사가 이 지문과 비교하지 않도록
+        return errs
+
+    def assert_same(self, errs):
+        self.assertTrue(len(errs) == 1 and "같은 기사" in errs[0] and "2026-10-17" in errs[0], errs)
+
+    def test_tracking_params_are_same_article(self):
+        for url in (STORY + "&utm_source=newsletter", STORY + "#:~:text=sample",
+                    STORY + "&utm_source=newsletter&UTM_Campaign=x#:~:text=sample",
+                    "https://news.example/story?utm_medium=mail&id=42"):
+            with self.subTest(url=url):
+                self.assert_same(self.check("2026-10-21", url))
+
+    def test_tracking_params_within_14_days_only(self):
+        url = STORY + "&utm_source=newsletter"
+        self.assert_same(self.check("2026-10-31", url))
+        self.assertEqual(self.check("2026-11-01", url), [])
+        url = STORY + "#:~:text=sample"
+        self.assert_same(self.check("2026-10-31", url))
+        self.assertEqual(self.check("2026-11-01", url), [])
+
+    def test_other_articles_are_not_same(self):
+        for url in ("https://news.example/story?id=43", "https://news.example/story?id=43&utm_source=newsletter",
+                    STORY + "&page=2", STORY + "#/a"):
+            with self.subTest(url=url):
+                self.assertEqual(self.check("2026-10-21", url), [])
+
+    def test_different_hash_routes_are_not_same(self):
+        self.base.write_text(json.dumps(doc("수리 카페", REPAIR_A, ["repair"], "https://news.example/#/story/1"), ensure_ascii=False))
+        self.assertEqual(self.check("2026-10-21", "https://news.example/#/story/2"), [])
+        self.assert_same(self.check("2026-10-21", "https://news.example/#/story/1:~:text=sample"))
+
+    def test_empty_urls_are_not_same(self):
+        self.base.write_text(json.dumps({**doc("수리 카페", REPAIR_A, ["repair"]), "source": {"title": "t", "url": ""}}, ensure_ascii=False))
+        self.assertEqual(self.check("2026-10-21", ""), [])
+
+    def test_article_key(self):
+        self.assertEqual(cc._article_key(STORY + "&utm_source=newsletter#:~:text=sample"), STORY)
+        self.assertEqual(cc._article_key("https://News.example/a?b=%20c&utm_x=1#sec:~:text=y"), "https://News.example/a?b=%20c#sec")
+        self.assertIsNone(cc._article_key(""))
+        self.assertIsNone(cc._article_key(None))
+
+
 ONIGIRI = ["「おにぎり」を知っていますか。", "ごはんの中に、梅干しや魚を入れます。", "外は、のりで巻きます。",
            "コンビニで、朝ごはんにおにぎりを2つ買う人もいます。", "家で作るのも、とても簡単です。"]
 ONIGIRI_RETOLD = ["日本のコンビニでは、いろいろなおにぎりを売っています。", "中には梅干しや魚が入っていて、外はのりで巻いてあります。",
