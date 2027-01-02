@@ -1,0 +1,422 @@
+{
+  "title_ko": "Winter Salzburg under iron shop signs",
+  "summary_ko": "A B1–B2 German reading written as an invented travel diary about a winter day in Salzburg, Austria. It moves from a street of iron shop signs and Mozart's birthplace to a funicular ride up to the fortress and a Mozartkugel.",
+  "topic": "Winter Salzburg",
+  "chips": [
+    "6 sentences",
+    "Mostly B1",
+    "2 B2 sentences",
+    "About 4 min"
+  ],
+  "keywords": [
+    "iron shop signs",
+    "Mozart's birthplace",
+    "fortress",
+    "first weekend trip of the year"
+  ],
+  "words": [
+    [
+      "Altstadt",
+      "old town (feminine die, plural Altstädte)"
+    ],
+    [
+      "Schild",
+      "sign, shop sign (neuter das, plural Schilder)"
+    ],
+    [
+      "Eisen",
+      "iron (neuter das)"
+    ],
+    [
+      "Eingang",
+      "entrance (masculine der, plural Eingänge)"
+    ],
+    [
+      "Schlange",
+      "queue, line (feminine die, plural Schlangen)"
+    ],
+    [
+      "Standseilbahn",
+      "funicular (feminine die, plural Standseilbahnen)"
+    ],
+    [
+      "Festung",
+      "fortress (feminine die, plural Festungen)"
+    ],
+    [
+      "Schal",
+      "scarf (masculine der, plural Schals)"
+    ],
+    [
+      "Mauer",
+      "wall, city wall (feminine die, plural Mauern)"
+    ],
+    [
+      "Abschluss",
+      "end, conclusion (masculine der, plural Abschlüsse)"
+    ]
+  ],
+  "points": [
+    {
+      "title": "wenn ... hätte, wäre ... — imagining the past differently",
+      "body": "`wenn ich meinen dicken Schal nicht dabeigehabt hätte, wäre ich nicht lange auf der Mauer geblieben` means 'if I hadn't had my thick scarf with me, I wouldn't have stayed on the wall for long'. In reality the writer did have the scarf and stayed. Unreal conditions about the past use `hätte`/`wäre` + past participle; verbs that form the perfect with `sein`, like `bleiben`, become `wäre ... geblieben`. The wenn-clause is subordinate, so `hätte` goes to the end, and the main clause then starts with `wäre`."
+    },
+    {
+      "title": "damit for purpose — when the subjects differ",
+      "body": "In `kunstvolle Schilder ..., damit man schon von Weitem erkennt`, `damit` means 'so that' and states a purpose. The main clause subject (`Schilder`) and the clause subject (`man`) are different, so `um ... zu` is not possible. When the subject is the same, as in sentence 1 (`um mir die Altstadt ... anzusehen`), `um ... zu` is the natural choice. A `damit` clause is subordinate, so the verb `erkennt` goes to the end."
+    }
+  ],
+  "answers": [
+    "On the first weekend of the year I took the train to Salzburg to see the old town in winter.",
+    "In the Getreidegasse, ornate iron signs hang above almost every shop, so that you can tell from far away what is sold there.",
+    "Mozart was born in the yellow house at number nine, and despite the cold many visitors stood in a long queue in front of the entrance.",
+    "Instead of waiting, I took the funicular up to the fortress, from which you look down on roofs covered with fresh snow.",
+    "An icy wind was blowing up there, and if I hadn't had my thick scarf with me, I wouldn't have stayed on the wall for long.",
+    "To finish, I tried a Mozartkugel on the bank of the Salzach; under the dark chocolate it is made of marzipan and nougat."
+  ],
+  "advanced": [
+    {
+      "word": "schmiedeeisern",
+      "meaning": "wrought-iron",
+      "confuse": "`eisern` simply means 'made of iron'",
+      "example": "Über der Tür hängt ein **schmiedeeisernes** Schild.",
+      "example_ko": "A wrought-iron sign hangs above the door."
+    },
+    {
+      "word": "Zunftzeichen",
+      "meaning": "guild sign (neuter das, plural Zunftzeichen)",
+      "confuse": null,
+      "example": "Ein Brot war früher das **Zunftzeichen** der Bäcker.",
+      "example_ko": "In the past, a loaf of bread was the guild sign of bakers."
+    },
+    {
+      "word": "Geburtshaus",
+      "meaning": "birthplace, house where someone was born (neuter das, plural Geburtshäuser)",
+      "confuse": null,
+      "example": "Das **Geburtshaus** des Komponisten ist heute ein Museum.",
+      "example_ko": "The composer's birthplace is a museum today."
+    },
+    {
+      "word": "sich anstellen",
+      "meaning": "to queue, to line up",
+      "confuse": "without `sich`, `anstellen` means 'to employ' or 'to switch on'",
+      "example": "Wir mussten uns eine halbe Stunde **anstellen**.",
+      "example_ko": "We had to queue for half an hour."
+    },
+    {
+      "word": "verschneit",
+      "meaning": "snow-covered",
+      "confuse": null,
+      "example": "Die **verschneiten** Berge glänzen in der Sonne.",
+      "example_ko": "The snow-covered mountains shine in the sun."
+    },
+    {
+      "word": "Aussicht",
+      "meaning": "view (feminine die, plural Aussichten)",
+      "confuse": "`Ansicht` means 'opinion, view' in the sense of what you think",
+      "example": "Von der Festung hat man eine herrliche **Aussicht**.",
+      "example_ko": "From the fortress you have a wonderful view."
+    },
+    {
+      "word": "Gedränge",
+      "meaning": "crowd, crush (neuter das)",
+      "confuse": null,
+      "example": "Am Samstag herrscht in der Altstadt großes **Gedränge**.",
+      "example_ko": "On Saturdays the old town is very crowded."
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Am ersten Wochenende des Jahres bin ich mit dem Zug nach Salzburg gefahren, um mir die **Altstadt** im Winter anzusehen.",
+      "b2": false,
+      "chunks": [
+        [
+          "Am ersten Wochenende des Jahres",
+          "On the first weekend of the year"
+        ],
+        [
+          "bin ich mit dem Zug",
+          "I, by train"
+        ],
+        [
+          "nach Salzburg gefahren,",
+          "went to Salzburg"
+        ],
+        [
+          "um mir die **Altstadt**",
+          "the old town"
+        ],
+        [
+          "im Winter anzusehen.",
+          "to look at in winter"
+        ]
+      ]
+    },
+    {
+      "en": "In der Getreidegasse hängen über fast jedem Geschäft kunstvolle **Schilder** aus **Eisen**, damit man schon von Weitem erkennt, was dort verkauft wird.",
+      "b2": false,
+      "chunks": [
+        [
+          "In der Getreidegasse",
+          "In the Getreidegasse"
+        ],
+        [
+          "hängen",
+          "hang"
+        ],
+        [
+          "über fast jedem Geschäft",
+          "above almost every shop"
+        ],
+        [
+          "kunstvolle **Schilder** aus **Eisen**,",
+          "ornate iron signs"
+        ],
+        [
+          "damit man schon von Weitem erkennt,",
+          "so that you can see from far away"
+        ],
+        [
+          "was dort verkauft wird.",
+          "what is sold there"
+        ]
+      ]
+    },
+    {
+      "en": "Im gelben Haus Nummer neun wurde Mozart geboren, und vor dem **Eingang** standen trotz der Kälte viele Besucher in einer langen **Schlange**.",
+      "b2": false,
+      "chunks": [
+        [
+          "Im gelben Haus Nummer neun",
+          "In the yellow house at number nine"
+        ],
+        [
+          "wurde Mozart geboren,",
+          "Mozart was born"
+        ],
+        [
+          "und vor dem **Eingang**",
+          "and in front of the entrance"
+        ],
+        [
+          "standen trotz der Kälte",
+          "stood, despite the cold"
+        ],
+        [
+          "viele Besucher",
+          "many visitors"
+        ],
+        [
+          "in einer langen **Schlange**.",
+          "in a long queue"
+        ]
+      ]
+    },
+    {
+      "en": "Statt zu warten, bin ich mit der **Standseilbahn** zur **Festung** gefahren, von der man auf die mit frischem Schnee bedeckten Dächer blickt.",
+      "b2": true,
+      "chunks": [
+        [
+          "Statt zu warten,",
+          "Instead of waiting"
+        ],
+        [
+          "bin ich mit der **Standseilbahn**",
+          "I, by funicular"
+        ],
+        [
+          "zur **Festung** gefahren,",
+          "went to the fortress"
+        ],
+        [
+          "von der man",
+          "from which you"
+        ],
+        [
+          "auf die mit frischem Schnee bedeckten Dächer",
+          "at the roofs covered with fresh snow"
+        ],
+        [
+          "blickt.",
+          "look"
+        ]
+      ]
+    },
+    {
+      "en": "Oben wehte ein eisiger Wind, und wenn ich meinen dicken **Schal** nicht dabeigehabt hätte, wäre ich nicht lange auf der **Mauer** geblieben.",
+      "b2": true,
+      "chunks": [
+        [
+          "Oben wehte",
+          "Up there blew"
+        ],
+        [
+          "ein eisiger Wind,",
+          "an icy wind"
+        ],
+        [
+          "und wenn ich meinen dicken **Schal**",
+          "and if I my thick scarf"
+        ],
+        [
+          "nicht dabeigehabt hätte,",
+          "had not had with me"
+        ],
+        [
+          "wäre ich nicht lange",
+          "I would not for long"
+        ],
+        [
+          "auf der **Mauer** geblieben.",
+          "have stayed on the wall"
+        ]
+      ]
+    },
+    {
+      "en": "Zum **Abschluss** habe ich am Ufer der Salzach eine Mozartkugel probiert, die unter der dunklen Schokolade aus Marzipan und Nougat besteht.",
+      "b2": false,
+      "chunks": [
+        [
+          "Zum **Abschluss**",
+          "To finish"
+        ],
+        [
+          "habe ich am Ufer der Salzach",
+          "I, on the bank of the Salzach"
+        ],
+        [
+          "eine Mozartkugel probiert,",
+          "tried a Mozartkugel"
+        ],
+        [
+          "die unter der dunklen Schokolade",
+          "which under the dark chocolate"
+        ],
+        [
+          "aus Marzipan und Nougat besteht.",
+          "is made of marzipan and nougat"
+        ]
+      ]
+    }
+  ],
+  "levels": {
+    "a": {
+      "answers": [
+        "On the weekend I went to Salzburg and looked around the old town.",
+        "In the Getreidegasse, beautiful iron signs hang above the shops.",
+        "There was a long queue at the entrance to Mozart's birthplace.",
+        "I took the funicular to the fortress and saw the snowy roofs.",
+        "When I stood on the wall, I was glad to have my thick scarf.",
+        "To finish, I tried a Mozartkugel with marzipan and nougat."
+      ],
+      "sentences": [
+        {
+          "en": "Am Wochenende bin ich nach Salzburg gefahren und habe die **Altstadt** besucht.",
+          "chunks": [
+            [
+              "Am Wochenende",
+              "On the weekend"
+            ],
+            [
+              "bin ich nach Salzburg gefahren",
+              "I went to Salzburg"
+            ],
+            [
+              "und habe die **Altstadt** besucht.",
+              "and visited the old town"
+            ]
+          ]
+        },
+        {
+          "en": "In der Getreidegasse hängen schöne **Schilder** aus **Eisen** über den Geschäften.",
+          "chunks": [
+            [
+              "In der Getreidegasse",
+              "In the Getreidegasse"
+            ],
+            [
+              "hängen",
+              "hang"
+            ],
+            [
+              "schöne **Schilder** aus **Eisen**",
+              "beautiful iron signs"
+            ],
+            [
+              "über den Geschäften.",
+              "above the shops"
+            ]
+          ]
+        },
+        {
+          "en": "Am **Eingang** von Mozarts Geburtshaus war eine lange **Schlange**.",
+          "chunks": [
+            [
+              "Am **Eingang**",
+              "At the entrance"
+            ],
+            [
+              "von Mozarts Geburtshaus",
+              "of Mozart's birthplace"
+            ],
+            [
+              "war eine lange **Schlange**.",
+              "there was a long queue"
+            ]
+          ]
+        },
+        {
+          "en": "Ich bin mit der **Standseilbahn** zur **Festung** gefahren und habe die verschneiten Dächer gesehen.",
+          "chunks": [
+            [
+              "Ich bin mit der **Standseilbahn**",
+              "I, by funicular"
+            ],
+            [
+              "zur **Festung** gefahren",
+              "went to the fortress"
+            ],
+            [
+              "und habe die verschneiten Dächer gesehen.",
+              "and saw the snowy roofs"
+            ]
+          ]
+        },
+        {
+          "en": "Als ich auf der **Mauer** stand, war ich froh über meinen dicken **Schal**.",
+          "chunks": [
+            [
+              "Als ich auf der **Mauer** stand,",
+              "When I stood on the wall"
+            ],
+            [
+              "war ich froh",
+              "I was glad"
+            ],
+            [
+              "über meinen dicken **Schal**.",
+              "about my thick scarf"
+            ]
+          ]
+        },
+        {
+          "en": "Zum **Abschluss** habe ich eine Mozartkugel mit Marzipan und Nougat probiert.",
+          "chunks": [
+            [
+              "Zum **Abschluss**",
+              "To finish"
+            ],
+            [
+              "habe ich eine Mozartkugel",
+              "I, a Mozartkugel"
+            ],
+            [
+              "mit Marzipan und Nougat probiert.",
+              "with marzipan and nougat, tried"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

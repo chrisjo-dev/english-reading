@@ -4,51 +4,51 @@
 
 - 다른 표기: 한입독해, 독해 한입, Dokhaehanip
 - 이용료: 무료
-- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2027-01-01
+- 갱신: 매일 오전 7시 전후(KST)에 언어별 새 지문, 일요일에는 주간 단어 복습. 마지막 갱신 2027-01-02
 - 소개: https://dokhaehanip.com/about/, 연락처: https://dokhaehanip.com/contact/
 
 ## 언어별 지문
-- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 91편, 기초 판 71편
-- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 90편, 기초 판 65편
-- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 66편, 기초 판 66편
+- [영어 독해 지문 모음](https://dokhaehanip.com/en/): B1~B2 영어 읽기, 지금까지 92편, 기초 판 72편
+- [일본어 독해 지문 모음](https://dokhaehanip.com/ja/): JLPT N3, 일부 N4~N5 일본어 읽기, 지금까지 91편, 기초 판 66편
+- [독일어 독해 지문 모음](https://dokhaehanip.com/de/): B1~B2 독일어 읽기, 지금까지 67편, 기초 판 67편
 
 ## 분야별 지문
 - [사회 영어 독해 지문](https://dokhaehanip.com/en/society/): 21편
 - [기술 영어 독해 지문](https://dokhaehanip.com/en/tech/): 20편
-- [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 17편
+- [일상과 문화 영어 독해 지문](https://dokhaehanip.com/en/culture/): 18편
 - [과학 영어 독해 지문](https://dokhaehanip.com/en/science/): 16편
 - [우주 영어 독해 지문](https://dokhaehanip.com/en/space/): 10편
 - [미래 영어 독해 지문](https://dokhaehanip.com/en/future/): 7편
-- [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 55편
+- [일상과 문화 일본어 독해 지문](https://dokhaehanip.com/ja/culture/): 56편
 - [사회 일본어 독해 지문](https://dokhaehanip.com/ja/society/): 24편
 - [과학 일본어 독해 지문](https://dokhaehanip.com/ja/science/): 11편
-- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 33편
+- [일상과 문화 독일어 독해 지문](https://dokhaehanip.com/de/culture/): 34편
 - [사회 독일어 독해 지문](https://dokhaehanip.com/de/society/): 22편
 - [과학 독일어 독해 지문](https://dokhaehanip.com/de/science/): 10편
 - [기술 독일어 독해 지문](https://dokhaehanip.com/de/tech/): 1편
 
 ## 최근 지문
+- [영어, 2027-01-02, 부엌 창밖에 단 새 모이통](https://dokhaehanip.com/en/2027-01-02/)
 - [영어, 2027-01-01, 휴대폰이 묻는 내 나이](https://dokhaehanip.com/en/2027-01-01/): 출처 Your phone could soon be asking how old you are. Here's why (Fast Company, 2026-12-28)
 - [영어, 2026-12-31, 타임스스퀘어 새해 공의 유래](https://dokhaehanip.com/en/2026-12-31/): 출처 Why do we drop a ball on New Year's Eve? The Times Square tradition, explained (NPR, 2024-12-31)
 - [영어, 2026-12-30, 달라진 미국인의 새해 결심](https://dokhaehanip.com/en/2026-12-30/): 출처 New Year's resolutions shift as fewer Americans focus on losing weight (Scripps News, 2026-12-19)
 - [영어, 2026-12-29, 녹슬면서 따뜻해지는 손난로](https://dokhaehanip.com/en/2026-12-29/): 출처 How hand warmers work: It's all science (The Weather Network, 2024-01-23)
 - [영어, 2026-12-28, 통째로 회수한 스타십 로켓](https://dokhaehanip.com/en/2026-12-28/): 출처 SpaceX recovers its entire Starship launch vehicle for the first time (Engadget, 2026-12-22)
 - [영어, 2026-12-27, 연말에 맡은 새 동료 교육](https://dokhaehanip.com/en/2026-12-27/)
-- [영어, 2026-12-26, 옷장 정리 중 찾은 옛 편지 상자](https://dokhaehanip.com/en/2026-12-26/)
+- [일본어, 2027-01-02, 눈 내린 운하 마을의 오르골](https://dokhaehanip.com/ja/2027-01-02/)
 - [일본어, 2027-01-01, 새해 첫 해돋이 날씨](https://dokhaehanip.com/ja/2027-01-01/): 출처 初日の出が見られるエリアは? 東京など一部でバッチリ 岬や山頂は暴風に警戒 (ウェザーニュース, 2026-12-28)
 - [일본어, 2026-12-31, 일본 회사원의 잔업 시간 상한](https://dokhaehanip.com/ja/2026-12-31/): 출처 時間外労働の上限規制 わかりやすい解説 (厚生労働省)
 - [일본어, 2026-12-30, 절반 아래로 줄어든 휴일 외출](https://dokhaehanip.com/ja/2026-12-30/): 출처 平日の通勤による外出はコロナ禍前の水準へ回帰 ～休日の外出は特に20代において減少～ (国土交通省, 2026-12-22)
 - [일본어, 2026-12-29, 소원을 담은 설날 오세치 요리](https://dokhaehanip.com/ja/2026-12-29/): 출처 おせちは一年の幸を願う料理。おせちを知って作ってみよう！ (農林水産省)
 - [일본어, 2026-12-28, 거북 바위에 건 새해 금줄](https://dokhaehanip.com/ja/2026-12-28/): 출처 鵜戸神宮で新年を迎える準備 亀石のしめ縄を張り替え、巨大絵馬も設置 (日南テレビ!, 2026-12-27)
 - [일본어, 2026-12-27, 신칸센 타고 가는 연말 귀성길](https://dokhaehanip.com/ja/2026-12-27/)
-- [일본어, 2026-12-26, 사슴이 인사하는 나라 당일치기](https://dokhaehanip.com/ja/2026-12-26/)
+- [독일어, 2027-01-02, 철 간판이 걸린 겨울 잘츠부르크](https://dokhaehanip.com/de/2027-01-02/)
 - [독일어, 2027-01-01, 잘 깨지도록 만든 새알 껍데기](https://dokhaehanip.com/de/2027-01-01/): 출처 Außen stark, innen zerbrechlich: Geheimnis der Eierschalen entschlüsselt (wissenschaft.de)
 - [독일어, 2026-12-31, 독일 최저임금이 정해지는 방법](https://dokhaehanip.com/de/2026-12-31/): 출처 So hoch liegt der Mindestlohn 2027 (Bundesregierung)
 - [독일어, 2026-12-30, 다시 오르는 도이칠란트티켓 값](https://dokhaehanip.com/de/2026-12-30/): 출처 Deutschlandticket kostet ab Januar 66,80 Euro (ZDFheute, dpa/AFP)
 - [독일어, 2026-12-29, 밀랍으로 바뀐 새해 납 붓기](https://dokhaehanip.com/de/2026-12-29/): 출처 EU-Gesetz: Bleigießen ist jetzt verboten (ÖKO-TEST)
 - [독일어, 2026-12-28, 새해에 바뀌는 전동 킥보드 규칙](https://dokhaehanip.com/de/2026-12-28/): 출처 Tanken, Fliegen, Führerschein – das ist 2027 neu im Verkehr (news.de, dpa)
 - [독일어, 2026-12-27, 남은 성탄 음식으로 차린 저녁](https://dokhaehanip.com/de/2026-12-27/)
-- [독일어, 2026-12-26, 강 위에 선 밤베르크 옛 시청](https://dokhaehanip.com/de/2026-12-26/)
 
 ## 주간 단어 복습
 - [영어 주간 단어 복습, 2026-12-27](https://dokhaehanip.com/en/review/2026-12-27/): 그 주 지문의 주요 단어 78개

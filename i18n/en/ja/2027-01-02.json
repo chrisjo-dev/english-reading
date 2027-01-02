@@ -1,0 +1,148 @@
+{
+ "title_ko": "Music Boxes in a Snowy Canal Town",
+ "summary_ko": "A JLPT N3 Japanese everyday-life reading about two sisters traveling to snowy Otaru. It is a made-up travel story for learners, with scenes of walking along the canal and making a gift for their mother at a music box shop.",
+ "topic": "Making a music box",
+ "chips": [
+  "6 sentences",
+  "Mostly N3",
+  "2 N3 grammar sentences",
+  "About 4 min"
+ ],
+ "keywords": [
+  "canal",
+  "music box",
+  "snowy road",
+  "New Year holiday trip with my sister"
+ ],
+ "words": [
+  [
+   "{出|で}かける",
+   "to go out, to head out"
+  ],
+  [
+   "{運河|うんが}",
+   "canal"
+  ],
+  [
+   "{沿|そ}う",
+   "to go along, to follow"
+  ],
+  [
+   "{倉庫|そうこ}",
+   "warehouse"
+  ],
+  [
+   "{足元|あしもと}",
+   "footing, underfoot"
+  ],
+  [
+   "{疲|つか}れる",
+   "to get tired"
+  ],
+  [
+   "{選|えら}ぶ",
+   "to choose, to pick"
+  ],
+  [
+   "{箱|はこ}",
+   "box"
+  ],
+  [
+   "ふた",
+   "lid"
+  ],
+  [
+   "お{土産|みやげ}",
+   "souvenir, gift"
+  ],
+  [
+   "{眺|なが}める",
+   "to gaze at, to look out at"
+  ],
+  [
+   "{今度|こんど}",
+   "next time"
+  ]
+ ],
+ "points": [
+  {
+   "title": "～ば～ほど (the more ..., the more ...)",
+   "body": "`{歩|ある}けば{歩|ある}くほど` means 'the more I walked'. Use the same verb twice, first in the conditional form (`{歩|ある}けば`) and then in the dictionary form (`{歩|ある}く`), and add `ほど`: as the first action increases, the result grows too. With adjectives it looks like `{高|たか}ければ{高|たか}いほど`."
+  },
+  {
+   "title": "～ようと思いました / ～たびに",
+   "body": "`{作|つく}ってみようと{思|おも}いました` adds `と{思|おも}う` to `{作|つく}ってみよう`, the volitional form of `{作|つく}ってみる`, meaning 'I decided to try making one'. In the same sentence, `{開|あ}けるたびに` means 'every time you open it': dictionary form + `たびに` says the second thing always happens whenever the first does."
+  }
+ ],
+ "answers": [
+  "Using the New Year holidays, my older sister and I set off on a three-day, two-night trip to snowy Otaru in Hokkaido.",
+  "In the evening, as we walked along the canal, the gas lamps lined up in front of the old warehouses lit up, and it was very beautiful.",
+  "The ground underfoot was frozen and slippery, so the more I walked, the more my body tensed up, and I got completely worn out.",
+  "At the music box shop we visited the next day, you can pick your favorite tune and make a box all your own.",
+  "Hearing that \"you can remember the trip every time you open the lid,\" I decided to try making a gift for my mother too.",
+  "Gazing at the town growing smaller from the window of the plane home, I thought I'd like to come in summer next time."
+ ],
+ "advanced": [
+  {
+   "word": "{積雪|せきせつ}",
+   "meaning": "snow cover, snowfall depth",
+   "confuse": null,
+   "example": "{小樽|おたる}は**{積雪|せきせつ}**が{多|おお}くて、{道|みち}が{真|ま}っ{白|しろ}でした。",
+   "example_ko": "Otaru had a lot of snow cover, and the roads were pure white."
+  },
+  {
+   "word": "{凍結|とうけつ}",
+   "meaning": "freezing, icing over",
+   "confuse": "`{凍|こお}る` is the verb 'to freeze'; `{凍結|とうけつ}` is a Sino-Japanese noun often seen in notices and news, as in `{凍結|とうけつ}する` or `{路面凍結|ろめんとうけつ}` (icy roads).",
+   "example": "**{凍結|とうけつ}**した{道|みち}は{滑|すべ}りやすいので、ゆっくり{歩|ある}きました。",
+   "example_ko": "Frozen roads are slippery, so I walked slowly."
+  },
+  {
+   "word": "{風情|ふぜい}",
+   "meaning": "charm, atmosphere",
+   "confuse": null,
+   "example": "ガス{灯|とう}がついた{夕方|ゆうがた}の{運河|うんが}は、とても**{風情|ふぜい}**がありました。",
+   "example_ko": "The canal in the evening with its gas lamps lit had a lot of charm."
+  },
+  {
+   "word": "{旅先|たびさき}",
+   "meaning": "travel destination, place you are visiting",
+   "confuse": null,
+   "example": "**{旅先|たびさき}**で、{自分|じぶん}だけのオルゴールを{作|つく}りました。",
+   "example_ko": "At my travel destination, I made a music box all my own."
+  },
+  {
+   "word": "{名残惜|なごりお}しい",
+   "meaning": "reluctant to part, sad to leave",
+   "confuse": "`{残念|ざんねん}` is for disappointment when a result is not what you hoped; `{名残惜|なごりお}しい` is for feeling sad to leave or say goodbye.",
+   "example": "{小|ちい}さくなる{町|まち}を{見|み}ていると、**{名残惜|なごりお}しく**なりました。",
+   "example_ko": "Watching the town grow smaller, I felt sad to leave."
+  },
+  {
+   "word": "{満喫|まんきつ}する",
+   "meaning": "to enjoy fully",
+   "confuse": null,
+   "example": "{姉|あね}と{二人|ふたり}で、{雪|ゆき}の{町|まち}を**{満喫|まんきつ}しました**。",
+   "example_ko": "My sister and I fully enjoyed the snowy town together."
+  },
+  {
+   "word": "{土産物|みやげもの}",
+   "meaning": "souvenir goods",
+   "confuse": "`お{土産|みやげ}` stresses a gift you give to someone; `{土産物|みやげもの}` often refers to the items sold in shops themselves.",
+   "example": "{運河|うんが}の{近|ちか}くには**{土産物|みやげもの}**の{店|みせ}が{並|なら}んでいました。",
+   "example_ko": "Souvenir shops were lined up near the canal."
+  }
+ ],
+ "levels": {
+  "a": {
+   "answers": [
+    "At New Year, I went to Otaru in Hokkaido with my older sister.",
+    "In the evening, we walked along the canal in front of the old warehouses.",
+    "The ground was frozen, so I got very tired.",
+    "At that shop, you can choose a favorite tune and make a box.",
+    "After listening to the shop staff, I made a gift for my mother too.",
+    "On the way home I gazed at the town and thought I'd like to come in summer next time."
+   ]
+  }
+ }
+}

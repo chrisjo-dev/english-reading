@@ -1,16 +1,16 @@
 {
- "date": "2027-01-01",
- "words_total": 2291,
+ "date": "2027-01-02",
+ "words_total": 2325,
  "langs": {
   "en": {
-   "count": 91,
-   "latest": "2027-01-01",
-   "topic": "나이 확인",
+   "count": 92,
+   "latest": "2027-01-02",
+   "topic": "새 모이통",
    "sentences": [
-    "Starting today, anyone in California who sets up a new **device** will be asked to enter a **birth date**, an age, or both.",
-    "Under a new state law, the **operating system** then **sorts** each user into one of four age groups, from under 13 to 18 and older.",
-    "Apps can then receive this age **range** through a special signal, so they can show content that is **suitable** for that age.",
-    "Unlike some other age checks, the system does not require an ID card or other documents, because it simply **relies on** what the **account holder**, often a parent, reports."
+    "On the first morning of the new year, I hung a plastic bird **feeder** outside my kitchen window and filled it with sunflower **seeds**.",
+    "For two whole days, nothing happened, and I began to **doubt** my neighbor, who had suggested the idea over a cup of tea.",
+    "Then, on the third morning, a **flock** of small brown birds landed on the window **ledge** and **pecked** at the seeds for almost ten minutes.",
+    "I used to hurry past birds on my way to work without even a **glance**, but now I wish I knew the name of every visitor at my window."
    ],
    "chips": [
     "6문장",
@@ -18,55 +18,55 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "오늘부터 캘리포니아에서 새 기기를 설정하는 사람은 누구든 생년월일이나 나이, 또는 둘 다를 입력하라는 요청을 받게 된다.",
+   "answer": "새해 첫날 아침, 나는 부엌 창밖에 플라스틱 새 모이통을 걸고 해바라기씨로 채웠다.",
    "words": [
     [
-     "device",
-     "기기, 장치"
+     "feeder",
+     "모이통"
     ],
     [
-     "birth date",
-     "생년월일"
+     "seed",
+     "씨앗"
     ],
     [
-     "operating system",
-     "운영체제"
+     "doubt",
+     "의심하다"
     ],
     [
-     "sort",
-     "분류하다"
+     "flock",
+     "(새의) 무리, 떼"
     ],
     [
-     "range",
-     "범위"
+     "ledge",
+     "창턱, 선반"
     ],
     [
-     "suitable",
-     "알맞은, 적합한"
+     "peck",
+     "쪼다, 쪼아 먹다"
     ],
     [
-     "rely on",
-     "의존하다, 믿다"
+     "glance",
+     "힐끗 봄, 눈길"
     ],
     [
-     "account holder",
-     "계정 소유자"
+     "identify",
+     "알아보다, 식별하다"
     ],
     [
-     "existing",
-     "기존의"
+     "sparrow",
+     "참새"
     ],
     [
-     "apply",
-     "적용되다"
+     "occasional",
+     "가끔의, 이따금의"
     ],
     [
-     "author",
-     "(법안) 발의자, 작성자"
+     "routine",
+     "일과, 습관"
     ],
     [
-     "control",
-     "지배력, 통제"
+     "peaceful",
+     "평화로운, 고요한"
     ]
    ],
    "review": {
@@ -76,70 +76,70 @@
    }
   },
   "ja": {
-   "count": 90,
-   "latest": "2027-01-01",
-   "topic": "첫 해돋이 예보",
+   "count": 91,
+   "latest": "2027-01-02",
+   "topic": "오르골 만들기",
    "sentences": [
-    "ウェザーニュースによると、{元日|がんじつ}の{朝|あさ}は**{低気圧|ていきあつ}**が{日本|にほん}の{近|ちか}くを**{通|とお}る**ため、{雲|くも}が{多|おお}くなるそうです。",
-    "それでも、{東京|とうきょう}や{神奈川|かながわ}、{九州|きゅうしゅう}{南部|なんぶ}の{太平洋側|たいへいようがわ}などでは、**{初日|はつひ}の{出|で}**が{見|み}える**{可能性|かのうせい}**が{高|たか}いです。",
-    "**{一方|いっぽう}**、{北海道|ほっかいどう}や{日本海側|にほんかいがわ}では{雲|くも}が{多|おお}くて、{日|ひ}の{出|で}を{見|み}るのは**{難|むずか}しい**でしょう。",
-    "{日|ひ}の{出|で}の**{時刻|じこく}**は{南東|なんとう}の**{地域|ちいき}**ほど{早|はや}く、{東京|とうきょう}は6{時|じ}50{分|ぷん}、{札幌|さっぽろ}は7{時|じ}6{分|ふん}ごろです。"
+    "お{正月|しょうがつ}の{休|やす}みを{使|つか}って、{姉|あね}と{二人|ふたり}で{雪|ゆき}の{積|つ}もった{北海道|ほっかいどう}の{小樽|おたる}へ2{泊|はく}{3日|みっか}の{旅行|りょこう}に**{出|で}かけました**。",
+    "{夕方|ゆうがた}、**{運河|うんが}**に**{沿|そ}って**{歩|ある}くと、{古|ふる}い**{倉庫|そうこ}**の{前|まえ}に{並|なら}んだガス{灯|とう}に{明|あ}かりがついて、とてもきれいでした。",
+    "**{足元|あしもと}**が{凍|こお}っていて{滑|すべ}りやすいので、{歩|ある}けば{歩|ある}くほど{体|からだ}に{力|ちから}が{入|はい}って、すっかり**{疲|つか}れて**しまいました。",
+    "{次|つぎ}の{日|ひ}に{行|い}ったオルゴールの{店|みせ}では、{好|す}きな{曲|きょく}を**{選|えら}んで**、{自分|じぶん}だけの**{箱|はこ}**を{作|つく}ることができます。"
    ],
    "chips": [
     "6문장",
     "N3 위주",
-    "N3 문법 1문장",
+    "N3 문법 2문장",
     "약 4분"
    ],
-   "answer": "웨더뉴스에 따르면, 설날 아침에는 저기압이 일본 근처를 지나가기 때문에 구름이 많아진다고 합니다.",
+   "answer": "설 연휴를 이용해서 언니와 둘이 눈이 쌓인 홋카이도 오타루로 2박 3일 여행을 떠났습니다.",
    "words": [
     [
-     "{低気圧|ていきあつ}",
-     "저기압"
+     "{出|で}かける",
+     "나서다, 나가다"
     ],
     [
-     "{通|とお}る",
-     "지나가다, 통과하다"
+     "{運河|うんが}",
+     "운하"
     ],
     [
-     "{初日|はつひ}の{出|で}",
-     "새해 첫 해돋이"
+     "{沿|そ}う",
+     "따르다"
     ],
     [
-     "{可能性|かのうせい}",
-     "가능성"
+     "{倉庫|そうこ}",
+     "창고"
     ],
     [
-     "{一方|いっぽう}",
-     "한편"
+     "{足元|あしもと}",
+     "발밑"
     ],
     [
-     "{難|むずか}しい",
-     "어렵다"
+     "{疲|つか}れる",
+     "지치다, 피곤하다"
     ],
     [
-     "{時刻|じこく}",
-     "시각"
+     "{選|えら}ぶ",
+     "고르다, 선택하다"
     ],
     [
-     "{地域|ちいき}",
-     "지역"
+     "{箱|はこ}",
+     "상자"
     ],
     [
-     "{建物|たてもの}",
-     "건물"
+     "ふた",
+     "뚜껑"
     ],
     [
-     "{遅|おそ}い",
-     "늦다"
+     "お{土産|みやげ}",
+     "기념품, 선물"
     ],
     [
-     "{暴風|ぼうふう}",
-     "폭풍"
+     "{眺|なが}める",
+     "바라보다"
     ],
     [
-     "{注意|ちゅうい}",
-     "주의"
+     "{今度|こんど}",
+     "다음번"
     ]
    ],
    "review": {
@@ -149,14 +149,14 @@
    }
   },
   "de": {
-   "count": 66,
-   "latest": "2027-01-01",
-   "topic": "알 껍데기",
+   "count": 67,
+   "latest": "2027-01-02",
+   "topic": "잘츠부르크 겨울",
    "sentences": [
-    "Forschende der Universitäten Princeton und Pennsylvania haben untersucht, warum die **Schale** eines Vogeleis außen stark und innen **zerbrechlich** ist.",
-    "Dafür betrachteten sie die **Innenseite** von Eiern von Emus, Hühnern und mehr als 60 weiteren Vogelarten unter dem **Mikroskop**.",
-    "Dort verbinden kleine, unregelmäßige **Kegel** die Schale mit einer dünnen **Membran**, allerdings nur an einzelnen Punkten und nicht überall.",
-    "Wegen ihrer unregelmäßigen Form würden Ingenieure diese Kegel normalerweise für **Fehler** halten, weil sich an ihnen die **Spannung** konzentriert."
+    "Am ersten Wochenende des Jahres bin ich mit dem Zug nach Salzburg gefahren, um mir die **Altstadt** im Winter anzusehen.",
+    "In der Getreidegasse hängen über fast jedem Geschäft kunstvolle **Schilder** aus **Eisen**, damit man schon von Weitem erkennt, was dort verkauft wird.",
+    "Im gelben Haus Nummer neun wurde Mozart geboren, und vor dem **Eingang** standen trotz der Kälte viele Besucher in einer langen **Schlange**.",
+    "Statt zu warten, bin ich mit der **Standseilbahn** zur **Festung** gefahren, von der man auf die mit frischem Schnee bedeckten Dächer blickt."
    ],
    "chips": [
     "6문장",
@@ -164,55 +164,47 @@
     "B2 2문장",
     "약 4분"
    ],
-   "answer": "프린스턴 대학과 펜실베이니아 대학의 연구자들이 새알 껍데기가 왜 바깥은 튼튼하고 안은 깨지기 쉬운지 조사했습니다.",
+   "answer": "새해 첫 주말에 저는 겨울의 구시가지를 구경하려고 기차를 타고 잘츠부르크에 갔습니다.",
    "words": [
     [
-     "Schale",
-     "껍데기 (여성 die, 복수 Schalen)"
+     "Altstadt",
+     "구시가지 (여성 die, 복수 Altstädte)"
     ],
     [
-     "zerbrechlich",
-     "깨지기 쉬운"
+     "Schild",
+     "간판 (중성 das, 복수 Schilder)"
     ],
     [
-     "Innenseite",
-     "안쪽 면 (여성 die, 복수 Innenseiten)"
+     "Eisen",
+     "철, 쇠 (중성 das)"
     ],
     [
-     "Mikroskop",
-     "현미경 (중성 das, 복수 Mikroskope)"
+     "Eingang",
+     "입구 (남성 der, 복수 Eingänge)"
     ],
     [
-     "Kegel",
-     "원뿔 (남성 der, 복수 Kegel)"
+     "Schlange",
+     "(대기) 줄 (여성 die, 복수 Schlangen)"
     ],
     [
-     "Membran",
-     "막 (여성 die, 복수 Membranen)"
+     "Standseilbahn",
+     "푸니쿨라, 강삭 철도 (여성 die, 복수 Standseilbahnen)"
     ],
     [
-     "Fehler",
-     "결함, 잘못 (남성 der, 복수 Fehler)"
+     "Festung",
+     "요새 (여성 die, 복수 Festungen)"
     ],
     [
-     "Spannung",
-     "응력, 긴장 (여성 die, 복수 Spannungen)"
+     "Schal",
+     "목도리 (남성 der, 복수 Schals)"
     ],
     [
-     "herstellen",
-     "만들다, 제작하다"
+     "Mauer",
+     "성벽, 담 (여성 die, 복수 Mauern)"
     ],
     [
-     "stabil",
-     "튼튼한, 안정된"
-    ],
-    [
-     "Riss",
-     "금, 균열 (남성 der, 복수 Risse)"
-    ],
-    [
-     "verformen",
-     "변형시키다"
+     "Abschluss",
+     "마무리, 끝 (남성 der, 복수 Abschlüsse)"
     ]
    ],
    "review": {
@@ -223,6 +215,21 @@
   }
  },
  "recent": [
+  {
+   "lang": "en",
+   "day": "2027-01-02",
+   "topic": "새 모이통"
+  },
+  {
+   "lang": "ja",
+   "day": "2027-01-02",
+   "topic": "오르골 만들기"
+  },
+  {
+   "lang": "de",
+   "day": "2027-01-02",
+   "topic": "잘츠부르크 겨울"
+  },
   {
    "lang": "en",
    "day": "2027-01-01",
@@ -312,24 +319,9 @@
    "lang": "de",
    "day": "2026-12-27",
    "topic": "남은 음식"
-  },
-  {
-   "lang": "en",
-   "day": "2026-12-26",
-   "topic": "옷장 정리"
-  },
-  {
-   "lang": "ja",
-   "day": "2026-12-26",
-   "topic": "사슴 공원"
-  },
-  {
-   "lang": "de",
-   "day": "2026-12-26",
-   "topic": "밤베르크 옛 시청"
   }
  ],
  "hl": {
-  "en": "/ja/2027-01-01/en/"
+  "en": "/ja/2027-01-02/en/"
  }
 }
